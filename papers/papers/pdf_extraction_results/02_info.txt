@@ -1,0 +1,497 @@
+﻿SOURCE: Plasma-catalytic CO2 methanation over Ni supported on MCM-41 catalysts, Effect of metal dispersion and process optimization.pdf
+TOTAL PAGES: 10
+CHARS: 57359
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+Carbon Capture Science & Technology 11 (2024) 100194
+Contents lists available at ScienceDirect
+Carbon Capture Science & Technology
+journal homepage: www.elsevier.com/locate/ccst
+Full Length Article
+Plasma-catalytic CO methanation over Ni supported on MCM-41 catalysts:
+2
+Effect of metal dispersion and process optimization
+Shaowei Chen a, b , Tianqi Liu a, Jiangqi Niu c, Jianguo Huang a, Xinsheng Peng a, d , Huanyu Zhou b,
+Huanhao Chen b, ∗ , Xiaolei Fan a, e , ∗ ∗
+a Institute of Wenzhou, Zhejiang University, Wenzhou 325006, PR China
+b State Key Laboratory of Materials-Oriented Chemical Engineering, College of Chemical Engineering, Nanjing Tech University, Nanjing 211816, PR China
+c Department of Chemical Systems Engineering, Graduate School of Engineering, Nagoya University, Furo-cho, Chikusa-ku, Nagoya 464-8603, Japan
+d State Key Laboratory of Silicon Materials, School of Materials Science and Engineering, Zhejiang University, Hangzhou, Zhejiang 310027, PR China
+e Department of Chemical Engineering, School of Engineering, The University of Manchester, Oxford Road, Manchester M13 9PL, United Kingdom
+a r t i c l e i n f o a b s t r a c t
+Keywords: Catalytic carbon dioxide (CO
+2
+) conversion technologies can be important components in carbon capture, stor-
+N
+C
+CO
+a
+o
+t
+n
+2
+a
+-
+l
+m
+t
+y
+h
+s
+e
+e
+i
+t
+s
+r
+h
+m
+a
+a
+n
+l
+a
+p
+ti
+l
+o
+a
+n
+sm a (NTP) a
+t
+v
+i
+g
+a
+o
+e
+l
+n
+u
+a
+e
+g
+n
+-
+l
+a
+d
+o
+d
+b
+d
+u
+a
+e
+t
+l
+i
+d
+l
+l
+y
+i z
+c
+i
+a
+h
+n
+t
+e
+i
+m
+o
+p
+n
+a
+i c
+s
+f
+t
+a
+o
+l
+d
+r
+s
+e
+C
+u
+c
+n
+O
+a
+d
+d
+2
+e
+e
+m
+r
+s .
+m
+i t
+E
+i
+i
+g
+l
+l
+e
+d
+a
+c
+t
+c
+t
+i
+r
+o
+o
+i
+n
+n
+fi
+d
+e
+a
+i
+d
+n
+t i
+d
+o
+n
+n
+o
+p
+s
+n
+o
+.
+-
+s
+t
+I
+s
+h
+f
+i b
+e
+th
+r
+le
+m
+e
+f
+a
+h
+u
+l
+y
+t
+b
+u
+p
+r
+r
+la
+i
+e
+d
+s
+e
+m
+p
+c
+a
+r
+o
+o
+n
+(
+c
+o
+N
+e
+m
+s
+T
+s
+P
+i c
+i
+)
+s
+a
+c
+c
+c
+a
+o
+t
+t
+u
+i
+a
+v
+p
+l
+i
+y
+l
+t
+e
+y
+s
+d
+i s
+a
+w
+n
+e
+d
+i
+n
+t
+a
+h
+h
+b
+a
+r
+l
+v
+e
+e
+n
+e
+s
+e
+C
+g
+w
+a
+O
+a
+in
+2
+b
+e
+l
+h
+e
+d
+y
+e
+s
+d
+n
+i
+r
+g
+e
+o
+n
+r
+g
+g
+i
+e
+fi
+y
+n
+c
+a
+a
+a
+t
+n
+n
+i
+d
+o
+t
+n
+a
+g
+t
+r
+i
+t
+e
+n
+e
+e
+t
+n
+n
+o
+-
+Metal dispersion
+hydrogen, it can be the promising solution to address the energy and carbon emission challenges. To enhance
+Ar addition
+Residence time
+the energy efficiency of NTP-catalytic systems, bespoke catalyst design and process optimization are necessary.
+Here, using Ni catalysts supported on mesoporous MCM-41 and NTP-catalytic CO
+2
+methanation as the model
+systems, the effects of Ni metal dispersion, argon (Ar) addition and residence time on the NTP catalysis were also
+studied. The findings show that (i) increased metal dispersion alone did not lead to significant enhancement in
+t
+v
+h
+s
+e
+. 2
+p
+6
+e
+.
+r
+8
+f o
+×
+rm
+1
+a
+0
+n
+−
+c
+5
+e
+m
+o
+o
+f
+l/
+N
+(
+T
+s·
+P
+g
+N
+c
+i
+a
+)
+t
+f
+a
+o
+l
+r
+y s
+2
+is
+5 .
+(
+1
+e .
+%
+g. ,
+d
+C
+is
+H
+p
+4
+e r
+p
+si
+r
+o
+o
+n
+d
+)
+u
+,
+c
+(
+t
+i
+i
+i
+o
+)
+n
+A
+r
+r
+a
+a
+te
+d
+:
+d
+3
+it
+1
+io
+.4
+n
+×
+to
+1
+t
+0
+h
+−
+e
+5
+s
+m
+ys
+o
+t
+l
+e
+/
+m
+(s ·
+l
+g
+e
+N
+d
+i
+)
+t o
+fo
+t
+r
+h
+4
+e
+2
+d
+.6
+e c
+%
+re a
+N
+se
+i
+d
+d i
+m
+sp
+e
+e
+t
+r
+h
+s
+a
+io
+n
+n
+e
+production rate (e.g., CH
+4
+selectivity decreased by ∼19 % due to the increase in Ar addition to the system from 5
+to 50 

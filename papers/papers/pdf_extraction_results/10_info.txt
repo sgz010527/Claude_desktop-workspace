@@ -1,0 +1,55 @@
+﻿SOURCE: Design of catalysts for selective CO2 hydrogenation.pdf
+TOTAL PAGES: 15
+CHARS: 95072
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+nature synthesis
+Review article https://doi.org/10.1038/s44160-025-00747-1
+Design of catalysts for selective CO
+2
+hydrogenation
+Received: 16 June 2024 Runping Ye 1, Jie Ding 2, Tomas Ramirez Reina 3, Melis Seher Duyar 4,
+Haitao Li 5,6, Wenhao Luo 5, Rongbin Zhang1, Maohong Fan 7,8 ,
+Accepted: 23 January 2025
+Gang Feng 1 , Jian Sun 6 & Jian Liu 4,5
+Published online: xx xx xxxx
+Check for updates CO hydrogenation with green hydrogen is a practical approach for the
+2
+reduction of CO emissions and the generation of high-value-added
+2
+chemicals. Generally, product selectivity is affected by the associated
+reaction mechanisms, internal catalyst identity and structure, and
+external reaction conditions. Here we examine typical CO hydrogenation
+2
+reaction pathways, which can provide insight useful for the atomic-level
+design of catalysts. We discuss how catalyst chemical states, particle
+sizes, crystal facets, synergistic effects and unique structures can tune
+product selectivity. Different catalysts, such as Fe-, Co-, Ni-, Cu-, Ru-, Rh-,
+Pd-based and bifunctional structured catalysts, and their influence on CO
+2
+hydrogenation products (such as CO, methane, methanol, ethanol and light
+olefins) are discussed. Beyond catalyst design, emerging catalytic reaction
+engineering methods for assisting the tuning of product selectivity are also
+discussed. Future challenges and perspectives in this field are explored to
+inspire the design of next-generation selective CO hydrogenation processes
+2
+to facilitate the transition towards carbon neutrality.
+An increase in CO emissions has led to ocean acidification, extreme Therefore, CO hydrogenation is a versatile approach for the manufac-
+2 2
+weather events and many related social and environmental issues. ture of multiple chemicals and fuels. Controlling product selectivity is
+Governments worldwide have committed to lowering CO emissions, a key challenge for CO hydrogenation, with high product selectivity
+2 2
+with some charting a path to carbon neutrality in the coming decades. being crucial to achieve favourable process economics due to the cost
+Catalytic CO reduction approaches have been proposed as vital strate- of separation for mixtures of hydrocarbons. The knowledge-driven
+2
+gies to produce high-value chemicals from waste CO and to achieve design of selective catalysts is thus of great interest.
+2
+a circular economy1,2. To achieve selectivity control, research efforts have been devoted
+CO can be hydrogenated using hydrogen derived from renew- to optimizing both external reaction factors and internal catalyst
+2
+able energy to generate multiple products, such as methane (CH ), design factors. Under steady-state operation, reaction thermody-
+4
+ethanol, light olefins and gasoline3,4. Upon further conversion of CO namics should be considered when selecting reaction conditions—
+2
+hydrogenation products, cell-free chemoenzymatic starch can also be including temperature, pressure and H/CO ratio—so as to imp

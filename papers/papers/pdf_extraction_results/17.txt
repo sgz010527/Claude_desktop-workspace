@@ -1,0 +1,1441 @@
+﻿SOURCE: [汇报]Plasma‐Assisted Synthesis of Methanol Through Hydrogenation of Carbon Dioxide With Non-NobleMetal.pdf
+TOTAL PAGES: 14
+CHARS: 70624
+============================================================
+
+--- PAGE 1 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+www.chemsuschem.org
+Plasma-Assisted Synthesis of Methanol Through
+Hydrogenation of Carbon Dioxide With Non-Noble Metal
+Mixed Oxide Catalysts
+Deepa Choudhry,[a] Matthew R. Winburn,[a] Suchit Sarin,[b] Ricardo J. Chimentão,[c] and
+Chin Li Cheung*[a]
+The utilization of carbon dioxide through chemical conversion catalyst was observed to yield 13.3�0.4% of methanol,
+is a promising approach for the recycling of carbon resources. favorablycomparedtothe2.6�0.5%yieldofthecasewithout
+Despite well-developed industrial processes for CO hydro- catalyst. Microscopy images, selected area electron diffraction
+2
+genation to methanol, the effective use of CO as a feedstock patterns, and energy-dispersive X-ray analysis confirmed the
+2
+remainschallengingbecauseofthecostlyrequirementsofhigh presence of fluorite-structured ceria, aluminium, nickel, and
+temperatureandreactionpressure.Inthispaper,wereportthe nickel oxide particles in the catalyst. The reaction mechanism
+methanol synthesis from CO and hydrogen using a dielectric fortheplasma-assistedhydrogenationofCO washypothesized
+2 2
+barrier discharge (DBD) reactor under atmospheric pressure toinvolveacarbideformationpathwayduetothepresenceof
+with a nickel-cerium-aluminum mixed oxide (Ni/Ce(cid:0) Al MOx) carbideconfirmedbyX-rayphotoelectronspectroscopiccharac-
+catalyst. The combined use of plasma and the Ni/Ce(cid:0) Al MOx terization.
+1. Introduction CO depending on the location. Additionally, not all geological
+2
+formationsaresuitableforstoringCO,anduncertaintiesabout
+2
+Carbondioxideistheleadinggreenhousegasemittedthrough the long-term storage integrity are still unknown.[7] These
+human activity, with approximately 36.3 billion tons produced combined factors have limited CCS from being a mainstream,
+in2021.[1]TheUSEPAestimatesthatitaccountsforabout79% permanentsolutionforCO storage.Thecurrentglobalratefor
+2
+of all U.S. greenhouse gas emissions.[2] There have been many carbon removal, which includes remedies at power plants, is
+approaches to reducing CO emissions, including switching to only 2.3 million tons per year. However, it is projected that
+2
+alternate fuels with shorter carbon chains, reduction in energy captureandstoragecouldriseto11.75milliontonsperyearby
+consumption, renewable energy sources, and carbon capture 2025.[8]
+and storage.[3–5] Carbon capture and storage (CCS) involves One alternative approach for CO removal is the utilization
+2
+capturingCO producedbyageo-storageprocessthatinvolves of CO through chemical conversion. CO can be used as a
+2 2 2
+compressing it from sources such as a coal power plant and feedstockforproducingvaluablechemicals,suchasformicacid,
+then injecting the CO into geological formations deep short-chain alcohols, acetic acid, aromatics, and fuels like
+2
+underground.[3] It is often coupled with burning fossil fuels to methane, which can serve as a potential alternative for carbon
+create an efficient and inexpensive fuel source. CCS removes sequestration.[9] However, the conversion of CO remains
+2
+several millions of tons of carbon dioxide from the challenging as it is kinetically and thermodynamically inert.
+atmosphere.[6]However,itislimitedasalong-termsolutiondue TypicalCO conversionreactionsrequirehightemperaturesand
+2
+to its high cost, which varies between $50 to $300 per ton of pressures, dramatically increasing the cost of running these
+reactions. However, in past years, the thermal catalytic reduc-
+tionofCO intovalue-addedchemicalshasgainedtheattention
+2
+[a] DepartmentofChemistry,UniversityofNebraska-Lincoln,Lincoln,NE,U.S.A. ofmanyresearchersandindustries.Bothcarbonmonoxide(CO)
+[b]Department of Materials and Mechanical Engineering, University of and CO can be directly hydrogenated to methane through a
+2
+Nebraska-Lincoln,Lincoln,NE,U.S.A.
+process known as methanation, or the Sabatier reaction
+[c] Departamento de Fisicoquímica, Facultad de Ciencias Químicas, Universi-
+(Equation(1)). The Sabatier reaction can be promoted by
+daddeConcepción,Concepción,Casilla,Chile
+different transition metal catalysts, usually nickel (Ni), and it is
+Correspondence:ChinLiCheung,DepartmentofChemistry,Universityof
+Nebraska-Lincoln,Lincoln,NE68588,U.S.A.. used in the production of synthetic natural gas (syngas, CO+
+Email:ccheung2@unl.edu H).[10]Syngasisusedinavarietyofprocesses,includingfurther
+2
+Supporting Information for this article is available on the WWW under conversion to methanol or dimethyl ether. For the production
+https://doi.org/10.1002/cssc.202400776 of methanol, the direct hydrogenation of CO (Equation(2))
+2
+©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH.Thisis could be a more suitable route for the chemical recycling of
+anopenaccessarticleunderthetermsoftheCreativeCommonsAttribution
+CO because methanol is considered a clean and sustainable
+Non-CommercialLicense,whichpermitsuse,distributionandreproduction 2
+alternative to fossil fuels.[11] Methanol can also be used to
+inanymedium,providedtheoriginalworkisproperlycitedandisnotused
+forcommercialpurposes. synthesize other valuable chemicals, such as acetic acid and
+ChemSusChem2025,18,e202400776(1of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.288/301]
+
+--- PAGE 2 ---
+formaldehyde.[12] In addition, methanol can be utilized in most
+internal combustion engines as an alternative fuel with little
+modification and produces little to no harmful combustion
+byproducts.[13] Moreover, methanol can serve as a potential H
+2
+carrier and its liquid state at room temperature allows for
+convenienttransportation.[14]
+CO þ4H 2ðgÞ 2ðgÞ Ð CH 4ðgÞ þ2H 2 O ðgÞ DHo ¼(cid:0) 165kJ=mol (1)
+CO þ3H 2ðgÞ 2ðgÞ Ð
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+genation. Various catalyst designs including Cu-based catalysts
+(e.g. Cu/ZnO/AlO/ZrO and siliceous mesocellular foam-sup-
+2 3 2
+ported Cu catalysts), Pd/InO, MnO/ZrO, and Ga(cid:0) Ni formula-
+2 3 x 2
+tions (e.g. NiGa) have been explored for the conversion
+5 3
+reactionofCO tomethanol.[24–31]Amongthesesystems,theCu/
+2
+γ-AlO catalystwasreportedtohavethebestyieldofmethanol
+2 3
+(ca. 11.3%) when applied in a tubular DBD reactor with a 45-
+mm long discharge plasma region. To the best of our knowl-
+edge,nocatalystsystemusingabasicoxidecatalystorsupport
+CH 3 OH ðgÞ þH 2 O ðgÞ DHo ¼(cid:0) 49 kJ=mol (2) suchasceriumoxidehasbeenreported.
+Inthispaper,wedemonstratetheplasma-assistedsynthesis
+Hydrogenation of CO is an exothermic reaction and is of methanol with non-noble mixed oxide catalysts via the CO
+2 2
+favorable at low temperatures and high pressures. However, hydrogenation reaction. A packed-bed dielectric barrier dis-
+high temperatures are required to activate CO molecules to charge plasmareactor equippedwith atemperature-controlled
+2
+overcometheinitialenergybarrier.Inaddition,theactivationof system was applied for the syntheses under atmospheric
+CO at high temperatures favors the reverse water gas shift pressure. The gaseous products including carbon monoxide,
+2
+reaction (RWGS), which suppresses methanol production.[15] methanol, and ethanol were identified using the in-line gas
+Hence, reaction engineering should be designed in a way that calibration method for evaluating the reaction yields and
+canremoveheatreleasedfromthereaction. selectivity obtained with different mixed oxides catalysts
+Non-thermalplasma(NTP)catalyticsynthesisisanemerging composedofnickel,cerium,andaluminum(Ni/Ce(cid:0) AlMOx).The
+alternative route to conventional methanol synthesis since it effects of catalyst pretreatment and activation, feed gas ratios,
+canbeperformedatroomtemperatureandunderatmospheric and flow rates on the reaction yield were assessed for the CO
+2
+pressure.[16] In addition, plasma-assisted catalysis allows for hydrogenationreaction.Therecyclabilityofthebest-formulated
+thermodynamically difficult reactions due to the activation of catalyst was also studied. Based on the chemical character-
+the gas molecules by energetic electrons created in the ization of the used catalysts, postulated reaction pathways for
+plasma.[17,18] NTP is characterized by electron temperatures that thereactionwerediscussed.
+are significantly higher than those of heavy particles and other
+chemicalcomponentsgeneratedbythebreakdownofgasesin
+the reactions.[16] NTP can activate the reactants into chemically Methods and Materials
+reactive species such as radicals, excited ions, and reactive
+atoms and molecules. These excited species can initiate and PreparationofMixedOxideCatalysts:Ni/Ce-AlMOx,Ni/Ce
+propagate reactions that would normally require much higher MOx,andCe-AlMOx
+reaction temperatures. These factors suggest that synthetic
+approaches using NTP have the potential to overcome the A series of Ni/Ce(cid:0) Al mixed oxides were synthesized by using
+activation energy barrier for the hydrogenation of CO in theco-precipitationmethod.Forexample,tosynthesizetheNi/
+2
+methanol production. However, the increased reactivity of Ce(cid:0) Al MOx catalyst, 4.0g of cerium nitrate hexahydrate (Ce-
+chemical species in NTP may also enable the possibilities of (NO) ·6HO, 99.99% REO, Alfa Aesar, Tewksbury, MA) and a
+33 2
+alternative reaction pathways and decrease the product 3.45g of aluminum nitrate nonahydrate (Al(NO) ·9HO, Fisher
+33 2
+selectivity of NTP-assisted syntheses. To overcome this limita- Science Education, Nazareth, PA) were separately dissolved in
+tion, catalysts are often used in plasma-assisted synthesis. For 10mLofNanopurewater(18MΩ·cm)waterfromtheSynergy®
+example, Ahmad etal. employed a Ni/AlO catalyst for CO waterpurificationsystem(VWR,Radnor,PA)(Figure1).Thetwo
+2 3 2
+methanation, revealing that the plasma-assisted catalytic solutions were mixed for 5minutes with vigorous shaking at
+method resulted in comparable conversion and selectivity at room temperature. 0.29g of nickel(II) nitrate hexahydrate
+reducedtemperatureswhencomparedto thoseofthethermal (Ni(NO) ·6HO,StremChemicals,Newburyport,MA)wasmixed 32 2
+process.[19] Meng etal. demonstrated that the combination of in the solution by vigorously shaking for 5minutes. 30mL of
+non-thermal plasma and photocatalyst can improve product 1M sodium carbonate (NaCO, Oakwood Chemical, Estill, SC)
+2 3
+yield and limit the formation of coke in the conversion of aqueous solution was slowly added to the solution mixture
+naturalgastoC–C branched-chainparaffin.[20]Theapplication until precipitation. The resulting mixture was then stirred at
+6 9
+of plasma-assisted catalysis for the synthesis of ammonia and 45°C for an hour. The precipitate formed was separated by
+hydrogen cyanide has been recently reported by various centrifugationandrinsedwith20mLofNanopurewatertwice.
+researchgroupsandgainedincreasedattentionduetoplasma’s Afterward, the obtained precipitate was dried in an oven at
+promising potential to activate chemically stable nitrogen 120°C overnight. The dried precipitate was crushed using a
+molecules for reactions.[21–23] Particularly, the use of plasma to mortar and a pestle. The crushed mixture was sieved with a
+modify and regenerate catalysts insitu has been conveyed in strainer of 600μm mesh size, followed by another strainer of
+these studies, demonstrating the versatility of the plasma- 400μm mesh size. The obtained particles were reduced in
+assistedcatalysismethod.Todate,limitedresearchhasfocused hydrogen(ultra-highpuritygrade,MathesonTrigas,Lincoln,NE)
+on the plasma-assisted synthesis of methanol via CO hydro- ina1”quartztubefurnaceat600°Cfor2hours.Similarly,Ni/Ce
+2
+ChemSusChem2025,18,e202400776(2of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.289/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on [08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 3 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+Figure1.SchematicdepictingthesynthesisoftheNi/Ce(cid:0) AlMOxmixedoxidecatalyst.
+mixed oxide was prepared using the same amount of Ce- wrapped on theouter surface of the quartz tube served as the
+(NO) ·6HOandNi(NO) ·6HObutwithoutAl(NO) ·9HO.Ce/ outer electrode. The discharge length of the DBD reactor was
+33 2 32 2 33 2
+Al mixed oxide was also prepared using the same method 35mm, with a discharge gap of 1.5mm. The inner electrode
+without the addition of nickel(II) nitrate. The molar ratio of was connected to a function generator (AFG31000, Tektronix,
+cerium (Ce) to aluminum (Al) was maintained at 1:1, with an Beaverton, OR) coupled with a high-voltage amplifier (Trek
+equivalent amount of nickel(II) nitrate used as a co-precipitant 10/40A-HS, Advanced Energy, Eden Prairie, MN) that output a
+inallthesynthesizedcatalysts. continuous sine wavewith a peak voltageof 10kV and a fixed
+frequency of 10kHz. The outer electrode was connected to a
+capacitor (100nF) which was grounded. A high-voltage probe
+Plasma-AssistedHydrogenationofCO (CT4028, Cal test electronics, Yorba Linda, CA) was used to
+2
+measure the applied voltage. The charge-voltage signals were
+Plasma-assisted hydrogenation of CO was carried out using a recorded with an oscilloscope (RTB2004, Rohde and Schwarz 2
+dielectric barrier discharge (DBD) reactor at atmospheric USA, Inc., Columbia, MD). To prepare for the catalytic reaction,
+pressureandroomtemperature.Theschematicofthesetupfor 1gofcatalystwaspackedintothedischargeregion,andquartz
+plasma-assisted methanol production is shown in Figure2. woolwasplacedonbothsidesofthepackedcatalysttocontain
+Briefly,theDBDreactorusedaquartztube(11mmI.D.×13mm thecatalystinthereactionregion(Figure2andFigureS1inthe
+O.D.×88.9mm length) as a dielectric. A stainless-steel tube ESI). To activate the catalysts, argon gas (high purity grade,
+(5mm I.D.×8mm O.D) concentrically placed inside the quartz MathesonTrigas,Lincoln,NE)wasfedintothereactorataflow
+tube served as the inner electrode, whereas an aluminum tape rate of 80 standard cubic centimeters per min (sccm) for
+Figure2.Schematicoftheexperimentalsetupfortheplasma-assistedhydrogenationofCO.
+2
+ChemSusChem2025,18,e202400776(3of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.290/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 4 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+3hours. Then, the mixture of CO gas and H gas was flowed in the range of 37.5–38.4 Watts for the cases without and with
+2 2
+through the reactor for 10minutes at different flow rates and themixedoxidecatalysts(TableS1intheESI).
+rate ratios using mass flow controllers (MFC 1479A, MKS
+Instruments, Inc., Andover, MA). The product analysis was
+achieved by employing a gas chromatography instrument (HP StructuralandChemicalCharacterizationofCatalysts
+GC 5890, Agilent Technologies, Santa Clara, CA) equipped with
+a DB-wax capillary column (30m×0.25mm×0.50mm, Agilent The structural properties of the as-synthesized Ni/Ce(cid:0) Al MOx
+Technologies, Cat.# 122–7033UI) and coupled to a mass catalyst were determined using characterization techniques
+spectrometer (HP MS 5972, Agilent Technologies, Santa Clara, including X-ray diffraction (XRD) and transmission electron
+CA). The chemical products were analyzed by injecting the microscopy (TEM). The structure identity of the bulk catalyst
+gaseous reaction mixture directly through the direct gas inline was confirmed by XRD analysis using the Bruker-AXS D8
+connections from the reactor to the GC-MS instrument. The Discover diffractometer equipped with Cu K-alpha radiation.
+gaseousproductswerecarriedwithunreactedgasestoa6-way Thedatawascollectedinthe2θrangeof15°–85°.TheGADDS
+switch box heated at 150°C. Once the sample loop in the Software[32] was used for background corrections of the XRD
+switch box was filled with the sample gas, the sample gas was data to determine the lattice parameters of the catalyst. The
+injectedusingtheflowoftheheliumgasviaagaslinefromthe crystal structure of the catalyst was also studied by high-
+GCtotheGCinjectionportheatedat150°C.Itshouldbenoted resolution TEM (HRTEM) and selective area electron diffraction
+thatthemethanolmeasurementsweretakenwithandwithout using an FEI Tecnai Osiris S/TEM (Thermo Fisher Scientific Inc.,
+heating the lines and no significant difference in yield was Hillsboro, OR) operated at 200kV. Sample preparation for the
+detected. The concentration of the major product (methanol) TEM analysis was performed by dispersing 0.1gram of the
+was calculated by using a standard calibration curve (See catalyst in 20mL of ethanol in an ultrasonic bath for 30min.
+FiguresS2 and S3, and detailed description of the calibration 3mL of the supernatant was then deposited onto a 300-mesh
+methodintheESI).To determinetheconversionrateofCO in Cu grid coated with holey carbon. The HRTEM images were
+2
+the reaction, the ratios of the amounts of CO in the reaction analyzed using the ImageJ software.[33] The SAED pattern was 2
+gasmixturebeforeandafterthereactionweremeasuredusing indexed for fluorite-structured CeO and NiO using the ICCD
+2
+the gas chromatography system (7820A, Agilent Technologies, cards#34–0394and04–0835,respectively.
+Santa Clara, CA) equipped with a packed column (Alltech® ThechemicalcompositionoftheNi/Ce(cid:0) AlMOxcatalystwas
+28010PC). The calibration curve (FigureS4 in the ESI) was investigated using characterization techniques including en-
+prepared using different ratios of CO and H gas flow rates ergy-dispersive X-ray spectroscopy (EDX), X-ray photoelectron
+2 2
+controlled with mass flow controllers (ESI Section2). The spectroscopy(XPS),andinductivelycoupledmassspectrometry
+differentsetsofgasflowrates(CO gas,H gas)were:(10sccm, (ICP-MS). The chemical elements in the catalyst were identified
+2 2
+30sccm), (6.5sccm, 42.5sccm), (9.5sccm, 39.5sccm), (13sccm, andmappedbyEDXundertheHRTEM.TheXPSmeasurements
+39sccm),and(14.5sccm,34.5sccm). were conducted using an X-ray photoelectron spectrometer
+All experimental runs were performed in triplicates. Experi- equippedwithAlK-αradiationwithanenergyof1486.6eV.All
+ments with longer reaction times of up to 1.5hours were also binding energy values were calibrated using the Ce 3d peak at
+performed and were found to produce similar yield results. 916.4eV.[34] The data fitting was performed using the
+Controlexperimentswithonlyquartzwoolbutunderthesame XPSpeak4.1program.[35]Thepeakareaswerefittedwithalinear
+experimental conditions were performed as well. The quartz Shirley-type background. Note that a simplified fitting without
+wool was found to have undetectable effects on the yield satellitepeakswasperformedfortheNi3pspectrumduetoits
+results.Themacroscopicreactortemperaturewasmonitoredby clear separation from the Al 2p spectrum, suggesting minimal
+thermalimaging(FigureS5intheESI). satellite peak contribution. The trace metal analyses for the
+To examine the electrical characteristics of the plasma catalysts were conducted using the ICP-MS technique. The
+during the reaction, the voltage across the ground capacitor concentrations of cerium, nickel, and aluminum in the as-
+was measured to yield the discharge voltage and hence the synthesized mixed metal oxides samples were determined
+temporal discharge (Q) in the plasma. Such information was using an Agilent 7500cx ICP MS instrument (Agilent Technolo-
+combined with the applied voltage to construct the charge- gies, Inc., Santa Clara, CA). Each catalyst sample was pre-
+versus-voltage (Q(cid:0) V) plot (also referred to as the “Lissajous digestedinamixtureof16%HCland70%nitricacidovernight,
+plot”) for the evaluation of the characteristics of the applied and the resulting mixture was diluted 20 times with Nanopure
+voltage cycle. The power consumption (P) of the reactor was waterfortheICP-MSanalysis.
+calculated using the measured current, I(t), and the applied
+voltage,V(t),andtheformulabelow:
+HydrogenTemperature-ProgrammedReduction(H-TPR)and
+Z 2
+tf CO Temperature-ProgrammedDesorption(CO-TPD)Studies
+P¼ IðtÞ: VðtÞdt 2 2
+ti
+The hydrogen temperature-programmed reduction (H-TPR)
+2
+where t and t were the initial time and final time of the andCO temperature-programmeddesorption(CO-TPD)meas- i f 2 2
+recorded signals. The power consumption (P) was determined urements of the catalysts were conducted using Micrometrics
+ChemSusChem2025,18,e202400776(4of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.291/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 5 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+Autochem II 2920 (Micromeritics Instrument Corporation, Nor-
+Table1. ComparisonsoftheCO conversionandmethanolselectivityfrom
+2
+cross, GA). The catalysts under investigation included Ni/Ce(cid:0) Al catalyticplasma-assistedhydrogenationofCO usingceriacatalysts.
+2
+MOx,Ni/CeOx,andCe(cid:0) AlMOx.FortheH-TPR,about60mgof
+2 Catalyst CO conversion MeOHselectivity
+2
+each catalyst was pretreated with a flow of 50sccm 5% O/He
+2 Nocatalyst 15.0�0.4% 16.6�1.8%
+(Gases Linde Chile) at 400°C for 60minutes and were then
+cooled down to 40°C under He with a flow rate of 50sccm Ce(cid:0) AlMOx 15.7�0.3% 18.5�0.8%
+(extrapure,99.995%).TheTPRwasperformedataheatingrate Ni/CeOx 16.4�0.6% 19.5�0.6%
+of5°C/min.from50°Cto900°Cin5%H/Arwithaflowrateof Ni/Ce-AlMOx 19.9�0.2% 66.2�0.7%
+2
+50sccm. The consumption of hydrogen was detected by a
+thermal conductivity detector and quantified by pulse calibra-
+tion. The water formed during the H-TPR was removed from
+2
+the gas stream in a dewar with a cooling bath maintained at
+(cid:0) 10°C.
+For the CO-TPD analysis, the sample was reduced insitu
+2
+under5%H/Ar(50sccm)at350°Cfor60minutes,followedby
+2
+cooling to40°CunderHe (50sccm).Thesamplewas saturated
+at40°Cfor30min.underpureCO flow(50sccm).Afterward,it
+2
+waspurgedwithHe(50sccm)whileraisingthetemperatureto
+50°Cfor20min.TheCO-TPDwascarriedoutataheatingrate
+2
+of5°C/minfrom50°Cto900°CunderaHeflow(50sccm).The
+water formed during the CO-TPD was removed from the gas
+2
+stream in a dewar with a cooling bath maintained at (cid:0) 10°C.
+The desorbed CO was detected by a thermal conductivity
+2
+detector.
+2. Results and Discussion
+2.1. StudyofCO HydrogenationReactionWith
+2
+StoichiometricRatioofCO andH 2 2
+The plasma-assisted hydrogenation of CO was studied with a 2
+seriesofNi/Ce(cid:0) Almixedoxidesfortheproductionofmethanol
+through the use of a DBD plasma reactor. A flowing reactant
+gas mixture composed of stoichiometric flow rates of CO
+2
+(13sccm) and H (39sccm) was initially applied in this study. Figure3.Effectsofcatalystsonthereactionperformanceofplasma-assisted
+2
+The co-precipitation methods were applied to synthesize three hydrogenationofCO 2 on(a)MeOHyieldandspace-timeyieldand(b)MeOH
+selectivity.Typicalreactioncondition:Feedgas:39sccmH and13sccm
+different non-noble transition metal oxide catalysts (Ni/Ce(cid:0) Al 2
+CO;coolanttemperature:13°C;andappliedsinusoidalvoltage:10kVat
+2
+MOx, Ni/Ce MOx, and Ce(cid:0) Al MOx). This study focused on 10kHz.
+investigating catalysts consisting of nickel/nickel oxides and
+cerium oxides because the oxygen vacancy defects (OVDs) on
+the surface of cerium oxides were known to promote the foundtohavehighermethanolyields,methanolselectivity,and
+adsorptionofCO andthenickel(ornickeloxideafterhydrogen CO conversionratesthanthoseofthecatalystswithoutnickel.
+2 2
+reduction) is a known hydrogen splitting catalyst.[36] These two The power consumption for the plasma-assisted reactions with
+factorswereexpectedtoenhancethehydrogenationofCO.In these different catalysts or without catalysts was similar and
+2
+typicalexperiments,theappliedsinusoidalvoltagewasusedto was in the range from 37.5W to 38.4W (TableS1 in the ESI).
+induce discharges for the plasma generation in the reactor as Note that though the plasma discharge length in our DBD
+indirectly revealed by spikes in the measured current vs. time reactorwas35mm,themethanolyieldofNi/Ce(cid:0) AlMOxinour
+plots(FigureS6intheESI).Amongtheevaluatedcatalystswith plasma-assisted syntheses exceeds the current best reported
+pretreatment (or activation), the Ni/Ce(cid:0) Al MOx was found to methanolyieldof11.3%thatwasobtainedwiththeCu/γ-AlO
+2 3
+promote the best methanol (MeOH) production (Table1 and catalyst[37]usingasimilarDBDreactorbutwithalonger45mm
+Figure3). The yields of methanol for these catalysts and the plasmadischargelengthinstead.
+case with no catalyst were 13.3�0.4% (Ni/Ce(cid:0) Al MOx), 3.2� Interestingly, the control experiments with no catalyst also
+0.8% (Ni/CeOx), 2.9�0.5% (Ce(cid:0) Al MOx), and 2.6�0.5% yield exhibited comparable CO conversion rates, but low yield and
+2
+(no catalyst). Besides methanol yield, the CO conversion and selectivity formethanol (Figures3 and4a).This CO conversion
+2 2
+methanol selectivity were also measured with these catalysts result demonstrated that the non-thermal plasma could
+for comparisons. The oxide catalysts containing nickel were enhance the gas phase decomposition of CO and hence the
+2
+ChemSusChem2025,18,e202400776(5of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.292/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 6 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+withoutcatalystsasrepresentedbythenumberandmagnitude
+of “spikes” on the sides with steeper slopes. The areas of the
+parallelograms in the Lissajous plots represented the total
+powerconsumptionoftheDBDreactorpercycleoftheapplied
+voltage signal. After the 3-h Ar plasma catalyst activation, the
+plasma in the following hydrogenation reactions was observed
+toreachstablepowerconsumptionafterca.30secondsduring
+the reaction window. This was illustrated by the areas of the
+Lissajousplotsshowinglittledifferencesfromreactiontimesup
+to 1.5hours (FigureS7 in the ESI). Additionally, as indicated by
+these almost overlapped parallelograms for reactions with the
+same catalyst at different reaction times, these plots also
+revealed that the reactor with different catalysts consumed
+similar total power. The parallelogram shapes of the Lissajous
+plotsindicateevenandsymmetricalarrangementsbetweenthe
+electrodes and the quartz tube, highlighting a uniform
+dischargeacrossthecatalyst-filled“gap”regions.[39]
+Though the area of the Lissajous plot reflects the total
+power consumption of the reactor, not all consumed power
+contributestothechemicalreactions;somearelostincharging
+capacitiveelementsandresistiveheating.Therefore,comparing
+power consumption across different reactors without account-
+ing for these factors can lead to erroneous conclusions. To
+understand the power distribution, plasma reactors are often
+Figure4.(a)ComparisonsofCO conversionfromthecatalyticplasma- modeled using equivalent electric circuit diagrams for the
+2
+assistedhydrogenationofCO usingnocatalystsandthreedifferentceria-
+2 power analysis. Our reactor can be modeled as an LCR circuit
+basedcatalystsand(b)theircorrespondingLissajousplots.Typicalreaction
+condition:Feedgas:39sccmH and13sccmCO;coolanttemperature: with the quartz tube dielectric layer and the gap acting as
+2 2
+13°C;andappliedsinusoidalvoltage:10kVat10kHz. capacitors.[39] Active power is the power for the actual work
+done, while reactive power concerns the energy oscillating
+betweeninductiveandcapacitiveelements.Totalpower(some-
+need for catalysts in the plasma-assisted synthesis. In the gas timescalledapparentpower)isthecombinationofbothactive
+phase, the plasma-assisted catalytic hydrogenation process power and reactive power. Only the active power is crucial for
+involves plasma-induced activation of CO and H, generating plasma discharge. For packed-bed dielectric reactors, the
+2 2
+various chemically reactive species such as excited atoms, burning voltagemeasured asthe half-widthof theQ(cid:0) Vplot at
+radicals,ions,andmoleculeslikeCO,andH,C,andOradicals.[38] zero discharge (Q=0) is used to positively correlate with the
+These energetic species, formed at relatively low temperatures, activepowerusedtocreatetheplasmadischargeandpromote
+couldinitiatevariousgas-phaseandsurfacereactions;however, the chemical reactions.[39] Our Lissajous plots indicate slightly
+anappropriatecatalystwasstillneededforcontrolledreactions. higherburningvoltageswithcatalysts(2.14–2.15kV)compared
+It is also worth noting that compared to the relatively massive to that with no catalyst (2.10kV), correlating a higher active
+increase in methanol yield and selectivity, there were relatively power and a higher CO conversion with catalysts (15.7–19.9%
+2
+small changes in CO conversion between all trials. We believe (with catalysts) vs. 15% (without catalyst)). The plasma con-
+2
+that this observation can be explained by the fact that the ditions themselves are expected to play a large role in the
+assistance of plasma to break down CO into CO is critical and overall conversion of CO to methanol, as evidenced by the
+2 2
+likely a rate-limiting step in our low-temperature (�30°C) performance of the reactor without a catalyst, but also in the
+reaction. performance of the catalyst itself. Other factors that should be
+The Lissajous plots (or Q(cid:0) V plots) from the plasma-assisted consideredarereactorlength,dischargegap,reactorgeometry,
+hydrogenation of CO with different ceria catalysts typically and applied frequency. The reactor length could be especially 2
+displayed parallelogram shapes with distinct four linear sides. impactfulbecauseitimpactstheresidencetimeofthereactants
+Figure4b shows Lissajous plots generated for four different which can fundamentally alter the reaction and adjust the
+cases: no catalyst, Ce(cid:0) Al MOx, Ni/CeOx, and Ni/Ce(cid:0) Al MOx. resultsofspace-timeyieldcalculations.
+Each Q(cid:0) V plot was constructed by measuring cycles of the Todeterminetheeffectsofpackingmaterialsinourplasma
+applied voltage signal (V(t)) across the catalysts against the reactor, we performed similar CO hydrogenation reactions
+2
+temporal charge Q(t) stored on the grounded capacitor. In using glass beads of 1mm in size instead of catalysts. The
+these parallelograms, the top and bottom lines represent the Lissajous plot from reactions using the glass-bead-packed
+plasma of the no-discharge phase, and the right and left sides reactor (SeeFigureS8intheESI)has asmallerburning voltage
+correspondtotheplasmainthedischargephase.[39]Therewere (1.85kV) and indicates a higher total power consumption
+more frequent and more intense discharge events in the case (41.0W) compared to those of ceria-based catalysts (2.14–
+ChemSusChem2025,18,e202400776(6of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.293/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 7 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+2.15kVandca.37.5W),suggestinglessefficientenergytransfer. ature higher than 873K in our studies because ceria would
+This is reflected by the decrease in the CO conversion % with undergo phase transformation over 900K and ceria was
+2
+the glass-bead-packed reactor (5.2�0.5%). We attribute the observedtobestableupto600°C(or873K).[34]
+increased burning voltage with ceria-based to the nanosized
+structuresandhighionicconductivity[40–42]ofthedopedceriain
+our examined catalysts at plasma temperatures, allowing the 2.3. EffectoftheTotalFlowRateofReactantGasesandFeed
+catalysts to function more like inductive elements, thus Ratios
+reducing apparent power consumption despite an increase in
+activepower. The impact of adjusting the total flow rate of CO and H,
+2 2
+ranging from 36sccm to 196sccm, on methanol yield while
+maintaining a constant gas feed ratio (CO:H =1:3) for the
+2 2
+2.2. EffectofHydrogenReductionandArgonPretreatment plasma-assisted reaction with the Ni/Ce(cid:0) Al MOx catalyst was
+forCatalystActivation also examined. The chosen range was based on the limitations
+of the mass flow controllers (MFCs). The lower limit was set at
+Thenecessityofactivationforthestudiedmixedoxidecatalysts 36sccm(CO:9sccm;H:27sccm)tomaintaintheflowstability
+2 2
+with hydrogen reduction and argon treatment for plasma- allowed by the existing MFCs. The upper limit was chosen at
+assisted synthesis and their effects on the production yield of 196sccm to minimize the buildup of excessive back pressure.
+methanolfortheCO hydrogenationreactionwasalsostudied. Within this range of total flow rates, it was observed that the 2
+Each oxide catalyst was activated with hydrogen for 2hours at reaction with a total flow rate of 52sccm resulted in the
+600°Candthenwasloadedinthereactorforanargonplasma maximum methanol yield. This suggests that 52sccm aligns
+treatment for another 3hours before reactions. Table2 shows with the required residence time for our DBD reactor with a
+that these two activation steps are critical to increasing the 35mmdischargelength.Nonetheless,bysacrificingthe%yield,
+methanol yield of the Ni/Ce(cid:0) Al MOx. To investigate the effect areactionwithatotalflowrateof196sccmwasfoundtohave
+of hydrogenreduction andargontreatment, theactivityof the a significantly higher space-time yield, highlighting the activity
+Ni/Ce(cid:0) AlMOxwasevaluatedwithoutbothhydrogenreduction oftheNi/Ce(cid:0) AlMOxcatalyst(Figure5a).
+and argon treatment under the same experimental conditions.
+Without the above-mentioned pretreatment, the production
+yield of methanol using the Ni/Ce(cid:0) Al MOx catalyst was found
+to be 3.5�1.9%. In contrast, the resulting yield of methanol
+using pre-treated Ni/Ce(cid:0) Al MOx increased to 13.3�0.4%
+instead, showcasing the importance of the pretreatment
+process. Note that we chose the hydrogen annealing temper-
+ature in the pretreatment process to be 600°C (or 873K)
+because annealing samples at this temperaturewas postulated
+to promote the formation of Ni(0) on the catalysts, and Ni(0)
+was expected to enhance the splitting of hydrogen molecules
+into hydrogen atoms in our plasma-assisted reactions. In the
+low-temperature ranges (543K–773K), the hydrogen reduction
+of NiO was reported to form a Ni/NiO polycrystalline porous
+structure.[43]ThoughManukyanetal.showedthatNiOcouldbe
+completelyreducedbyhydrogentoNi(0)athightemperatures
+(1173Kto1573K),[43]wedidnotchoosetheannealingtemper-
+Table2. Comparison of MeOH yield and power consumption from
+plasma-assistedhydrogenationofCO usingdifferentceria-basedcatalysts
+2
+with different pre-treatment and activation conditions. Typical reaction
+condition:Feedgas:39sccmH;13sccmCO;coolanttemperature:13°C;
+2 2
+andappliedsinusoidalvoltage:10kVat10kHz.
+Catalyst MeOH Powerconsump-
+yield tion
+Nocatalyst 2.6�0.5% 38.4�0.2W
+Ce(cid:0) AlMOx 2.9�0.5% 38.3�0.3W
+Ni/Ce(cid:0) AlMOx(Withpretreatment) 13.3�0.4% 37.5�0.5W
+Ni/Ce(cid:0) AlMOx(Withoutpretreat- 3.5�1.9 37.5�0.5W
+ment) Figure5.Effectsof(a)totalgasflowratesand(b)CO:H feedgasratioson
+2 2
+theplasma-assistedsynthesisofmethanolviaCO hydrogenationoverthe
+Ni/CeOx 3.2�0.8 38.3�0.4W 2
+Ni/Ce(cid:0) AlMOxcatalyst.
+ChemSusChem2025,18,e202400776(7of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.294/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 8 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+Keepingthetotalflowrateofreactantgasesat52sccm,we 2.5. StructuralandChemicalCharacterizationofNi/Ce-Al
+also explored the effects of adjusting the feed ratios (CO:H) MOxCatalysts
+2 2
+from 1:3 to 1:5 for the plasma-assisted conversion of CO
+2
+(Figure5b). According to Equation(2), the ideal stoichiometric StructuralcharacterizationsoftheNi/Ce(cid:0) AlMOxcatalystreveal
+ratio for the feed ratio (CO:H) is 1:3. As the feed ratio that the material is composed of polycrystalline mixed metal
+2 2
+increased, based on the fact that CO is the limiting reagent, oxidenanoparticles.TheXRDdiffractionpatternshowsthatthe
+2
+the percentage yield decreased from 13.3�0.26% to 8.4� catalyst adopts a highly crystalline cubic fluorite structure
+0.29%. The results indicated that in contrast to the prediction (Figure7a). The indexed (111), (200), (220), (311), (222), (400),
+by theLe Chatelier’s principle, excess H supply did not (331), and (420) lattice plane diffraction peaks match well with
+2
+promote the formation of more methanol. The excess H may those of the cubic cerium(IV) oxide (CeO) according to the
+2 2
+likely either promote other reaction pathways for the CO ICCD card. Further, HRTEM and SAED studies illustrate the
+2
+conversionreactionorslowdownthereactionkinetics.Further presence of both fluorite-structured CeO and nickel oxide
+2
+modeling and kinetics studies are needed to explain this (Figure7b and c. See FigureS9 in the ESI for the indexed
+observation. crystallites). In the SAED pattern, the inter-planar lattice
+spacings derived from the red-indexed (111), (200), and (220)
+diffraction rings match the expected values of cubic ceria, and
+2.4. ReusabilityofNi/Ce-AlMOxCatalysts the blue-indexed (222) and (311) rings yield lattice spacings
+matchingthoseofcubicphaseNiO(Figure7c).
+The recyclability of the Ni/Ce(cid:0) Al MOx catalysts was examined Though the diffraction analyses of the Ni/Ce(cid:0) Al MOx
+by evaluating the catalyst’s performance following multiple catalyst do not show the presence of aluminum (Al) metal and
+cycles of activation-reaction (Figure6 and TableS2). Before aluminum oxide, the EDX mapping confirms the presence and
+each reaction evaluation, the catalyst underwent pretreatment even distribution of cerium, nickel, aluminum, and oxygen
+involving annealing with hydrogen for 2hours at 600°C and among the catalyst (FigureS10 in the ESI). According to the
+argon treatment for 3hours. After its first-use cycle, the re- elemental analysis by ICP-OES, the catalysts contain 82.1wt%
+activated catalyst exhibited a slight decrease in MeOH yield by of Ce, 15.4wt% of Al, and 2.4wt% of Ni by metal basis. The
+~3%, from 13.3�0.4% to 10.2�0.6%. Subsequent treatments absence of Al in the diffraction analyses could be attributed to
+displayed a yieldof 9.8�0.6% in thesecond cycle, with onlya the small size of aluminum or aluminum oxide clusters
+0.4% decrease from the second cycle. While pretreatment can dispersedonthesurfaceofthecatalyst.Alternatively,aluminum
+effectively regenerate the catalyst, three repeated cycles of atoms or ions could be embedded within the crystal lattice of
+activation-reactioncandecreasetheMeOHyieldbyca.3.5%. ceriastructures.
+To reveal the structure-activity relationship of the Ni/Ce(cid:0) Al
+MOx catalyst, the surface chemical states and composition of
+Figure6.Evaluationofcatalystreusabilityintheplasma-assistedCO hydro-
+2
+genationforMeOHproduction.Typicalreactioncondition:Feedgas: Figure7.(a)XRDpattern,(b)HRTEMimage,and(c)SAEDpatternoftheNi/
+39sccmH and13sccmCO;coolanttemperature:13°C;andapplied Ce(cid:0) AlMOxcatalyst.Redarrowsandindex:ceriananoparticles.Bluearrow
+2 2
+sinusoidalvoltage:10kVat10kHz. andindex:NiOnanoparticles.
+ChemSusChem2025,18,e202400776(8of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.295/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 9 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+used catalysts were further studied using XPS. Elements Al in the catalysts as illustrated by the EDX mapping data. The
+including carbon, oxygen, aluminum, nickel, and cerium were two fitted peaks at 72.6eV and 74.8eV in the Al 2p spectrum
+detected,andthecorrespondingC1s,O1s,Al2p,Ni3p,andCe indicate the presence of both Al0 and Al3+ states on the used
+3d spectra were recorded to determine the chemical states of catalysts (Figure8c).[49] Since the ionic radii of Al3+ ions are
+theseelementsonthecatalyst(Figure8andFigureS11forO1s much smaller than those of Ni2+ ions, they are expected to be
+in the ESI). Firstly, the XPS analysis of nickel (Ni) indicates a more readily mixed with cerium which exists in the Ce3+ state
+nuanced relationship between nickel and its oxide phases, in the metal hydroxide mixture during the catalyst synthesis.
+highlighting the significance of comprehending their contribu- During the annealing step for these mixed metal hydroxide
+tions to the catalytic CO hydrogenation process (Figure8a). particlestoformoxides,owingtoasimilarreason,itiseasierto
+2
+Examination of the Ni 3p spectrum illustrated XPS peaks have Al3+ embedded into the lattice of the cerium oxide
+observedatenergylevelsof61.5eVand64eV,[44]validatingthe support either by replacing Ce3+ or locating these Al3+ ions at
+existenceofNi2+ andNi0onthecatalyst.Notably,allthepeaks interstitial sites than the case of Ni2+ ions. Based on this XPS
+were shifted by ~3.7–4eV. The presence of Ni0 is significant data and the XRD analysis, we can infer that Al is likely
+because it can promote the splitting of hydrogen diatomic dispersed on the surface of the catalyst or embedded in the
+molecules into hydrogen atoms,[45] which can assist the latticeoftheceriumoxidesupport.
+reductionofspeciesderivedfromCO andhencetheformation The XPS data also insinuates possible CO transformation
+2 2
+of methanol in the plasma-assisted reaction. Secondly, the Ce pathways in the catalyzed reaction. Analysis of the C 1s
+3d spectrum indicates that the cerium oxide support of the spectrumshowed distinctchemicalstates thatincludetheC(cid:0) C
+catalyst is highly oxygen deficient (Figure8b). The Ce 3d state at 285.1eV, the C(cid:0) O state at 285.8eV, and the O(cid:0) C=O
+spectrum was fitted with 10 peaks using a standard published state at 289.7, all of which are interpreted as signatures of
+method for CeO,[46] and the values of their binding energy are carbonates (Figure8d).[50] The observed carbonates on the
+2
+reported in TableS3 in the ESI. The concentrations of the Ce3+ catalyst could be formed from reactions involving cerium and
+states and the Ce4+ states on the surface of the used catalyst CO, resulting in the formation of cerium carbonates.[51] The
+2
+were calculated using the fitted integrated peak areas.[46] C(cid:0) O state may also arise from the dissociation of CO 2
+Accordingly, 32% of total Ce in the catalyst was in the Ce3+ molecules. The presence of the C 1s peak at 281.9eV suggests
+state and, correspondingly, 68% of Ce was in the Ce4+ state. the formation of carbide on the used catalyst surface. The
+Since the XRD and TEM results show that the bulk lattice detection of carbide on the post-reaction catalyst implies a
+structure of the catalyst support matches that of fluorite- potential involvement of carbide species in the mechanistic
+structured CeO, the large percentage of Ce in the Ce3+ states routesfortheformationofmethanolviahydrogenationofCO.
+2 2
+indicateshighdensityofoxygenvacancysitesonthecatalyst’s
+surface.[47] These vacancy sites have been postulated to
+promote the adsorption of CO for their reduction reaction.[48] 2
+Thirdly,thedetectedAl2pspectrumreconfirmsthepresenceof
+Figure8.XPSspectraoftheNi/Ce(cid:0) AlMOxcatalystafterthereaction:(a)Ni3p,(b)Ce3d,(c)Al2p,and(d)C1s.
+ChemSusChem2025,18,e202400776(9of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.296/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on [08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 10 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+2.6. HydrogenTemperature-ProgrammedReduction(H-TPR) (Figure10). All three catalysts have similar CO desorption in
+2 2
+andCO Temperature-ProgrammedDesorption(CO- the low-temperature range (50°C–400°C). According to the
+2 2
+TPD)Studies literature, the low-temperature desorption peaks range (85°C–
+150°C) can be attributed to the CO interaction with the weak
+2
+The hydrogen (H) consumption of all three catalysts (Ni/CeOx, basic sites on the surface. The broad desorption peaks in the
+2
+Ce(cid:0) Al MOx, and Ni/Ce(cid:0) Al MOx) was analyzed using H-TPR temperature range (200°C–300°C) are related to the moderate
+2
+experiments(Figure9).TheH-TPRprofileofNi/CeOxhasthree basic sites.[54–56] The CO-TPD profiles reveal that both Ni/Ce(cid:0) Al
+2 2
+distinct peaks at 278°C, 478°C and 747°C. The first two peaks MOx and Ce(cid:0) Al MOx are more strongly bound to CO in the
+2
+can be ascribed to the reduction of NiOx interaction with the temperature of (700°C–900°C). Literature studies suggest that
+cerium oxide matrix. The third broad peak at 747°C can be the desorption near 400°C could be related to the presence of
+associated with Ni embedded in the CeOx matrix. Among the the carbonate species resulting from the adsorption of CO
+2
+threecatalysts,Ni/CeOxhasthehighesthydrogenconsumption ascribed to Ce4+-O2(cid:0) versus metal-O2(cid:0) pair.[57] Analysis of the
+of 1351.6μmol/g. No H consumption was found at low desorption peak temperatures allows us to conclude that the
+2
+temperatures for Ce(cid:0) Al MOx. The H-TPR profile of the Ce(cid:0) Al incorporation of Al species in the Ce-based support increased
+2
+MOxhastwodistinctpeaksat396°Cand786°C.Thepeakscan theCO bindingtothecatalysts.
+2
+beascribedtothesurfaceandbulkreductionofCe4+.[52]TheH- Among the three investigated catalysts, Ni/Ce(cid:0) Al MOx has
+2
+TPR profile of Ni/Ce(cid:0) Al MOx has two distinct peaks at 279°C the highest activity (13.3�0.4% MeOH yield), followed by Ni/
+and 785°C. The higher H consumption was observed for Ni/ CeOx (3.2�0.8% MeOH yield) and Ce(cid:0) Al MOx (2.9�0.5% 2
+Ce(cid:0) Al MOx when compared with Ce(cid:0) Al MOx (Table3). This MeOH yield), which are only slightly higher than the case with
+feature suggests that some Ni species are incorporated in the no catalysts (2.6�0.45%). The H-TPR results show that both
+2
+Ce(cid:0) Al MOx structure of the Ni/Ce(cid:0) Al MOx catalyst and the Ni/Ce(cid:0) AlMOxandNi/CeOxhavemuchhigherH consumption
+2
+presence of Ni species may be helpful for the migration of O thanthatofCe(cid:0) AlMOx.Thiswasattributedtothepresenceof
+speciesinthelattice.[53] the Ni species. However, Ni/Ce(cid:0) Al MOx and Ce(cid:0) Al MOx have
+The surface basicity of the catalysts was studied using the approximately twice as many strong basic sites as those of Ni/
+CO temperature-programmed desorption (CO-TPD) analysis CeOx.These results suggested that thehighcatalytic activityis
+2 2
+strongly associated with catalysts with both bifunctional
+abilities to consume H and adsorb CO. Catalysts that lack
+2 2
+sufficientcapacityineitherofthetwocriteriaperformedpoorer
+in the plasma catalysis reactions. Nonetheless, our H-TPR and
+2
+CO-TPD data cannot explain why the MeOH yield is 4 times 2
+higher for Ni/Ce(cid:0) Al MOx over the other two catalysts. We
+hypothesizethatotheractivityfactorscannotbeaccountedfor
+through the H-TPR and CO-TPD study. Perhaps, the drastic
+2 2
+increaseinthecatalystactivityofNi/Ce(cid:0) AlMOxissensitivetoa
+balance of both factors in plasma catalysis as illustrated in our
+experimental results. The basic sites of CeO are mandatory to
+2
+adsorb CO while nickel may adsorb hydrogen species which
+2
+aregeneratedbytheassistanceoftheplasmaintheactivation
+of H molecule. Such a balance effect could be amplified in
+2
+plasma which we cannot simulate using merely H-TPR and
+2
+Figure9.ComparisonofH-TPRprofilesofCe(cid:0) AlMOx,Ni/CeOx,andNi/ CO-TPD. One possible rate-limiting step in the reactions with
+2 2
+Ce(cid:0) AlMOx.
+Table3. Comparison of hydrogen consumption of Ni/CeOx, Ce(cid:0) Al MOx,
+andNi/Ce(cid:0) AlMOxatamaximumpeaktemperatureofreduction(T max).
+R
+The amounts of hydrogen consumption were calculated between b200–
+350°C,c600–850°C,d300–500°C,e600–850°C,f200–350°C,g450–550°C,and
+h600–850°C.
+Sample Mass T max H Consump- H Totalconsump-
+R 2 2
+(mg) (°C)a tion(μmol/g) tion(μmol/g)
+Ni/ 58.3 279 287.3b 1072.3
+Ce(cid:0) Al 785 785.0c
+MOx
+Ce(cid:0) Al 62.6 396 142.4d 661.5
+MOx 786 519.1e
+Ni/CeOx 61.4 278 706.4f 1351.6
+478 38.8g
+Figure10.CO-TPDprofilesofCe(cid:0) AlMOx,Ni/CeOx,andNi/Ce(cid:0) AlMOx
+747 606.4h 2
+catalysts.
+ChemSusChem2025,18,e202400776(10of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.297/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 11 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+ceria-basedcatalystsistheblockingofcatalyticsitesonceriaby is finally reduced to form CHOH.[26,63] In contrast, the carbide
+3
+oxygenated products and water.[58] Since the ceria support pathways proceed with the formation of CO from the
+(ad)
+(Ce(cid:0) Al MOx) is heavily doped with Al3+ ions, it is expected to plasma-assistedconversionofCO toCO ,whichthenlosesits
+2 (ad)
+have a higher ionic conductivity than that of CeOx.[40–42] Thus, OtoformC throughcarbideformationwiththenickelmetal
+(ad)
+we postulate that such high ionic conductivity could promote on the catalysts. The C can be further hydrogenated to form
+(ad)
+the mobility of surface O2(cid:0) ions under the plasma operation CH , CH , CH , and lastly CHOH via the addition of a
+(ad) 2(ad) 3(ad) 3
+conditions and this would in turn assist the desorption of the hydroxylgroupfromthereactionofHandOderivedfromCO
+2
+bound molecules at active sites on the ceria-based catalyst Ni/ dissociation or OH species possibly formed by the hydro-
+(ad)
+Ce(cid:0) AlMOx,resultinginhigherturnoverratefortheproduction genated mixed oxide support. Chemical intermediates formed
+of MeOH. Nonetheless, to support this hypothesis, further along these three pathways may switch between these path-
+experimental evidence is required to examine the dynamic waysthroughseveralpossibleelementaryreactions(graylines).
+nature of the atomic lattice of doped ceria under the unique For example, CO can be formed from HCO , COOH , or
+(ad) (ad)
+environmentintheoperatingplasmareactor. COH intermediates or plasma-assisted conversion of CO.
+(ad) 2
+Thesereactionpathwaysmayinvolveeithertheadditionorthe
+removalofH ,O andOH speciestoreachthefinalCHOH
+(ad) (ad), (ad) 3
+2.7. ProposedMechanismforthePlasma-CatalyzedCO product. Since the formation of carbide on the Ni/Ce(cid:0) Al MOx
+2
+HydrogenationReaction catalyst was revealed by the XPS data, the carbide pathway
+likely plays a significant role in our demonstrated catalytic
+Compared to the case of methane conversion to methanol by plasma-assisted hydrogenation of CO reaction. The power
+2
+conventionalthermocatalysisat100°Cto500°C,[59]ourdemon- consumption and dissipation of various catalysts and the glass
+stratedplasma-assistedcatalyticconversionofCO tomethanol beads in our studies also shed some light on the role of
+2
+is postulated to follow three similar pathways proposed by conductivity on catalyst function. Even though the Ni/Ce(cid:0) Al
+Vogtetal.[59]:(a)formatepathway,(b)carboxylatepathway,and MOx and Ni/CeOx catalysts had very similar TPR/TPD results,
+(c) carbide pathway (Figure11). In the initial stage, CO can they had drastically different functions and MeOH yields. The 2
+either adsorb onto the catalyst or be split by the plasma into electricaland,perhapsmoreimportantly,ionicconductivitycan
+COwhichcansubsequentlyabsorbontothecatalyst.[18,60]These potentially massively impact the reaction, both from an active
+adsorbed carbon-based species may undergo one of the three power consumption and from an efficiency standpoint. Never-
+proposedpathwaysorpartiallyswitchbetweenthesepathways theless, future operando characterizations are necessary to
+to yield methanol. Along the formate pathway, CO can react studyandvalidatethesepostulatedintermediates.
+2
+with atomic hydrogens from the splitting of hydrogen mole-
+cules promoted by nickel(0) metal particles on the catalysts.
+Atomic hydrogen can bind onto the C atom of CO 2 and form 2.8. ComparisonsBetweenthePerformanceofNon-Noble
+the formate intermediate (HCOO (ad) ) adsorbed on the catalyst. CatalystsonPlasma-AssistedHydrogenationofCO 2 for
+The HCOO is then further hydrogenated to form HCO , MethanolProduction
+(ad) (ad)
+which transforms into HCO and then HCO which finally
+2 (ad) 3 (ad)
+formsCHOH.[28,61,62]Inparallel,themethanolproductionviathe In the past seven years, several oxide-supported non-noble
+3
+carboxylate pathway proceeds with the formation of adsorbed metal catalysts have been studied using DBD reactors for
+carboxylate (COOH ) from adsorbed CO and atomic hydro- promoting plasma-assisted hydrogenation of CO towards
+(ad) 2 2
+gen. However, different from the formate pathway, COOH is methanol production under atmospheric pressure (Table4).
+(ad)
+formed via the addition of the H atom to the O atom. The There does not seem to be a clear direct correlation between
+COOH then loses its O atom to form COH , which is CO conversion efficiency and selectivity for these catalysts.
+(ad) (ad) (ad) 2
+further hydrogenated to HCOH and HCOH . The HCOH These reported catalysts are based on either copper, cobalt,
+(ad) 2 (ad) 2 (ad)
+Figure11.Postulatedplasma-assistedreactionpathwaysforthehydrogenationofCO ontheNi/Ce(cid:0) AlMOxcatalyst.
+2
+ChemSusChem2025,18,e202400776(11of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.298/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on [08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 12 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+Table4. Summaryofcatalystsrecentlyreportedintheplasma-assistedcatalytichydrogenationformethanolsynthesisunderatmosphericpressure.
+Catalyst CO Conver- MeOH MeOHSelec- MethodandConditions Published
+2
+sion Yield tivity Year
+Cu/γ-AlO 21.2% 11.3% 53.7% DBDunderambientconditions 2017[37]
+2 3
+CoO/MgO& 33% 10% 31% DBDunderambientconditions 2020[64]
+x
+AlO
+2 3
+CuO/FeO/QW 16.7% 4.3% 32.7% DBDat200°C 2021[27]
+2 3
+Cu(cid:0) Zn/Z23 24.3% 0.5% 1.8% DBDunder1atmandattemperaturesbelow90°C 2021[65]
+Cu/γ-AlO 10% 6.5% 65% DBDunderambientconditionswithHOadditionandaratioof 2022[66]
+2 3 2
+HO:CO =1:1
+2 2
+MnOx/ZrO 6.2% 0.5%[a] 8.7% DBDunderambientconditions 2023[31]
+2
+CuZn/MCF 18% 0.7%[a] 3.9%[a] DBDunderambientconditions 2024[30]
+1 1
+Ni/Ce-AlMOx 19.4% 13.3% 66.2% DBDunderambientconditions Thiswork
+[a]Thesevalueswerecalculatedfromtheprovidednumericaldatainthereferences.
+manganese, or nickel supported on single metal oxides or 3. Conclusions
+mixed metal oxides. Among these four categories, the nickel-
+basedmixedoxidecatalystinthisstudyhasthebestselectivity In summary, mixed Ni/Ce(cid:0) Al MOx catalysts have demonstrated
+and yield for methanol. It achieves an impressive methanol higher selectivity and yield compared to other mixed oxide
+yield of 13.3% and a methanol selectivity of 66.2%. However, catalystsusedintheplasma-assistedhydrogenationofCO.The
+2
+itsCO conversionefficiencyof19.4%islowerthanthoseofthe hydrogen annealing and argon plasma treatment were found 2
+best Co-based catalysts (CoO/MgO & AlO: 33%[64]) and the effective in activating the catalyst to achieve a MeOH yield of
+x 2 3
+bestCu-basedcatalysts(Cu(cid:0) Zn/Z23:24.3%[65])inTable4. 13.3�0.4% with 19.9�0.2% CO conversion efficiency and 2
+Various derivatives of reported copper-based catalysts and 66.2�0.7% selectivity. It was also determined that total
+their studied reaction conditions underscore their diverse reactant gas flow rates and gas feed ratios of CO and H were
+2 2
+performance characteristics for plasma-assisted hydrogenation critical in attaining high MeOH yield. The MeOH yield of the
+of CO towards methanol production. For instance, under reactionsignificantly decreasedwhenthegasfeed ratioofCO 2 2
+ambient temperature, Cu/γ-AlO demonstrates a respectable andH increasedfrom1:3to1:5.Thepost-reactionanalysisof
+2 3 2
+methanol yield of 11.3%, albeit with a selectivity of 53.7%.[37] the catalyst showed the presence of carbide, suggesting the
+ThoughthemethanolselectivityofCu/γ-AlO couldbeboosted hydrogenationofCO likelyoccurredintandemwithapathway
+2 3 2
+to 65% by adding water (HO) to the reaction with a ratio of leadingtocarbideformation.Theresultsshowcasethecoupled
+2
+HO: CO =1: 1, this addition of water decreased the efficiency use of nickel and cerium mixed oxide for the plasma-assisted
+2 2
+ofitsCO conversionto10%,inevitablyloweringthemethanol CO hydrogenation reaction for methanol synthesis and the
+2 2
+yield to 6.5%. The Cu-based catalysts composed of iron oxides potential of variations of nickel-based catalyst to promote the
+(CuO/FeO/QW[27]) or zinc (Cu(cid:0) Zn/Z23[65]) have also been formation of other oxygenate products under ambient con-
+2 3
+investigated to improve the CO conversion and selectivity of ditions.
+2
+methanol for the CO hydrogenation reactions. While the CuO/
+2
+FeO/QWshowcasescompetitiveselectivityof32.7%,suggest-
+2 3
+ing its ability to favor methanol formation, its CO conversion Author Contributions
+2
+andmethanolyieldlagbehindat16.7%and4.3%,respectively.
+DespiteCu(cid:0) Zn/Z23exhibitingthelowestselectivityamongthe Choudhry: Conceptualization (equal); Writing – original draft
+listed catalysts, its conversion efficiency remains competitive at (equal); Writing – review and editing (supporting); Formal
+24.3%, indicating the efficacy of Zn in activating CO for analysis (equal); Visualization (equal); Validation (equal); Meth-
+2
+reactions. The promoting effect of Zn in enhancing the activity odology(equal);Investigation(equal).
+of Cu supported on siliceous mesocellular foam (CuZn/MCF) Winburn: Conceptualization (equal); Writing – original draft
+1 1
+was also recently reported by Chen etal.[30] and was attributed (supporting); Writing – review and editing (equal); Formal
+to the Zn species creating active sites to stabilize the CO/CO- analysis (equal); Visualization (supporting); Validation (equal);
+2
+related intermediates. These examples of non-noble catalyst Methodology(equal);Investigation(supporting).
+derivatives further illustrate that there is still a lot of room for Sarin: Writing – review and editing (supporting); Formal
+improvement by exploring non-ambient experimental condi- analysis (supporting); Methodology (supporting); Investigation
+tions or catalyst compositions for catalytic plasma-assisted (supporting).
+reactions. Chimentão: Writing – review and editing (supporting);
+Formal analysis (supporting); Validation (equal); Methodology
+(supporting);Investigation(supporting);Resources(supporting).
+ChemSusChem2025,18,e202400776(12of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.299/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on [08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 13 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+Cheung: Conceptualization (equal); Writing – original draft [17] D. Mei, X. Zhu, C. Wu, B. Ashford, P.T. Williams, X. Tu, Appl. Catal. B
+(equal); Writing – review and editing (lead); Formal Analysis 2016,182,525–532.
+[18] R.Snoeckx,A.Bogaerts,Chem.Soc.Rev.2017,46(19),5805–5863.
+(equal); Visualization (equal); Supervision (lead); Resources
+[19] F.Ahmad,E.C.Lovell,H.Masood,P.J.Cullen,K.K.Ostrikov,J.A.Scott,
+(lead); Project Administration (lead); Funding Acquisition (lead). R.Amal,ACSSustain.Chem.Eng2020,8(4),1888–1898.
+[20] S. Meng, A. Wang, P. He, H. Song, J. Phys. Chem. Lett. 2020, 11(10),
+3877–3881.
+[21] J.Zhang,X.Li,J.Zheng,M.Du,X.Wu,J.Song,C.Cheng,T.Li,W.Yang,
+Acknowledgments EnergyConvers.Manag.2023,293,117482.
+[22] Y.Gao,E.Hu,Y.Yi,G.Yin,Z.Huang,FuelProcess.Technol.2023,244,
+107695.
+We thank the funding support from the Nebraska Center for
+[23] Y.Yi,X.Wang,A.Jafarzadeh,L.Wang,P.Liu,B.He,J.Yan,R.Zhang,H.
+Energy Sciences. RJC acknowledges Fondecyt 1220355. The Zhang, X. Liu, H. Guo, E.C.Neyts, A. Bogaerts, ACS Catal. 2021, 11(3),
+research was performed in part in the Nebraska Nanoscale 1765–1773.
+[24] L.F.Rasteiro,M.A.L.S.Rossi,J.M.Assaf,E.M.Assaf,Catal.Today2021,
+Facility: National Nanotechnology Coordinated Infrastructure
+381,261–271.
+andtheNebraskaCenterforMaterialsandNanoscience(and/or [25] F. Studt, F. Abild-Pedersen, Q. Wu, A.D. Jensen, B. Temel, J.-D.
+NERCF), which are supported by the National Science Founda- Grunwaldt,J.K.Nørskov,J.Catal.2012,293,51–60.
+[26] L.C.Grabow,M.Mavrikakis,ACSCatal.2011,1(4),365–384.
+tion under Award ECCS: 2025298, and the Nebraska Research
+[27] N.Joshi,S.Loganathan,PlasmaProcess.Polym.2021,18(5),2000104.
+Initiative. [28] H.-W.Lim,M.-J.Park,S.-H.Kang,H.-J.Chae,J.W.Bae,K.-W.Jun,Ind.Eng.
+Chem.Res.2009,48(23),10448–10455.
+[29] N.Rui,Z.Wang,K.Sun,J.Ye,Q.Ge,C.-j.Liu,Appl.Catal.B2017,218,
+488–497. Conflict of Interests
+[30] Y.Chen,S.Chen,Y.Shao,C.Quan,N.Gao,X.Fan,H.Chen,Front.Chem.
+Sci.Eng.2024,18(7),77.
+[31] X.Zhang,Z.Sun,Y.Shan,H.Pan,Y.Jin,Z.Zhu,L.Zhang,K.Li,Catal.Sci.
+Theauthorsdeclarenoconflictsofinterest.
+Technol.2023,13(8),2529–2539.
+[32] Z.J. Kingsley, L. Smith, J.L. Chambers, B. He, U. Preckwinkel, P.D.
+Moran,GADDSversion4.1.42,1997–2010.
+Data Availability Statement [33] C.T.Rueden,J.Schindelin,M.C.Hiner,B.E.DeZonia,A.E.Walter,E.T.
+Arena,K.W.Eliceiri,BMCBioinform.2017,18(1),529.
+[34] S.Deshpande,S.Patil,S.V.Kuchibhatla,S.Seal,Appl.Phys.Lett.2005,
+The data that support the findings of this study are available 87(13).
+fromthecorrespondingauthoruponreasonablerequest. [35] R. Kwok, XPS peak fitting program for WIN95/98 XPSPEAK version 4.1,
+DepartmentofChemistry,TheChineseUniversityofHongKong2000.
+[36] B.Dai,G.Zhou,S.Ge,H.Xie,Z.Jiao,G.Zhang,K.Xiong,Can.J.Chem.
+Eng.2017,95(4),634–642.
+Keywords: Non-thermal plasma · Atmospheric plasma · CO 2 [37] L.Wang,Y.Yi,H.Guo,X.Tu,ACSCatal.2018,8(1),90–100.
+hydrogenation·Ceriumaluminumoxide [38] R.Snoeckx,A.Ozkan,F.Reniers,A.Bogaerts,ChemSusChem2017,10(2),
+409–424.
+[39] P. Floran, B. Tom, N. Anton, C. Zhiqiang, Electrical Diagnostics of
+[1] C.Bradu,K.Kutasi,M.Magureanu,N.Puač,S.Živković,J.Phys.D:Appl. DielectricBarrierDischarges,AtmosphericPressurePlasma,IntechOpen,
+Phys.2020,53(22),223001. Rijeka2018,Ch.2.
+[2] USEPA,SourcesofGreenhouseGasEmissions2015,https://www.epa. [40] M.G.Bellino,D.G.Lamas,Adv.Funct.Mater.2006,16(1),107–113.
+gov/ghgemissions/sources-greenhouse-gas-emissions (Accessed on [41] K.O. Abdulwahab, M.M. Khan, J.R.Jennings, ACSOmega 2023, 8(34),
+March320242024). 30802–30823.
+[3] S.M.Benson,D.R.Cole,Elements2008,4(5),325–331. [42] M.Coduri,S.Checchia,M.Longhi,D.Ceresoli,M.Scavini,Front.Chem.
+[4] E.Alper,O.YukselOrhan,Petroleum2017,3(1),109–126. 2018,6.
+[5] C. Ampelli, S. Perathoner, G. Centi, Philos. Trans. R. Soc. A 2037, [43] K.V. Manukyan, A.G. Avetisyan, C.E. Shuck, H.A. Chatilyan, S.
+373(2015),20140177. Rouvimov, S.L. Kharatyan, A.S. Mukasyan, J. Phys. Chem. C 2015,
+[6] M.Bui,C.S.Adjiman,A.Bardow,E.J.Anthony,A.Boston,S.Brown,P.S. 119(28),16131–16138.
+Fennell, S. Fuss, A. Galindo, L.A. Hackett, J.P. Hallett, H.J. Herzog, G. [44] A.M. Tarditi, N. Barroso, A.E. Galetti, L.A. Arrúa, L. Cornaglia, M.C.
+Jackson, J. Kemper, S. Krevor, G.C. Maitland, M. Matuszewski, I.S. Abello,Surf.InterfaceAnal.2014,46(8),521–529.
+Metcalfe, C. Petit, G. Puxty, J. Reimer, D.M. Reiner, E.S. Rubin, S.A. [45] J.Deng,E.Gao,F.Wu,Z.You,X.Li,S.Gao,L.-Z.Huang,WaterRes.2021,
+Scott, N. Shah, B. Smit, J.P.M. Trusler, P. Webley, J. Wilcox, N. 207,117802.
+MacDowell,EnergyEnviron.Sci.2018,11(5),1062–1176. [46] E.Paparazzo,Mater.Res.Bull.2011,46(2),323–326.
+[7] Y.Song,S.Jun,Y.Na,K.Kim,Y.Jang,J.Wang,Chem.Eng.J.2023,456, [47] A.M.D’Angelo,A.C.Y.Liu,A.L.Chaffee,J.Phys.Chem.C2016,120(26),
+140968. 14382–14389.
+[8] M. Naddaf 2023, https://doi.org/10.1038/d41586-023-00180-4. (Ac- [48] M.Wang,M.Shen,X.Jin,J.Tian,M.Li,Y.Zhou,L.Zhang,Y.Li,J.Shi,
+cessedon8/31/20242024). ACSCatal.2019,9(5),4573–4581.
+[9] D.Gao,W.Li,H.Wang,G.Wang,R.Cai,Trans.TianjinUniv.2022,28(4), [49] ThermoFisherScientific,Aluminum*OtherMetal,2006–2024.https://
+245–264. www.thermofisher.com/us/en/home/materials-science/learning-center/
+[10] K.O. Xavier, R. Sreekala, K.K.A. Rashid, K.K.M. Yusuff, B. Sen, Catal. periodic-table/other-metal/aluminium.html (Accessed on March 3,
+Today1999,49(1),17–21. 2024).
+[11] C.Wouters,P.Burkardt,F.Steeger,M.Fleischmann,S.Pischinger,Fuel [50] ThermoFisherScientific,CarbonNonMetals,2006–2024.https://www.
+2023,340,127627. thermofisher.com/us/en/home/materials-science/learning-center/peri-
+[12] M. Tawalbeh, R.M.N. Javed, A. Al-Othman, F. Almomani, S. Ajith, odic-table/non-metal/carbon.html.(AccessedonMarch3,2024).
+Technol.Innov.2023,31,103217. [51] R.V. Gulyaev, E.M. Slavinskaya, S.A. Novopashin, D.V. Smovzh, A.V.
+[13] S. Verhelst, J.W.G. Turner, L. Sileghem, J. Vancoillie, Prog. Energy Zaikovskii,D.Y.Osadchii,O.A.Bulavchenko,S.V.Korenev,A.I.Boronin,
+Combust.Sci.2019,70,43–88. Appl.Catal.B2014,147,132–143.
+[14] M.S. Frei, C. Mondelli, M.I.M. Short, J. Pérez-Ramírez, ChemSusChem [52] Z.Liu,J.Li,M.Buettner,R.V.Ranganathan,M.Uddi,R.Wang,ACSAppl.
+2020,13(23),6330–6337. Mater.Interfaces2019,11(18),17035–17049.
+[15] S.Ghosh,L.Olsson,D.Creaser,Chem.Eng.J.2022,435,135090. [53] W.Zou,C.Ge,M.Lu,S.Wu,Y.Wang,J.Sun,Y.Pu,C.Tang,F.Gao,L.
+[16] C.Liu,G.Xu,T.Wang,FuelProcess.Technol.1999,58(2),119–134. Dong,RSCAdv.2015,5(119),98335–98343.
+ChemSusChem2025,18,e202400776(13of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.300/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License
+
+--- PAGE 14 ---
+ResearchArticle
+ChemSusChem doi.org/10.1002/cssc.202400776
+[54] S.ValinejadMoghaddam,M.Rezaei,F.Meshkani,R.Daroughegi,Int.J. [63] M.I.Alam,R.Cheula,G.Moroni,L.Nardi,M.Maestri,Catal.Sci.Technol.
+HydrogenEnergy2018,43(34),16522–16533. 2021,11(20),6601–6629.
+[55] Y. Yu, Y.M. Chan, Z. Bian, F. Song, J. Wang, Q. Zhong, S. Kawi, Int. J. [64] M.Ronda-Lloret,Y.Wang,P.Oulego,G.Rothenberg,X.Tu,N.R.Shiju,
+HydrogenEnergy2018,43(32),15191–15204. ACSSustain.Chem.Eng2020,8(47),17397–17407.
+[56] L. Pino, A. Vita, F. Cipitì, M. Laganà, V. Recupero, Appl. Catal. B 2011, [65] M.Q.Feliz,I.Polaert,A.Ledoux,C.Fernandez,F.Azzolina-Jury,J.Phys.
+104(1),64–73. D:Appl.Phys.2021,54(33),334003.
+[57] Y.Du,C.Qin,Y.Xu,D.Xu,J.Bai,G.Ma,M.Ding,Chem.Eng.J.2021,418, [66] Z. Cui, S. Meng, Y. Yi, A. Jafarzadeh, S. Li, E.C. Neyts, Y. Hao, L. Li, X.
+129402. Zhang,X.Wang,A.Bogaerts,ACSCatal.2022,12(2),1326–1337.
+[58] T.Kropp,J.Paier,J.Phys.Chem.C2015,119(40),23021–23031.
+[59] C. Vogt, M. Monai, E.B. Sterk, J. Palle, A.E.M. Melcherts, B. Zijlstra, E.
+Groeneveld, P.H. Berben, J.M. Boereboom, E.J.M. Hensen, F. Meirer,
+I.A.W.Filot,B.M.Weckhuysen,Nat.Commun.2019,10(1),5330.
+[60] G.Centi,S.Perathoner,G.Papanikolaou,J.CO2Util.2021,54,101775.
+[61] D.L.Chiavassa,S.E.Collins,A.L.Bonivardi,M.A.Baltanás,Chem.Eng.J. Manuscriptreceived:April11,2024
+2009,150(1),204–212. Revisedmanuscriptreceived:September3,2024
+[62] N. Park, M.-J. Park, Y.-J. Lee, K.-S. Ha, K.-W. Jun, Fuel Process. Technol. Acceptedmanuscriptonline:September30,2024
+2014,125,139–147. Versionofrecordonline:November10,2024
+ChemSusChem2025,18,e202400776(14of14) ©2024TheAuthors.ChemSusChempublishedbyWiley-VCHGmbH
+WileyVCH Dienstag,11.02.2025 1
+2504/379126 [S.301/301]
+1864564x,
+2025,
+4,
+Downloaded
+from
+https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202400776
+by
+CochraneChina,
+Wiley
+Online
+Library
+on
+[08/12/2025].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

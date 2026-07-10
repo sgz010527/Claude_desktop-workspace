@@ -1,0 +1,13 @@
+{
+  "folder": true,
+  "enabled": [],
+  "recommendations": [
+    "obsidian-clipper",
+    "obsidian-importer",
+    "obsidian-docxer",
+    "obsidian-tasks-plugin",
+    "dataview",
+    "calendar",
+    "templater-obsidian"
+  ]
+}

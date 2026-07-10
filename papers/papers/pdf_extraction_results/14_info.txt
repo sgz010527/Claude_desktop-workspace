@@ -1,0 +1,41 @@
+﻿SOURCE: Thermodynamic and economic analysis of direct synthesis of dimethyl ether by plasma co-gasification.pdf
+TOTAL PAGES: 17
+CHARS: 82079
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+Journal of Cleaner Production 492 (2025) 144925
+Contents lists available at ScienceDirect
+Journal of Cleaner Production
+journal homepage: www.elsevier.com/locate/jclepro
+Thermodynamic and economic analysis of direct synthesis of dimethyl
+ether by plasma co-gasification
+Wenwu Xu, Wenqian Bu, Jingyu Yu, Lili Yang, Zhaoyou Zhu, Yinglong Wang, Peizhe Cui*
+College of Chemical Engineering, Qingdao University of Science and Technology, Qingdao, 266042, PR China
+A R T I C L E I N F O A B S T R A C T
+Handling Editor: Yutao Wang Dimethyl ether (DME) is widely regarded as the cleanest and most efficient diesel alternative fuel. The traditional
+production method is through the methanol dehydration process. This study proposes an innovative technology
+Keywords: to directly synthesize DME by generating syngas through the co-gasification of coal and biomass plasma. This
+Plasma co-gasification technology simplifies the production process and integrates the supercritical CO2 Brayton cycle to achieve
+Direct synthesis of dimethyl ether
+efficient waste heat and power generation recovery. In order to utilize carbon dioxide in the exhaust gas, the
+Brayton cycle
+system introduces the alkaline electrolyzer hydrogen production process and the carbon dioxide hydrogenation
+Thermodynamic analysis
+methanol process. Model validation and sensitivity analysis confirmed the reliability of the system and revealed
+Alkaline electrolyzer hydrogen production
+the significant impact of key operating parameters on the system performance. The results of thermodynamic and
+economic studies show that the system energy efficiency and exergy efficiency are 73.50% and 64.24%,
+respectively, with a dynamic payback period of 6.22 years and a net present value of US$89.583 million. This
+study provides an innovative path for the clean production of DME, effectively balancing resource utilization and
+environmental protection.
+1. Introduction (Chew et al., 2018). The fourth generation of biofuels focuses on
+genetically engineering algae to improve their carbon dioxide absorp-
+With the depletion of traditional fossil fuels and the escalation of tion capacity and biofuel production efficiency, with the aim of
+global environmental issues, the quest for long-term, environmentally achieving higher energy production and carbon reduction (Lin et al.,
+friendly energy has become an unprecedented challenge for human so- 2019).
+ciety, and sustainable energy has emerged as an urgent answer (Hadj, While algae and other biomass feedstocks offer notable advantages,
+2021). Biomass energy, as an essential component of sustainable energy, including sustainability and regional adaptability, there are also several
+may not only reduce the environmental effect of fossil fuel use but also challenges associated with using biomass alone. These challenges
+stimulate the growth of agriculture, forestry, and other sectors, as well include high harvesting and processing costs, relatively slow gasification
+as recycl

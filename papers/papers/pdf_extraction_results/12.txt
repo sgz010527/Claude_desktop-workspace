@@ -1,0 +1,1312 @@
+﻿SOURCE: Research progress and future prospects of chemical utilization of CO2.pdf
+TOTAL PAGES: 18
+CHARS: 116674
+============================================================
+
+--- PAGE 1 ---
+ChemicalEngineeringJournal510(2025)161579
+Contents lists available at ScienceDirect
+Chemical Engineering Journal
+journal homepage: www.elsevier.com/locate/cej
+Review
+Research progress and future prospects of chemical utilization of CO
+2
+Yingzhe Shi, Wei Su*, Yi Xing*, Yongkang Cui, Ximiao Liu, Wentao Guo, Zichang Che
+School of Energy and Environmental Engineering, University of Science and Technology Beijing, Beijing 100083, China
+A R T I C L E I N F O A B S T R A C T
+Keywords: The Earth’s ecosystem is currently confronted with a substantial threat due to the combustion of fossil fuels,
+CO2 which leads to the emission of carbon dioxide (CO2), the consequent air pollution, and the exacerbation of the
+Chemical utilization greenhouse effect. CO2 is the primary greenhouse gas, and its impact on global climate change is significant. The
+Catalysts
+Thermodynamic
+utilization of CO2 as a chemical agent has emerged as a pivotal area of investigation, with the objective of
+addressing this issue. This study not only offers a comprehensive examination of the various techniques and
+mechanisms involved in CO2 activation—including physical, chemical, biological, and mineralization path-
+ways—but also evaluates recent advancements in the chemical utilization of CO2. This study primarily focuses on
+the application of CO2 in catalytic hydrogenation reactions, encompassing the synthesis of methane, methanol,
+and formic acid, as well as plasma-catalytic CO2 conversion. Additionally, it examines the role of CO2 in
+esterification and ammonification processes. Furthermore, this study examines the chemical bonding principles
+and reaction mechanisms that regulate the chemical conversion of CO2 as well as catalyst design and optimi-
+zation. Because CO2 is abundant and renewable, using it is essential to lowering greenhouse gas emissions and
+attaining sustainable development. This study concludes by emphasizing the necessity for the development of
+more efficient technologies for the chemical conversion of CO2. It also delineates prospective avenues for future
+research and identifies challenges that must be overcome.
+1. Introduction handle the problem of CO2 emissions has emerged as a crucial area of
+research in this context, as countries around the world are increasingly
+The combustion of fossil fuels and the greenhouse effect represent agreeing to reduce CO2 emissions in their efforts to combat climate
+two significant environmental challenges that have arisen in conjunc- change.
+tion with the advancement of the global economy and societal devel- Finding large-scale, value-added uses for CO2 as a carbon resource is
+opment. Taken together, these issues have posed a serious threat to the now the most promising strategy to eradicate it [3]. Utilizing CO2 as an
+ecosystem that supports humankind. Global warming and greenhouse inexpensive, easily accessible, and sustainable renewable energy source
+effect are the common challenges facing the sustainable development of has the potential to help decarbonize the world’s energy supply while
+all countries. Statistical evidence indicates that CO2 is the primary gas also laying the groundwork for the creation of green technology, which
+responsible for the greenhouse effect. It accounts for over 70 % of global is essential to the goal of sustainable and green development. The ways
+greenhouse gases, with methane, nitrous oxide and a range of fluori- of CO2 resource utilization mainly include: physical utilization, chemi-
+nated gases [1]representing the remaining proportion. Preliminary es- cal utilization, biological utilization and mineralization utilization. The
+timates based on existing data indicate that fossil carbon dioxide physical utilization of CO2 is widely used, mainly in food, refrigeration,
+emissions will continue to increase by 1.1 % in 2023 compared to 2022. petroleum and other industries. Nevertheless, it is incapable of effec-
+This represents a 1.4-fold increase relative to the 2019 level, which tively capturing and sealing CO2; consequently, it is unable to effectively
+preceded the onset of the COVID-19 pandemic [2]. Concurrently, the reduce CO2 emissions. In addition to lowering CO2 emissions, the use of
+considerable rise in CO2 emissions has intensified the greenhouse effect CO2 in chemical processes offers a great chance to provide substantial
+and precipitated a number of issues, including sea level rise, glacier advantages, which helps to modernize and revolutionize conventional
+melting and ocean acidification, thereby alerting the public to alter- industries. However, CO2 is a molecule with extremely stable chemical
+ations in the ecological environment. The topic of how to properly properties. It has very low molecular energy (ΔH =0 ~ -400 kJ/mol)
+* Corresponding authors.
+E-mail addresses: suwei@ustb.edu.cn(W. Su), Xingyi@ustb.edu.cn(Y. Xing).
+https://doi.org/10.1016/j.cej.2025.161579
+Received 2 January 2025; Received in revised form 15 February 2025; Accepted 13 March 2025
+Availableonline18March2025
+1385-8947/©2025ElsevierB.V.Allrightsarereserved,includingthosefortextanddatamining,AItraining,andsimilartechnologies.
+
+--- PAGE 2 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+and very stable structure. As a raw material for chemical synthesis, it has 2. CO2 activation methods and mechanisms
+to absorb a lot of energy. Consequently, the effective and efficient
+chemical conversion [4]process represents a sophisticated engineering Through photosynthesis, CO2 plays a crucial part in the carbon cycle
+challenge. Numerous cutting-edge advancements in CO2 biotransfor- in the natural world, supplying humans with renewable carbon supplies
+mation and utilization technologies are also being showcased, such as and nutrition. It also plays a crucial role in the advancement of human
+single microbe bacterial fermentation, chemical-microbial coupling civilization. Since the onset of the Industrial Revolution, there has been
+systems, polynuclear systems, and in vitro enzymatic catalysis. Biocon- a significant rise in atmospheric CO2 concentrations, primarily due to
+version technology produces high-value products with minimal energy the considerable emissions of CO2 resulting from industrial activities.
+usage and a noticeable reduction in emissions. Each of these biocon- The present concentration of atmospheric CO2 is approximately 400
+version technology pathways has unique characteristics and advantages parts per million (1 ppm =1 mg/L), a situation that has led to numerous
+that correspond to particular application contexts; however, they also significant environmental and socioeconomic challenges, thereby
+present several limitations [5]. The synthesis of high-value materials garnering international concern. With regard to the utilization of re-
+and compounds is facilitated through the process of mineralization, sources and the preservation of the natural environment, the conversion
+which involves the fixation of CO2 by emulating the natural absorption of CO2 into energy products, chemicals and materials is aligned with the
+of CO2 by minerals. In the natural world, silicate minerals weather principles of sustainable development.
+gradually and spontaneously. It is evident that process intensification is The CO2 concentration in the air is currently 400 parts per million (1
+essential for the successful assessment of CO2 mineralization. This is ppm =1 mg/L), which has resulted in several serious environmental and
+because it enables the acceleration of the reaction process to an indus- social problems that have attracted attention from all around the world.
+trially viable rate and the enhancement of the process’s energy The conversion of CO2 into energy products, chemicals, and materials is
+efficiency. in accordance with the principles of sustainable development, particu-
+In addition to comparing and discussing the different chemical re- larly with regard to the utilization of resources and the conservation of
+covery methods, such as catalytic hydrotreatment, plasma-catalytic, the environment. Therefore, it is of great importance to study the
+esterification reaction, ammonia reaction, and others, this paper pro- structure, properties and activation methods of CO2 [6].
+vides an overview of the current status of CO2 chemical recovery. The
+chemical bond conversion rule for CO2, the reaction mechanism for
+2.1. Structure and properties of CO2
+chemical conversion, and a brief synopsis of the catalytic basis of CO2
+activation are presented. It is anticipated that by engaging in discourse
+In the CO2 molecule, two sp-hybridized orbitals of the carbon atom
+through this review, researchers from disparate disciplines will be able form σ bonds with two oxygen atoms. The two unhybridized p-orbitals
+to enhance the technology of chemical conversion of CO2. Fig. 1.
+of the carbon atom engage in overlap with the p-orbitals of the oxygen
+atom, exhibiting a perpendicular orientation to the hybridized sp-
+orbitals. This interaction results in the formation of two delocalized
+Fig. 1. Schematic diagram of CO2 utilization.
+2
+
+--- PAGE 3 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+π-bonds, each comprising four electrons. The bond lengths of the typical interact and form diverse complexes with specific transition metals and
+carbon–oxygen (C=O) double bond are measured at 122 pm and 110 organic compounds. In general, the CO molecule has two active sites.
+pm, respectively. In contrast, the bond length of the C=O bond in CO2 is The carbon atom, specifically its lowest unoccupied molecular orbital
+recorded at 116.3 pm. This indicates a reduction in the distance between (LUMO), demonstrates properties characteristic of a Lewis acid and can
+the carbon and oxygen atoms, suggesting that the C=O bond in CO2 function as an electrophilic reagent. As mildly basic Lewis acids, the two
+exhibits certain characteristics akin to a triple bond. CO2 is a typical oxygen atoms [highest occupied molecular orbital (HOMO)] have the
+linear triatomic molecule, and the molecular shape is determined by the potential to function as nucleophilic reagents. The vast majority of CO2
+sp-hybrid orbital. The infrared absorption of CO2 carbonyl asymmetric chemical modifications require some level of coordinate activation,
+stretching vibration is at 2349 cm (cid:0) 1; the bending vibration is at 666 which can be achieved by nucleophilic complexation with carbon atoms,
+cm (cid:0) 1; the Raman spectrum signal is at 1388 cm (cid:0) 1; the NMR carbon electrophilic complexation with oxygen atoms, or a combination of both
+spectrum signal of its dissolved state is at 126 ppm. (with carbon and oxygen atoms). Moreover, the π-electrons of CO2 can
+The standard Gibbs free energy (G) of formation for CO2 is (cid:0) 394.38 be coordinated with the vacant d-orbitals of transition metals through
+kJ⋅mol (cid:0) 1. The entire molecule is in the lowest energy state, yet the the Dewar-Chatt-Duncanson approach. Following the occupation of the
+carbon atom is in the highest oxidation valence state. It is a kind of lowest unoccupied molecular orbital (LUMO) of CO2 by electron trans-
+emotional molecule with stable chemical properties. Consequently, the fer, either through coordination with a transition metal or through
+activation of CO2 must surmount the thermodynamic energy barrier, a electron loss subsequent to excitation, the linear CO2 molecule un-
+process that typically necessitates specific conditions, including the dergoes a transformation into a curved structure. For example, the
+presence of a catalyst, elevated temperatures, and increased pressure. electronegative CO2 radical CO. is in a bent state with a bond angle of
+The first ionization energy (13.97 eV) of CO2 is too large to provide 134◦.
+electrons. Because of its stronger electron affinity (38 eV) and lower In light of the findings of the CO2 coordination studies, four chemical
+energy level in the empty orbit, the CO2 molecule is better able to absorb activation methods (Table 1) and photoelectronic activation strategies
+electrons. Therefore, appropriate electron insertion is the most efficient were devised.
+way to activate CO2 molecules. This is the most used technique for Generally speaking, the use of suitable catalytic systems or activation
+activating molecules in organic synthesis, and it involves interacting conversion strategies can convert CO2 into chemicals, energy products,
+with CO2 using an externally supplied electron-rich substance. or polymeric materials, even though it is thermodynamically very stable
+and kinetically inert and requires a significant amount of energy to
+2.2. CO2 activation methods chemically convert through activation. As of October 2023, in-
+vestigations into the advancement of novel processes and associated
+A comprehensive examination of CO2 chemistry reveals that CO2 technologies for the chemical conversion of CO2 have yielded the syn-
+molecules possess certain coordination capabilities, enabling them to thesis of various high-value chemicals. These include, but are not limited
+Table 1
+Summary of chemical activation methods.
+Activation methods Reaction principle Reference
+Amine Activation
+[7]
+Frustrated Lewis pairs, FLPs
+[8]
+N-heterocyclic carbenes, NHCs
+[9]
+Transition Metal Activation
+[10]
+[11]
+[12]
+Photo Activation
+[13]
+3
+
+--- PAGE 4 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+to, urethanes, cyclic carbonates, dimethyl carbonate, aromatic and fatty substance, and then further hydrogenated it into methane. While Ni/
+acids, isocyanates, methanol, and formic acid, as well as CO:-based Y2O3 is via formate species, the bridged CO substance is not the main
+polymeric materials (e.g. polycarbonate, polyurethane, polyurea, etc.). intermediate involved in methanation of Ni/Y2O3.
+Although the chemical conversion pathways and products of CO2 are
+diverse, industrial production is currently limited to a few products such (2) Reaction mechanism of intermediate species containing CO
+as urea, salicylic acid and cyclic carbonates, with urea production ac-
+counting for the largest share. The laboratory research and development In the path of forming CO intermediate species, *CO2 can be directly
+stage has been reached for a number of conversion pathways, including dissociated into *CO+*O, and the resulting *CO undergoes a dissocia-
+the reaction of CO with epoxide to create cyclic carbonate, the hydro- tion reaction to form *O and *C, followed by hydrogenation to form CH4
+genation of formic acid and methanol, and the reaction of CO2 and [17]. Or *CO2 undergoes hydrogenation to form a carboxylate (*HOCO)
+ethylene to create the industrial raw material acrylic acid. These path- intermediate, which dissociates to *CO+*OH, hydrogenates *CO to
+ways have the potential to be industrialized. Currently, the extraction of *HCO, decomposes to *CH+*O, and hydrogenates *CH to CH4 [18]. Or
+CO2 resources occurs at a rate exceeding 100 million tons annually, a *CO2 undergoes hydrogenation to form a carboxylate (*HOCO) inter-
+figure that is significantly lower than the emissions, which surpass 30 mediate, which dissociates to *CO+*OH. The resulting CO can be des-
+billion tons. The utilization of CO2 in chemistry remains contingent orbed as a gas product (CO). The resulting CO can be desorbed as a gas
+upon the structure of a given product, resulting in a relatively low product (CO). Once the *CO is stabilized on the surface, the *CO will
+conversion efficiency. The advancement of CO2 resource utilization continue to hydrogenate into *HCO (formyl group), according to the C-O
+technologies is contingent upon the development of related scientific bond break of *HCO, *COH, *HCOH, *H2COH or *H3CO to form *CH,
+and technological fields. The efficient conversion of CO2 into energy and finally the hydrogenation of *CH to CH4 [19]. Therefore, the sta-
+products, important chemicals and materials, the expansion of CO2 bilization and decomposition of CO in the CO intermediates reaction
+conversion and utilization pathways, and the development of new CO2 mechanism is a key step in the hydrogenation of CO2 to CH4 [20]. Kattel
+conversion technologies will be an important long-term task. et al. [21]analyzed the reasons for the difference in CH4 selectivity of
+PtCo bimetallic catalyst on TiO2 and ZrO2 support. Through DFT
+3. Catalytic hydrogenation of CO2 calculation, it was found that for PtCo/TiO2, the desorption energy of
+intermediate species *CO was less than the reaction energy barrier of
+The catalytic hydrogenation of CO2 to prepare energy products *CO continued hydrogenation into formyl groups. Therefore, it is more
+represents a significant aspect of its resource utilization. Hydrogen (H2) inclined to desorption into gaseous CO than to continue hydrogenation.
+is regarded as an ideal reagent for initiating the CO2 reduction reaction, In contrast to PtCo/ZrO2, *CO is more likely to undergo hydrogenation
+given its high energy content. The accelerated advancement of catalysis, reaction, and then along the RWGS + CO hydrogenation pathway to
+surface science, nanotechnology, biotechnology, and other interdisci- produce CH4. The possible reaction paths of CO2 methanation are
+plinary fields has facilitated the accelerated development of research summarized in Fig. 2.
+and the advancement of CO2 hydrogenation technologies, resulting in a While the aforementioned mechanisms exhibit distinct characteris-
+multitude of innovative outcomes. tics, they adhere to a set of fundamental principles. The active site of the
+catalyst surface is where H2 and CO2 are adsorbed. The former de-
+3.1. Methane composes into H, while the latter is converted into carbon-containing
+intermediates. These intermediates may be CO in the adsorbed state,
+3.1.1. Reaction mechanism and thermodynamics of CO2 methanation formate, carbonate, or hydrogen-containing adsorbed CO. They are
+Currently, the extraction of CO2 resources occurs at a rate exceeding further hydrogenated to CH4.
+100 million tons annually, a figure that is significantly lower than the For CO2 methanation and associated side reactions, Hussain et al.
+emissions, which surpass 30 billion tons. This is the reaction mechanism [23] examined a range of thermodynamic parameters throughout a
+for the catalyzed methanization of CO2. These intermediates then un- temperature range, such as the equilibrium constant (ln K), Gibbs free
+dergo further conversion into CH4. In the study of the mechanism of the energy change (ΔG), entropy change (ΔS), and enthalpy change (ΔH).
+CO2 hydrogenation reaction, the reaction of CO2 hydrogenation to The findings show that the most likely and dominant reactions in the
+methane is divided into the following two categories according to the CO2 methanation process are those that are highly spontaneous and
+difference of reaction intermediates. exothermic, as indicated by positive values for ln K and negative values
+for ΔG and ΔH for CO2 methanation, CO2 reduction, Boudouard reac-
+(1) Reaction mechanism without CO intermediates tion, CO methanation, and CO reduction. For the gas–water inversion,
+gas exchange reaction, dry methane reforming, and CH4 cracking, the
+In this pathway, the adsorbed CO2 directly interacts with the active negative values of ln K and the positive values of ΔG and ΔH show that
+hydrogen present on the catalyst surface to generate oxygen-containing these reactions absorb heat and are not spontaneous at low tempera-
+intermediate species, such as carbonate and formate. Subsequently, tures. As the temperature of the reaction increases, the occurrence of
+these intermediates undergo a series of hydrogenation and dissociation certain side reactions is observed. To illustrate, methane cleavage is a
+reactions, ultimately yielding the final product, CH4 [14]. The pathway case in point. Furthermore, at temperatures between 450 and 500 ◦C, the
+adheres to the following criteria: the reaction rate is rapid, the selec- processes of CO2 hydrogenation and CO hydrogenation to ethane can
+tivity for CH4 is high, the required temperature is low, and most occur. Nevertheless, the aforementioned reactions are rendered inef-
+importantly, the presence of CO in the reaction has a detrimental effect fective when the reaction temperature exceeds 500 ◦C.
+on the CO2 methanation process. A substantial corpus of research arti- The preceding findings indicate that CO2 methanation is, in fact, a
+cles exists on this subject. Yu [15]et al’s research group studied a series complex reaction process. Consequently, to achieve elevated CO2 con-
+of NiFe hydrotalcite derivatives and demonstrated through in situ version alongside selective production of CH4 in the CO2 methanation
+diffuse reflectance Fourier transform spectroscopy (DRIFTS) and density process, it is essential to optimize the reaction conditions. By altering
+functional theory (DFT) calculations that the formate pathway is the various reaction parameters, the CO2 methanation reaction’s perfor-
+most reasonable reaction scheme on Ni and NiFe catalysts. The formate mance was changed in accordance with Le Chatelier’s concept. (e.g.,
+(*HCOO) intermediate can promote CO2 activation. Eguchi et al. [16] temperature, feed gas’s H2 to CO2 material ratio, and pressure). It has
+studied the reaction pathway of CO2 methanation on different support been shown that the conversion of CO2 is positively correlated with
+supported by Ni base and found that Ni/Al2O3 converted linear and increasing pressure, while it exhibits a negative correlation with rising
+bridged CO adsorbent into carbonyl nickel-metal hydride and/or formyl temperature at temperatures below 600 ◦C. This is due to the exothermic
+4
+
+--- PAGE 5 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+Fig. 2. Proposed reaction pathways of CO2 methanation[22].
+nature of the CO2 methanation reaction. The CO2 conversion rate ex- were predominantly present in an oligomeric configuration. The cata-
+hibits a pronounced increase when the reaction temperature exceeds lysts generated were very hydrothermally stable since no larger Fe ag-
+600◦C and the pressure in the CO2 methanation reaction reaches 105 Pa. gregates or Fe3C crystalline phases developed throughout the process.
+◦
+This is because, above 600 C, the reflux reaction rate likewise rises, Especially with low Fe loading such as 1 wt% high reaction rates of 42
+causing CO2 to be consumed as a byproduct. The product methane mmol(CO2)/(mol(Fe)•s) with a CH4 selectivity of 76 % at 300 ◦C and 10
+selectivity is essentially maintained at 100 % when the reaction tem- bar are obtained. In a study by Nguyen et al. [29], Co was selected as the
+perature is below 400 ◦C. However, when the reaction temperature active metal for the CO2 methanation reaction. The preparation of
+exceeds 400 ◦C, a gradual decline in methane selectivity is observed Co0.1Ce0.9Ox catalysts roasted at different temperatures was conducted
+with increasing temperature [24]. using a co-precipitation method. The findings indicated that an increase
+in roasting temperature led to a reduction in the quantity of significantly
+3.1.2. Catalysts for CO2 methanation chemisorbed CO2 within the Co0.1Ce0.9Ox catalyst. Consequently, the
+CO2 methanation reactivity was most pronounced for the
+(1) Monometallic catalysts Co0.1Ce0.9Ox(300) catalysts roasted at a low temperature(300 ◦C). In
+comparison to the aforementioned Ru-, Rh-, Co– and Fe-based catalysts,
+The principal metallic components typically employed in the con- the Ni-based catalysts exhibited a lower CO2 methanation reactivity
+struction of methanation catalysts are nickel, iron, cobalt and ruthe- than the Ru- and Fe-based catalysts, yet a higher reactivity than the Co–
+nium. Ruthenium-based catalysts are among the most active catalysts in and Rh-based catalysts (Ru >Fe >Ni >Co >Rh). Nevertheless, they
+the methanation reaction. For example, Roldan et al[25]prepared exhibited the highest CH4 selectivity (Ni >Rh >Co >Fe >Ru) [30].
+nitrogen-doped carbon nanofiber-loaded Ru catalysts, which are capable Table 2presents a summary of the advantages and disadvantages of the
+of storing a significant quantity of CO(ads) during the CO2 methanation aforementioned five reactive metals in CO2 methanation reactions. The
+reaction. The catalyst 5 % Ru/NCNF was tested at 623 K, during 20 h,
+exhibiting very stable performance, resulting in selectivity at steady
+Table 2
+state of 99 % to CH4 and CO2 conversion of 66 %. Sun et al. [26]pro-
+Comparison of monometallic catalysts for methanation.
+duced Ru/rod-CeO2-MgO catalysts, CO2 adsorption and in situ metha-
+nation are isothermally (300 ◦C) carried out over Ru/CeO2-MgO A
+m
+c
+e
+t
+t
+i
+a
+v
+l
+e Advantage disadvantage
+combined materials in a single reactor. The catalyst stands out for its
+strong metal-substrate interaction and remarkable dispersion of Ru Ru High CO2 High price, low CH4 selectivity
+conversion,
+nanoparticles. Moreover, optimal performance in the CO2 methanation
+high metal
+reaction is achieved as the process is not reliant on the gas-phase dispersion,
+liberation of CO2 via carbonate intermediates. Rh is also a noble metal High stability
+that is commonly employed in CO2 methanation reactions. This asser- Rh High CH4 Low CO2 conversion, high price
+selectivity
+tion is corroborated by the findings of Cao et al. [27]. In the year 2023,
+Ni Low price Easy sintering at high temperature,
+the preparation of Rh/TiO2 catalysts with different crystalline phases
+high CH4 easy sulfur poisoned
+was investigated. It was found that 1 % Rh/p-TiO2 catalysts with P25 selectivity
+crystalline morphology exhibited the highest CH4 selectivity. Franken Fe High CO2 The active phase changes easily
+et al. [28]prepared Fe-based catalysts (1 % Fe/13X) on the basis of Na- conversion, during reaction, poor stability
+low price
+13X. The Fe-based catalysts synthesized using molecular sieves (Fe/13X
+Co High CH4 Expensive compared to Fe and Ni, Poor stability
+with a 1 % mass fraction of Fe) exhibited octahedral coordination and selectivity at high temperature
+5
+
+--- PAGE 6 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+nickel-based catalyst is the most frequently employed catalyst for the in a reduced state but also engage with CO2 to facilitate the production
+CO2 methanation reaction, particularly when considering factors such as of methane. The aforementioned study findings indicate that the per-
+cost, reactivity, and selectivity of the reaction. formance of Ni-based catalysts in the CO2 methanation reaction can be
+enhanced by the addition of transition metal additives, including Fe, Co,
+(2) Bimetallic catalysts and Mn. The capacity for hydrogen chemisorption may be enhanced, the
+adsorption capacity for carbonates may be augmented, or the dispersion
+The Ni-Fe catalysts were able to form alloy phases (e.g. Ni3Fe) with of nickel metal may be optimized.
+improved reaction performance compared to catalysts with only Ni as
+the active center. In the meantime, the enhanced reaction performance (3) High entropy alloy catalyst
+is strongly supported by the existence of Fe3O4 species on the decreased
+Ni-Fe catalysts and the potent adsorption ability of Fe3O4 on carbonates. Due to the interactions between several metals and other unique
+Co is another commonly used additive in the preparation of Ni-based characteristics, high-entropy alloy catalysts have been used in CO2
+CO2 methanation catalysts. Guo et al. [31]prepared a series of Ni-Co/ methanation processes in recent years. In contrast to conventional al-
+SiO2 catalysts with varying Co and Ni substance ratios. It was discovered loys, high-entropy alloys comprise multiple principal metal elements.
+that the reactivity of the catalysts could be enhanced by using a higher Yeh et al. [37]posited that the inclusion of multiple metallic elements in
+cobalt co-dosage. The increase of Co loading led to the remarkable in- near equiatomic ratios would enhance the configurational entropy of the
+crease of CO2 conversions at temperature range from 250–350 ◦C. The mixture to a level adequate to counterbalance the enthalpy associated
+highest catalytic reactivity was observed at a cobalt to nickel ratio of 0.4. with compound formation, thereby inhibiting the development of po-
+Liu et al. [32] synthesized Ni-Co/Al2O3 catalysts characterized by an tential intermetallic compounds. This phenomenon led to the intro-
+ordered mesoporous structure. The experimental results demonstrated duction of a novel category of materials known as high-entropy alloys
+that the incorporation of Co species markedly enhanced the chem- (HEAs), which consist of five or more metallic elements in substantial
+isorbed H2 amount of the catalysts. The prepared 10N3COMA catalysts proportions. In the field of high-entropy alloy catalysis, Mori et al. [38]
+(comprising 10 % mass fraction of NiO and 3 % mass fraction of Co3O4) discovered that hydrogen species with high reduction potential, gener-
+exhibited a CO2 conversion of 78 % and a CH4 selectivity of 99 % at ated on the surface of noble metals (Ru or Rh), could overflow to non-
+400 ◦C, 0.1 MPa, 10000 mL g (cid:0) 1h (cid:0) 1. Conversely, the domain-limiting precious metals (Ni or Cu) and reduce them. This hydrogen overflow
+effect of the porous ordered structure endowed the catalyst with effect on the TiO2 carriers, coupled with the proton-/electron-transfer
+◦
+enhanced anti-sintering capabilities in the reaction at 500 C. Le et al. drive, enabled the synthesis of conical CoNiCuRuPd HEAs nanoparticles
+[33]prepared Ni-X (X =Mn, Ce, Zr, Mg, K, Zn, V)/Al@Al2O3 catalysts (Fig.3(a)) at a low temperature of 400 ◦C. These nanoparticles exhibited
+by the co-impregnation method and investigated the impact of varying high activity and excellent stability in the CO2 hydrogenation reaction.
+metal additives on the reaction performance. The results demonstrated Conical CoNiCuRuPd HEAs nanoparticles are highly active and stable in
+that the addition of Mn, Ce, Mg, V and Zr enhanced the methanation CO2 hydrogenation processes, and they can be produced at a relatively
+activity of the catalysts, improving the dispersion of Ni. Of these, Mn low temperature of 400 ◦C. Nevertheless, the preparation of nano-sized
+exhibited the most significant promotion effect. Nevertheless, the HEAs on conventional catalyst carriers remains a significant challenge.
+incorporation of K or Zn additives has been demonstrated to lead to a In addition to conventional thermal catalysis, high-entropy alloy cata-
+decline in the quantity of active and basic sites on Ni, which has a lysts have been employed in electrocatalytic CO2 conversion reactions.
+deleterious effect on the CO2 methanation performance. According to Nellaiappan et al. [39] prepared an AuAgPtPd-Cu high-entropy alloy
+the previously mentioned findings, adding transition metal additions (Fig. 3(b)) and observed that this material exhibited unparalleled cata-
+such as Fe, Co, and Mn can improve the CO2 methanation capabilities of lytic activity in the efficient electrochemical reduction of CO2. Although
+Ni-based catalysts. This is achieved by either increasing the amount of the catalyst comprises various components, the electrocatalytic activity
+chemisorbed hydrogen, enhancing the adsorption capacity of carbonate, was primarily ascribed to the
+Cu2+
+/CuO pair, while the other metals
+or improving the dispersion of the metal Ni. played a supportive, synergistic role. In the context of low voltage (0.3 V
+Ru is the most active metal suitable for the CO2 methanation reac- RHE, reversible hydrogen electrode) reaction conditions, the complete
+tion. Furthermore, it has been established that ruthenium (Ru) signifi- conversion of CO2 to gaseous hydrocarbon products can be achieved,
+cantly enhances the reducibility of nickel (Ni) catalysts and promotes thereby substantiating the distinctive properties of HEAs.
+the dispersion of nickel metal, both of which contribute to an increase in
+the activity of the methanation reaction [34]. For example, Bustinza (4) Dissolved metal catalyst
+et al. [35]created monolithic bimetallic Ni-Ru catalysts with a low Ru
+content. The selectivity to CH4 for all the Ni- and Ru-containing catalysts Because of their favorable electronic conductivity and structural
+is close to 100 % below 400 ◦C. The catalysts were evaluated utilizing stability, dissolved metallic materials—metallic nanoparticles that can
+two different metal impregnation sequences following the uniform dis- dissolve from the scale to the surface under reducing conditions or after
+tribution of nickel (Ni) and ruthenium (Ru) precursors on an alumina applying a suitable potential—have been used for the catalytic conver-
+(Al2O3) substrate by the researchers. Their findings revealed that the sion of CO2 in addition to high entropy mixtures. Arandiyan et al. [40]
+catalyst impregnated with Ni followed by Ru exhibited enhanced ac- utilized the exsolution technique on a three-dimensional ordered mac-
+tivity. Additionally, the active center of this catalyst was predominantly roporous (3DOM) lanthanum aluminide chalcogenide catalyst (Rh-Ni/
+constituted by Ni particles with a particle size of 2–4 nm. When LAO), which was specifically engineered and synthesized based on
+compared to other catalysts, the passivated catalyst’s nanostructure highly efficient Rh-Ni alloy compositions. The research team found that
+produced the maximum density of medium-strength basic sites and the the Ni-Rh nanoparticles were distributed on the outer and inner surfaces
+highest degree of Ni oxidation, which improved the performance of the of the porous chalcogenide. The CO2 methanation reaction activity and
+methanation reaction. While the catalyst with a 1 % Ni mass fraction (1 catalyst stability were increased as a result of the three-dimensional
+% Ni/AC) showed the ability to adsorb a significant amount of H2, porous material’s combined benefits of the domain confinement effect,
+Swalus et al. [36]found that the catalyst with a 1 % Rh mass fraction (1 metal-carrier interaction, and Ni-Rh alloy effect. CO2 conversion by
+% Rh/γ-Al2O3) had a strong CO2 adsorption capacity. At 125 ◦ C, 2 bar, Rh–Ni/3DOM LAO exceeds 90 % at 308 ◦ C, and complete conversion of
+the selectivity in hydrocarbon compounds is 100 %. Following the me- CO2 is achieved at 328 ◦C. The substantial CO2 adsorption was enabled
+chanical mixing of the two catalysts, it was observed that the active by the adsorbed oxygen species and alkali-enriched alkali centers on the
+hydrogen species migrated from the 1 % Ni/AC catalyst to the 1 % Rh/- Ni-Rh/LAO catalyst’s surface, which also enhanced the catalyst’s CO2
+Al2O3 catalyst. The hydrogen species not only maintain the Rh particles methanation reaction activity. In their study, Thalinger et al. [41]
+6
+
+--- PAGE 7 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+Fig. 3. High entropy alloy catalyst.
+employed two composite Ni-LaO.6SrO.4FeO3-δ (lanthanum strontium carboxylate intermediate pathway, resulting in the formation of (COOH)
+ferrite, LSF) and Ni-SrTiO.7FeO.3O3-δ (strontium titanium ferrite, STF) and (CO). These are subsequently subjected to hydrolysis, leading to the
+two-composite Ni-chalcogenide materials as catalysts to examine the generation of methanol. In the (COHOH) intermediate pathway, the
+interactions between metals and carriers and their impact on the CO2/ COH intermediate is obtained through the hydrogenation of the
+CO methanation reaction. The findings indicated that the Ni-LSF cata- carboxylate group, followed by hydrodehydration to produce the COH
+lysts exhibited a higher degree of Ni-Fe alloying, which was attributed to intermediate. This is then hydrogenated to yield CH3OH. Concurrently,
+the enhanced reduction of the LSF carriers. Furthermore, the catalytic the COOH* intermediate can be dehydrated to produce CO*, and sub-
+activity was found to be inferior in comparison to that of Ni/Al2O3 sequently CO* to CH3OH by continuous hydrogenation (Fig. 4).
+catalysts. Conversely, the STF carriers exhibited reduced reducibility In their 2006 study, Song et al. [45] conducted a thermodynamic
+and a lower degree of Ni-Fe alloying, yet demonstrated a catalytic per- analysis of CO2 conversion, emphasizing the necessity of specific con-
+formance comparable to that of the Ni/Al2O3 catalysts. ditions for this process to occur. These include a high energy input,
+Because of the intermetallic effect, high entropy alloys and dissolved efficient reaction conditions, and the use of an active catalyst. The cat-
+metal catalysts often exhibit higher reaction efficiency in thermocata- alytic hydrogenation of CO2 to methanol results in the production of
+lytic and electrocatalytic CO2 methanation when compared to tradi- water as a by-product (Eq.(3)). Consequently, one-third of the hydrogen
+tional monometallic and bimetallic catalysts. These factors include undergoes conversion into water, resulting in a significantly greater
+intermetallic and inter-metal-carrier interactions, the domain-limiting quantity than that produced during the commercial synthesis of meth-
+effect of three-dimensional porous materials, and the stronger adsorp- anol from syngas [46]. Moreover, the process of synthesizing methanol
+tion capacity of CO2; they are interrelated and interact with one another. from carbon monoxide and hydrogen operates under distinct thermo-
+These represent key areas of future research into CO2 methanation dynamic principles compared to the direct hydrogenation of CO2 to
+catalysts. produce methanol. For instance, the yield of methanol production from
+carbon monoxide exceeds 80 %, while the equilibrium yield for meth-
+anol synthesis from CO2 at a temperature of 200◦C is approximately 40
+3.2. Methanol % [47]. Eq. (3) is highly exothermic and the reaction proceeds in a
+forward direction, resulting in a reduction in the number of molecules.
+Methanol is a basic organic chemical raw material with a wide range Consequently, the reaction is more likely to occur at low temperatures
+of applications, including in organic synthesis, medicine, pesticides, and high pressures. The separation of the reaction products, methanol
+paints, dyes, automobiles and the national defence industry. It is also an and water, results in a high yield of methanol. Additionally, the for-
+alternative fuel to gasoline. Presently, the industry predominantly em- mation of other hydrogenation products, including higher alcohols and
+ploys a technical route for the synthesis of methanol from coal through hydrocarbons, is typically observed alongside methanol. It is therefore
+gasification. This process not only culminates in the significant wastage essential to employ a highly selective catalyst. The equilibrium CO2
+of carbon resources but also contributes to the substantial emission of conversion and methanol selectivity at 250 ℃ and 5 MPa were 27 % and
+CO2 into the atmosphere. The synthesis of methanol through CO2 hy- 68 %, respectively, at a feed gas H2 to CO2 volume ratio of 3 [48].
+drogenation entails the generation of methanol utilizing H2 and CO2 as Mahajan et al. [49] found that a pressure of 30 MPa was required to
+feed gases, conducted under particular temperature and pressure con- achieve a high CO2 conversion of more than 80 % at a temperature of
+ditions, within a hydrogenation reaction facilitated by a catalyst. 125 ℃. A CO2 conversion of greater than 80 % was achieved at a tem-
+perature of 125 ℃ with a pressure of 30 MPa.
+3.2.1. Reaction mechanism and thermodynamic study of methanol Fornero et al[50]evaluated the efficiency of catalytic hydrogenation
+synthesis from CO2 in converting CO2 from point emission sources to methanol using pro-
+The catalytic hydrogenation of CO2 to CH3OH can be achieved cess simulations in a reaction system that facilitates the recovery of non-
+through three principal reaction pathways, namely the formate, condensable gases (i.e., CO, CO2, and H2). The utilization of a catalyst at
+carboxylate, and C(OH)2 intermediate pathways [42,43]. In the formate thermodynamic equilibrium has been demonstrated to facilitate CO2
+intermediate pathway, CO2 reacts with free hydrogen to produce a hydrogenation under industrial operational conditions, with CO2 cap-
+formate intermediate (HCOO*). This is subsequently hydrogenated and ture exceeding 50 %. CO2 is chemically highly stable, with a C-O bond
+dehydrated to form formaldehyde, which continues to be hydrogenated length of 0.1193 nm and a bond energy of 1,072 kJ/mol. As a
+to give methanol. The initial hydrogenation of CO2 occurs in the
+7
+
+--- PAGE 8 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+Fig. 4. Reaction mechanism of CO2 hydrogenation to synthesize methanol[44].
+consequence of this stability, the direct hydrogenation of CO2 to meth- conversion and excellent methanol selectivity lies in the active ingre-
+anol represents a significant challenge. The activation of CO2, the first dient, particularly the metal Cu [53]. The carrier plays an essential role
+stage in the hydrogenation of CO2 to methanol, necessitates a significant in maintaining the structural integrity of the catalyst and ensuring the
+energy input. The current yield of methanol from CO2 is primarily catalytic activity of the active component. It is also possible that the
+constrained by thermodynamic equilibrium. However, this issue can be additives may alter the structure and properties of the active component,
+addressed by optimising the catalytic reaction conditions, which can thereby promoting the target reaction or inhibiting the side reactions,
+markedly enhance the methanol yield. The optimal reaction tempera- and thus affecting the reaction process.
+ture is 220-270℃. Rodriguez et al. [51]demonstrated that a reaction Copper-based catalysts are primarily characterized by those that
+temperature exceeding this range is detrimental to methanol generation. utilize a Cu-Zn system, which commonly encompasses CuO-ZnO-Al2O3
+Conversely, high temperature reaction conditions facilitate CO2 activa- [54], CuO-ZnO-ZrO2 [55]and CuO-ZnO-SiO2 [56]. The incorporation of
+tion and Eq.(2) activation, resulting in an increased inverse water–gas additional metal components has been shown to significantly improve
+shift reaction rate, elevated CO content in the product, and enhanced both the structural integrity and performance of these catalysts. (e.g., Fe,
+methanol impact in the products [52]. It can be inferred that both the V, Pd, Ga, Mn, etc.), transforming auxiliaries and changing carriers (e.g.,
+degree of CO2 activation and the resulting methanol selectivity should Al2O3 [57], ZrO2 [58], SiO2 [59]). The integration of carriers into
+be taken into account during the CO2 hydrogenation to methanol copper-based catalysts has been shown to improve the distribution of
+process. copper species, strengthen their resistance to sintering and agglomera-
+tion, and significantly enhance both the stability and catalytic activity of
+CO+2H2 ⇌CH3 ΔH298K =(cid:0) 90.77kJ/mol (1)
+copper. The method of catalyst preparation also has an impact on the
+CO2 +H2 ⇌CO+H2O ΔH298K =+41.21kJ/mol (2) s
+m
+tr
+e
+u
+th
+ct
+o
+u
+d
+r
+s
+e
+i
+a
+n
+n
+c
+d
+lu d
+pe
+e
+r f
+c
+o
+o
+r
+-
+m
+pr
+a
+e
+n
+c
+c
+ip
+e
+it
+o
+a
+f
+t i
+t
+o
+h
+n
+e
+,
+c
+i
+a
+m
+ta
+p
+l
+r
+y
+e
+s
+g
+t
+n
+.
+a
+T
+t
+h
+io
+e
+n ,
+m
+s
+o
+o
+s
+l
+t
+– g
+c
+e
+o
+l
+m
+,
+m
+co
+o
+m
+nl
+b
+y
+u s
+u
+t
+s
+io
+ed
+n
+CO2 +3H2 ⇌CH3OH+H2O ΔH298K =(cid:0) 49.16kJ/mol (3) synthesis, and so forth. The methodologies and conditions employed in
+catalyst synthesis can lead to variations in the physical structure,
+reducibility, and interactions between the metal active sites and the
+3.2.2. Catalysts for CO2 synthesis of methanol
+oxides. These differences may subsequently influence the catalytic per-
+The intricate reaction network and kinetic inertia of CO2 hydroge-
+formance. The most commonly employed method for the synthesis of
+nation to methanol result in low methanol selectivity and considerable
+Cu-based catalysts is the co-precipitation technique. Baltes et al. [60]
+activation and conversion challenges. The construction of reasonable
+catalytic systems represents the optimal approach to improving the re-
+successfully prepared ternary Cu-ZnO-Al2O3 catalysts by co-
+precipitation, and the optimal catalytic performance was achieved by
+action performance. Transition metal catalysts based on Cu catalysts,
+noble metal catalysts, oxide catalysts, metal–organic skeletons, and regulating the parameters of the precipitation process, including pH,
+precipitation temperature, and calcination temperature. The greatest
+novel nanostructured catalysts formed from molecular sieve structures
+a to r e m t e h t e h b a r n o o a l d c a c n a t b e e g o d r i i v e i s d e in d t . o I n w r h e i c c e h n t t h y e e c a a rs t , a r ly e s s t e s a f r o c r h e C r O s 2 h h av y e d r f o o g cu en se a d ti o o n n t m h e e t f h o a l n lo o w l i p n r g o d g u as c t c iv o i n t c y e o n v tr e a r t i C o u n / s: Z 5 n 0 O – / 6 A 0 l 2 % O 3 f o c r a H ta 2 l , y 3 st 0 s – w 40 a s % o f b o s r e r C v O ed , a f n o d r
+the poisoning effect of water molecules formed during the reaction
+5–10 % for CO2, at 4.5 MPa and 245 ◦C. Temperature’s impact on Cu-
+process on the active components of the catalysts, as well as the rising
+ZnO-ZrO2 catalysts during precipitation and aging was examined in
+2014; It was demonstrated that the crystallinity of the samples was
+selectivity of CO by-products due to the strong RWGS side reaction
+enhanced by subjecting them to a high temperature (70 ◦C) during the
+under high temperature reaction conditions. To tackle these challenges,
+precipitation stage [61]. Li et al. [62]synthesized a series of CuO-ZnO-
+researchers have implemented various strategies, such as altering the
+components of the catalyst, enhancing the specific surface area and the
+ZrO2 catalysts using surfactant-assisted co-precipitation in 2015.
+quantity of catalytically active sites, reducing reaction barriers, and
+optimizing the catalysts’ resistance to sintering and agglomeration. (2) Precious metal catalyst
+These efforts have led to the development of high-performance meth-
+Precious metal catalysts typically demonstrate remarkable activity
+anol synthesis catalysts.
+and selectivity, along with notable stability and resistance to sintering.
+In previous studies, noble metal catalysts, including palladium, plat-
+(1) Copper-based catalysts
+inum, and gold, have been utilized for the hydrogenation of CO2 to
+synthesize methanol. Pd-based catalysts present a viable alternative to
+The excellent catalytic performance and economic feasibility of Cu-
+Cu-based catalysts, as palladium serves as an effective activation center
+based catalysts in the CO2 hydrogenation to methanol process have
+for the dissociation of hydrogen, exhibiting superior hydrogen
+attracted considerable attention. The key to achieving high CO2
+8
+
+--- PAGE 9 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+dissociation characteristics. According to Bahruji [63]and Bowker [64] significantly improve the catalytic efficiency of these clusters. When Ni
+et al PdZn alloys have the capacity to inhibit the RWGS reaction, sta- and Ga intermetallic catalysts were reported in 2014, it was discovered
+bilize formate intermediates and promote the synthesis of methanol. that the kind of intermetallic compound that generated determined the
+Furthermore, Tran et al. [65]found that an increase in the acidity of the catalytic characteristics of the Ni-Ga materials [72]. Liu et al. [52]
+carrier promotes interactions between the metal and the carrier, leading developed loaded Mo2C and Cu catalysts on mesoporous molecular sieve
+to improved metal dispersion. This enhancement ultimately optimizes MCM-41 by mechanical mixing and co-impregnation techniques. The
+the conversion of CO2 when employing Nb2O5-loaded Pt catalysts, with results demonstrated that the stronger synergistic effect of Cu and Mo2C
+the Pt/Nb2O5-300 catalyst exhibiting the highest selectivity of 2.6 % at improved the methanol selectivity (temperature 493 K, pressure 3.0
+200 ◦C. MPa (H2:CO2 =3:1), GHSV 3600 mL/(h.g)).
+The impact of carriers on the methanol selectivity and CO2 hydro- The CO2 hydrogenation to methanol process is currently undergoing
+genation activity of Au-based catalysts was examined by Hartadi et al. maturation in industry, although it still encounters significant chal-
+[66]. Significant differences in the catalytic activity and selectivity of lenges. Researchers have optimized the reaction conditions by studying
+Au/Al2O3, Au/TiO2, AuZnO, and Au/ZrO2 catalysts for methanol for- the reaction network and reaction thermodynamics of CO2 hydrogena-
+mation under moderate reaction conditions at a pressure of 5 bar and tion to methanol, developing catalysts with high activity, high selec-
+temperatures between 220 and 240 ◦C demonstrate pronounced support tivity, high stability, and economy, and investigating the reaction
+effects. According to their results, under the same Au particle size set- mechanism on catalysts of different systems. Furthermore, they have
+tings, Au/ZnO catalysts showed the maximum methanol selectivity optimized the process to achieve large-scale CO2 hydrogenation to
+while Au/ZrO2 catalyzed the highest rate of methanol production. In a methanol production.
+related study, Grabowski et al. [67] examined the Ag/ZrO2 and Ag/
+ZrO2/ZnO catalysts. They observed that the oxygen vacancies in ZrO2 3.3. Formic acid
+stabilized the thermodynamically and kinetically unstable tetragonal
+crystal system t-ZrO2 and that the Ag species linked to the oxygen va- Formic acid, the simplest fatty acid, is a fundamental chemical raw
+cancies increased the methanol generation rate. material with a range of significant industrial applications. Furthermore,
+formic acid can be regarded as a potential liquid hydrogen storage
+(3) Oxide catalyst material for energy applications. The traditional methods for the syn-
+thesis of formic acid encompass a number of approaches, including the
+Recent studies have shown that oxide catalysts exhibit remarkable carbonyl synthesis of methanol (also known as the methyl formate
+chemical stability and satisfactory selectivity for methanol in the hy- method), the formamide method, and other analogous techniques that
+drogenation of CO2 to methanol processes. The two primary types of utilize CO as the primary source. In the 1990 s, researchers concentrated
+oxide catalysts used in methanol synthesis are ZrO2-based solid solution their efforts on the synthesis of formic acid, formate, and formate esters
+catalysts and In2O3-based catalysts. Dang Shanshan et al[68] investi- through a reduction reaction with CO as the carbon source, resulting in a
+gated the distinction in the activity of various crystalline phases of In2O3 substantial body of research findings.
+and discovered that the hexagonal phase The (104) crystal face of in-
+dium oxide (h-In2O3) exhibits enhanced CO2 activation and elevated 3.3.1. Study on the reaction mechanism and thermodynamics of CO2
+methanol selectivity in comparison to the (111) crystal face of cubic- catalytic hydrogenation to formic acid
+phase In2O3. h-In2O3 nanoparticles having a higher percentage of The mechanism of formic acid production by CO2 reduction on the
+(104) crystal faces exhibit the highest levels of stability, methanol catalyst surface is illustrated in Fig. 5. Two principal reaction pathways
+selectivity, and activity. Methanol selectivity reached 92.4 % with a are evident in the catalytic hydrogenation of CO2 to formic acid. Path 1
+single-pass CO2 conversion of more than 17 % under the reaction con- depicts the bicarbonate intermediate complexed with the catalyst sur-
+ditions of 300 ◦C, 5.0 MPa, 9000 ml gc (cid:0) a 1 t h(cid:0) 1, and H2/CO2 =6. face, which undergoes proton-electron transfer to form an *OCHO in-
+The research group led by Academician Li Can was the first to termediate. This intermediate is ultimately converted to formic acid
+demonstrate that ZnZrO2 solid solutions exhibit excellent high- through the reduction of CO2 (Eq.(1)). Path 2 represents the process by
+temperature activity and stability in the CO2 hydrogenation to meth- which CO2 receives an electron, is activated to form the *CO2 interme-
+anol reaction [69], which can achieve methanol selectivity of up to 86 to diate, and then reacts with a proton to form the *OCHO or *OCHO*
+91 % with CO2 single-pass conversion of more than 10 % under reaction intermediate. This intermediate then undergoes proton-electron
+conditions of 5.0 MPa, 24,000 ml/(g hour), H2/CO2 =3:1 to 4:1, 320 ◦C coupling transfer to formic acid. It is now widely accepted that the
+to 315 ◦C. Subsequently, the group conducted a comprehensive inves- oxygen-binding intermediates on the solid catalyst surface play a crucial
+tigation of ZrO2-based solid solution catalysts with varying composi- role in the generation of formic acid. An effective approach to diminish
+tions, including ZnZrOx, GaZrOx, and CdZrOx, the standard reaction the reaction overpotential and enhance energy utilization efficiency
+conditions: H2/CO2 = 3/1, 24 000 h (cid:0) 1, 2 MPa, 300 ◦C. The catalytic involves the optimization of the activation energy of CO on the catalyst
+performance of these catalysts was noteworthy [70]. As with In2O3- surface. An additional approach involves enhancing the adhesion of the
+based catalysts, the addition of metals to solid solution-based catalysts chemical intermediate *OCHO or *OCHO* on the catalyst surface,
+can increase their catalytic activity even further, creating a novel which may also lead to the optimization of the electronic structure of the
+pathway for the creation of catalysts for the synthesis of methanol. atoms present on the catalyst surface. This optimization, in turn, has the
+potential to diminish or eliminate the formation of *COOH in-
+(4) Other catalysts termediates, which are critical intermediates in the production of CO.
+The synthesis of formic acid via the hydrogenation of CO2 is illus-
+In addition to copper-based noble metal catalysts and oxide catalysts, trated in Eq.(4). This reaction exhibits a 100 % atom economy.
+various materials such as metal carbides, sulfides, alloys, and other
+catalytic substances have been employed in the hydrogenation of CO2 to
+CO2 (g)+H2 (g)⇌HCOOH(l) (4)
+methanol. However, these approaches have not constituted the main- ΔG =32.9 kJ.mol (cid:0) 1; ΔH =-31.2 kJ.mol (cid:0) 1; ΔS =-215 kJ.mol (cid:0) 1.K (cid:0) 1.
+stream direction of research in recent years. The thermodynamic characteristics of the reaction indicate that the
+In a study published in 2015, Liu Cheng et al. [71]employed DFT process of hydrogenating CO2 to produce formic acid is governed by
+calculations to examine the effects of metal modification on Mo6S8 thermodynamic limitations. Therefore, it is typically necessary to supply
+catalysts. The results of their study demonstrated that the interactions an organic or inorganic base to refill the formic acid in order to generate
+between the ligand and the Mo6S8 clusters collectively could formate, which improves the reaction and changes the reaction
+9
+
+--- PAGE 10 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+Fig. 5. Reaction mechanism of CO2 hydrogenation synthesis of formic acid.
+equilibrium in a favorable direction. Sometimes adding primary or are employed in the catalytic hydrogenation of CO2[76]. O-Phosphorine
+secondary amines to the reaction system can result in the formation of functions as an electron-donating ligand, accelerating the CO2 hydro-
+formamide, as opposed to formate, which is created when alcohols are genation reaction while simultaneously regulating the catalytic activity
+added. and water solubility of the catalysts, thereby facilitating the recycling of
+CO2 (g)+H2 (g)+NH3 (aq)⇌HCO (cid:0)
+2
+(aq)+NH +
+4
+(aq) (5) h
+na
+o
+t
+m
+io
+o
+n
+g e
+o
+n
+f
+e
+t
+o
+h
+u
+e
+s
+p
+c
+h
+a
+e
+ta
+n
+l
+o
+y
+l
+s
+i
+t
+c
+s .
+h
+T
+y
+h
+d
+e
+ro
+o
+x
+x
+y
+y
+l
+g
+g
+e
+r
+n
+o u
+a
+p
+n i
+o
+o
+f
+n ,
+o -
+d
+p
+e
+h
+r
+e
+iv
+n
+e
+a
+d
+n t
+f
+h
+r
+r
+o
+o
+m
+li n
+t
+e
+h
+,
+e
+e
+d
+x
+e
+h
+p
+ib
+ro
+it
+t
+e
+o
+d
+-
+ΔG =-9.5 kJ.mol (cid:0) 1; ΔH =-84.3 kJ.mol (cid:0) 1; ΔS =-250 kJ.mol (cid:0) 1.K (cid:0) 1. high polarity and reactivity, thereby facilitating the desired reaction.
+The turnover number (TON) of formic acid at 6 MPa and 120 ◦C was
+3.3.2. CO2 catalyst for hydrogenation to formic acid 222,000, and the turnover frequency (TOF) was 42,000 h (cid:0) 1. Following
+The hydrogenation of CO2 facilitated by homogeneous metal com- the completion of the reaction, the catalyst can be precipitated in an
+plexes is characterized by relatively mild reaction conditions and dem- aqueous system due to alterations in the acid-base conditions, which
+onstrates greater efficiency compared to the gas–solid phase catalytic facilitates its separation and recycling. The catalyst exhibits high cata-
+hydrogenation of CO2. The catalysts employed in this process predom- lytic activity even after undergoing four cycles of recycling. This system
+inantly include rhodium, ruthenium, iridium, as well as various non- offers an efficient aqueous phase reaction system for iridium catalysis,
+precious metal complexes. facilitating the recycling of homogeneous catalysts.
+(1) Precious metal complex catalysts (2) Non precious metal complex catalysts
+The first use of RhCl(PPh3)3 as a catalyst for the CO2 reduction re- A long-standing goal in the field of metallization has been to replace
+action in the hydrogenation of CO to formic acid was documented in the valuable metals ruthenium, iridium, and rhodium with non-precious
+1976[73]. Subsequent studies have demonstrated that RhCl(PPh3)2, metal catalysts, such as iron, zinc, magnesium, and copper. As early as
+(NEt3) is also capable of catalyzing this reaction, albeit with varying 1978, the hydrogenation of formate was reported to be catalyzed by iron
+degrees of activity contingent upon the quantity of solvent and ligand carbonyl hydrides, such as [N(P(C6H5)3)][HFe3(CO)11][N(C2H5)2]
+employed. The presence of an excess of PPh3 inhibits the decomposition [HFe3(CO)11] [77]. However, the yield of formate was found to be very
+of RhCl(PPh3)2,(NEt3), thereby maintaining its catalytic activity. The low. Two thousand years later, the utilization of a bespoke one-vessel
+presence of water, acting as both a proton donor and co-catalyst, has multi-reactor apparatus with iron (Fe(OAc)2) or FeCl3/ligand catalytic
+been observed to regulate the pH and formate formation, thereby pro- systems enabled the iron-catalyzed hydrogenation of CO2 to formic acid
+moting the reaction of CO catalytic hydrogenation to formic acid to [78]. From the perspective of biocatalysis, the hydrogenation of CO2
+some extent (1 MPa, 120 ◦C)[56]. [79]was attempted using Fe(BF4)2 ⋅6H2O/tetradentate phosphine ligand
+In the realm of CO2 reduction reactions, hydrogenation processes PP3[P(CH2CH2PPh2)3]. For 20 h, the reaction temperature was kept
+catalyzed by ruthenium (Ru) are commonly employed, as they have between 80 and 100 ◦C with amine present, and the pressures of CO2 and
+been demonstrated to exhibit greater efficacy compared to rhodium (Rh) hydrogen were 3 and 6 MPa, respectively. The yield of formamide was
+catalysts. After the CO2 reduction reaction catalyzed by K[Ru(I)-(EDTA- 77 %, with the highest turnover number reaching 727. In situ high-
+H)CI]–2H2O was published[74]. The turnover number (TON) for formic pressure nuclear magnetic resonance spectroscopy and single-crystal
+acid synthesis has been improved as a result of the use of ruthenium- X-ray diffraction analyses demonstrated that during this reaction, the
+acetonitrile metal complexes and ruthenium-alkylphosphine com- iron-hydrogen complexes [FeH(PP3)]BF4 and [FeH(H2) (PP3)]BF4 were
+plexes. In the context of the previously mentioned complexes, the syn- formed. Furthermore, the capacity of polydentate phosphine ligand
+thesis of formic acid was noted to yield a turnover number (TON) of 3.7 catalysts and iron salts to generate active centers in situ was identified,
+×10 when RuCl[P(CH)] was utilized as a catalyst for the hydrogenation thereby enhancing the efficacy of the iron-catalyzed hydrogenation
+of supercritical carbon dioxide (scCO2).[75]. reaction.
+The pivotal role of phosphine in the catalytic system of CO2 hydro- Presently, research on established catalytic reactions for CO2
+genation is unquestionable. Iridium ammonium coordination complexes reduction is concentrated on homogeneous catalytic systems that utilize
+10
+
+--- PAGE 11 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+noble metals such as ruthenium (Ru), rhodium (Rh), iridium (Ir), and molecules and other particles in a plasma is considerably lower than the
+other similar elements as the active components within complex cata- electron temperature, the resultant state is designated as a non-thermal
+lytic frameworks. The reaction system is carried out in a solvent and plasma (NTP)[80]. The activation of CO2 in NTP is carried out by high-
+with alkali additives, which play an important role. The catalysts are energy electrons rather than heat, which ionises and decomposes CO2
+highly active and selective, but they are not easy to separate and recover through inelastic collisions between high-energy electrons and CO2 gas
+for reuse. The synthesis and preparation of metal complexes is a chal- molecules under the action of an electric field. The C=O bond dissoci-
+lenging process that often requires harsh conditions, such as anhydrous ation energy of CO2 molecules is 5.5 eV, whereas the electron energy in
+and oxygen-free settings. The synthesis and preparation of metal com- low-temperature plasmas is predominantly between 1–20 eV. Conse-
+plexes are intricate processes that frequently require the use of extreme quently, high-energy electrons in non-thermal plasma have the capacity
+conditions, such as anhydrous and oxygen-free environments. Further- to dissociate CO2 molecules and convert them into CO and O2. Similarly,
+more, the expense of ligands is a major issue; ligands that contain plasma can facilitate various chemical reactions that are challenging to
+phosphine are very costly and pollute the environment. Moreover, the achieve through traditional thermochemical methods under mild con-
+catalytic CO2 reduction reaction that produces formic acid requires ditions. This capability offers new technical support for conventional
+extremely high temperatures and pressures. Consequently, the catalysts chemical processes. Fig. 6.
+must be highly robust and stable. However, this approach inevitably Low-temperature plasmas represents a promising technology for the
+leads to the deactivation of the active sites. Consequently, subsequent conversion of CO2, as it has the capability to activate and transform
+research has focused on multiphase catalysis, which effectively ad- reactive molecules under ambient temperature and pressure conditions,
+dresses the challenges associated with the separation and recycling of facilitating rapid reactions. However, challenges remain regarding the
+catalysts and products. It is important to acknowledge, however, that the selectivity of the target products, as well as the need for enhancements
+reactivity of this approach is generally lower than that of homogeneous in both conversion rates and energy efficiency. Chen et al[82]provided
+catalytic systems. a comprehensive overview of the recent advancements in the field of
+CO2 reduction in low-temperature plasmas. The research team explored
+3.4. CO2 hydrogenation generates other products the impact of various discharge types, including dielectric barrier
+discharge, microwave discharge, and sliding arc discharge, on the con-
+The process of CO2 hydrogenation is employed to synthesize version rate and energy efficiency of CO2. The incorporation of catalysts
+dimethyl ether (DME), low-carbon olefins, and various low-carbon al- loaded with Cu and Mn on an Al base in a dielectric barrier discharge
+kanes. Dimethyl ether (DME) is a significant chemical compound with a (DBD) plasma has been demonstrated to enhance the conversion of CO2
+range of applications, including as a solvent, refrigerant and aerosol. It from 6.7 % to 36 % and the energy efficiency of the product CO by 116 %
+has the potential to serve as a replacement for conventional diesel fuel. [83]. The incorporation of catalysts within the context of sliding arc
+Formic acid serves as a primary raw material for a multitude of chemical discharge plasma has been demonstrated to enhance the conversion of
+products and is extensively utilized in a diverse array of industries, reactants and optimise energy efficiency in DRM [84]. The utilization of
+including rubber, pharmaceuticals, dyes, and leather. Liquefied petro- barium titanate as a filler material in the CO2 decomposition reaction
+leum gas can be produced using low-carbon olefins and alkanes, which has been shown to augment electron energy and promote reaction rates
+can also be used to make chemical raw materials and intermediates. The [85]. Zhou et al. [86] investigated the effect of particle size and
+reaction mechanism of DME by hydrogenation of CO2 is divided into two discharge power on CO2 decomposition efficiency, and the results
+steps. In the initial phase, CO2 undergoes hydrogenation to produce showed that longer discharge length and smaller particle size favored
+carbon monoxide (CO) through the reaction CO2 + H2 = CO + H2O. CO2 decomposition. When the particle size of ZrO2 filled in DBD was 1
+Following this, carbon monoxide undergoes additional hydrogenation to nm, the maximum CO2 decomposition rate was 52.1 %. Although the
+produce hydrocarbon compounds, as illustrated by the reaction CO + addition of catalysts can make the reaction performance (CO2 conver-
+2H2 → –CH2- +H2O. DME is a gas at room temperature, which facilitates sion and energy efficiency) better, the catalysts are generally expensive,
+its storage and transportation. Additionally, it exhibits low corrosiveness raising the cost of the reaction process. Therefore, some cheap filling
+towards metals, a quality that is not observed in methanol. Since DME materials such as quartz cotton, straw, zeolite, etc. are tried to improve
+has a higher calorific value per unit volume than methanol and emits the reaction performance. In DRM reaction, the H2 yield is higher when
+less emissions when used as fuel, it is a more suitable alternative fuel. quartz cotton is used as the filling material than when no material is
+Consequently, among the various reaction pathways associated with the filled [87].
+hydrogenation of CO2, the direct one-step hydrogenation of CO2 to Low-temperature plasmas offer numerous advantages over other
+produce dimethyl ether (DME) emerges as a notably appealing research emerging technologies, including sustainable electrical operation at
+avenue. This approach offers a more economically feasible alternative ambient temperature, significant flexibility in material processing,
+compared to the conversion of CO2 into methanol. It is therefore to be efficient energy storage, minimal investment and operating costs, and
+expected that the in-depth development of downstream products based broad applicability. However, a trade-off exists between CO2 conversion
+on DME, combined with CO2 hydrogenation and one-step DME tech- and energy efficiency in low-temperature plasma technology, implying
+nology, will result in the formation of a complete ’DME economy’ that achieving high CO2 conversion and high energy efficiency simul-
+system. taneously is challenging [88]. Studies [89]indicates that this issue may
+Consequently, a major chance for the efficient use of CO2 resources is be surmounted through the enhancement of plasma systems, such as the
+presented by the one-step synthesis of DME by CO2 hydrogenation. integration of plasma discharges with catalysts. However, this proposi-
+Consequently, investigations into catalysts for the hydrogenation of CO2 tion necessitates further investigation. Moreover, the modelling of the
+aimed at the production of dimethyl ether (DME) have garnered plasma process, the integration of it with alternative technologies, and
+heightened interest and have achieved notable advancements in recent the exploration of the synergies of plasma-bonded catalysts are pivotal
+years. Nonetheless, a significant challenge to the extensive industrial to the advancement of plasma-catalyzed CO2 technologies.
+application of this process is the inherent inertness of CO2 molecular
+dynamics, which complicates the development of efficient catalysts. 5. CO2 esterification reaction
+4. Plasma-catalytic CO2 CO2 is a plentiful, inexpensive, non-toxic, and renewable C1 resource
+that has been extensively employed in chemical synthesis. In recent
+Plasma is regarded as the fourth form of matter, distinct from the years, a substantial body of research has been conducted on the con-
+solid, liquid and gaseous states. When the temperature of ions, gas version of CO2 into chemicals. Through the creation of C-N, C-O, C-C,
+11
+
+--- PAGE 12 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+Fig. 6. Basic process of CO2 decomposition in low-temperature plasma (M =CO2, CO or O2)[81].
+and other chemical bonds involved in CO2, a wide range of chemical highly efficient catalytic devices is essential for the enantioselective
+compounds have been created, including carbamates, carbonates, car- conversion of CO2 to chiral carbamates. It is our contention that further
+boxylic acids, and others. These novel environmentally friendly methods development in this field will facilitate the optimal utilization of CO2.
+of chemical synthesis hold promise for a variety of possible uses.
+5.2. Isocyanates
+5.1. Carbamate The (cid:0) N=C=O functional group is characteristic of isocyanates,
+which represent a significant category of compounds extensively uti-
+Carbamates represent a significant class of organic compounds with
+lized in the synthesis of high-value materials. The prevailing synthesis
+a diverse range of applications, including in agriculture (as insecticides,
+methodologies predominantly employ CO or phosgene as the carbonyl
+fungicides and herbicides), pharmaceuticals (in the form of clinical
+source. A novel approach for the synthesis of isocyanates involves a
+drugs) and organic synthesis. Moreover, carbamic acids serve as crucial
+three-component reaction that utilizes CO2 as the carbonyl source, in
+protecting groups for amine groups in protein chemistry studies. The
+conjunction with primary or secondary amines, and either phosphorus
+main processes for creating carbamates using CO as the primary source
+trichloride or thionyl chloride (Fig. 7). The reaction is base-catalysed,
+involve reacting amines and CO with electrophilic substances such yielding isocyanates in moderate yields (45–75 %) [91].
+dimethyl carbonate, halogenated alcohols, alkynes, and so on. These are
+The Mitsunobu reagent serves as a catalyst in the reaction involving
+illustrated in Eq.(6) to (10). Among these methods, the three-component
+primary amines and CO2, facilitating the synthesis of alkyl and aryl
+“one-pot” reaction for the preparation of carbamates via propargyl al-
+isocyanate compounds. It was demonstrated that primary amines react
+cohols, secondary amines and CO2 has numerous advantages, including
+with CO2 in a CHCl solution to form carbamates (Fig. 8) [92]. Further-
+the ease of availability of raw materials, the simplicity of the steps
+more, the Mitsunobu reagent was synthesized through the addition of
+involved and the high atom economy. Furthermore, it is one of the more
+diisopropyl azodicarboxylate to a dichloromethane (CH2Cl2) solution
+extensively investigated reaction pathways in recent years [90].
+containing either n-butyltriphenylphosphine (nBu3P) or triphenylphos-
+(6)
+phine (Ph3P). Diisopropyl azodicarboxylate is added to nBu3P or Ph3P in
+a CH2Cl2 solution to create this reagent. The isocyanate is then produced
+by reacting the mixture with carbamic acid.
+The reaction of the di-alkyl tin dialkoxy reagent [R2Sn(OR)2] with
+(7) CO and aniline results in the formation of aniline-based formate.
+Following the isolation of the product, a simple pyrolysis reaction allows
+the preparation of phenyl isocyanate (Fig. 9) [93]. By combining the tin
+oxide created in the reaction with the alcohol, the alkyltin reagent can
+(8) be regenerated. This allows the recycled product, phenyl isocyanate, to
+be used in the production of polyureas.
+5.3. Carbonates
+(9)
+The significant class of chemicals known as organic carbonates,
+which have several applications, includes chain and cyclic carbonates.
+They are utilized across various applications, particularly as solvents,
+(10) due to their effective solvent properties and low toxicity. Consequently,
+they are widely used in a variety of applications, including the pro-
+duction of paints, extraction and separation processes, chemical re-
+The development of enantioselective conversion studies in the syn- actions, materials synthesis and processing. Additionally, organic
+thesis of carbamates using CO2 has been relatively slow. In contrast, carbonates are employed as monomers in the manufacture of poly-
+optically active carbamates are widely found in drug molecules and play awakening acid esters and polyurethanes. Thirdly, it is employed as a
+an important role in organic synthesis. Accelerating the development of solvent for the electrolyte of lithium-ion batteries. Fourth, it can be used
+12
+
+--- PAGE 13 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+Fig. 7. The synthesis of isocyanates utilizing CO2 as a carbonyl source.
+Fig. 8. The utilization of Mitsunobu reagent in the synthesis of isocyanates.
+Fig. 9. Application of alkyl tin reagent in isocyanates.
+as a fuel additive to raise the octane number of gasoline by adding halogenated hydrocarbons.
+organic carbonate. Fifth, it functions as an environmentally friendly Although research on the conversion pathway using CO2 as the C1
+reagent and possesses various applications in the synthesis of pharma- synthon has advanced significantly, it is still difficult to prepare carba-
+ceuticals and fine chemical intermediates. For instance, dimethyl car- mates, carbonates, carboxylic acids, and other chemicals by forming C-
+bonate (DMC) can act as a methylation agent and a methyl formate O, C-N, and C-C bonds. It is clear that the efficiencies of various reactions
+reagent, thereby offering a potential alternative to hazardous substances necessitate additional enhancement in order to satisfy the criteria
+such as methyl chloroformate and dimethyl sulfate. The urgent need for required for industrial application. The chemical conversion pathway of
+ecologically sustainable technology for organic carbonates is high- CO2 still presents several challenges that must be addressed. These
+lighted by the fact that the existing worldwide yearly production of strategies encompass minimizing the utilization of highly reactive or
+organic carbonates is insufficient to fulfill the growing market demand. unstable reagents, broadening the spectrum of substrates, performing
+The application of CO2 as a precursor in the production of organic reactions under mild conditions, enhancing the chemical and regiose-
+carbonates has led to the development of a range of increasingly so- lectivity of the reactions, among other considerations.
+phisticated synthetic methodologies. These include, for example, the
+method of adding CO2 and epoxides, the method of directly synthesizing 6. CO2 ammonification reaction
+CO2 and alcohol, and the method of synthesizing CO2 and alcohol and
+halogenated hydrocarbons. The synthesis of polyvinyl carbonate and The CO2 catalytic hydrogenation reaction has yielded a substantial
+polycarbonate (PC) via the reaction of CO2 and epoxides has progressed corpus of scientific research findings. However, the practical application
+to the stage of industrial production. The catalysts primarily comprise of this method is still dependent on the resolution of problems related to
+quaternary ammonium salts, quaternary ammonium halides,- alkali the use of catalysts and hydrogen supply. For instance, the catalyst
+metal salts, transition metal compounds, metal oxides and ionic liquids, continues to be the central emphasis of laboratory investigations,
+among others. A highly effective method for the production of organic whereas the hydrogen production process is marked by significant car-
+carbonates involves the direct synthesis of CO2 with alcohols. This bon emissions, leading to the production of raw hydrogen. Conse-
+approach offers rapid process pathways and promotes environmentally quently, it is essential to mitigate the constraints associated with
+sustainable manufacturing practices. Moreover, a range of asymmetric hydrogen sourcing through the electrolysis of water, with the aim of
+organic carbonates can be prepared by combining CO2 with alcohols and advancing clean energy production and decreasing electricity expenses.
+13
+
+--- PAGE 14 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+As a result, the advantages of the CO2-ammonia reaction are more addition, substitution, condensation, and other processes of various
+noticeable when it comes to lowering hydrogen consumption and products, such as CO2 and ammonia. It has a unique triazine structure. In
+developing more effective catalysts. each synthesis of one mole of cyanuric acid, three moles of CO2 are
+consumed. As indicated in Equation (13), the reaction exhibits charac-
+teristics typical of a process that utilizes a limited number of uncom-
+6.1. Urea
+plicated sources, resulting solely in by-products in the form of H2O, with
+In the 1920 s, the use of CO2 as a feedstock for urea production was
+no emission of CO2.
+initially recorded. Since then, the technique has become much more
+advanced, and urea has been produced commercially for more than 80
+years. The production process has experienced significant trans-
+(13)
+formation, transitioning from a system that required little to no pro-
+cessing to one that integrates aqueous solution processing and
+sophisticated separation technologies. This includes methodologies such
+as CO2 and NH3 vapor extraction. This has resulted in a continued
+A thermodynamic analysis indicates that the overall heat of reaction
+reduction in production costs, energy consumption and pollution. The
+for the synthesis of cyanuric acid from carbon monoxide and carbon is
+modern urea industry was established as a result of the discovery made (cid:0) 690.4 kJ⋅mol (cid:0) 1 and (cid:0) 227.4 kJ⋅mol (cid:0) 1, respectively. These values are
+by the Russian scientist Bazarov, who identified the process of methyl
+both less than 0, indicating that the reactions are exothermic. If the
+ammonium dehydration leading to the formation of urea. The two-step
+energy consumption of the process is less than that of the reaction, a
+urea synthesis technique used in industrial production is based on the
+portion of the energy will be released during the process. In addition to
+methylammonium reaction.
+saving energy, this makes it easier to remove CO2 emissions and rectify
+The initial stage of the process is the generation of methyl-
+ammonium, which occurs at 160 ◦C and 11 MPa. At these conditions, the
+CO2 emissions effectively.
+Zhu et al. [95]proposed the direct synthesis of cyanuric acid utilizing
+supercritical state of NH3 reacts with CO2 to form liquid methyl-
+CO2 and NH3 under catalytic conditions. The synthesis process consists
+ammonium. The second step is the dehydration of methylammonium
+of two main phases. To promote the dehydration reaction and the syn-
+into urea. This reaction occurs at 160 ℃ and 10–25 MPa in the liquid
+thesis of cyanuric acid, the process commences with the formation of an
+phase of methylammonium dehydration, resulting in the production of intermediate urea at a temperature of 160◦C and a pressure of 11 MPa.
+urea. The temperature is then increased to 230◦C. High-purity N2, CO2, H2,
+Eq.(11) is a strong exothermic and reversible reaction. The removal
+and other raw materials are usually produced when coal is used in a
+of reaction heat allows the reaction to reach chemical equilibrium at a
+variety of processes, such as coal-to-oil, coal-to-olefin, and coal-to-
+certain temperature. In accordance with the specified synthetic condi-
+natural gas. Ammonium mineralization of CO2 can be facilitated by
+tions, the equilibrium conversion rate is 98 %. Eq.(12) is a slower,
+altering the reaction mechanism and the final product. This methodol-
+weakly heat-absorbing reversible reaction, with a significant reaction
+ogy represents a feasible strategy for the industrial synthesis of cyanuric
+rate only in the liquid phase, and with an equilibrium conversion rate of
+acid and constitutes a significant enhancement of the urea synthesis
+55 % to 80 %.
+process. The process is illustrated in Fig. 10. This method produces N2,
+2NH3 (F)+CO2 (F)→NH4COONH2 (l)​ ​ ​ ​ ​ ​ΔH=(cid:0) 117.2kJ/mol H2, and CO2 by gasifying coal, water, and air. Ammonia is produced via
+(11)
+the reaction between nitrogen gas (N2) and hydrogen gas (H2), while
+solid compounds, such as cyanuric acid, are generated when ammonia
+NH4COONH2 (l)→NH2CONH2 (l)+H2O(l) ΔH= +16.7 interacts with CO2.
+The chemical industry can also use the reaction in conjunction with
+∼25.1kJ/mol (12)
+oxygen-rich combustion CO2 capture technology, which leverages the
+Nowadays, the synthesis of urea from CO2 and ammonia is a reaction to produce ammonia and N2, a byproduct of the air separation
+commonly used commercial process that uses a number of methods, process. The CO2 ammonium reaction can then use this ammonia as its
+such as the NH3 stripping method, CO2 stripping method, and aqueous raw material. The generated oxygen can be utilized in an oxygen-
+solution full cycle method. The aqueous solution full cycle method was enriched combustion boiler, thereby facilitating a carbon emission
+criticized for its low energy efficiency, serious methyl ammonium pump model characterized by zero CO2 output. This model is further inte-
+corrosion, and overly complicated process, while the aqueous solution grated with the modern coal chemical industry to form an integrated
+full cycle method had a higher production capacity and lower CO2 and new process, whereby the hydrogen produced in the coal gasification
+ammonia consumption. The CO2 vapor stripping technique has process is fully utilized, the additional input of hydrogen sources is
+addressed certain limitations associated with the full cycle method of reduced, and significant reductions in CO2 emissions from the coal
+aqueous solutions; however, it exhibits a lower conversion rate. chemical industry are achieved, thus enhancing the competitiveness of
+Although the carbon dioxide vapor stripping method is presently more the market for coal chemical industry processes, as illustrated in Fig. 11.
+widely utilized than the ammonia vapor stripping method, the latter is
+expected to surpass the former owing to its numerous advantages. The 6.3. Ammonium bicarbonate
+current direction of development. From the standpoint of chemical
+equilibrium, the conversion rate of carbon dioxide to methyl ammonium Ammonium bicarbonate is an industrial variety of ammonia fertilizer
+is significant, irrespective of the method utilized for urea synthesis. that was developed independently in China. It is a relatively commonly
+However, it is not possible to achieve complete conversion of carbon used fertilizer with an ammonia content of 17％. Ammonium bicar-
+dioxide. A proportion of the CO2 is perpetually in a free state and is bonate is the most straightforward and direct processing product
+ultimately released into the atmosphere [94]. derived from CO2 in the chemical industry. As illustrated in Eq.(14) and
+Eq.(15), the essential raw materials for the production of ammonium
+6.2. Cyanuric acid bicarbonate are ammonia, CO2 and water.
+NH3 +H2O→NH3 ⋅H2O (14)
+White, colorless, and tasteless, dicyanic acid has good thermal sta-
+bility and can pyrolyze at temperatures above 350 ◦C. Cyanuric acid can NH4OH2 + CO2 →NH4HCO3 (15)
+be produced via a number of industrial reactions that include the
+14
+
+--- PAGE 15 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+Fig. 10. A flow chart illustrating the CO2 ammonium mineralization process.
+Fig. 11. The following flow chart illustrates the process of oxyfuel combustion and CO2 ammoniation technology.
+The production process of ammonium bicarbonate is comprised of polymers using the CO2 ammonia reaction. At present, this technology is
+four distinct stages: gas generation, ammonia synthesis, carbonation and particularly advantageous for the advancement of integrated gasifica-
+separation. Ammonia gas and water are combined to generate ammonia tion combined cycle (IGCC) power plants, the establishment of novel
+water. This is then concentrated to form concentrated ammonia water, coal chemical industries, and the utilization of CO2 in the production of
+which is used to absorb CO2 to generate ammonium bicarbonate. The nitrogen fertilizers. The principal strategy for reducing CO2 emissions in
+carbonation stage is divided into two parts: carbonation and recycling. the future will focus on diminishing the intensity of CO2 emissions across
+In the first part, the generated ammonium bicarbonate is cooled, multiple industrial sectors. The conversion of CO2 into high-value
+filtered, dried and washed to produce ammonium bicarbonate crystals. chemical products represents an effective approach for reducing CO2
+In the second part, the ammonia present in the outlet gas from the emissions. An efficient way to lessen the intensity of CO2 emissions is to
+carbonation tower is recycled for recarbonization (Fig. 12). combine CO2 from the coal chemical industry with an ammonia reac-
+The synthesis of solid products like cyanuric acid by CO2 ammoni- tion. Furthermore, the ammonia product and its derivatives have a range
+ation has the potential to not only sequester CO2 but also to enhance its of potential applications.
+value, which would facilitate the formation of a recycling economy in-
+dustry chain of CO2 utilization, according to an analysis and discussion 7. Conclusion
+of the products of CO2 ammoniation, which include urea, ammonium
+bicarbonate, and cyanuric acid. One low-carbon and inexpensive CO2 chemical utilization represents a crucial strategy for addressing
+method for using coal in a clean manner is the synthesis of polymer climate change and mitigating the greenhouse effect. Current research
+Fig. 12. The following outlines the production process for ammonium bicarbonate synthesis from CO2 and ammonia.
+15
+
+--- PAGE 16 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+indicates that promising products for future CO2 conversion include Declaration of competing interest
+methane, methanol, formic acid, urea, and cyanuric acid. Methanation
+technology is well-established and can be directly integrated into The authors declare that they have no known competing financial
+existing natural gas infrastructure, presenting significant market po- interests or personal relationships that could have appeared to influence
+tential as a clean fuel or syngas feedstock. Methanol serves as an the work reported in this paper.
+essential chemical raw material and alternative fuel; its synthesis
+pathway is nearing industrialization, with opportunities to enhance Acknowledgements
+selectivity through optimized catalyst design in the future. Formic acid
+stands out as a liquid hydrogen storage medium due to its high economy The authors acknowledge Prof. Wei Su and Prof. Yi Xing for guidance
+of reaction atoms. Future exploration of non-precious metal catalysts and assistance.
+may further reduce production costs. Urea and cyanuric acid are tradi- Funding: This study was supported by the Project of the National
+tional bulk chemicals with high value-added potential; they can be Major Science and Technology Projects of China: “Research on Low Cost
+synergistically linked with the coal chemical industry chain via ammo- Pollution Reduction and Efficiency Enhancement Materials and Key
+nification reactions to achieve collaborative transformation of CO2 and Technologies for Hebei Iron and Steel” (No. 2024ZD1200400) and Na-
+synthetic ammonia, thereby establishing a zero-carbon emission closed tional Natural Science Foundation of China: “Energy-carbon-pollution
+loop. Additionally, plasma catalytic conversion technology holds co evolution in the whole process of double high industry” (No.
+promise for the direct decomposition of CO2 into CO and O2 at low 11290278).
+temperatures and pressures. By developing cost-effective filling mate-
+rials in conjunction with catalysts in the future, this approach could Data availability
+enhance energy efficiency and product selectivity.
+In the pursuit of enhancing catalyst activity, future research should No data was used for the research described in the article.
+prioritize several key areas: multi-metal coordination and high-entropy
+alloy design, carrier optimization and interface engineering, develop- References
+ment of non-precious metal catalysts, improvement of poison resistance
+and stability, as well as integration of reactors and processes. Multi- [1] J. Godin, W. Liu, S. Ren, C.C. Xu, Advances in recovery and utilization of carbon
+metal collaboration alongside high-entropy alloy design can facilitate dioxide: A brief review, J. Environ. Chem. Eng. 9 (4) (2021) Review, https://doi.
+org/10.1016/j.jece.2021.105644 acccessed 2021-08-03.
+the preparation of nano-scale alloy particles through in-situ precipita- [2] Friedlingstein, P.; O’Sullivan, M.; Jones, M. W.; Andrew, R. M.; Bakker, D. C. E.;
+tion techniques. This approach can be combined with three-dimensional Hauck, J.; Landschutzer, P.; Le Quere, C.; Luijkx, I. T.; Peters, G. P.; et al. Global
+ordered macroporous carriers to mitigate the agglomeration of active Carbon Budget 2023. Earth System Science Data 2023, 15 (12), 5301-5369, Article
+Data Paper. DOI: 10.5194/essd-15-5301-2023 (acccessed 2024-03-20).
+sites while simultaneously enhancing CO2 adsorption and intermediate
+[3] Wei, C.; Zhang, W.; Yang, K.; Bai, X.; Xu, S.; Li, J.; Liu, Z. An efficient way to use
+stability. Carrier optimization and interface engineering are essential for CO2 as chemical feedstock by coupling with alkanes. Chin. J. Catal. 2023, 47, 138-
+improving metal dispersion by adjusting the acid-base characteristics of 149, Article. DOI: 10.1016/S1872-2067(23)64416-X (acccessed 2023-06-01).
+[4] Dabral, S.; Schaub, T. The Use of Carbon Dioxide (CO2) as a Building Block in
+the carrier surface and optimizing interactions between metals and
+Organic Synthesis from an Industrial Perspective. Adv. Synthes. Catal. 2019, 361
+carriers. Additionally, preparing carriers with a high specific surface (2), 223-246, Review. DOI: 10.1002/adsc.201801215 (acccessed 2019-02-13).
+area via sol–gel or coprecipitation methods is crucial. The advancement [5] Tan, X.; Nielsen, J. The integration of bio-catalysis and electrocatalysis to produce
+fuels and chemicals from carbon dioxide. Chem. Soc. Rev. 2022, 51 (11), 4763-
+of non-precious metal catalysts holds promise for increasing the activity
+4785, Review. DOI: 10.1039/d2cs00309k (acccessed 2022-05-30).
+levels of Fe- and Ni-based catalysts through ligand modulation. [6] Ghosh, D.; Dabas, S.; Kalose, S. A.; Gotgi, N. M.; Subramanian, S. CO2 and
+Furthermore, designing bimetallic catalysts can significantly enhance asymmetry: reviewing the advances in enantioselective catalytic strategies. Catal.
+carbonate adsorption capacity. Enhancements in toxicity resistance and Sci. Technol. 2025, 15 (3), 618-646, Review. DOI: 10.1039/d4cy01005a (acccessed
+2025-01-08).
+stability may be achieved by encapsulating metal particles within mo- [7] Zhao, Y.; Han, B.; Liu, Z. Ionic-Liquid-Catalyzed Approaches under Metal-Free
+lecular sieves or applying inert coatings to prevent sintering while Conditions. Accou. Chem. Res. 2021, 54 (16), 3172-3190, Review. DOI: 10.1021/
+inhibiting sulfur/water molecular toxicity. Lastly, reactor and process acs.accounts.1c00251 (acccessed 2021-08-29).
+[8] T. Du, P. Zhang, Z. Jiao, J. Zhou, Y. Ding, Homogeneous and Heterogeneous
+integration plays a vital role in optimizing mass transfer and heat ex- Frustrated Lewis Pairs for the Activation and Transformation of Co2, Chem. Asian J.
+change processes. This integration aims to reduce costs associated with 19 (12) (2024) Review, https://doi.org/10.1002/asia.202400208 acccessed 2024-
+green hydrogen production through advancements in continuous flow 05-31.
+[9] H. Wang, C. Liu, D. Zhang, Mechanistic insight into C-S bond construction using
+systems coupled with water electrolysis technologies for hydrogen
+CO2 as a carbon source: Synthesis of benzothiazoles from 2-aminothiophenols in
+generation. imidazolium acetate, J. CO2 Util. 85 (2024) Article, https://doi.org/10.1016/j.
+In conclusion, while there exists a notable disparity between the jcou.2024.102874 acccessed 2024-07-28.
+[10] Straub, S.; Voehringer, P. Spin-Controlled Binding of Carbon Dioxide by an Iron
+annual utilization rate of CO2 resources and the associated emissions, it
+Center: Insights from Ultrafast Mid-Infrared Spectroscopy. Angew. Chem.-Int. Ed.
+is anticipated that advancements in scientific and technological fields 2021, 60 (5), 2519-2525, Article. DOI: 10.1002/anie.202012739 (acccessed 2020-
+will facilitate a more efficient application of CO2 resources. Future 11-27).
+[11] M. Aresta, C.F. Nobile, V.G. Albano, E. Forni, M. Manassero, New nickel–carbon
+research on CO2 chemical utilization should integrate mechanistic
+dioxide complex: synthesis, properties, and crystallographic characterization of
+studies, interdisciplinary technology convergence, and comprehensive (carbon dioxide)-bis (tricyclohexylphosphine) nickel, J. Chem. Soc. Chem. Commun.
+life cycle assessments to foster the large-scale implementation of green 15 (1975) 636–637.
+processes. This approach aims to generate new economic growth op- [12] M. Perez-Jimenez, H. Corona, F. de la Cruz-Martinez, J. Campos, Donor-acceptor
+activation of carbon dioxide, Chem.-A Europ. J. 29 (61) (2023) Review, https://doi.
+portunities for the chemical industry and promote the sustainable org/10.1002/chem.202301428 acccessed 2023-09-23.
+development of our planet’s environment. [13] T. Sakakura, J.-C. Choi, H. Yasuda, Transformation of carbon dioxide, Chem. Rev.
+107 (6) (2007) 2365–2387.
+CRediT authorship contribution statement
+[14] J. Gao, S. Choo Sze Shiong, Y. Liu, Reduction of CO2 to chemicals and fuels:
+Thermocatalysis versus electrocatalysis, Chem. Eng. J. 472 (2023) 145033, https://
+doi.org/10.1016/j.cej.2023.145033.
+Yingzhe Shi: Writing – original draft. Wei Su: Supervision. Yi Xing: [15] Huynh, H. L.; Zhu, J.; Zhang, G.; Shen, Y.; Tucho, W. M.; Ding, Y.; Yu, Z. Promoting
+Funding acquisition. Yongkang Cui: Investigation. Ximiao Liu: Vali-
+effect of Fe on supported Ni catalysts in CO2 methanation by in situ DRIFTS and
+DFT study. J. Catal. 2020, 392, 266-277, Article. DOI: 10.1016/j.jcat.2020.10.018
+dation. Wentao Guo: Visualization. Zichang Che: Investigation. (acccessed 2021-01-14).
+[16] Hasan, M.; Asakoshi, T.; Muroyama, H.; Matsui, T.; Eguchi, K. CO2 methanation
+mechanism over Ni/Y2O3: an in situ diffuse reflectance infrared Fourier transform
+spectroscopic study. Phys. Chem. Chem. Phys. 2021, 23 (9), 5551-5558, Article.
+DOI: 10.1039/d0cp06257j (acccessed 2021-04-18).
+16
+
+--- PAGE 17 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+[17] J. Ren, X. Qin, J.-Z. Yang, Z.-F. Qin, H.-L. Guo, J.-Y. Lin, Z. Li, Methanation of 2020, 10 (6), 3658-3663, Article. DOI: 10.1021/acscatal.9b04302 (acccessed
+carbon dioxide over Ni–M/ZrO2 (M=Fe, Co, Cu) catalysts: Effect of addition of a 2020-03-20).
+second metal, Fuel Process. Technol. 137 (2015) 204–211. [40] Arandiyan, H.; Wang, Y.; Scott, J.; Mesgari, S.; Dai, H.; Amal, R. In Situ Exsolution
+[18] B. Lu, Z. Han, X. Zhi, L. Zhang, CeO2-confined Ni-Fe alloy enhanced high- of Bimetallic Rh-Ni Nanoalloys: a Highly Efficient Catalyst for CO2 Methanation.
+temperature CO2 hydrogenation to CO, Chem. Eng. J. 500 (2024) Article, https:// Acs Appl. Mater. Interf. 2018, 10 (19), 16352-16357, Article. DOI: 10.1021/
+doi.org/10.1016/j.cej.2024.156844 acccessed 2024-10-30. acsami.8b00889 (acccessed 2018-12-28).
+[19] Yang, C.; Zhang, T.; Chen, Y.; Wang, W.; Zhuo, H.; Yang, X.; Huang, Y. Intrinsic [41] Thalinger, R.; Gocyla, M.; Heggen, M.; Duhin-Borkowski, R.; Gruenbacher, M.;
+Mechanism for Carbon Dioxide Methanation over Ru-Based Nanocatalysts. Acs Stoeger-Pollach, M.; Schmidmair, D.; Kloetzer, B.; Penner, S. Ni-perovskite
+Catal. 2023, 13 (17), 11556-11565, Article. DOI: 10.1021/acscatal.3c02502 interaction and its structural and catalytic consequences in methane steam
+(acccessed 2023-08-28). reforming and methanation reactions. J. Catal. 2016, 337, 26-35, Article. Doi:
+[20] Yan, B.; Zhao, B.; Kattel, S.; Wu, Q.; Yao, S.; Su, D.; Chen, J. G. Tuning CO2 10.1016/j.jcat.2016.01.020 (acccessed 2016-05-01).
+hydrogenation selectivity via metal-oxide interfacial sites. J. Catal. 2019, 374, 60- [42] Kanuri, S.; Roy, S.; Chakraborty, C.; Datta, S. P.; Singh, S. A.; Dinda, S. An insight of
+71, Article. DOI: 10.1016/j.jcat.2019.04.036 (acccessed 2019-09-17). CO2 hydrogenation to methanol synthesis: Thermodynamics, catalysts, operating
+[21] Kattel, S.; Yu, W.; Yang, X.; Yan, B.; Huang, Y.; Wan, W.; Liu, P.; Chen, J. G. CO2 parameters, and reaction mechanism. Int. J. Energy Res. 2022, 46 (5), 5503-5522,
+Hydrogenation over Oxide-Supported PtCo Catalysts: The Role of the Oxide Review. DOI: 10.1002/er.7562 (acccessed 2021-12-22).
+Support in Determining the Product Selectivity. Angewan. Chem.-Int. Ed. 2016, 55 [43] Wu, Z.; Qin, M.; Liu, Y.; Fang, H. L. Prediction of Major Impurities during MeOH
+(28), 7968-7973, Article. DOI: 10.1002/anie.201601661 (acccessed 2016-07-04). Synthesis over a Cu/ZnO/Al2O3 Catalyst. Indust. Eng. Chem. Res. 2017, 56 (49),
+[22] Kattel, S.; Liu, P.; Chen, J. G. Tuning Selectivity of CO2 Hydrogenation Reactions at 14430-14436, Article. DOI: 10.1021/acs.iecr.7b03170 (acccessed 2017-12-29).
+the Metal/Oxide Interface. J. Am. Chem. Soc. 2017, 139 (29), 9739-9754, Review. [44] J.W. Zhong, X.F. Yang, Z.L. Wu, B.L. Liang, Y.Q. Huang, T. Zhang, State of the art
+DOI: 10.1021/jacs.7b05362 (acccessed 2017-07-26). and perspectives in heterogeneous catalysis of CO2 hydrogenation to methanol,
+[23] I. Hussain, A.A. Jalil, S.M. Izan, M.S. Azami, K. Kidam, N. Ainirazali, A. Ripin, Chem. Soc. Rev. 49 (5) (2020) 1385–1413, https://doi.org/10.1039/c9cs00614a.
+Thermodynamic and experimental explorations of CO2 methanation over highly [45] Song, C. Global challenges and strategies for control, conversion and utilization of
+active metal-free fibrous silica-beta zeolite (FS@SiO2-BEA) of innovative CO2 for sustainable development involving energy, catalysis, adsorption and
+morphology, Chem. Eng. Sci. 229 (2021) Article, https://doi.org/10.1016/j. chemical processing. Catal. Today 2006, 115 (1-4), 2-32, Article Proceedings
+ces.2020.116015 acccessed 2020-12-14. Paper. DOI: 10.1016/j.cattod.2006.02.029 (acccessed 2006-06-30).
+[24] Gao, J.; Wang, Y.; Ping, Y.; Hu, D.; Xu, G.; Gu, F.; Su, F. A thermodynamic analysis [46] Mikkelsen, M.; Jorgensen, M.; Krebs, F. C. The teraton challenge. A review of
+of methanation reactions of carbon oxides for the production of synthetic natural fixation and transformation of carbon dioxide. Energy Environ. Sci. 2010, 3 (1), 43-
+gas. RSC Adv. 2012, 2 (6), 2358-2368, Article. DOI: 10.1039/c2ra00632d 81, Review. DOI: 10.1039/b912904a (acccessed 2010-01-01).
+(acccessed 2012-01-01). [47] Arakawa, H. Research and development on new synthetic routes for basic
+[25] Roldan, L.; Marco, Y.; Garcia-Bordeje, E. Origin of the Excellent Performance of Ru chemicals by catalytic hydrogenation of CO2. In Adv. Chem. Convers. Mitigat.
+on Nitrogen-Doped Carbon Nanofibers for CO2 Hydrogenation to CH4. Carbon Dioxide, Inui, T., Anpo, M., Izui, K., Yanagida, S., Yamaguchi, T. Eds.; Vol.
+Chemsuschem 2017, 10 (6), 1139-1144, Article. DOI: 10.1002/cssc.201601217 114; 1998; pp 19-30.
+(acccessed 2017-03-22). [48] Gallucci, F.; Paturzo, L.; Basile, A. An experimental study of CO2 hydrogenation
+[26] S. Sun, H. Sun, S. Guan, S. Xu, C. Wu, Integrated CO2 capture and methanation on into methanol involving a zeolite membrane reactor. Chem. Eng. Process.-Process
+Ru/CeO2-MgO combined materials: Morphology effect from CeO2 support, Fuel Intensif. 2004, 43 (8), 1029-1036, Article. DOI: 10.1016/j.cep.2003.10.005
+317 (2022) Article, https://doi.org/10.1016/j.fuel.2022.123420 acccessed 2022- (acccessed 2004-08-01).
+04-28. [49] Mahajan, D. Goland, A. N. Integrating low-temperature methanol synthesis and
+[27] Cao, F.; Gong, N.; Ma, Z.; Wang, X.; Tan, M.; Wu, Y.; Tan, Y. Controlling CO2 CO2 sequestration technologies:: application to IGCC plants. Catal. Today 2003, 84
+hydrogenation selectivity by Rh-based catalysts with different crystalline phases of (1-2), 71-81, Article. DOI: 10.1016/S0920-5861(03)00303-1 (acccessed 2003-08-
+TiO2 (vol 58, pg 4219, 2022). Chem. Commun. 2023, 59 (16), 2327-2327, 30).
+Correction. DOI: 10.1039/d3cc90054a (acccessed 2023-03-10). [50] E.L. Fornero, D.L. Chiavassa, A.L. Bonivardi, M.A. Baltan´as, CO2 capture via
+[28] T. Franken, A. Heel, Are Fe based catalysts an upcoming alternative to Ni in CO2 catalytic hydrogenation to methanol: thermodynamic limit vs .‘kinetic Limit’,
+methanation at elevated pressure? J. CO2 Util. 39 (2020) Article https://doi.org/ Catal. Today 172 (1) (2011) 158–165.
+10.1016/j.jcou.2020.101175 acccessed 2020-07-21. [51] Rodriguez, J. A.; Evans, J.; Feria, L.; Vidal, A. B.; Liu, P.; Nakamura, K.; Illas, F. CO2
+[29] Nguyen, T. H.; Kim, H. B.; Park, E. D. CO and CO2 Methanation over CeO2- hydrogenation on Au/TiC, Cu/TiC, and Ni/TiC catalysts: Production of CO,
+Supported Cobalt Catalysts. Catalysts 2022, 12 (2), Article. DOI: 10.3390/ methanol, and methane. J. Catal. 2013, 307, 162-169, Article. DOI: 10.1016/j.
+catal12020212 (acccessed 2022-03-27).. jcat.2013.07.023 (acccessed 2014-01-01).
+[30] Lee, W. J.; Li, C.; Prajitno, H.; Yoo, J.; Patel, J.; Yang, Y.; Lim, S. Recent trend in [52] Liu, X.; Song, Y.; Geng, W.; Li, H.; Xiao, L.; Wu, W. Cu-Mo2C/MCM-41: An Efficient
+thermal catalytic low temperature CO2 methanation: A critical review. Catalysis Catalyst for the Selective Synthesis of Methanol from CO2. Catalysts 2016, 6 (5),
+Today 2021, 368, 2-19, Review. DOI: 10.1016/j.cattod.2020.02.017 (acccessed Article. DOI: 10.3390/catal6050075 (acccessed 2016-06-22).
+2021-04-25). [53] L. Song, H. Wang, S. Wang, Z. Qu, Dual-site activation of H2 over Cu/ZnAl2O4
+[31] Guo, M.; Lu, G. The regulating effects of cobalt addition on the catalytic properties boosting CO2 hydrogenation to methanol, Appl. Catal. B-Environ. 322 (2023)
+of silica-supported Ni-Co bimetallic catalysts for CO2 methanation. React. Kinet. Article, https://doi.org/10.1016/j.apcatb.2022.122137 acccessed 2022-11-25.
+Mechan. Catal. 2014, 113 (1), 101-113, Article. DOI: 10.1007/s11144-014-0732- [54] Song, Q.-W.; He, L.-N. Robust Silver(I) Catalyst for the Carboxylative Cyclization of
+0 (acccessed 2014-10-15). Propargylic Alcohols with Carbon Dioxide under Ambient Conditions. Adv. Synthes.
+[32] Liu, Q.; Bian, B.; Fan, J.; Yang, J. Cobalt doped Ni based ordered mesoporous Catal. 2016, 358 (8), 1251-1258, Article. DOI: 10.1002/adsc.201500639
+catalysts for CO2 methanation with enhanced catalytic performance. Int. J. Hydrog. (acccessed 2016-05-18).
+Energy 2018, 43 (10), 4893-4901, Article. DOI: 10.1016/j.ijhydene.2018.01.132 [55] Qiu, J.; Zhao, Y.; Li, Z.; Wang, H.; Fan, M.; Wang, J. Efficient Ionic-Liquid-
+(acccessed 2018-04-27). Promoted Chemical Fixation of CO2 into α-Alkylidene Cyclic Carbonates.
+[33] Le, T. A.; Kim, J.; Kang, J. K.; Park, E. D. CO and CO2 methanation over M (M = CHEMSUSCHEM 2017, 10 (6), 1120-1127, Article. DOI: 10.1002/cssc.201601129
+Mn, Ce, Zr, Mg, K, Zn, or V)-promoted Ni/Al@Al2O3 catalysts. Catalysis Today (acccessed 2017-04-11).
+2020, 348, 80-88, Article. DOI: 10.1016/j.cattod.2019.08.058 (acccessed 2020-05- [56] Zhang, Z.; Sun, Q.; Xia, C.; Sun, W. CO2 as a C1 Source: B(C6F5)3-Catalyzed
+28). Cyclization of o-Phenylene-diamines To Construct Benzimidazoles in the Presence
+[34] Polanski, J.; Lach, D.; Kapkowski, M.; Bartczak, P.; Siudyga, T.; Smolinski, A. Ru of Hydrosilane. Organ. Lett. 2016, 18 (24), 6316-6319, Article. DOI: 10.1021/acs.
+and Ni-Privileged Metal Combination for Environmental Nanocatalysis. orglett.6b03030 (acccessed 2016-12-16).
+CATALYSTS 2020, 10 (9), Review. DOI: 10.3390/catal10090992 (acccessed 2020- [57] Wu, W.; Xie, K.; Sun, D.; Li, X.; Fan, F. CuO/ZnO/Al2O3 Catalyst Prepared by
+11-03). Mechanical-Force-Driven Solid-State Ion Exchange and Its Excellent Catalytic
+[35] Bustinza, A.; Frias, M.; Liu, Y.; Garcia-Bordeje, E. Mono- and bimetallic metal Activity under Internal Cooling Condition. Indust. Eng. Chem. Res. 2017, 56 (29),
+catalysts based on Ni and Ru supported on alumina-coated monoliths for 8216-8223, Article. DOI: 10.1021/acs.iecr.7b01464 (acccessed 2017-08-15).
+CO2methanation. Catal. Sci. Technol. 2020, 10 (12), 4061-4071, Article. DOI: [58] Chen, S.; Zhang, J.; Wang, P.; Wang, X.; Song, F.; Bai, Y.; Zhang, M.; Wu, Y.; Xie,
+10.1039/d0cy00639d (acccessed 2020-07-09). H.; Tan, Y. Effect of Vapor-phase-treatment to CuZnZr Catalyst on the Reaction
+[36] Swalus, C.; Jacquemin, M.; Poleunis, C.; Bertrand, P.; Ruiz, P. CO2 methanation on Behaviors in CO2 Hydrogenation into Methanol. Chemcatchem 2019, 11 (5), 1448-
+Rh/γ-Al2O3 catalyst at low temperature: “In situ” supply of hydrogen by Ni/ 1457, Article. DOI: 10.1002/cctc.201801988 (acccessed 2019-03-19).
+activated carbon catalyst. Appl. Catal. B-Environ. 2012, 125, 41-50, Article. DOI: [59] Dubois, J. L.; Sayama, K.; Arakawa, H. CO2 Hydrogenation over carbide catalysts.
+10.1016/j.apcatb.2012.05.019 (acccessed 2012-08-21). Chem. Lett. 1992, (1), 5-8, Article. DOI: 10.1246/cl.1992.5 (acccessed 1992-01-
+[37] Yeh, J. W.; Chen, S. K.; Lin, S. J.; Gan, J. Y.; Chin, T. S.; Shun, T. T.; Tsau, C. H.; 01).
+Chang, S. Y. Nanostructured high-entropy alloys with multiple principal elements: [60] Baltes, C.; Vukojevic, S.; Schueth, F. Correlations between synthesis, precursor, and
+Novel alloy design concepts and outcomes. Adv. Eng. Mater. 2004, 6 (5), 299-303, catalyst structure and activity of a large set of CuO/ZnO/Al2O3 catalysts for
+Article. DOI: 10.1002/adem.200300567 (acccessed 2004-05-01). methanol synthesis. J. Catal. 2008, 258 (2), 334-344, Article. DOI: 10.1016/j.
+[38] Mori, K.; Hashimoto, N.; Kamiuchi, N.; Yoshida, H.; Kobayashi, H.; Yamashita, H. jcat.2008.07.004 (acccessed 2008-09-10).
+Hydrogen spillover-driven synthesis of high-entropy alloy nanoparticles as a robust [61] Frei, E.; Schaadt, A.; Ludwig, T.; Hillebrecht, H.; Krossing, I. The Influence of the
+catalyst for CO2 hydrogenation. Nat. Commun. 2021, 12 (1), Article. DOI: 10.1038/ Precipitation/Ageing Temperature on a Cu/ZnO/ZrO2 Catalyst for Methanol
+s41467-021-24228-z (acccessed 2021-07-14). Synthesis from H2 and CO2. Chemcatchem 2014, 6 (6), 1721-1730, Article. DOI:
+[39] Nellaiappan, S.; Katiyar, N. K.; Kumar, R.; Parui, A.; Malviya, K. D.; Pradeep, K. G.; 10.1002/cctc.201300665 (acccessed 2014-06-01).
+Singh, A. K.; Sharma, S.; Tiwary, C. S.; Biswas, K. High-Entropy Alloys as Catalysts [62] Li, L.; Mao, D.; Yu, J.; Guo, X. Highly selective hydrogenation of CO2 to methanol
+for the CO2 and CO Reduction Reactions: Experimental Realization. ACS Catal. over CuO-ZnO-ZrO2 catalysts prepared by a surfactant-assisted co-precipitation
+17
+
+--- PAGE 18 ---
+Y. Shi et al. C h e m i c a l E n g i n e e r i n g J o u r n a l510(2025)161579
+method. J. POWER SOUR. 2015, 279, 394-404, Article. DOI: 10.1016/j. Core/Shell Cu/SnO2 Structure. J. AM. CHEM. SOC. 2017, 139 (12), 4290-4293,
+jpowsour.2014.12.142 (acccessed 2015-04-01). Article. DOI: 10.1021/jacs.7b00261 (acccessed 2017-03-29).
+[63] Bahruji, H.; Bowker, M.; Hutchings, G.; Dimitratos, N.; Wells, P.; Gibson, E.; Jones, [79] C. Federsel, A. Boddien, R. Jackstell, R. Jennerjahn, P.J. Dyson, R. Scopelliti,
+W.; Brookes, C.; Morgan, D.; Lalev, G. Pd/ZnO catalysts for direct CO2 G. Laurenczy, M. Beller, A Well-Defined Iron Catalyst for the Reduction of
+hydrogenation to methanol. J. Catal. 2016, 343, 133-146, Article. DOI: 10.1016/j. Bicarbonates and Carbon Dioxide to Formates, Alkyl Formates, and Formamides,
+jcat.2016.03.017 (acccessed 2016-11-01). Angew. Chem. Int. Ed. 49 (50) (2010) 9777–9780, https://doi.org/10.1002/
+[64] Bowker, M.; Lawes, N.; Gow, I.; Hayward, J.; Esquius, J. R.; Richards, N.; Smith, L. anie.201004263 (acccessed 2024/04/11).
+R.; Slater, T. J. A.; Davies, T. E.; Dummer, N. F.; et al. The Critical Role of ?PdZn [80] L. Wang, Q. Yin, X. Zhai, Y. Yi, Recent progresses of plasma-catalytic CH4/CO2
+Alloy in Pd/ZnO Catalysts for the Hydrogenation of Carbon Dioxide to Methanol. conversion to oxygenates: a short review, Curr. Opin. Green Sustainable Chem. 51
+Acs Catal. 2022, 12 (9), 5371-5379, Article. DOI: 10.1021/acscatal.2c00552 (2025) 100989, https://doi.org/10.1016/j.cogsc.2024.100989.
+(acccessed 2022-06-26). [81] Y. Xing, Z. Ma, W. Su, Q. Wang, X. Wang, H. Zhang, Analysis of research status of
+[65] Si Bui Trung, T.; Choi, H.; Oh, S.; Park, J. Y. Influence of Support Acidity of Pt/ CO2 conversion technology based on bibliometrics, Catalysts 10 (4) (2020) 370.
+Nb2O5 Catalysts on Selectivity of CO2 Hydrogenation. Catal. Lett. 2019, 149 (10), [82] G. Chen, L. Wang, T. Godfroid, R. Snyders, Progress in plasma-assisted catalysis for
+2823-2835, Article. DOI: 10.1007/s10562-019-02822-7 (acccessed 2019-10-01). carbon dioxide reduction, Plasma Chem. Gas Convers. (2018).
+[66] Hartadi, Y.; Widmann, D.; Behm, R. J. CO2 Hydrogenation to Methanol on [83] X. Zhu, H. Xiong, J. Liu, Y. Gan, Z. Xu, C. Zhou, Y. Wang, Y. Jiang, X. Tu, Plasma-
+Supported Au Catalysts under Moderate Reaction Conditions: Support and Particle enhanced catalytic oxidation of ethylene oxide over Fe–Mn based ternary catalysts,
+Size Effects. CHEMSUSCHEM 2015, 8 (3), 456-465, Article. DOI: 10.1002/ J. Energy Inst. 103 (2022) 138–146, https://doi.org/10.1016/j.joei.2022.06.002.
+cssc.201402645 (acccessed 2015-03-04). [84] W. Xu, L.C. Buelens, V.V. Galvita, A. Bogaerts, V. Meynen, Improving the
+[67] Grabowski, R.; Sloczynski, J.; Sliwa, M.; Mucha, D.; Socha, R. P.; Lachowska, M.; performance of gliding arc plasma-catalytic dry reforming via a new post-plasma
+Skrzypek, J. Influence of polymorphic ZrO2 phases and the silver electronic state tubular catalyst bed, J. CO2 Util. 83 (2024) 102820, https://doi.org/10.1016/j.
+on the activity of Ag/ZrO2 catalysts in the hydrogenation of CO2 to methanol. ACS jcou.2024.102820.
+Catal. 2011, 1 (4), 266-278, Article. DOI: 10.1021/cs100033v (acccessed 2011-04- [85] S. Xu, P.I. Khalaf, P.A. Martin, J.C. Whitehead, CO2 dissociation in a packed-bed
+30). plasma reactor: effects of operating conditions, Plasma Sources Sci. Technol. 27 (7)
+[68] Dang, S.; Qin, B.; Yang, Y.; Wang, H.; Cai, J.; Han, Y.; Li, S.; Gao, P.; Sun, Y. (2018) 075009, https://doi.org/10.1088/1361-6595/aacd6a.
+Rationally designed indium oxide catalysts for CO2 hydrogenation to methanol [86] A. Zhou, D. Chen, C. Ma, F. Yu, B. Dai, DBD Plasma-ZrO2 Catalytic Decomposition
+with high activity and selectivity. Sci. Adv. 2020, 6 (25), Article. DOI: 10.1126/ of CO2 at Low Temperatures, Catalysts 8 (7) (2018) 256.
+sciadv.aaz2060 (acccessed 2020-06-01). [87] J. Li, L. Dou, Y. Liu, Y. Gao, X. Hu, F. Yu, J. Li, S. Zhang, T. Shao, One-step plasma
+[69] Wang, J.; Li, G.; Li, Z.; Tang, C.; Feng, Z.; An, H.; Liu, H.; Liu, T.; Li, C. A highly reforming of CO2CH4 into hydrogen and liquid fuels: the roles of Cu and Fe sites on
+selective and stable ZnO-ZrO2 solid solution catalyst for CO2 hydrogenation to products distribution, Fuel Process. Technol. 242 (2023) 107648.
+methanol. Sci. Adv. 2017, 3 (10), Article. DOI: 10.1126/sciadv.1701290 (acccessed [88] M.M. Hossain, M.R. Ahasan, X. Ding, R. Wang, Coke formation pathway under
+2017-10-01). various reaction conditions during the production of syngas in a dielectric barrier
+[70] J. Wang, C. Tang, G. Li, Z. Han, Z. Li, H. Liu, F. Cheng, C. Li, High-Performance discharge plasma environment using CeO2 nanorods supported Ni catalysts, Chem.
+MaZrOx (Ma =Cd, Ga) Solid-Solution Catalysts for CO2 Hydrogenation to Eng. J. 479 (2024) Article, https://doi.org/10.1016/j.cej.2023.147459 acccessed
+Methanol, ACS Catal. 9 (11) (2019) 10253–10259, https://doi.org/10.1021/ 2023-12-29.
+acscatal.9b03449. [89] Suttikul, T.; Naemchanthara, P.; Klamchuen, A.; Kuboon, S.; Photsathain, T.
+[71] C. Liu, P. Liu, Mechanistic Study of Methanol Synthesis from CO2 and H2 on a Nonthermal Plasma-Catalytic Dry Reforming of Methane in Parallel-Plate
+Modified Model Mo6S8 Cluster, ACS Catal. 5 (2) (2015) 1004–1012, https://doi. Dielectric Barrier Discharge Reactor Using Mg-Modified Ni Catalysts. Energy
+org/10.1021/cs501354b. Technol 2025, Article Early Access. DOI: 10.1002/ente.202402027 (acccessed
+[72] F. Studt, I. Sharafutdinov, F. Abild-Pedersen, C.F. Elkjær, J.S. Hummelshøj, S. Dahl, 2025-01-25).
+I. Chorkendorff, J.K. Nørskov, Discovery of a Ni-Ga catalyst for carbon dioxide [90] R.N. Salvatore, J.A. Ledger, K.W. Jung, An efficient one-pot synthesis of N-alkyl
+reduction to methanol, Nat. Chem. 6 (4) (2014) 320–324, https://doi.org/10.1038/ carbamates from primary amines using Cs2CO3, Tetrahedron Lett. 42 (35) (2001)
+nchem.1873. 6023–6025, https://doi.org/10.1016/S0040-4039(01)01198-4.
+[73] Y. Inoue, H. Izumida, Y. Sasaki, H. Hashimoto, Catalytic fixation of carbon dioxide [91] Dean, D. C.; Wallace, M. A.; Marks, T. M.; Melillo, D. G. Efficient utilization of [C-
+to formic acid by transition-metal complexes under mild conditions, Chem. Lett. 5 14]carbon dioxide as a phosgene equivalent for labeled synthesis. Tetrahedr. Lett.
+(8) (1976) 863–864. 1997, 38 (6), 919-922, Article. DOI: 10.1016/S0040-4039(96)02513-0 (acccessed
+[74] Taqui Khan, M. M.; Halligudi, S. B.; Shukla, S. Stoichiometric reduction of carbon 1997-02-10).
+dioxide to HCHO and HCOOH by K[Ru(EDTA-H)Cl]⋅2HO. Elsevier Science 1989. [92] Saylik, D.; Horvath, M. J.; Elmes, P. S.; Jackson, W. R.; Lovel, C. G.; Moody, K.
+[75] P.G. Jessop, Y. Hsiao, T. Ikariya, R. Noyori, Catalytic Production of Preparation of isocyanates from primary amines and carbon dioxide using
+Dimethylformamide from Supercritical Carbon Dioxide, J. Am. Chem. Soc. 116 (19) Mitsunobu chemistry. J. Organ. Chem. 1999, 64 (11), 3940-3946, Article. DOI:
+(1994) 8851–8852, https://doi.org/10.1021/ja00098a072. 10.1021/jo982362j (acccessed 1999-05-28).
+[76] Himeda, Y.; Onozawa-Komatsuzaki, N.; Sugihara, H.; Kasuga, K. Simultaneous [93] N. Germain, I. Müller, M. Hanauer, R.A. Paciello, R. Baumann, O. Trapp, T. Schaub,
+tuning of activity and water solubility of complex catalysts by acid-base Synthesis of Industrially Relevant Carbamates towards Isocyanates using Carbon
+equilibrium of ligands for conversion of carbon dioxide. Organometallics 2007, 26 Dioxide and Organotin(IV) Alkoxides, ChemSusChem 9 (13) (2016) 1586–1590,
+(3), 702-712, Article. DOI: 10.1021/om060899e (acccessed 2007-01-29). https://doi.org/10.1002/cssc.201600580.
+[77] G.O. Evans, C.J. Newell, Conversion of CO2, H2, and alcohols into formate esters [94] García-Pen˜a, E. I.; Hern´andez, S.; Favela-Torres, E.; Auria, R.; Revah, S. Toluene
+using anionic iron carbonyl hydrides, Inorg. Chim. Acta 31 (1978) L387–L389, biofiltration by the fungus Scedosporium apiospermum TB1. Biotechnol. Bioeng.
+https://doi.org/10.1016/S0020-1693(00)94933-8. 2001, 76 (1), 61-69, Article. DOI: 10.1002/bit.1026 (acccessed 2001-01-01).
+[78] Li, Q.; Fu, J.; Zhu, W.; Chen, Z.; Shen, B.; Wu, L.; Xi, Z.; Wang, T.; Lu, G.; Zhu, J.-j.; [95] Roh, Y.; Phelps, T. J.; Mcmillan, A. D.; Lauf, R. J. Utilization of Biomineralization
+Sun, S. Tuning Sn-Catalysis for Electrochemical Reduction of CO2 to CO via the Processes with Fly Ash for Carbon Sequestration. 2011.
+18

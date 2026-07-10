@@ -1,0 +1,734 @@
+﻿SOURCE: [甲烷]Insight into plasma-catalytic CO2 methanation mechanism at Ni-Ov-Ni .pdf
+TOTAL PAGES: 13
+CHARS: 56691
+============================================================
+
+--- PAGE 1 ---
+Journal of Energy Chemistry 112 (2026) 170–182
+Contents lists available at ScienceDirect
+Journal of Energy Chemistry
+journal homepage: www.elsevier.com/locate/jechem
+Insight into plasma-catalytic CO methanation mechanism at Ni-O -Ni
+2 v
+and basic sites in NaF-modified Ni/La O catalysts with excellent activity
+2 3
+⁎
+Cenxin Maa , Jin Zhangb,c , Ke Yina, Ziwei Wanga , Daiqi Yea,c,d,
+a School of Environment and Energy, South China University of Technology, Guangzhou, Guangdong, 510006 China
+b Faculty of Environmental Science and Engineering, Kunming University of Science and Technology, Kunming, Yunnan, 650500 China
+c National Engineering Laboratory for VOCs Pollution Control Technology and Equipment, Guangzhou Higher Education Mega Centre, Guangzhou, Guangdong, 510006 China
+d Guangdong Provincial Engineering and Technology Research Centre for Environmental Risk Prevention and Emergency Disposal, South China University of Technology, Guangzhou
+Higher Education Mega Centre, Guangzhou, Guangdong, 510006 China
+a r t i c l e i n f o a b s t r a c t
+Article history: Large-scale CO emissions have exacerbated the greenhouse effect, reinforcing the critical need for effi-
+2
+Received 17 June 2025 cient CO mitigation methods. Plasma-catalytic technology enables CO conversion under mild condi-
+2 2
+Revised 24 August 2025 tions, especially for CO methanation (the Sabatier reaction), which has attracted significant attention
+2
+Accepted 25 August 2025
+due to its economic benefits and the potential for safe energy transportation via existing natural gas pipe-
+Available online 2 September 2025
+lines. The development of high-performance CO methanation catalysts remains an ongoing and long-
+2
+term objective, and there is a lack of adequate in-situ characterization techniques to investigate the
+Keywords:
+mechanisms. This study focuses on the Ni/La O (LN) catalyst and introduces two CO activation strate-
+NaF-Ni/La2O3 catalysts
+gies through F and Na modifications: the Ni-
+2
+O
+3
+-N i site activation with electron trans
+2
+fe r from Ni0 under
+Ni-Ov-Ni activity site
+low-power conditions and basic site activati
+v
+on under high-power conditions. The LN-NaF catalysts
+Dual CO2 activation sites
+Plasma-catalytic CO2 methanation enhance CO 2 methanation activity across the entire power range compared to LN, achieving a CO 2 con-
+Plasma-catalytic in-situ DRIFTs version of 86.3 % and CH 4 selectivity of 99.4 %. Additionally, LN-F(h) reaches a CH 4 yield 4.15 times higher
+than that of LN at low power. Furthermore, in-situ diffuse reflectance infrared Fourier transform (DRIFT)
+spectroscopy with a self-made reactor are performed under plasma-catalytic conditions to reveal the CO
+2
+adsorption and conversion mechanisms, indicating that different dopants (F, Na, and NaF) exhibit pro-
+moting effects on different intermediates, resulting in variations in CO methanation activity. This study
+2
+provides valuable insights for improving catalyst performance and a thorough comprehension of mech-
+anisms in CO methanation.
+2
+© 2025 Science Press and Dalian Institute of Chemical Physics, Chinese Academy of Sciences. Published by
+Elsevier B.V. and Science Press. All rights are reserved, including those for text and data mining, AI
+training, and similar technologies.
+1. Introduction products [12–14], which not only reduce CO emissions but also
+2
+offer considerable economic benefits [15], making it a focal point
+As a well-known typical greenhouse gas, carbon dioxide (CO ) of recent research. Among these processes, the reaction of CO with
+2 2
+has precipitated a series of severe environmental challenges due H to produce CH (the Sabatier reaction) [16] is of particular sig-
+2 4
+to its extensive emissions [1], highlighting the critical necessity nificance, as it enables hydrogen to be stored with high energy
+for the development of effective CO mitigation technologies. Cur- density [17] and reduces storage costs [18]. Additionally, the
+2
+rently, the prevailing CO decrease strategies can be broadly cate- resulting energy-efficient CH , which is less explosive and can be
+2 4
+gorized into two approaches: one is CO capture and storage (CCS), safely transported via existing natural gas pipelines or used
+2
+and the other is CO capture and utilization (CCU) [2,3]. Compared directly [19]. Although the Sabatier reaction is exothermic and the-
+2
+to CCS, CCU enables the transformation of CO into value-added oretically spontaneous (DG° = −113.62 kJ/mol) [17], its practical
+2
+chemicals, such as methanol (CH OH) [4,5], formic acid (HCOOH) realization often requires the employment of catalysts to overcome
+3
+[6,7], carbon monoxide (CO) [8,9], methane (CH ) [10,11], and C kinetic barriers [20,21]. Current research on CO methanation tech-
+4 2+ 2
+nologies encompasses various methods, such as thermocatalysis
+⁎ [22–24], electrocatalytic reduction [25,26], photocatalysis [27,28],
+Corresponding author.
+and bio-methanation [29]. In recent years, plasma-catalytic
+E-mail address: cedqye@scut.edu.cn (D. Ye).
+https://doi.org/10.1016/j.jechem.2025.08.055
+2095-4956/© 2025 Science Press and Dalian Institute of Chemical Physics, Chinese Academy of Sciences. Published by Elsevier B.V. and Science Press. All rights are reserved,
+including those for text and data mining, AI training, and similar technologies.
+
+--- PAGE 2 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+technology has emerged as a promising avenue for CO hydrogena- LN-NaF(m) showed maximum values of 86.3 % and 99.4 %, respec-
+2
+tion to CH and garnered widespread attention, benefiting from its tively. Furthermore, due to the current challenges in in-situ charac-
+4
+ability to achieve CO conversion under mild conditions (ambient terization of plasma catalysis, a self-made reactor was specifically
+2
+pressure and near-room temperature) [30,31] as well as its advan- designed to acquire in-situ diffuse reflectance infrared Fourier
+tages of easy initiation and flexible control [32,33]. transform spectroscopy (DRIFTs) data under plasma discharge con-
+While plasma-catalytic CO methanation shows notable poten- ditions, providing great insights into the plasma-catalytic CO
+2 2
+tial, it still encounters two main challenges: the first being the methanation reaction mechanisms directly for the first time. The
+design of effective catalysts, particularly for enhancing catalytic formation of reactive formate species was promoted by F-
+performance under low-power conditions [31]; the second being containing LN catalysts (LN-F and LN-NaF), thereby effectively
+the lack of sufficient in-situ characterization techniques to eluci- facilitating CO conversion and CH production under low-power
+2 4
+date the underlying reaction mechanisms [34,35]. A critical aspect conditions. In contrast, more stable carbonate species were gener-
+of catalyst design lies in the effective adsorption and activation of ated by Na-containing LN catalysts (LN-Na and LN-NaF). These spe-
+CO . According to current studies, one common approach to pro- cies, though difficult to further convert under low-power
+2
+mote CO activation is the incorporation of alkaline metals, which conditions, can be effectively activated and involved in subsequent
+2
+increase the amount of basic sites on the catalyst surface, thereby reactions under high-power conditions, thereby enhancing CO
+2
+improving CO adsorption and activation [36]. The partial replace- methanation activity. Therefore, this work offered substantial
+2
+ment of La3+ with Ca2+ in LaNiO /CeO has been found to double guidance for the design of highly effective catalysts and held signif-
+3 2
+the CH yield [37]. Similarly, the addition of Ba and Ca to the 3P- icant implications for the widespread application of plasma-
+4
+NMA catalyst has been shown to enhance CO methanation perfor- catalytic CO methanation technology.
+2 2
+mance under conventional catalytic and plasma-catalytic condi-
+tions, respectively [34]. However, some researchers have reached
+2. Experimental
+the opposite conclusion, pointing out that the addition of alkaline
+metals can have detrimental effects on catalytic performance [38],
+2.1. Synthesis of catalysts
+such as reduced CH selectivity [39]. Another effective strategy for
+4
+CO activation involves electron injection to induce a bending of
+2 The LN catalyst was prepared by first synthesizing the LaNiO
+the linear CO molecule [3,40]. The Ni-Co interaction, which is pro- 3
+2 (LNO) precursor, which was then reduced in hydrogen to precipi-
+ven to exist in the Ni-Co-MgO catalyst, can transfer electrons from
+Ni to Co and activate CO through Cod−, thus boosting CO metha- tate Ni and form the Ni/La 2 O 3 structure. LNO was synthesized
+2 2 using a simple sol-gel method. Under continuous stirring, Ni
+nation performance when compared to Ni-MgO and Co-MgO [41].
+(NO ) 6H O, La(NO ) 6H O, and citric acid were added to the
+In another case, electrons can be effectively captured by the local- 32 2 33 2
+appropriate amount of deionized water at a molar ratio of 1:1:2
+ized defects in the In-doped Mo C photocatalyst and localized at
+2 to ensure complete dissolution. The solution was evaporated in a
+neighboring Mo sites, forming electron-rich active sites. This pro-
+water bath at 80 °C to form a gel, which was then dried at
+cess lowers the CO reduction barrier and stabilizes the COOH
+2 140 °C. The obtained dry gel was calcined in air at 700 °C for 4 h.
+intermediate, significantly enhancing the selectivity (up to
+l The synthesis of NaF-doped LNO followed the same procedure as
+97.3 %) and activity (234 mol/g/h) for CO photoreduction to CO
+2 that of LNO, with the addition of a specified amount of NaF to
+[42]. Among the diverse catalysts investigated, Ni-based catalysts
+the solution. The resulting samples were labeled as LNO-NaF(l),
+have attracted great attention for their excellent CO methanation
+2 LNO-NaF(m), and LNO-NaF(h), where ‘‘l”, ‘‘m”, and ‘‘h” corre-
+performance [43,44] and lower cost compared to noble metal cat-
+sponded to low, medium, and high NaF concentrations, respec-
+alysts. Recent studies have focused on the addition of lanthanide
+tively. Similarly, F-doped LNO and Na-doped LNO catalysts were
+elements into Ni-based catalysts to further enhance their catalytic
+synthesized by incorporating HF solution (≥40 %) and sodium
+activity [45,46]. La-containing Ni catalysts have not only gained
+nitrate as additives. The resulting samples were labeled as LNO-F
+popularity in academic research but are also commonly utilized
+(l), LNO-F(m), LNO-F(h), LNO-Na(l), LNO-Na(m), and LNO-Na(h).
+in patented catalysts [46]. In an investigation, La was incorporated
+All samples were reduced in a 10 vol % H /Ar atmosphere at
+into the Ni/HAP catalyst system by impregnation, resulting in 2
+600 °C for 1 h prior to use, and the catalysts obtained were labeled
+smaller Ni particles and the formation of defects at the Ni-La O
+2 3 as LN, LN-NaF(l), LN-Na(l), LN-F(l), , and so on. When ‘‘l”, ‘‘m”, or
+interface. This promoted the CO methanation reaction and main-
+2 ‘‘h” was not specified in the name, it referred to all samples within
+tained stable catalytic activity during prolonged operation [47].
+a given system. For example, LN-NaF represented LN-NaF(l), LN-
+Additionally, when the La-modified 15Ni-20La/Na-BETA zeolite
+NaF(m), and LN-NaF(h).
+was applied to plasma-catalytic CO methanation, its CO turnover
+2 2
+frequency (TOF) was found to be seven times higher than that of
+the unmodified 15Ni/H-BETA catalyst, with CH selectivity reach- 2.2. Catalyst characterization
+4
+ing 97 % [48]. Nevertheless, the performance of Ni-based catalysts
+under plasma-catalytic conditions remains to be further enhanced, To obtain information about the structure of catalysts, a series
+and the lack of sufficient in-situ characterization techniques hin- of characterizations was conducted, including X-ray diffraction
+ders the elucidation of the underlying reaction mechanisms. (XRD), X-ray photoelectron spectroscopy (XPS), X-ray absorption
+In this work, taking Ni/La O (LN) as the initial catalyst, a series near edge spectroscopy (XANES), extended X-ray absorption fine
+2 3
+of F-and Na-modified LN catalysts were synthesized to tackle the structure (EXAFS), high-resolution transmission electron micro-
+limitations under low- and high-power plasma-catalytic condi- scopy (HRTEM), and N 2 physisorption experiments. The Na content
+tions, respectively. Two distinct CO activation mechanisms were in samples was measured by inductively coupled plasma atomic
+2
+implemented: electron transfer activation via Ni-O -Ni and Ni0 emission spectroscopy (ICP-AES), while the F content was deter-
+v
+for low-power conditions and basic site activation for high- mined using a fluoride ion-selective electrode after dissolving a
+power conditions. This tailored approach led to an enhancement specific amount of sample in nitric acid. H 2 temperature-
+in CO 2 methanation activity across the entire power range (6– programmed reduction (H 2 -TPR) and H 2 -pulse adsorption experi-
+18 W), particularly with the LN-F(h) catalyst, the CH yield of ments were performed on an Autochem II instrument, with signals
+4
+which under low-power conditions remarkably increased to 4.15 recorded by a thermal conductivity detector (TCD). CO 2
+times compared to LN. The CO 2 conversion and CH 4 selectivity of temperature-programmed desorption (CO 2 -TPD) signals were
+171
+
+--- PAGE 3 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+recorded using an online mass spectrometer (MS). In-situ DRIFTs ited an obvious increase when the power was no less than 8 W
+spectra of CO and CO adsorption were recorded using a Thermo compared to LN. The CO conversion increased from 55.6 % for
+2 2
+NICOLET iS50, with data collected at 32 scans and a resolution of LN to 74.1 % for LN-Na(l) at 10 W, but when the power reached
+4 cm−1 under conditions of 30 °C and 1 bar. The concentrations 18 W, a slight decrease in CO conversion appeared compared to
+2
+of CO and CO used were 1 vol% and 5000 ppm, respectively, with that under 15 W for LN-Na(l). Similar trends were observed in
+2
+Ar as the balance gas. Optical emission spectroscopy (OES) data LN-Na(m) and LN-Na(h), where catalysts with a higher Na content
+were collected under performance evaluation conditions using an generally showed enhanced CO conversion at elevated power
+2
+Avantes AvaSpec-ULS2048XL spectrometer. Operando in-situ levels, reaching a maximum CO conversion of 86.6 % in LN-Na
+2
+DRIFTs measurements were performed using a self-made reaction (m). However, Na modification appeared to have a detrimental
+cell. Detailed information was provided in the Supporting Informa- effect on CO conversion under low-power conditions (<10 W).
+2
+tion (SI). The LN-F catalysts (Fig. 1c) exhibited an opposite trend with a
+more significant increase in CO conversion at lower power, partic-
+2
+2.3. Plasma-catalytic CO methanation reactor setup ularly for LN-F(h), where the CO conversion reached 24.4 % at 6 W,
+2 2
+3.7 times higher than LN, and the CH yield was 4.15 times greater.
+4
+The performance of different catalysts, including CO conver- However, the CO conversion of the LN-F catalysts showed limited
+2 2
+sion, CH selectivity, and stability, was evaluated using a specific improvement in high-power conditions (≥10 W) and even a
+4
+setup, as illustrated in Fig. S1. In the dielectric barrier discharge decrease compared to LN when the power exceeded 15 W. The
+(DBD) reactor, a stainless steel rod with a diameter of 2 mm served LN-NaF catalysts (Fig. 1a) leveraged the benefits of both Na and F
+as the high-voltage electrode, running axially through a quartz modifications and achieved CO conversions ranging from 1.13 to
+2
+tube with an outer diameter of 8 mm and a wall thickness of 3.37 times that of LN from low to high power conditions (6–
+1 mm. A mixture of 0.1 g of catalyst and 0.4 g of quartz sand was 18 W). Particularly, LN-NaF(m) achieved an outstanding CO con-
+2
+packed into the quartz tube, with quartz wool placed at both ends version of 86.3 % with CH selectivity of 99.4 % at 12 W compared
+4
+to secure the packing. A stainless steel mesh that connected to the to that reported in recent studies (listed in Table S1). In terms of
+ground electrode was wrapped around the outside of the quartz CH selectivity (Fig. 1d–f), all catalysts exhibited a volcano-
+4
+tube, forming a discharge zone of approximately 10 mm in length. shaped curve. Notably, for the LN-NaF catalysts, CH selectivity
+4
+The high-voltage electrode and ground electrode of the DBD reac- consistently remained higher than that of LN, achieving improve-
+tor were connected to a plasma power supply, with the parameters ment in both CO conversion and CH selectivity at the same time.
+2 4
+(e.g., frequency and peak voltage) monitored using an oscilloscope. The LN-NaF(m) catalyst, which exhibited the best overall activity,
+During the CO methanation reaction, a continuous flow of a was chosen for stability testing. As shown in Fig. S2(b), the
+2
+mixture of CO and H gas (CO :H = 1:4) was introduced into LN NaF(m) catalyst underwent 100-hour continuous discharge at
+2 2 2 2
+the quartz tube at a flow rate of 50 mL/min. The effluent gas was 10 W without exhibiting noticeable performance degradation.
+analyzed using a gas chromatograph (GC, GC-2014C, Shimadzu) Moreover, the LN NaF(m) catalyst maintained stable performance
+equipped with a TCD and a flame ionization detector (FID) to quan- throughout the 100-hour period even under the more demanding
+tify the concentrations of CO , CH , CO, and other gaseous prod- condition of reduced power (8.5 W) combined with a doubled
+2 4
+ucts. The flow rate of the effluent gas was measured using a soap weight hourly space velocity (WHSV) (Fig. S2a), further confirming
+film flow meter. Reaction power was determined based on the its excellent stability. Post-reaction characterizations further sup-
+charge-voltage (Q-U) Lissajous figure [49], as described by Eq. (1). port this conclusion. Although La O was partially transformed
+2 3
+Calculations for CO conversion (X ) and CH selectivity (S ) into La O CO due to its interaction with CO (Fig. S3a), no signif-
+2 CO2 4 CH4 2 2 3 2
+were provided in Eqs. (2) and (3), respectively. icant changes were observed in the Ni binding energy (Fig. S3c).
+After plasma discharge, the surface percentages of Ni0 and
+1 T adsorbed oxygen (O ) on LN-NaF(m) increased (Fig. S3c and d),
+P U t I td t C Sf 1 Ads
+T m which is likely attributable to the continuous exposure to a reduc-
+0
+ing plasma environment. TEM images revealed no obvious aggre-
+v C v C gation of Ni nanoparticles (Fig. S3e), and thermogravimetry-mass
+X CO2 in v inc C out outc 100 2 spectrometry (TG-MS) analysis (Fig. S3b) indicated negligible car-
+in inc
+bon deposition. Although no additional heating was applied, the
+v C reaction temperature was found to range from 80 to 160 °C, corre-
+S CH4 v C out v outm C 100 3 sponding to power between 6 and 18 W due to the heat generated
+in inc out outc
+by the discharge. To assess the potential impact of thermal cataly-
+where P, C m , S, and f represented the discharge power, measured sis, parallel thermal catalytic experiments were conducted under
+capacitance (0.47), the area of the Lissajous figure, and the dis- comparable conditions (Fig. S4). The results showed that CO con-
+2
+charge frequency, respectively. X vCO2 v was the CO 2 conversion rate, version remained below 0.1 % at temperatures up to 160 °C, verify-
+S CH4 was the CH 4 selectivity, and in , out , C inc , C outc , and C outm were ing that the catalytic activity of LN-NaF(m) was primarily due to
+the inlet flow rate, outlet flow rate, CO 2 volume percentage in the plasma effects rather than thermal effects induced by discharge.
+inlet, CO volume percentage in the outlet, and CH volume per-
+2 4
+centage in the outlet, respectively. 3.2. Phase and morphology of catalysts
+3. Results and discussion As shown in Fig. 2(d–f), all modified catalysts exhibited distinct
+signals corresponding to Na and F elements compared to LN, prov-
+3.1. Catalyst performance evaluation ing their successful incorporation. The Na and F contents in all cat-
+alysts (Table S2) were below 1.2 %, suggesting that the
+The CO 2 conversion and CH 4 selectivity for all reduced catalysts modifications resulted in trace-level doping. This conclusion was
+were shown in Fig. 1. A positive correlation was generally observed further supported by the XRD patterns (Figs. S5–S7), where the
+between the CO 2 conversion and power for all prepared catalysts, diffraction peak shapes of all precursors remained consistent and
+but catalysts modified by different methods showed varying the peak positions and relative intensities matched the standard
+trends. As shown in Fig. 1(b), the CO 2 conversion of LN-Na(l) exhib- card PDF#34-1181 without the appearance of extraneous peaks.
+172
+
+--- PAGE 4 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+Fig. 1. (a–c) CO2 conversion and (d–f) CH4 selectivity of prepared catalysts.
+These results indicated that the precursors retained the basic per- 2h = 44.5° , 51.8°, and 29.9°. Additionally, other La O crystal
+2 3
+ovskite structure of LaNiO . All catalysts reduced from precursors planes, such as La O (002), La O (012), and La O (112), were
+3 2 3 2 3 2 3
+showed prominent diffraction peaks corresponding to the crystal identified on different catalysts corresponding to the peaks at
+planes of La O (PDF#04-0580) (Fig. 2a–c). Additionally, diffraction 29.1°, 39.4°, and 55.4° in the XRD patterns. The above results fur-
+2 3
+peaks at 44.5° and 52.0° attributed to the (111) and (200) planes of ther confirmed that the underlying structure of the reduced cat-
+metallic Ni (PDF#73-2141) were observed, confirming that the alysts was Ni/La O .
+2 3
+structure of the reduced catalysts had been transformed into Ni/
+La O . As shown in Table S2, the specific surface areas of all modi- 3.3. Valence states and electronic properties of catalysts
+2 3
+fied catalysts significantly increased after reduction, whereas the
+LN catalyst showed little change compared to LNO. The N According to Fig. 4(d–f), the peaks in the range of 830–842 eV
+2
+physisorption isotherms (Fig. 2g and Fig. S8) revealed that the iso- corresponded to La 3d transitions, whereas those in the range
+5/2
+therm shapes of all samples remained similar before and after of 846–858 eV arose from overlapping signals of Ni 2p and La
+3/2
+reduction. The LN and LN-F catalysts exhibited type IV isotherms 3d . The Ni0 peak (around 852 eV) and the Ni2+ peak (around
+3/2
+with pronounced hysteresis loops, which are typically associated 856 eV) were resolved after deconvolution of the spectra. A shift
+with mesoporous solids, while the LN-Na and LN-NaF catalysts of the Ni0 peak toward lower binding energies was observed in
+showedtypeIIisotherms.Allcatalystsshowedsimilarporesizedis- all LN-NaF and LN-F catalysts, with the most pronounced shifts
+tributions,andtheporesizeswereprimarilycenteredat20and30– found in LN-NaF(h) and LN-F(h), which decreased by 0.89 and
+40 nm (attributed to mesopores), accompanied by the presence of 1.39 eV, respectively. This indicated an enhanced interaction
+macropores (>50 nm) (Fig. 2h), which resembled the pore struc- between metallic Ni and the La O support, resulting in electron
+2 3
+tures of their respective precursors (Fig. S9). transfer from La O to Ni [9]. Consequently, Ni0 became more
+2 3
+The catalysts exhibited distinctive differences in morphology, electron-rich and thus facilitated H dissociation and CO activa-
+2 2
+as shown in Fig. 3(a, d, g, and j). LN presented a fragmented block tion during CO hydrogenation [50]. It was noteworthy that elec-
+2
+structure with small particles attached to its surface, whereas trons transferred to the supported metal typically originate from
+LN-F(m) showed more pronounced consolidation with stronger the metal ions within the oxide support in many reported studies
+adhesion between bulk particles. In contrast, LN-NaF(m) and [51,52]. In contrast, the binding energies of La3+ and Ni0 were both
+LN-Na(m) showed larger and more loosely packed particles with observed to shift in the same direction (toward lower binding
+surfaces densely covered by small protrusions resembling broc- energies) for the LN-F and LN-NaF catalysts, whereas the lattice
+coli balls. These morphological differences reflected the varied oxygen exhibited a shift toward higher binding energies (0.23–
+effects of different modifiers, which appeared to contribute to 0.48 eV) (Fig. 4a, c, and Table S3). This indicated that the electrons
+the observed differences in catalytic performances. All catalysts transferred to Ni were derived from the oxygen in the support
+exhibited well-dispersedsmallNiparticles(Fig. 3b, e, h, and k), rather than from La. On the other hand, the binding energy of Ni0
+and the measured Ni dispersion was presented in Table S3. was found to increase for LN-Na catalysts. Additionally, the propor-
+Energy-dispersive X-ray spectroscopy (EDS) images (Figs. S10– tion of Ni2+ and lattice oxygen (O ) increased across all modified
+Lat
+S13) corroborated that the elemental distribution was uniform. catalysts (Fig. 4a–f and Table S3), suggesting the formation of addi-
+HRTEM analysis revealed lattice fringes with spacings of approx- tional NiO. Based on these findings, it was hypothesized that oxy-
+imately 0.203, 0.176, and 0.298 nm, corresponding to Ni(111), Ni gen vacancies (O ), which can act as CO adsorption sites, may
+v 2
+(200), and La O (011), respectively. These lattice spacings aggregate around Ni, forming a Ni-O -Ni structure that promotes
+2 3 v
+matched the peaks observed in the XRD patterns (Fig. 2a–c) at the oxidation of metallic Ni.
+173
+
+--- PAGE 5 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+Fig. 2. (a–c) XRD patterns, (d–f) XPS surface profiles, (g) N2 physisorption isotherms, and (h) pore size distributions of prepared catalysts.
+The Ni K-edge XANES and EXAFS spectra were analyzed to dee- nation. In contrast, the white line peak intensities of LN-NaF(m)
+pen the understanding of the electronic structure and coordination and LN-F(m) were notably lower than those of LNO, implying a
+environment of Ni in catalysts. As shown in Fig. 4(g), the XANES of reduction in the oxidation state of Ni [53]. XAFS provided a
+the catalysts closely resembled that of Ni foil, indicating that the Ni detailed understanding of the coordination environment of Ni.
+species in the samples predominantly existed in a metallic state. Fig. 4(h) and Table S4 presented a more prominent Ni–Ni coordina-
+The valence state of Ni can be determined from the absorption tion peak for LN-NaF(m) and LN-F(m) compared to LN, with their
+edges observed in the XANES. All catalysts exhibited edges situated Ni–Ni coordination numbers increasing to 7.8 and 8.3, respectively,
+between those of the Ni foil and the NiO standard sample. Notably, indicating the formation of additional Ni–Ni bonds. Meanwhile, the
+LN-NaF(m) and LN-F(m) showed a shift toward lower energies Ni–O coordination number decreased to 2.0 for LN-NaF(m) and fur-
+compared to LN, approaching the position of the Ni foil. This indi- ther to 1.3 for LN-F(m), strongly suggesting the presence of more
+cated that Ni in these samples had a lower valence state, reflecting oxygen vacancies (O ) in NiO [54], which led to the formation of
+v
+greater electron density on Ni. Conversely, LN-Na(m) exhibited a a Ni-O -Ni structure and further supported the conclusions derived
+v
+shift to higher energies, signifying an increase in the valence state from XPS. The Ni-O -Ni structure enabled effective CO adsorption
+v 2
+of Ni. These observations aligned with the XPS results, further cor- on the catalyst surface and facilitated electron transfer from
+roborating the transfer of electrons from the support to Ni. Further- electron-rich Ni near Ni-O -Ni to the adsorbed CO , promoting its
+v 2
+more, variations in the intensity of the white line peaks provided activation for subsequent reactions [55]. In contrast, LN-Na(m)
+insights into changes in the coordination environment of the cata- exhibited a decreased Ni–Ni coordination number, an increased
+lysts. Evident white line peaks analogous to those of the NiO stan- Ni–O coordination number, and a significant rise in the Debye-
+dard sample, which originated from electronic transitions between Waller factor compared to LN. These observations indicated the
+the 1s and 4p orbitals, were observed for all catalysts. Among them, incorporation of oxygen into the reduced Ni particles, accounting
+LN-Na(m) showed the most pronounced white line peak, indicative for the upward shift of the Ni0 binding energy observed in the
+of increased s-p hybridization and a higher degree of Ni–O coordi- XPS results. Bader charge and charge density difference (CDD)
+174
+
+--- PAGE 6 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+Fig. 3. Field-emission scanning electron microscopy (FESEM) images of (a) LN, (d) LN-NaF(m), (g) LN-Na(m), and (j) LN-F(m); TEM images of (b) LN, (e) LN-NaF(m), (h) LN-Na
+(m), and (k) LN-F(m); HRTEM images of (c) LN, (f) LN-NaF(m), (i) LN-Na(m), and (l) LN-F(m).
+a
+analyses of catalysts were calculated, suggesting that Ni atoms O -Ni after reduction. Compared to LNO, the peaks of the modi-
+v
+were significantly more electron-rich on LN-F (1.354 |e|) and LN- fied precursors shifted toward lower temperatures, indicating
+NaF (1.198 |e|), while LN-Na slightly reduced Ni electron density enhanced reducibility of Ni and improved dispersion of the
+(−0.055 |e|) (Fig. 4j and Table S5). These results were supported reduced Ni species [9]. Notably, the c peak of LNO-F(m) shifted
+by CDD maps showing the electron accumulation (yellow regions) to a higher temperature by 14 °C, while LNO-NaF(m) showed an
+around Ni in LN-F and LN-NaF, while the electron depletion (blue even more pronounced shift of 36 °C. Other precursors (LNO-NaF
+regions) in LN-Na. These results indicated that F promotes electron (l), LNO-NaF(h), LNO-F(l), and LNO-F(h)) exhibited similar trends,
+transfer to Ni via metal-support interaction, which was consistent suggesting strengthened interactions between Ni and the La O
+2 3
+with results of XANES and XPS. support [9] that corroborated the conclusions of XPS analysis.
+CO -TPD measurements were performed to evaluate the basic-
+2
+3.4. Surface chemical properties of catalysts and CO activation ity of the prepared catalysts, as shown in Fig. 5(d–f). Both LN and
+2
+mechanism LN-F catalysts exhibited two types of CO adsorption sites, which
+2
+were assigned to weak adsorption sites (<200 °C) and strong
+H -TPR measurements reflected the strength of the metal- adsorption sites (>500 °C), and no intermediate-strength adsorp-
+2
+support interaction in catalysts, with the results shown in tion sites (200–500 °C) were detected. A significant amount of
+Fig. 5(a–c). Fresh LNO exhibited two reduction peaks at 316 and CO was desorbed in the low-temperature region on LN-F(m) and
+2
+469 °C, corresponding to the reduction of Ni3+ in LaNiO to Ni2+ LN-F(h), indicating the existence of numerous weak CO adsorption
+3 2
+a
+in LaNiO (denoted as the peak) and the subsequent reduction sites along with a large amount of CO loosely bound on their sur-
+2.5 2
+of Ni2+ to Ni0 (denoted as the c peak) [51], respectively. For the faces. In contrast, LN-Na(m) and LN-NaF(m) exhibited medium-
+modified precursors, an additional b peak appeared between the strength adsorption sites (200–500 °C), a feature similar to that
+a c
+and peaks because of the reduction of amorphous NiO to Ni observed in other Na-containing LN catalysts. Studies have shown
+[56], which created favorable conditions for the formation of Ni- that medium-strength adsorption sites play a crucial role in CO
+2
+175
+
+--- PAGE 7 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+Fig. 4. (a–c) O 1s XPS spectra, (d–f) Ni 2p XPS spectra, (g) XANES spectra, (h) XAFS spectra, (i) k-space spectra, and (j) charge density difference of prepared catalysts.
+reduction reactions [45]. These sites are favorable for CO adsorp- was converted on the surface of catalysts, additional peaks corre-
+2
+tion and activation, preventing excessively strong binding that sponding to intermediate products gradually emerged. For LN,
+would hinder reaction progress. Therefore, LN-NaF and LN-Na cat- two peaks attributed to carbonate species at 1363 and
+alysts exhibit enhanced activity owing to the formation of 1514 cm−1 were observed [58,59], indicating that the LN surface
+medium-strength CO adsorption sites. was relatively inactive and incapable of fully reducing CO. Simi-
+2
+CO was employed as a probe molecule to investigate the intrin- larly, peaks at 1362 and 1532 cm−1 corresponding to carbonates
+sic redox properties of the surface under conditions without were detected in LN-Na(m) [45], respectively. Notably, the inten-
+plasma activation. Upon introducing CO to the fresh catalysts, sity and its increase rate of these intermediates of LN-Na(m) were
+characteristic peaks of gaseous CO appeared at 2115 and significantly higher than those of the other three catalysts, suggest-
+2170 cm−1 for all samples as shown in Fig. 6(a–d) [57]. As CO ing that LN-Na(m) also exhibited limited reducibility with a sub-
+176
+
+--- PAGE 8 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+Fig. 5. (a–c) H2-TPR profiles of precursors and (d–f) CO2-TPD profiles of catalysts.
+Fig. 6. In-situ DRIFTs spectra of CO adsorption on (a) LN, (b) LN-NaF(m), (c) LN-Na(m), and (d) LN-F(m), and CO2 adsorption on (e) LN, (f) LN-NaF(m), (g) LN-Na(m), and (h)
+LN-F(m).
+stantial accumulation of intermediates on its surface. In contrast, involved the direct introduction of CO to the pristine catalysts.
+2
+LN-F(m) and LN-NaF(m) were able to convert CO into more reac- As illustrated in Fig. 6(e–h), following CO adsorption, all four cat-
+2
+tive formate species appearing at 1339 and 1351 cm−1 [41,60], alysts exhibited a formate peak at approximately 1380 cm−1 and a
+indicating that these surfaces were more active and thereby lead- carbonate peak at 1501–1538 cm−1 [45,59,61]. It is evident that all
+ing to improved catalytic activity for CO methanation. four catalysts exhibited stronger intermediate-related DRIFT sig-
+2
+To further investigate the differences in CO adsorption sites nals following H pre-adsorption. This phenomenon was attributed
+2 2
+and CO activation capabilities among the catalysts, two distinct to the hydrogen spillover effect, which has been widely docu-
+2
+conditions were employed: one involved the introduction of H mented to promote the reduction of oxide supports even at room
+2
+to the freshly reduced catalysts until adsorption saturation, fol- temperature, thereby generating additional O that enhances CO
+v 2
+lowed by the introduction of CO to equilibrium; the other adsorption capacity [62,63]. Notably, the carbonate peak position
+2
+177
+
+--- PAGE 9 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+after H was adsorbed shifted 13 cm−1 lower than the direct CO the gas-phase and the catalyst surface components. To investigate
+2 2
+adsorption condition in LN-F(m). A similar shift was observed for the reactions occurring in the gas phase, LN, LN-NaF(m), LN-Na(m),
+LN-NaF(m), suggesting that the hydrogen spillover effect changed and LN-F(m) were selected as representatives for in-situ OES mea-
+the properties of certain CO adsorption sites, resulting in weak- surements under the same conditions as those of catalytic perfor-
+2
+ened binding of carbonate species [64]. By contrast, such peak mance evaluation. This can explore the gas-phase species
+shifts were not observed on LN or LN-Na(m), indicating that the generated during discharge with different catalysts, and all results
+hydrogen spillover effect merely increased the number of the same were normalized using the N (C3 Pu-B3P g) emission at 337 nm as
+2
+oxygen vacancies without altering their nature. These observations a reference [69]. From Fig. 8(a–c), all catalysts exhibited similar
+implied that the hydrogen spillover effect alters the properties of OES spectra. The signals for CO+ (A2 Pu-X2P g) observed at 353
+2
+specific CO adsorption sites on LN-F(m) and LN-NaF(m) [65,66], and 370 nm suggested that CO underwent collision and excitation
+2 2
+resulting in a weakened interaction between carbonate species by high-energy electrons, and the peaks at 313 and 315 nm corre-
+and the surface of catalysts and leading to a shift in the carbonate sponding to CH (C2R +-X2P ) confirmed the formation of CH
+4
+peak position. Thus, the area of the shifted carbonate peak (de- [69,70]. Additionally, the prominent CO+ (B2 R-X2 R) signal
+noted as P) observed in the CO adsorption spectra may serve as observed at 289 nm under empty tube conditions disappeared
+c 2
+an indirect indicator of the concentration of Ni-O -Ni sites. after loading the catalyst, indicating an alteration in the composi-
+v
+In Fig. 7(a–d), the area of P increased with NaF or F doping, cor- tion of the excited species [70]. Furthermore, the intensities of
+c
+responding to a higher concentration of Ni-O -Ni sites. Combined these peaks varied with power (Fig. 8d–i) due to enhanced gas ion-
+v
+with the trends in catalytic activity for LN-NaF and LN-F catalysts ization and the generation of more high-energy species. Specifi-
+shown in Fig. 1, it was speculated that Ni-O -Ni sites played a cally, the intensities of CO+ and CH increased with power, while
+v 2
+key role in activating CO under low-power conditions. The inten- that of CO decreased for all catalysts. This suggested that more
+2
+sity of the CO peak near 2342 cm−1 for LN-NaF decreased with CO was activated and converted, and the selectivity and yield of
+2 2
+increasing carbonates [67], whereas it increased with carbonates CH were favored as power increased, which was consistent with
+4
+growth for LN-F. This indicated that the introduction of Na the trend of catalyst activity. It was noteworthy that no distinct
+enhanced CO adsorption and converted it into carbonates, which peaks were observed in the C Swan band (460–520 nm) [69], indi-
+2 2
+was in agreement with the CO -TPD results. Therefore, it can be rectly confirming the negligible formation of C products.
+2 2
+concluded that Na doping primarily enhanced CO adsorption The specific roles of the two CO activation mechanisms in the
+2 2
+and activation by altering the basicity of the catalyst surface, while CO methanation process were explored by in-situ DRIFT spec-
+2
+F doping provided a new pathway by creating more electron-rich troscopy with a self-made reactor (see Fig. S14), and spectra of dif-
+Ni and adjacent CO adsorption sites, enhancing the electron trans- ferent catalysts under plasma discharge were recorded to examine
+2
+fer from Ni to CO and facilitating its activation. their reaction mechanisms in plasma-catalytic reactions. The weak
+2
+broadband peaks attributed to intermediate species were detected
+3.5. Reaction mechanisms of prepared catalysts in plasma-catalytic in the range of 1300–1700 cm−1 for all catalysts after introducing
+CO methanation the reaction gas in Fig. 9(b, d, f, and h), which indicated that CO
+2 2
+can be adsorbed and activated on the surfaces of the freshly
+Due to the large amount of high-energy electrons in the plasma, reduced catalysts. It can be seen from Fig. 9(a, c, e, and g) that
+which can trigger a series of gas-phase reactions [68], discussions peaks corresponding to CO at 2116 and 2174 cm−1 immediately
+of plasma catalysis reaction mechanisms typically include both appeared upon plasma discharge, and peaks at about 3017 and
+Fig. 7. In-situ DRIFT spectra of CO2 adsorption on (a) LN-NaF and (b) LN-F catalysts and (c, d) their corresponding carbonate peak areas; (e) proposed CO2 methanation
+mechanisms of prepared catalysts.
+178
+
+--- PAGE 10 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+Fig. 8. In-situ OES of catalysts at different power: (a) 7 W, (b) 11 W, and (c) 15 W; normalized intensities at different wavelengths (d) 290 nm, (e) 313 nm, (f) 315 nm, (g)
+353 nm, (h) 370 nm, and (i) 426 nm.
+1306 cm−1 , which can be attributed to CH , emerged subsequently, conversion of carbonate intermediates at high-power conditions,
+4
+confirming the formation of CO and CH [71]. For LN under plasma highlighting the critical role of basic site activation. From Fig. 9
+4
+discharge conditions, characteristic peaks attributed to carbonates (d), peaks corresponding to carbonates (1513 and 1475 cm−1 )
+(1521 and 1478 cm−1 ) [72,73] and formates (1340 cm−1 ) [60] were and formates (1340 cm−1 ) were also observed for LN-NaF(m) dur-
+observed in Fig. 9(b). This suggested that both the CO and the for- ing the reaction. These intermediate products did not accumulate
+mate route existed during the CO conversion process, and the CH significantly over long reaction times, validating the combined
+2 4
+formed could either originate from the transformation of CO or be contribution of Ni-O -Ni sites and basic sites, which simultane-
+v
+directly hydrogenated from formates. Compared to LN, the LN-F ously enhanced the adsorption of CO and the generation and
+2
+(m) exhibited a rapid increase in the intensity of formate peaks transformation of formates. Meanwhile, the reaction rates and
+(1340 cm−1) within 20 min after plasma discharge (Fig. 9h) with apparent reaction orders (n) of CO for catalysts were determined
+2
+carbonates (1523 and 1462 cm−1) [72] formed at the same time. under low-power (8 W) and high-power (15 W) conditions, shown
+This was mainly attributed to the abundant Ni-O -Ni structures inFig. S15 and Table S6. At 8 W, LN-F(m) and LN-NaF(m) exhibited
+v
+in LN-F(m), which were more effective in activating CO , thereby higher n compared to LN and LN-Na, indicating that CO methana-
+2 2
+generating a larger quantity of reactive formate species. The obser- tion proceeded via different reaction pathways due to distinct
+vation aligned with the conclusions drawn from previous CO kinetic behaviors, and LN-Na showed n closest to 0, attributed to
+2
+adsorption experiments. Fig. 9(f) showed that the signals corre- its surface saturated by CO or its derivatives [74]. All catalysts
+2
+sponding to carbonates (1526 and 1477 cm−1) on LN-Na(m) were showed similar n close to 1 under 15 W, implying that CO was suf-
+2
+considerably stronger compared to the other catalysts, while the ficiently activated under high power and the overall reaction rate
+formate peaks (1338 cm−1 ) were relatively weaker. This implied was limited by CO partial pressure [75]. These results were consis-
+2
+that LN-Na(m), which possesses basic sites, facilitated CO adsorp- tent with the results of in-situ DRIFTs. It suggested that Ni-O -Ni
+2 v
+tion and preferentially converted CO into stable carbonates rather sites effectively facilitated electron transfer and activation of CO
+2 2
+than formates, hindering CO conversion under low-power condi- in the reduction process to CH , promoting the formation and con-
+2 4
+tions. In contrast, the increased energy input allowed for further version of reactive formate intermediates.
+179
+
+--- PAGE 11 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+Fig. 9. Operando in-situ DRIFTs spectra of catalysts under plasma-catalytic conditions and their magnified views of (a, b) LN, (c, d) LN-NaF(m), (e, f) LN-Na(m), and (g, h) LN-F
+(m).
+Based on the observations above and the experimental results methanation activity even under low-power conditions. LN-NaF
+presented, the CO methanation mechanisms of the different cata- catalysts exhibited adsorption and activation mechanisms in the
+2
+lysts were summarized and illustrated in Fig. 7(e). For LN, CO was above two sites (Ni-O -Ni and basic sites), resulting in superior cat-
+2 v
+primarily adsorbed on O of La O support and subsequently acti- alytic activity at both low and high power.
+v 2 3
+vated to form carbonates, whereas H underwent dissociative
+2
+adsorption on Ni, and then carbonates reacted further with H to 4. Conclusions
+generate formates. In the CO route, formates were first converted
+to CO, which was then hydrogenated to produce methane, while In this study, a series of F and Na-modified LN catalysts with
+formates were directly transformed into formyl species, followed two CO activation sites were prepared by reducing perovskite pre-
+2
+by methane formation in the formate route. The reaction mecha- cursors and were applied in plasma-catalytic CO methanation.
+2
+nism on LN-Na catalysts was generally similar to that of LN, except The features of the catalysts and the reaction mechanisms were
+that the appropriate basic sites introduced by Na modification investigated through various characterization techniques. Impor-
+enhanced CO 2 adsorption, leading to a greater formation of carbon- tantly, in-situ DRIFTs characterizations under plasma conditions
+ate intermediates. These intermediates, however, were less reac- were performed by the self-made reactor, which directly revealed
+tive than formates and could only be activated and participate in the crucial roles of the two CO activation mechanisms during the
+2
+subsequent reactions when sufficient energy was provided. As a reaction process for the first time. The results indicated that LN-F
+result, this modification enhanced CO 2 methanation activity under catalysts significantly improved the CO 2 methanation activity at
+high-power conditions. In contrast to LN and LN-Na catalysts, low power, with the CH yield of LN-F(h) at 6 W being 4.15 times
+4
+where CO 2 adsorption sites were located further from Ni, the LN- that of LN. This enhancement was attributed to F doping, which
+F catalysts featured Ni-O v -Ni sites located near metallic Ni as the facilitated the formation of Ni-O v -Ni sites on catalysts and
+predominant CO 2 adsorption sites. These sites facilitated electron enhanced the electron transfer properties, enabling efficient elec-
+transfer from Ni0 to the adsorbed carbonate species, promoting tron transfer from Ni0 to Ni-O -Ni and promoting CO activation
+v 2
+the formation of formates and making the reaction more prone to form the easily convertible formate intermediates. In contrast,
+to proceed via the formate route, thereby favoring methane pro- Na doping improved CO adsorption of catalysts by increasing
+2
+duction. Consequently, LN-F catalysts exhibited significant CO 2 the availability of basic sites, which promoted the formation of less
+180
+
+--- PAGE 12 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+reactive carbonat intermediates. While the modification of Na [22] T. Zhang, P. Zheng, F. Gu, W. Xu, W. Chen, T. Zhu, Y.-F. Han, G. Xu, Z. Zhong, F.
+enhanced high-power CO methanation activity, it impeded the Su, Appl. Catal. B Environ. 323 (2023) 122190.
+2 [23] R. Ye, L. Ma, X. Hong, T.R. Reina, W. Luo, L. Kang, G. Feng, R. Zhang, M. Fan, R.
+reaction under low-power conditions. The LN-NaF catalysts exhib-
+Zhang, J. Liu, Angew. Chem. Int. Ed. Engl. 63 (2024) e202317669.
+ited higher CO 2 conversion and CH 4 selectivity than LN across the [24] W.J. Lee, C. Li, H. Prajitno, J. Yoo, J. Patel, Y. Yang, S. Lim, Catal. Today 368
+entire power range, as they included both activation mechanisms, (2021) 2–19.
+[25] W. Su, S. Zhong, Y. Fan, Appl. Catal. B-Environ. 354 (2024) 124145.
+with CO conversion and CH selectivity being 86.3 % and 99.4 % in
+2 4 [26] M. Salehi, H. Al-Mahayni, A. Farzi, M. McKee, S. Kaviani, E. Pajootan, R. Lin, N.
+LN-NaF(m). This work provided insights into the design of dual Kornienko, A. Seifitokaldani, Appl. Catal. B-Environ. 353 (2024) 124061.
+active site catalysts and mechanistic exploration under plasma- [27] M. Zhang, Y. Mao, X. Bao, P. Wang, Y. Liu, Z. Zheng, H. Cheng, Y. Dai, Z. Wang, B.
+Huang, ACS Catal. 14 (2024) 5275–5285.
+catalytic conditions.
+[28] F. Raziq, M.Z. Rahman, S. Ali, R. Ali, S. Ali, A. Zada, X. Wu, J. Gascon, Q. Wang, L.
+Qiao, Chem. Eng. J. 479 (2024) 147712.
+CRediT authorship contribution statement [29] Y. Xiong, Z. Hou, H. Xie, J. Zhao, X. Tan, J. Luo, Gondw. Res. 122 (2023) 184–198.
+[30] E.C. Lovell, J. Scott, N.M. Bedford, T.H. Tan, P.J. Cullen, K.K. Ostrikov, R. Amal,
+ACS Energy Lett. 7 (2021) 300–309.
+Cenxin Ma: Writing – review & editing, Writing – original draft, [31] M. Mikhail, P. Da Costa, J. Amouroux, S. Cavadias, M. Tatoulian, M.E. Gálvez, S.
+Visualization, Validation, Investigation, Formal analysis, Data cura- Ognier, Appl. Catal. B Environ. 294 (2021) 120233.
+[32] Y. Zhang, B. Wang, Z. Ji, Y. Jiao, Y. Shao, H. Chen, X. Fan, Chem. Eng. J. 465
+tion, Conceptualization. Jin Zhang: Writing – review & editing,
+(2023) 142855.
+Methodology, Formal analysis. Ke Yin: Writing – review & editing, [33] B. Wang, M. Mikhail, S. Cavadias, M. Tatoulian, P. Da Costa, S. Ognier, J. CO2
+Validation, Methodology, Formal analysis. Ziwei Wang: Validation, Util. 46 (2021) 101471.
+[34] M. Nguyen-Quang, F. Azzolina-Jury, B. Samojeden, M. Motak, P. Da Costa, Appl.
+Formal analysis. Daiqi Ye: Supervision, Resources, Project adminis-
+Catal. B Environ. 336 (2023) 122952.
+tration, Funding acquisition, Conceptualization. [35] S. Xu, S. Chansai, Y. Shao, S. Xu, Y.-C. Wang, S. Haigh, Y. Mu, Y. Jiao, C.E. Stere, H.
+Chen, X. Fan, C. Hardacre, Appl. Catal. B Environ. 268 (2020) 118752.
+[36] S. Cimino, E.M. Cepollaro, F. Frusteri, L. Lisi, Sep. Purif. Technol. 354 (2025)
+Declaration of competing interest
+129101.
+[37] J.A. Onrubia-Calvo, A. Bermejo-López, B. Pereda-Ayo, J.A. González-Marcos, J.R.
+The authors declare that they have no known competing finan- González-Velasco, Appl. Catal. B Environ. 321 (2023) 122045.
+[38] M. Mikhail, P.D. Costa, J. Amouroux, S. Cavadias, M. Tatoulian, S. Ognier, M.E.
+cial interests or personal relationships that could have appeared
+Gálvez, Fuel 306 (2021) 121639.
+to influence the work reported in this paper. [39] T. Maneerung, K. Hidajat, S. Kawi, Int. J. Hydrogen Energy 42 (2017) 9840–
+9857.
+Acknowledgments [40] H. Li, J. Zhao, L. Luo, J. Du, J. Zeng, Acc. Chem. Res. 54 (2021) 1454–1464.
+[41] Z. Li, J. Chen, Y. Xie, J. Wen, H. Weng, M. Wang, J. Zhang, J. Cao, G. Tian, Q.
+Zhang, P. Ning, J. Energy Chem. 91 (2024) 213–225.
+This research was supported by the National Natural Science [42] S. Gong, Y. Niu, X. Teng, X. Liu, M. Xu, C. Xu, T.J. Meyer, Z. Chen, Appl. Catal. B
+Foundation of China (No. 51878292). Environ. 310 (2022) 121333.
+[43] F. Ahmad, E.C. Lovell, H. Masood, P.J. Cullen, K.K. Ostrikov, J.A. Scott, R. Amal,
+ACS Sustain. Chem. Eng. 8 (2020) 1888–1898.
+Appendix A. Supplementary material [44] H. Chen, W. Guo, X. Fan, ACS Eng. Au 3 (2022) 7–16.
+[45] C. Zhong, Y. Yang, J. Chen, B. Feng, H. Wang, Y. Yao, ACS Appl. Nano Mater. 7
+(2024) 14057–14068.
+Supplementary data to this article can be found online at [46] E. Spennati, P. Riani, G. Garbarino, Catal. Today 418 (2023) 114131.
+https://doi.org/10.1016/j.jechem.2025.08.055. [47] Z. Boukha, A. Bermejo-López, B. Pereda-Ayo, J.A. González-Marcos, J.R.
+González-Velasco, Appl. Catal. B Environ. 314 (2022) 121500.
+[48] H. Chen, Y. Mu, Y. Shao, S. Chansai, S. Xu, C.E. Stere, H. Xiang, R. Zhang, Y. Jiao,
+References C. Hardacre, X. Fan, Catal. Sci. Technol. 9 (2019) 4135–4145.
+[49] Y. Sun, J. Li, P. Chen, B. Wang, J. Wu, M. Fu, L. Chen, D. Ye, Appl. Catal. A. Gen.
+[1] Y. Yamazaki, M. Miyaji, O. Ishitani, J. Am. Chem. Soc. 144 (2022) 6640–6660. 591 (2020) 117407.
+[2] P. Markewitz, W. Kuckshinrichs, W. Leitner, J. Linssen, P. Zapp, R. Bongartz, A. [50] J.A. Onrubia-Calvo, S. López-Rodríguez, I.J. Villar-García, V. Pérez-Dieste, A.
+Schreiber, T.E. Müller, Energy Environ. Sci. 5 (2012) 7281. Bueno-López, J.R. González-Velasco, Appl. Catal. B-Environ. 342 (2024) 123367.
+[3] H. Liang, C. Zhao, R. Wang, B. Fang, M. Li, R. Mo, J. CO2 Util. 84 (2024) 102845. [51] Y. Zhang, H. Xue, M. Cheng, X. Yang, Z. Zhang, X. Zhao, A. Rezayan, D. Han, D.
+[4] H. Zhao, X. Liu, C. Zeng, W. Liu, L. Tan, J. Am. Chem. Soc. 146 (2024) 23649– Wu, C. Xu, ACS Catal. 14 (2024) 10009–10021.
+23662. [52] T. Zhang, W. Wang, F. Gu, W. Xu, J. Zhang, Z. Li, T. Zhu, G. Xu, Z. Zhong, F. Su,
+[5] K. Wiranarongkorn, K. Eamsiri, Y.-S. Chen, A. Arpornwichanop, J. CO2 Util. 71 Appl. Catal. B Environ. 312 (2022) 121385.
+(2023) 102477. [53] M. Zhou, H. Li, A. Long, B. Zhou, F. Lu, F. Zhang, F. Zhan, Z. Zhang, W. Xie, X.
+[6] S. Chatterjee, I. Dutta, Y. Lum, Z. Lai, K.-W. Huang, Energy Environ. Sci. 14 Zeng, D. Yi, X. Wang, Adv. Energy Mater. 11 (2021) 2101789.
+(2021) 1194–1246. [54] X. Xu, H.C. Chen, L. Li, M. Humayun, X. Zhang, H. Sun, J. Jia, C. Xu, M. Bououdina,
+[7] D. Mellmann, P. Sponholz, H. Junge, M. Beller, Chem. Soc. Rev. 45 (2016) 3954– L. Sun, X. Wang, C. Wang, Adv. Funct. Mater. 34 (2024) 2408823.
+3988. [55] Y. Wang, L. Li, G. Li, Q. Zhao, X.S. Wu, Y. Wang, Y. Sun, C. Hu, ACS Catal. 13
+[8] Y. Sun, J. Wu, Y. Wang, J. Li, N. Wang, J. Harding, S. Mo, L. Chen, P. Chen, M. Fu, (2023) 6486–6496.
+D. Ye, J. Huang, X. Tu, JACS Au 2 (2022) 1800–1810. [56] L. Liu, Z. Zhang, S. Das, S. Xi, S. Kawi, Energy Convers. Manage. 206 (2020)
+[9] L. Liu, S. Das, T. Chen, N. Dewangan, J. Ashok, S. Xi, A. Borgna, Z. Li, S. Kawi, Appl. 112475.
+Catal. B Environ. 265 (2020) 118573. [57] J. Zhang, H. Lin, X. Zhang, M. Fu, D. Ye, JACS Au 5 (2025) 975–989.
+[10] X. Yan, W. Sun, L. Fan, P.N. Duchesne, W. Wang, C. Kübel, D. Wang, S.G.H. [58] P. Mierczynski, A. Mierczynska-Vasilev, K. Vasilev, M.I. Szynkowska-Jozwik,
+Kumar, Y.F. Li, A. Tavasoli, T.E. Wood, D.L.H. Hung, L. Wan, L. Wang, R. Song, J. React. Kinet., Mech. Catal. 136 (2023) 603–620.
+Guo, I. Gourevich, F.M. Ali, J. Lu, R. Li, B.D. Hatton, G.A. Ozin, Nat. Commun. 10 [59] A. Slagtern, Y. Schuurman, C. Leclercq, X. Verykios, C. Mirodatos, J. Catal. 172
+(2019) 2608. (1997) 118–126.
+[11] J. Yu, B. Feng, S. Liu, X. Mu, E. Lester, T. Wu, Appl. Energy 315 (2022) 119036. [60] E. Szoldatits, J. Essmeister, L. Schachtner, T. Konegger, K. Föttinger, Front.
+[12] B. Ashford, C.-K. Poh, K. Ostrikov, L. Chen, X. Tu, J. CO2 Util. 57 (2022) 101882. Chem. 11 (2023) 1163503.
+[13] M.F. Santos, M.L. Alcantara, C.A.O. Nascimento, G.S. Bassani, R.M.B. Alves, Clean [61] Z. Zhang, X.E. Verykios, S.M. MacDonald, S. Affrossman, J. Phys. Chem. 100
+Technol. Environ. Policy 26 (2023) 11–29. (1996) 744–754.
+[14] M. Tavares, G. Westphalen, J.M. Araujo Ribeiro de Almeida, P.N. Romano, E.F. [62] Y. Xu, C. Zhang, L. Zhang, X. Zhang, H. Yao, J. Shi, Energy Environ. Sci. 9 (2016)
+Sousa-Aguiar, Front. Nanotechnol. 4 (2022). 2410–2417.
+[15] I. Ghiat, T. Al-Ansari, J. CO2 Util. 45 (2021) 101432. [63] S. Alayoglu, K. An, G. Melaet, S. Chen, F. Bernardi, L.W. Wang, A.E. Lindeman, N.
+[16] R. Ye, X. Wang, Z.H. Lu, R. Zhang, G. Feng, Chem. Commun. (Camb) 60 (2024) Musselwhite, J. Guo, Z. Liu, M.A. Marcus, G.A. Somorjai, J. Phys. Chem. C 117
+11466–11482. (2013) 26608–26616.
+[17] W.K. Fan, M. Tahir, J. Environ. Chem. Eng. 9 (2021) 105460. [64] M. Feng, H. Petek, Y. Shi, H. Sun, J. Zhao, F. Calaza, M. Sterrer, H.-J. Freund, ACS
+[18] C. Vogt, M. Monai, G.J. Kramer, B.M. Weckhuysen, Nat. Catal. 2 (2019) 188– Nano 9 (2015) 12124–12136.
+197. [65] X. Wang, A. Rosspeintner, A. Ziarati, J. Zhao, T. Burgi, Nat. Commun. 13 (2022)
+[19] Z. Liu, X. Gao, B. Liu, Q. Ma, T.-S. Zhao, J. Zhang, Fuel 321 (2022) 124115. 5458.
+[20] B. Sajjadi, W.-Y. Chen, Chem. Eng. J. 469 (2023) 143428. [66] E.P. Delmo, Y. Wang, Y. Song, S. Zhu, H. Zhang, H. Xu, T. Li, J. Jang, Y. Kwon, Y.
+[21] M. Liu, R. Zou, C.-J. Liu, Appl. Catal. B-Environ. 360 (2025) 124549. Wang, M. Shao, J. Am. Chem. Soc. 146 (2024) 1935–1945.
+181
+
+--- PAGE 13 ---
+C.Ma,J.Zhang,K.Yinetal. JournalofEnergyChemistry112(2026)170–182
+[67] W.L. Vrijburg, E. Moioli, W. Chen, M. Zhang, B.J.P. Terlingen, B. Zijlstra, I.A.W. [71] F. Wang, S. He, H. Chen, B. Wang, L. Zheng, M. Wei, D.G. Evans, X. Duan, J. Am.
+Filot, A. Züttel, E.A. Pidko, E.J.M. Hensen, ACS Catal. 9 (2019) 7823–7839. Chem. Soc. 138 (2016) 6298–6305.
+[68] M. Ronda-Lloret, Y. Wang, P. Oulego, G. Rothenberg, X. Tu, N.R. Shiju, ACS [72] M. Dixit, A. Menon, R. Baruah, A. Bhargav, S. Sharma, React. Kinet. Mech. Catal.
+Sustain. Chem. Eng. 8 (2020) 17397–17407. 115 (2015) 611–624.
+[69] Q. Lu, W. Lei, W. Yue, W. Huang, Y. Dong, W. Yan, Y. Liu, Y. Chen, Y. Zhao, Fuel [73] V. Tsipouriari, Z. Zhang, X. Verykios, J. Catal. 179 (1998) 283–291.
+344 (2023) 128041. [74] T.-Y. Chen, C. Cao, T.-B. Chen, X. Ding, H. Huang, L. Shen, X. Cao, M. Zhu, J. Xu, J.
+[70] Y. Wang, Y. Chen, J. Harding, H. He, A. Bogaerts, X. Tu, Chem. Eng. J. 450 (2022) Gao, Y.-F. Han, ACS Catal. 9 (2019) 8785–8797.
+137860. [75] L. Zhou, G. Zhang, M. Schurz, K. Steffen, B. Meyer, Fuel 173 (2016) 311–319.
+182

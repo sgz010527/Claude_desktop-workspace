@@ -1,0 +1,381 @@
+{
+  "status": "ok",
+  "script": "extract_source_text.py",
+  "schema_version": 1,
+  "paper_id": "title:304788133dc6",
+  "title": "Non-Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2",
+  "source_kind": "pdf_text",
+  "raw_sections_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_raw_sections.jsonl",
+  "full_text_md_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_full_text.md",
+  "pdf": {
+    "path": "D:\\.cloude code\\文献阅读\\Non‐Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2.pdf",
+    "total_pages": 15,
+    "text_pages_extracted": 15,
+    "text_max_pages": null,
+    "text_truncated": false
+  },
+  "coverage": {
+    "total_pages": 15,
+    "text_max_pages": null,
+    "text_pages_extracted": 15,
+    "text_pages_scanned": 15,
+    "text_truncated": false,
+    "truncated_due_to_page_limit": false,
+    "appendix_detected": false,
+    "appendix_start_page": null,
+    "references_start_page": 13
+  },
+  "sections": [
+    {
+      "section_id": "sec:preamble",
+      "kind": "preamble",
+      "title": "preamble",
+      "page_start": 1,
+      "page_end": 1,
+      "char_count": 672,
+      "text_hash_sha256": "f6ac8efd16db92d4a9553efe59a4b1cd161903d08c1d7303b4f9d55e872ddc22"
+    },
+    {
+      "section_id": "sec:abstract",
+      "kind": "abstract",
+      "title": "ABSTRACT",
+      "page_start": 1,
+      "page_end": 1,
+      "char_count": 1474,
+      "text_hash_sha256": "90beb0fd50ac08ce5ecf5d78e3400d57c45c5fcad33801f803481317f5512f28"
+    },
+    {
+      "section_id": "sec:introduction",
+      "kind": "introduction",
+      "title": "Introduction",
+      "page_start": 1,
+      "page_end": 3,
+      "char_count": 9883,
+      "text_hash_sha256": "d3648a17d887c1624a50646ee8c6555b4779853222b712c5bd40be398e7ec37d"
+    },
+    {
+      "section_id": "sec:model",
+      "kind": "method",
+      "title": "model.",
+      "page_start": 3,
+      "page_end": 12,
+      "char_count": 43883,
+      "text_hash_sha256": "0f8c514ee8bb6fb3b1666693594c7bc34ff3a219ea47b031396884613d9e536a"
+    },
+    {
+      "section_id": "sec:conclusions",
+      "kind": "conclusion",
+      "title": "Conclusions",
+      "page_start": 12,
+      "page_end": 12,
+      "char_count": 2319,
+      "text_hash_sha256": "4bc420450aed22c6b973255332173597c4b76054bac83651ca4f821b0c1f7df9"
+    },
+    {
+      "section_id": "sec:acknowledgements",
+      "kind": "acknowledgments",
+      "title": "Acknowledgements",
+      "page_start": 12,
+      "page_end": 13,
+      "char_count": 791,
+      "text_hash_sha256": "a036440f5610fad54e9120401b57aebadbe950fbba2a16a8c21403beb13f897f"
+    },
+    {
+      "section_id": "sec:references",
+      "kind": "references",
+      "title": "References",
+      "page_start": 13,
+      "page_end": 15,
+      "char_count": 18989,
+      "text_hash_sha256": "ccdbdbabda4b02d797bb337bb1f192aa6127d87a7dcba1aaf13966af7b9d9492"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "char_count": 4198,
+      "section_ids": [
+        "sec:preamble",
+        "sec:abstract",
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 2,
+      "char_count": 6970,
+      "section_ids": [
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 3,
+      "char_count": 6114,
+      "section_ids": [
+        "sec:introduction",
+        "sec:model"
+      ]
+    },
+    {
+      "page": 4,
+      "char_count": 3337,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 5,
+      "char_count": 7676,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 6,
+      "char_count": 2542,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 7,
+      "char_count": 4228,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 8,
+      "char_count": 2004,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 9,
+      "char_count": 5641,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 10,
+      "char_count": 2437,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 11,
+      "char_count": 7857,
+      "section_ids": [
+        "sec:model"
+      ]
+    },
+    {
+      "page": 12,
+      "char_count": 5935,
+      "section_ids": [
+        "sec:model",
+        "sec:conclusions",
+        "sec:acknowledgements"
+      ]
+    },
+    {
+      "page": 13,
+      "char_count": 7643,
+      "section_ids": [
+        "sec:acknowledgements",
+        "sec:references"
+      ]
+    },
+    {
+      "page": 14,
+      "char_count": 7893,
+      "section_ids": [
+        "sec:references"
+      ]
+    },
+    {
+      "page": 15,
+      "char_count": 3608,
+      "section_ids": [
+        "sec:references"
+      ]
+    }
+  ],
+  "captions": {
+    "figures": [
+      {
+        "id": "FIGURE 1",
+        "caption": "Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performance",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "Figure S3",
+        "caption": "demonstrating the distinct appearances of each com-",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "FIGURE 2",
+        "caption": "Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HRTEM, and EDS mapping images of Z/C",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "FIGURE 3",
+        "caption": "Hydrophobicity characterization of Z/C-P (1:1) catalyst and PDVB. (a) Water adsorption-desorption analysis and (b) H2 O-TPD-mass",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "Figure 3a",
+        "caption": "[ 52, 53 ]. In summary, these results clearly demonstrated",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "Figure 3c",
+        "caption": "illustrates the inherent hydrophobic nature of PDVB.",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "FIGURE 4",
+        "caption": "Stability and outstanding performance of Z/C-P (1:1). (a) The performance of 200 h stability test of Z/C-P (1:1) catalyst. (b) 13 C NMR",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "Figure 4a",
+        "caption": "the catalytic performance remained stable throughout",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "FIGURE 5",
+        "caption": "Evaluation of physically mixed Z/C catalyst with inert materials of varying wettability. (a) Water droplet contact angles on various inert",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "Figure 4e",
+        "caption": "presents a comparative assessment of the methanol",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "FIGURE 6",
+        "caption": "Investigation of the role of water and the reaction mechanism. (a) XRD patterns of reduced Z/C, water-treated Z/C, and water-treated",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "Figure 6f",
+        "caption": "demonstrating a direct correlation. This indicated",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "section_id": "sec:model"
+      },
+      {
+        "id": "FIGURE 7",
+        "caption": "Schematic illustration of the hydrophobic properties and",
+        "page": 12,
+        "pages": [
+          12
+        ],
+        "section_id": "sec:model"
+      }
+    ],
+    "tables": []
+  },
+  "math_index": [
+    {
+      "text": "utilized Cu K α radiation ( λ = 1.542Å), operating at 40 kV and",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 3
+    },
+    {
+      "text": "Con vCO2 =",
+      "section_id": "sec:model",
+      "page_start": 3,
+      "page_end": 12
+    },
+    {
+      "text": "Se lCH3 OH =",
+      "section_id": "sec:model",
+      "page_start": 3,
+      "page_end": 12
+    },
+    {
+      "text": "ST YCH3 OH =",
+      "section_id": "sec:model",
+      "page_start": 3,
+      "page_end": 12
+    },
+    {
+      "text": "area < 5 m2 g− 1 ), the overall specific surface area of the com-",
+      "section_id": "sec:model",
+      "page_start": 3,
+      "page_end": 12
+    },
+    {
+      "text": "PDVB (water contact angle = 150.1◦), CNTs (130.0◦), PTFE",
+      "section_id": "sec:model",
+      "page_start": 3,
+      "page_end": 12
+    },
+    {
+      "text": "symmetric resonance signal at g = 2.003, which is characteristic",
+      "section_id": "sec:model",
+      "page_start": 3,
+      "page_end": 12
+    }
+  ],
+  "appendix_index": {
+    "appendix_detected": false,
+    "start_page": null,
+    "sections": [],
+    "figure_captions": [],
+    "table_captions": []
+  },
+  "language_hint": "en",
+  "text_hash_sha256": "d0d9f9023ae2f872d97ad443b27b861929d86269c4ae7475a3b83021515fccf4"
+}

@@ -1,0 +1,4184 @@
+{
+  "status": "ok",
+  "script": "build_synthesis_bundle.py",
+  "paper_id": "title:304788133dc6",
+  "title": "Non-Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2",
+  "metadata": {
+    "title": "Non-Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2",
+    "translated_title": "",
+    "authors": [
+      "Dingran Wang",
+      "Bingyan Sun",
+      "Keran Wang",
+      "Di Fu"
+    ],
+    "affiliations": [
+      "State Key Laboratory of Clean Energy Utilization Zhejiang University Hangzhou P. R. China",
+      "Low Carbon Research Center State Power Investment Corporation Research Institute Beijing P. R. China"
+    ],
+    "year": "2024",
+    "venue": "Advanced Science",
+    "doi": "10.1002/advs.202523915",
+    "source_url": "https://doi.org/10.1002/advs.202523915",
+    "abstract": "ABSTRACT CO 2 hydrogenation to green methanol using renewable hydrogen offers a promising approach for achieving a sustainable carbon cycle. Among various catalyst designs, inverse catalysts have attracted growing interest due to their unique structural advantages. However, the performance of inverse catalysts, such as ZrO 2 /Cu, is hindered by their hydrophilic nature, while the systematic investigations into their surface wettability remain rare. In this study, we report a non‐destructive hydrophobic modification strategy for ZrO 2 /Cu catalyst through physical mixing with polydivinylbenzene (PDVB). The optimized ZrO 2 /Cu‐PDVB (1:1 mass ratio) catalyst achieves a methanol space‐time yield of 920.10 mg CH3OH g cat − 1 h − 1 under mild conditions, outperforming the unmodified catalyst by 30%. Additionally, the optimized catalyst also demonstrates outstanding 200 h thermal stability. In situ DRIFTS and related analyses reveal that the PDVB effectively promotes water desorption and diffusion, alleviating its negative impact on the rate‐determining step of formate hydrogenation. This also preserves the size, metallic state of Cu particles, and the abundance of oxygen vacancies, crucial for maintaining the active ZrO x ‐Cu interface. This work presents a simple, scalable method for adjusting the local microenvironment of inverse catalysts, highlighting the critical yet underexplored role of hydrophobic surface engineering in optimizing water‐sensitive catalytic systems.",
+    "arxiv_id": "",
+    "zotero_key": "",
+    "metadata_sources": [
+      "seed_record",
+      "crossref"
+    ],
+    "identity_confidence": "high",
+    "identity_confidence_reasons": [
+      "doi_present"
+    ]
+  },
+  "evidence_quality": "medium",
+  "coverage": {
+    "language_hint": "en",
+    "section_extraction_coverage": {
+      "coverage_status": "partial",
+      "recognized_sections": [
+        "preamble",
+        "abstract",
+        "introduction",
+        "method",
+        "conclusion"
+      ],
+      "core_sections_found": [
+        "introduction",
+        "method"
+      ],
+      "missing_core_sections": [
+        "experiment"
+      ],
+      "section_text_chars": {
+        "preamble": 672,
+        "abstract": 1474,
+        "introduction": 9883,
+        "method": 43883,
+        "conclusion": 2319
+      },
+      "fallback_sections": []
+    },
+    "pdf_coverage": {
+      "total_pages": 15,
+      "text_max_pages": 32,
+      "text_pages_scanned": 15,
+      "truncated_due_to_page_limit": false,
+      "appendix_detected": false,
+      "appendix_start_page": null,
+      "references_start_page": 13,
+      "section_stop_reason": "acknowledgments",
+      "section_stop_page": 12
+    },
+    "source_coverage": {
+      "total_pages": 15,
+      "text_max_pages": null,
+      "text_pages_extracted": 15,
+      "text_pages_scanned": 15,
+      "text_truncated": false,
+      "truncated_due_to_page_limit": false,
+      "appendix_detected": false,
+      "appendix_start_page": null,
+      "references_start_page": 13
+    },
+    "source_manifest": {
+      "raw_sections_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_raw_sections.jsonl",
+      "full_text_md_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_full_text.md",
+      "section_count": 7,
+      "page_count": 15,
+      "text_hash_sha256": "d0d9f9023ae2f872d97ad443b27b861929d86269c4ae7475a3b83021515fccf4"
+    },
+    "appendix_evidence_counts": {
+      "ablation": 0,
+      "implementation_details": 0,
+      "dataset_details": 0,
+      "extra_results": 0,
+      "qualitative_examples": 0
+    },
+    "extraction_failures": [],
+    "asset_coverage": {
+      "total_pages": 15,
+      "asset_max_pages": 40,
+      "asset_pages_scanned": 15,
+      "truncated_due_to_asset_page_limit": false
+    },
+    "figure_quality_summary": {
+      "usable": 7,
+      "review": 0,
+      "reject": 4,
+      "unknown": 0
+    },
+    "truncation_warnings": [],
+    "identity_confidence": "high",
+    "identity_confidence_reasons": [
+      "doi_present"
+    ]
+  },
+  "source_manifest": {
+    "paper_id": "title:304788133dc6",
+    "title": "Non-Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2",
+    "source_kind": "pdf_text",
+    "raw_sections_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_raw_sections.jsonl",
+    "full_text_md_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_full_text.md",
+    "pdf": {
+      "path": "D:\\.cloude code\\文献阅读\\Non‐Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2.pdf",
+      "total_pages": 15,
+      "text_pages_extracted": 15,
+      "text_max_pages": null,
+      "text_truncated": false
+    },
+    "coverage": {
+      "total_pages": 15,
+      "text_max_pages": null,
+      "text_pages_extracted": 15,
+      "text_pages_scanned": 15,
+      "text_truncated": false,
+      "truncated_due_to_page_limit": false,
+      "appendix_detected": false,
+      "appendix_start_page": null,
+      "references_start_page": 13
+    }
+  },
+  "source_index": {
+    "raw_sections_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_raw_sections.jsonl",
+    "full_text_md_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_full_text.md",
+    "sections": [
+      {
+        "section_id": "sec:preamble",
+        "kind": "preamble",
+        "title": "preamble",
+        "page_start": 1,
+        "page_end": 1,
+        "char_count": 672,
+        "text_hash_sha256": "f6ac8efd16db92d4a9553efe59a4b1cd161903d08c1d7303b4f9d55e872ddc22"
+      },
+      {
+        "section_id": "sec:abstract",
+        "kind": "abstract",
+        "title": "ABSTRACT",
+        "page_start": 1,
+        "page_end": 1,
+        "char_count": 1474,
+        "text_hash_sha256": "90beb0fd50ac08ce5ecf5d78e3400d57c45c5fcad33801f803481317f5512f28"
+      },
+      {
+        "section_id": "sec:introduction",
+        "kind": "introduction",
+        "title": "Introduction",
+        "page_start": 1,
+        "page_end": 3,
+        "char_count": 9883,
+        "text_hash_sha256": "d3648a17d887c1624a50646ee8c6555b4779853222b712c5bd40be398e7ec37d"
+      },
+      {
+        "section_id": "sec:model",
+        "kind": "method",
+        "title": "model.",
+        "page_start": 3,
+        "page_end": 12,
+        "char_count": 43883,
+        "text_hash_sha256": "0f8c514ee8bb6fb3b1666693594c7bc34ff3a219ea47b031396884613d9e536a"
+      },
+      {
+        "section_id": "sec:conclusions",
+        "kind": "conclusion",
+        "title": "Conclusions",
+        "page_start": 12,
+        "page_end": 12,
+        "char_count": 2319,
+        "text_hash_sha256": "4bc420450aed22c6b973255332173597c4b76054bac83651ca4f821b0c1f7df9"
+      },
+      {
+        "section_id": "sec:acknowledgements",
+        "kind": "acknowledgments",
+        "title": "Acknowledgements",
+        "page_start": 12,
+        "page_end": 13,
+        "char_count": 791,
+        "text_hash_sha256": "a036440f5610fad54e9120401b57aebadbe950fbba2a16a8c21403beb13f897f"
+      },
+      {
+        "section_id": "sec:references",
+        "kind": "references",
+        "title": "References",
+        "page_start": 13,
+        "page_end": 15,
+        "char_count": 18989,
+        "text_hash_sha256": "ccdbdbabda4b02d797bb337bb1f192aa6127d87a7dcba1aaf13966af7b9d9492"
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "char_count": 4198,
+        "section_ids": [
+          "sec:preamble",
+          "sec:abstract",
+          "sec:introduction"
+        ]
+      },
+      {
+        "page": 2,
+        "char_count": 6970,
+        "section_ids": [
+          "sec:introduction"
+        ]
+      },
+      {
+        "page": 3,
+        "char_count": 6114,
+        "section_ids": [
+          "sec:introduction",
+          "sec:model"
+        ]
+      },
+      {
+        "page": 4,
+        "char_count": 3337,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 5,
+        "char_count": 7676,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 6,
+        "char_count": 2542,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 7,
+        "char_count": 4228,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 8,
+        "char_count": 2004,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 9,
+        "char_count": 5641,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 10,
+        "char_count": 2437,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 11,
+        "char_count": 7857,
+        "section_ids": [
+          "sec:model"
+        ]
+      },
+      {
+        "page": 12,
+        "char_count": 5935,
+        "section_ids": [
+          "sec:model",
+          "sec:conclusions",
+          "sec:acknowledgements"
+        ]
+      },
+      {
+        "page": 13,
+        "char_count": 7643,
+        "section_ids": [
+          "sec:acknowledgements",
+          "sec:references"
+        ]
+      },
+      {
+        "page": 14,
+        "char_count": 7893,
+        "section_ids": [
+          "sec:references"
+        ]
+      },
+      {
+        "page": 15,
+        "char_count": 3608,
+        "section_ids": [
+          "sec:references"
+        ]
+      }
+    ],
+    "captions": {
+      "figures": [
+        {
+          "id": "FIGURE 1",
+          "caption": "Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performance",
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "Figure S3",
+          "caption": "demonstrating the distinct appearances of each com-",
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "FIGURE 2",
+          "caption": "Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HRTEM, and EDS mapping images of Z/C",
+          "page": 6,
+          "pages": [
+            6
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "FIGURE 3",
+          "caption": "Hydrophobicity characterization of Z/C-P (1:1) catalyst and PDVB. (a) Water adsorption-desorption analysis and (b) H2 O-TPD-mass",
+          "page": 7,
+          "pages": [
+            7
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "Figure 3a",
+          "caption": "[ 52, 53 ]. In summary, these results clearly demonstrated",
+          "page": 7,
+          "pages": [
+            7
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "Figure 3c",
+          "caption": "illustrates the inherent hydrophobic nature of PDVB.",
+          "page": 7,
+          "pages": [
+            7
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "FIGURE 4",
+          "caption": "Stability and outstanding performance of Z/C-P (1:1). (a) The performance of 200 h stability test of Z/C-P (1:1) catalyst. (b) 13 C NMR",
+          "page": 8,
+          "pages": [
+            8
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "Figure 4a",
+          "caption": "the catalytic performance remained stable throughout",
+          "page": 8,
+          "pages": [
+            8
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "FIGURE 5",
+          "caption": "Evaluation of physically mixed Z/C catalyst with inert materials of varying wettability. (a) Water droplet contact angles on various inert",
+          "page": 9,
+          "pages": [
+            9
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "Figure 4e",
+          "caption": "presents a comparative assessment of the methanol",
+          "page": 9,
+          "pages": [
+            9
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "FIGURE 6",
+          "caption": "Investigation of the role of water and the reaction mechanism. (a) XRD patterns of reduced Z/C, water-treated Z/C, and water-treated",
+          "page": 10,
+          "pages": [
+            10
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "Figure 6f",
+          "caption": "demonstrating a direct correlation. This indicated",
+          "page": 11,
+          "pages": [
+            11
+          ],
+          "section_id": "sec:model"
+        },
+        {
+          "id": "FIGURE 7",
+          "caption": "Schematic illustration of the hydrophobic properties and",
+          "page": 12,
+          "pages": [
+            12
+          ],
+          "section_id": "sec:model"
+        }
+      ],
+      "tables": []
+    },
+    "math_index": [
+      {
+        "text": "utilized Cu K α radiation ( λ = 1.542Å), operating at 40 kV and",
+        "section_id": "sec:introduction",
+        "page_start": 1,
+        "page_end": 3
+      },
+      {
+        "text": "Con vCO2 =",
+        "section_id": "sec:model",
+        "page_start": 3,
+        "page_end": 12
+      },
+      {
+        "text": "Se lCH3 OH =",
+        "section_id": "sec:model",
+        "page_start": 3,
+        "page_end": 12
+      },
+      {
+        "text": "ST YCH3 OH =",
+        "section_id": "sec:model",
+        "page_start": 3,
+        "page_end": 12
+      },
+      {
+        "text": "area < 5 m2 g− 1 ), the overall specific surface area of the com-",
+        "section_id": "sec:model",
+        "page_start": 3,
+        "page_end": 12
+      },
+      {
+        "text": "PDVB (water contact angle = 150.1◦), CNTs (130.0◦), PTFE",
+        "section_id": "sec:model",
+        "page_start": 3,
+        "page_end": 12
+      },
+      {
+        "text": "symmetric resonance signal at g = 2.003, which is characteristic",
+        "section_id": "sec:model",
+        "page_start": 3,
+        "page_end": 12
+      }
+    ],
+    "appendix_index": {
+      "appendix_detected": false,
+      "start_page": null,
+      "sections": [],
+      "figure_captions": [],
+      "table_captions": []
+    },
+    "language_hint": "en",
+    "text_hash_sha256": "d0d9f9023ae2f872d97ad443b27b861929d86269c4ae7475a3b83021515fccf4"
+  },
+  "references": {
+    "candidates": [
+      {
+        "raw_text": "CO/CO2 on Cu/CeO2 ,” Acs Catalysis 10 (2020): 11532–11544.",
+        "display_text": "CO/CO2 on Cu/CeO2 ,” Acs Catalysis 10 (2020): 11532–11544.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "(2024): 100985.",
+        "display_text": "(2024): 100985.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "the American Chemical Society 137 (2015): 8676–8679.",
+        "display_text": "the American Chemical Society 137 (2015): 8676–8679.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Society Reviews 43 (2014): 7982–7994.",
+        "display_text": "Society Reviews 43 (2014): 7982–7994.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Communications 11 (2020): 5767.",
+        "display_text": "Communications 11 (2020): 5767.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "(2020): 19620–19641.",
+        "display_text": "(2020): 19620–19641.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "(2021): 7780–7819.",
+        "display_text": "(2021): 7780–7819.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Chemical Reviews 124 (2024): 4543–4678.",
+        "display_text": "Chemical Reviews 124 (2024): 4543–4678.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Synthesis Over Cu/ZnO/Al2 O3 Industrial Catalysts,” Science 336 (2012):",
+        "display_text": "Synthesis Over Cu/ZnO/Al2 O3 Industrial Catalysts,” Science 336 (2012):",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Environmental 152–153 (2014): 152–161.",
+        "display_text": "Environmental 152–153 (2014): 152–161.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "(2022): 818–831.",
+        "display_text": "(2022): 818–831.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "(2024): 123656.",
+        "display_text": "(2024): 123656.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Catalysis,” Chemical Reviews 120 (2020): 7984–8034.",
+        "display_text": "Catalysis,” Chemical Reviews 120 (2020): 7984–8034.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Hydrogenation to Methanol,” Chemical Society Reviews 49 (2020): 1385–",
+        "display_text": "Hydrogenation to Methanol,” Chemical Society Reviews 49 (2020): 1385–",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "& Engineering Chemistry Research 58 (2019) 9030–9037.",
+        "display_text": "& Engineering Chemistry Research 58 (2019) 9030–9037.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "tion to Methanol,” Industrial & Engineering Chemistry Research 58 (2019):",
+        "display_text": "tion to Methanol,” Industrial & Engineering Chemistry Research 58 (2019):",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "International Edition 56 (2017): 2318–2323.",
+        "display_text": "International Edition 56 (2017): 2318–2323.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Engineering Journal 470 (2023): 144006.",
+        "display_text": "Engineering Journal 470 (2023): 144006.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "International Edition 61 (2022): 202202330.",
+        "display_text": "International Edition 61 (2022): 202202330.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      },
+      {
+        "raw_text": "Acs Catalysis 14 (2024): 7136–7148.",
+        "display_text": "Acs Catalysis 14 (2024): 7136–7148.",
+        "page_hint": "p. 13",
+        "doi": "",
+        "arxiv_id": "",
+        "wikilink": "",
+        "vault_target": "",
+        "match_status": "vault_unavailable",
+        "match_reason": "none"
+      }
+    ]
+  },
+  "figure_plan": {
+    "paper_id": "title:304788133dc6",
+    "figures": [
+      {
+        "id": "FIGURE 1",
+        "caption": "Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performance",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_004_fig_figure_1.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+          "width": 1434,
+          "height": 1267,
+          "size_bytes": 1052733,
+          "label": "FIGURE 1",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.506224,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.838422,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 401,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 4,
+            "score": 8,
+            "matched_terms": [
+              "figure 1",
+              "catalyst",
+              "preparation",
+              "characterization",
+              "performance",
+              "evaluation"
+            ],
+            "snippet": "FIGURE 1 Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram",
+            "images": [
+              {
+                "filename": "page_004_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_img_01.jpeg",
+                "width": 2050,
+                "height": 1674,
+                "size_bytes": 430328
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_figure_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+                "width": 1434,
+                "height": 1267,
+                "size_bytes": 1052733,
+                "label": "FIGURE 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.506224,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.838422,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 401,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_004_fig_figure_s3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_s3.png",
+                "width": 1653,
+                "height": 703,
+                "size_bytes": 240627,
+                "label": "Figure S3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.3235,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 1647,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 825,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 3,
+            "matched_terms": [
+              "catalyst",
+              "characterization",
+              "performance"
+            ],
+            "snippet": "FIGURE 2 Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HRTEM, and EDS mapping images of Z/C and Z/C-P (1:1) catalysts. (b) Water drop",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_img_01.jpeg",
+                "width": 2050,
+                "height": 1923,
+                "size_bytes": 629279
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_figure_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+                "width": 1434,
+                "height": 1494,
+                "size_bytes": 1865709,
+                "label": "FIGURE 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.596566,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.817068,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 603,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 8,
+            "score": 3,
+            "matched_terms": [
+              "catalyst",
+              "characterization",
+              "performance"
+            ],
+            "snippet": "ng performance of Z/C-P (1:1). (a) The performance of 200 h stability test of Z/C-P (1:1) catalyst. (b) 13 C NMR spectra of the as-synthesized and the spent PDVB components. (c) TGA-DSC cu",
+            "images": [
+              {
+                "filename": "page_008_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_img_01.jpeg",
+                "width": 1750,
+                "height": 2128,
+                "size_bytes": 378642
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_figure_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4.png",
+                "width": 1434,
+                "height": 1602,
+                "size_bytes": 728265,
+                "label": "FIGURE 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.639623,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.719857,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 480,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_008_fig_figure_4a.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4a.png",
+                "width": 1653,
+                "height": 275,
+                "size_bytes": 94939,
+                "label": "Figure 4a",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.126981,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 967,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 322,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "FIGURE 2",
+        "caption": "Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HRTEM, and EDS mapping images of Z/C",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_006_fig_figure_2.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+          "width": 1434,
+          "height": 1494,
+          "size_bytes": 1865709,
+          "label": "FIGURE 2",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.596566,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.817068,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 603,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 6,
+            "score": 8,
+            "matched_terms": [
+              "figure 2",
+              "characterization",
+              "performance",
+              "comparison",
+              "catalysts",
+              "hrtem"
+            ],
+            "snippet": "FIGURE 2 Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HR",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_img_01.jpeg",
+                "width": 2050,
+                "height": 1923,
+                "size_bytes": 629279
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_figure_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+                "width": 1434,
+                "height": 1494,
+                "size_bytes": 1865709,
+                "label": "FIGURE 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.596566,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.817068,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 603,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "figure 2",
+              "characterization",
+              "comparison",
+              "catalysts"
+            ],
+            "snippet": "he Hydrophobic Mechanism of Z/C-P (1:1) and PDVB Based on the contact angle measurements (Figure 2c ), the Z/C- P(1:1) catalyst exhibited significantly enhanced hydrophobicity. We hypothes",
+            "images": [
+              {
+                "filename": "page_007_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_img_01.jpeg",
+                "width": 1500,
+                "height": 1184,
+                "size_bytes": 256493
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_figure_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3.png",
+                "width": 1434,
+                "height": 940,
+                "size_bytes": 869071,
+                "label": "FIGURE 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.375699,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.584408,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 433,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_figure_3a.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3a.png",
+                "width": 1653,
+                "height": 298,
+                "size_bytes": 77064,
+                "label": "Figure 3a",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.13751,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 492,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 296,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 4,
+            "score": 3,
+            "matched_terms": [
+              "characterization",
+              "performance",
+              "catalysts"
+            ],
+            "snippet": "FIGURE 1 Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performanc",
+            "images": [
+              {
+                "filename": "page_004_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_img_01.jpeg",
+                "width": 2050,
+                "height": 1674,
+                "size_bytes": 430328
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_figure_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+                "width": 1434,
+                "height": 1267,
+                "size_bytes": 1052733,
+                "label": "FIGURE 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.506224,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.838422,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 401,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_004_fig_figure_s3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_s3.png",
+                "width": 1653,
+                "height": 703,
+                "size_bytes": 240627,
+                "label": "Figure S3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.3235,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 1647,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 825,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "FIGURE 4",
+        "caption": "Stability and outstanding performance of Z/C-P (1:1). (a) The performance of 200 h stability test of Z/C-P (1:1) catalyst. (b) 13 C NMR",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_008_fig_figure_4.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4.png",
+          "width": 1434,
+          "height": 1602,
+          "size_bytes": 728265,
+          "label": "FIGURE 4",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.639623,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.719857,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 480,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 8,
+            "score": 8,
+            "matched_terms": [
+              "figure 4",
+              "stability",
+              "outstanding",
+              "performance",
+              "test",
+              "catalyst"
+            ],
+            "snippet": "FIGURE 4 Stability and outstanding performance of Z/C-P (1:1). (a) The performance of 200 h stabil",
+            "images": [
+              {
+                "filename": "page_008_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_img_01.jpeg",
+                "width": 1750,
+                "height": 2128,
+                "size_bytes": 378642
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_figure_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4.png",
+                "width": 1434,
+                "height": 1602,
+                "size_bytes": 728265,
+                "label": "FIGURE 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.639623,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.719857,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 480,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_008_fig_figure_4a.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4a.png",
+                "width": 1653,
+                "height": 275,
+                "size_bytes": 94939,
+                "label": "Figure 4a",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.126981,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 967,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 322,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 9,
+            "score": 8,
+            "matched_terms": [
+              "figure 4",
+              "stability",
+              "performance",
+              "catalyst"
+            ],
+            "snippet": "ion conditions, supporting its practical applicability for long-term methanol production. Figure 4e presents a comparative assessment of the methanol productivity and CO2 conversion across",
+            "images": [
+              {
+                "filename": "page_009_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_img_01.jpeg",
+                "width": 1500,
+                "height": 654,
+                "size_bytes": 112364
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_figure_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+                "width": 1434,
+                "height": 552,
+                "size_bytes": 286057,
+                "label": "FIGURE 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.220732,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.549669,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 240,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "stability",
+              "outstanding",
+              "performance",
+              "catalyst"
+            ],
+            "snippet": "by 30%. Additionally, the optimized catalyst also demonstrates outstanding 200 h thermal stability. In situ DRIFTS and related analyses reveal that the PDVB effectively promotes water deso",
+            "images": [
+              {
+                "filename": "page_001_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_01.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 156
+              },
+              {
+                "filename": "page_001_img_02.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_02.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 4202
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Figure 3a",
+        "caption": "[ 52, 53 ]. In summary, these results clearly demonstrated",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_007_fig_figure_3a.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3a.png",
+          "width": 1653,
+          "height": 298,
+          "size_bytes": 77064,
+          "label": "Figure 3a",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "reject",
+            "quality_reason_codes": [
+              "large_text_block_suspected",
+              "low_visual_body_ratio"
+            ],
+            "page_coverage_ratio": 0.13751,
+            "visual_rect_count": 0,
+            "visual_body_ratio": 0.0,
+            "paragraph_text_chars": 492,
+            "table_body_rows": 0,
+            "caption_text_chars": 296,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "reject_visual_quality"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "figure 3a",
+              "summary",
+              "these",
+              "clearly",
+              "demonstrated"
+            ],
+            "snippet": "lating local dehydration through rapid water adsorption– desorption dynamics. As shown in Figure 3a , the amount of water vapor adsorbed under varying partial pressures was quantified. The",
+            "images": [
+              {
+                "filename": "page_007_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_img_01.jpeg",
+                "width": 1500,
+                "height": 1184,
+                "size_bytes": 256493
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_figure_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3.png",
+                "width": 1434,
+                "height": 940,
+                "size_bytes": 869071,
+                "label": "FIGURE 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.375699,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.584408,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 433,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_figure_3a.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3a.png",
+                "width": 1653,
+                "height": 298,
+                "size_bytes": 77064,
+                "label": "Figure 3a",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.13751,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 492,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 296,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 9,
+            "score": 3,
+            "matched_terms": [
+              "summary",
+              "these",
+              "clearly",
+              "demonstrated"
+            ],
+            "snippet": "ity mitigates water-induced deactiva- tion and preserves more accessible active sites. In summary, these findings demonstrated the structural and functional stability of the Z/C-P (1:1) c",
+            "images": [
+              {
+                "filename": "page_009_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_img_01.jpeg",
+                "width": 1500,
+                "height": 654,
+                "size_bytes": 112364
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_figure_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+                "width": 1434,
+                "height": 552,
+                "size_bytes": 286057,
+                "label": "FIGURE 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.220732,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.549669,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 240,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 12,
+            "score": 3,
+            "matched_terms": [
+              "these",
+              "clearly",
+              "demonstrated"
+            ],
+            "snippet": "of key intermediates over time, which can provide time-dependent structural evolution of these intermediates to clarify the mechanistic implications. As shown in Figure 6h , upon rapid",
+            "images": [
+              {
+                "filename": "page_012_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_img_01.png",
+                "width": 1000,
+                "height": 804,
+                "size_bytes": 502735
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_012_fig_figure_7.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_fig_figure_7.png",
+                "width": 709,
+                "height": 652,
+                "size_bytes": 258941,
+                "label": "FIGURE 7",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.128881,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.771551,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 114,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Figure 4a",
+        "caption": "the catalytic performance remained stable throughout",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_008_fig_figure_4a.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4a.png",
+          "width": 1653,
+          "height": 275,
+          "size_bytes": 94939,
+          "label": "Figure 4a",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "reject",
+            "quality_reason_codes": [
+              "large_text_block_suspected",
+              "low_visual_body_ratio"
+            ],
+            "page_coverage_ratio": 0.126981,
+            "visual_rect_count": 0,
+            "visual_body_ratio": 0.0,
+            "paragraph_text_chars": 967,
+            "table_body_rows": 0,
+            "caption_text_chars": 322,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "reject_visual_quality"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 8,
+            "score": 8,
+            "matched_terms": [
+              "figure 4a",
+              "catalytic",
+              "performance",
+              "remained",
+              "stable",
+              "throughout"
+            ],
+            "snippet": "(1:1) catalyst, a 200 h test was conducted under typical reaction conditions. As shown in Figure 4a , the catalytic performance remained stable throughout the duration of the test, indicati",
+            "images": [
+              {
+                "filename": "page_008_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_img_01.jpeg",
+                "width": 1750,
+                "height": 2128,
+                "size_bytes": 378642
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_figure_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4.png",
+                "width": 1434,
+                "height": 1602,
+                "size_bytes": 728265,
+                "label": "FIGURE 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.639623,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.719857,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 480,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_008_fig_figure_4a.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4a.png",
+                "width": 1653,
+                "height": 275,
+                "size_bytes": 94939,
+                "label": "Figure 4a",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.126981,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 967,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 322,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 4,
+            "score": 3,
+            "matched_terms": [
+              "catalytic",
+              "performance",
+              "remained"
+            ],
+            "snippet": "mixing involved blending Z/C and PDVB powders and subsequently granulating. Finally, the catalytic performance was assessed in a multi-channel fixed-bed reactor. As shown in Figure 1b , XR",
+            "images": [
+              {
+                "filename": "page_004_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_img_01.jpeg",
+                "width": 2050,
+                "height": 1674,
+                "size_bytes": 430328
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_figure_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+                "width": 1434,
+                "height": 1267,
+                "size_bytes": 1052733,
+                "label": "FIGURE 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.506224,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.838422,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 401,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_004_fig_figure_s3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_s3.png",
+                "width": 1653,
+                "height": 703,
+                "size_bytes": 240627,
+                "label": "Figure S3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.3235,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 1647,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 825,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 9,
+            "score": 3,
+            "matched_terms": [
+              "catalytic",
+              "performance",
+              "remained",
+              "stable"
+            ],
+            "snippet": "of varying wettability. (a) Water droplet contact angles on various inert materials. (b) Catalytic performance of the Z/C catalyst mixed with various inert materials. patterns of the reduc",
+            "images": [
+              {
+                "filename": "page_009_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_img_01.jpeg",
+                "width": 1500,
+                "height": 654,
+                "size_bytes": 112364
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_figure_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+                "width": 1434,
+                "height": 552,
+                "size_bytes": 286057,
+                "label": "FIGURE 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.220732,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.549669,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 240,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "FIGURE 3",
+        "caption": "Hydrophobicity characterization of Z/C-P (1:1) catalyst and PDVB. (a) Water adsorption-desorption analysis and (b) H2 O-TPD-mass",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_007_fig_figure_3.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3.png",
+          "width": 1434,
+          "height": 940,
+          "size_bytes": 869071,
+          "label": "FIGURE 3",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.375699,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.584408,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 433,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "figure 3",
+              "hydrophobicity",
+              "characterization",
+              "catalyst",
+              "pdvb",
+              "water"
+            ],
+            "snippet": "FIGURE 3 Hydrophobicity characterization of Z/C-P (1:1) catalyst and PDVB. (a) Water adsorption-de",
+            "images": [
+              {
+                "filename": "page_007_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_img_01.jpeg",
+                "width": 1500,
+                "height": 1184,
+                "size_bytes": 256493
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_figure_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3.png",
+                "width": 1434,
+                "height": 940,
+                "size_bytes": 869071,
+                "label": "FIGURE 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.375699,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.584408,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 433,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_figure_3a.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3a.png",
+                "width": 1653,
+                "height": 298,
+                "size_bytes": 77064,
+                "label": "Figure 3a",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.13751,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 492,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 296,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "catalyst",
+              "pdvb",
+              "water"
+            ],
+            "snippet": "w.advancedscience.com RESEARCH ARTICLE Non-Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2 Dingran Wang1 Bingyan Sun1 Keran Wang1 Di Fu2 Ting Fan2",
+            "images": [
+              {
+                "filename": "page_001_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_01.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 156
+              },
+              {
+                "filename": "page_001_img_02.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_02.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 4202
+              }
+            ],
+            "figure_assets": []
+          },
+          {
+            "page_number": 4,
+            "score": 3,
+            "matched_terms": [
+              "characterization",
+              "catalyst",
+              "pdvb"
+            ],
+            "snippet": "FIGURE 1 Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performanc",
+            "images": [
+              {
+                "filename": "page_004_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_img_01.jpeg",
+                "width": 2050,
+                "height": 1674,
+                "size_bytes": 430328
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_figure_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+                "width": 1434,
+                "height": 1267,
+                "size_bytes": 1052733,
+                "label": "FIGURE 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.506224,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.838422,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 401,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_004_fig_figure_s3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_s3.png",
+                "width": 1653,
+                "height": 703,
+                "size_bytes": 240627,
+                "label": "Figure S3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.3235,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 1647,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 825,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "FIGURE 5",
+        "caption": "Evaluation of physically mixed Z/C catalyst with inert materials of varying wettability. (a) Water droplet contact angles on various inert",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_009_fig_figure_5.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+          "width": 1434,
+          "height": 552,
+          "size_bytes": 286057,
+          "label": "FIGURE 5",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.220732,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.549669,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 240,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 9,
+            "score": 8,
+            "matched_terms": [
+              "figure 5",
+              "evaluation",
+              "physically",
+              "mixed",
+              "catalyst",
+              "inert"
+            ],
+            "snippet": "FIGURE 5 Evaluation of physically mixed Z/C catalyst with inert materials of varying wettability.",
+            "images": [
+              {
+                "filename": "page_009_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_img_01.jpeg",
+                "width": 1500,
+                "height": 654,
+                "size_bytes": 112364
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_figure_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+                "width": 1434,
+                "height": 552,
+                "size_bytes": 286057,
+                "label": "FIGURE 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.220732,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.549669,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 240,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 4,
+            "score": 3,
+            "matched_terms": [
+              "evaluation",
+              "physically",
+              "mixed",
+              "catalyst"
+            ],
+            "snippet": "FIGURE 1 Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performance testing. (b) XRD patterns",
+            "images": [
+              {
+                "filename": "page_004_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_img_01.jpeg",
+                "width": 2050,
+                "height": 1674,
+                "size_bytes": 430328
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_figure_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+                "width": 1434,
+                "height": 1267,
+                "size_bytes": 1052733,
+                "label": "FIGURE 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.506224,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.838422,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 401,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_004_fig_figure_s3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_s3.png",
+                "width": 1653,
+                "height": 703,
+                "size_bytes": 240627,
+                "label": "Figure S3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.3235,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 1647,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 825,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 3,
+            "matched_terms": [
+              "physically",
+              "mixed",
+              "catalyst",
+              "inert"
+            ],
+            "snippet": "catalytic component. In Group IV, where Z/C and PDVB were pelletized separately and then physically mixed in the reactor bed, the catalyst achieved the CO2 conversion and methanol productiv",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_img_01.jpeg",
+                "width": 2050,
+                "height": 1923,
+                "size_bytes": 629279
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_figure_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+                "width": 1434,
+                "height": 1494,
+                "size_bytes": 1865709,
+                "label": "FIGURE 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.596566,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.817068,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 603,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "FIGURE 6",
+        "caption": "Investigation of the role of water and the reaction mechanism. (a) XRD patterns of reduced Z/C, water-treated Z/C, and water-treated",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_010_fig_figure_6.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_fig_figure_6.png",
+          "width": 1434,
+          "height": 1570,
+          "size_bytes": 1082628,
+          "label": "FIGURE 6",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.627242,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.804393,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 778,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 10,
+            "score": 8,
+            "matched_terms": [
+              "figure 6",
+              "investigation",
+              "role",
+              "water",
+              "reaction",
+              "mechanism"
+            ],
+            "snippet": "FIGURE 6 Investigation of the role of water and the reaction mechanism. (a) XRD patterns of reduce",
+            "images": [
+              {
+                "filename": "page_010_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_img_01.jpeg",
+                "width": 2050,
+                "height": 1990,
+                "size_bytes": 519607
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_010_fig_figure_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_fig_figure_6.png",
+                "width": 1434,
+                "height": 1570,
+                "size_bytes": 1082628,
+                "label": "FIGURE 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.627242,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.804393,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 778,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 11,
+            "score": 8,
+            "matched_terms": [
+              "figure 6",
+              "water",
+              "reaction",
+              "mechanism"
+            ],
+            "snippet": "for the adsorption and activation of CO2 [ 20, 67–69 ]. The O 1s XPS spectra, as shown in Figure 6d , exhibit peaks at 530.1, 531.7, and 532.8 eV, corre- sponding to lattice O atoms (Oα),",
+            "images": [],
+            "figure_assets": [
+              {
+                "filename": "page_011_fig_figure_6f.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_011_fig_figure_6f.png",
+                "width": 1653,
+                "height": 1101,
+                "size_bytes": 391115,
+                "label": "Figure 6f",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.506675,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 6948,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 811,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 12,
+            "score": 8,
+            "matched_terms": [
+              "figure 6",
+              "investigation",
+              "water",
+              "reaction",
+              "mechanism"
+            ],
+            "snippet": "ral evolution of these intermediates to clarify the mechanistic implications. As shown in Figure 6h , upon rapid exposure to the reaction atmosphere, the typical HCOO* and CH3 O* intermedi",
+            "images": [
+              {
+                "filename": "page_012_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_img_01.png",
+                "width": 1000,
+                "height": 804,
+                "size_bytes": 502735
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_012_fig_figure_7.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_fig_figure_7.png",
+                "width": 709,
+                "height": 652,
+                "size_bytes": 258941,
+                "label": "FIGURE 7",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.128881,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.771551,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 114,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "FIGURE 7",
+        "caption": "Schematic illustration of the hydrophobic properties and",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_012_fig_figure_7.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_fig_figure_7.png",
+          "width": 709,
+          "height": 652,
+          "size_bytes": 258941,
+          "label": "FIGURE 7",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.128881,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.771551,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 114,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 12,
+            "score": 8,
+            "matched_terms": [
+              "figure 7",
+              "schematic",
+              "illustration",
+              "hydrophobic",
+              "properties"
+            ],
+            "snippet": "FIGURE 7 Schematic illustration of the hydrophobic properties and catalytic mechanism of the Z/C–P",
+            "images": [
+              {
+                "filename": "page_012_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_img_01.png",
+                "width": 1000,
+                "height": 804,
+                "size_bytes": 502735
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_012_fig_figure_7.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_fig_figure_7.png",
+                "width": 709,
+                "height": 652,
+                "size_bytes": 258941,
+                "label": "FIGURE 7",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.128881,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.771551,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 114,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 2,
+            "matched_terms": [
+              "schematic",
+              "hydrophobic"
+            ],
+            "snippet": "1 with varying GHSV. (f) Effect of different mixing methods on catalyst performance. (g) Schematic diagram of the corresponding mixing methods. improvement in catalytic performance at the",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_img_01.jpeg",
+                "width": 2050,
+                "height": 1923,
+                "size_bytes": 629279
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_figure_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+                "width": 1434,
+                "height": 1494,
+                "size_bytes": 1865709,
+                "label": "FIGURE 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.596566,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.817068,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 603,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 11,
+            "score": 2,
+            "matched_terms": [
+              "hydrophobic",
+              "properties"
+            ],
+            "snippet": "y focus on the oxidation of Cu active sites, this work further investigates the impact of hydrophobic modification on oxygen vacancies-a key factor in inverse catalytic interfaces-to provide",
+            "images": [],
+            "figure_assets": [
+              {
+                "filename": "page_011_fig_figure_6f.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_011_fig_figure_6f.png",
+                "width": 1653,
+                "height": 1101,
+                "size_bytes": 391115,
+                "label": "Figure 6f",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.506675,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 6948,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 811,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Figure 3c",
+        "caption": "illustrates the inherent hydrophobic nature of PDVB.",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "candidate_pages": [
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "figure 3c",
+              "illustrates",
+              "inherent",
+              "hydrophobic",
+              "nature",
+              "pdvb"
+            ],
+            "snippet": "r, which was crucial for maintaining active catalytic sites in water-sensitive reactions. Figure 3c illustrates the inherent hydrophobic nature of PDVB. When PDVB was placed in a beaker con",
+            "images": [
+              {
+                "filename": "page_007_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_img_01.jpeg",
+                "width": 1500,
+                "height": 1184,
+                "size_bytes": 256493
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_figure_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3.png",
+                "width": 1434,
+                "height": 940,
+                "size_bytes": 869071,
+                "label": "FIGURE 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.375699,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.584408,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 433,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_figure_3a.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3a.png",
+                "width": 1653,
+                "height": 298,
+                "size_bytes": 77064,
+                "label": "Figure 3a",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.13751,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 492,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 296,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "hydrophobic",
+              "nature",
+              "pdvb"
+            ],
+            "snippet": "Advanced Science www.advancedscience.com RESEARCH ARTICLE Non-Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2 Dingran Wang1 Bingyan Su",
+            "images": [
+              {
+                "filename": "page_001_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_01.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 156
+              },
+              {
+                "filename": "page_001_img_02.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_02.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 4202
+              }
+            ],
+            "figure_assets": []
+          },
+          {
+            "page_number": 4,
+            "score": 2,
+            "matched_terms": [
+              "nature",
+              "pdvb"
+            ],
+            "snippet": "as n-r catalysts. The physically mixed Z/C-P samples also displayed the same metallic signatures, accompa- nied by a broad diffraction peak around 20 ◦, attributed to the presence of am",
+            "images": [
+              {
+                "filename": "page_004_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_img_01.jpeg",
+                "width": 2050,
+                "height": 1674,
+                "size_bytes": 430328
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_figure_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+                "width": 1434,
+                "height": 1267,
+                "size_bytes": 1052733,
+                "label": "FIGURE 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.506224,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.838422,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 401,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_004_fig_figure_s3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_s3.png",
+                "width": 1653,
+                "height": 703,
+                "size_bytes": 240627,
+                "label": "Figure S3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.3235,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 1647,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 825,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "page-proximity-and-caption-cues"
+      },
+      {
+        "id": "Figure 4e",
+        "caption": "presents a comparative assessment of the methanol",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "candidate_pages": [
+          {
+            "page_number": 9,
+            "score": 8,
+            "matched_terms": [
+              "figure 4e",
+              "presents",
+              "comparative",
+              "assessment",
+              "methanol"
+            ],
+            "snippet": "ion conditions, supporting its practical applicability for long-term methanol production. Figure 4e presents a comparative assessment of the methanol productivity and CO2 conversion across",
+            "images": [
+              {
+                "filename": "page_009_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_img_01.jpeg",
+                "width": 1500,
+                "height": 654,
+                "size_bytes": 112364
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_figure_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+                "width": 1434,
+                "height": 552,
+                "size_bytes": 286057,
+                "label": "FIGURE 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.220732,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.549669,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 240,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 2,
+            "matched_terms": [
+              "presents",
+              "methanol"
+            ],
+            "snippet": "nce of oxygen vacancies, crucial for maintaining the active ZrOx -Cu interface. This work presents a simple, scalable method for adjusting the local microenvironment of inverse catalysts,",
+            "images": [
+              {
+                "filename": "page_001_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_01.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 156
+              },
+              {
+                "filename": "page_001_img_02.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_02.png",
+                "width": 228,
+                "height": 45,
+                "size_bytes": 4202
+              }
+            ],
+            "figure_assets": []
+          },
+          {
+            "page_number": 6,
+            "score": 1,
+            "matched_terms": [
+              "methanol"
+            ],
+            "snippet": "S9 . Group I, consisting of Z/C and quartz sand, exhibited a CO2 conversion of 5.11% and methanol selectivity of 83.95%, which was closely similar to the dual-bed configurations. Group II",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_img_01.jpeg",
+                "width": 2050,
+                "height": 1923,
+                "size_bytes": 629279
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_figure_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+                "width": 1434,
+                "height": 1494,
+                "size_bytes": 1865709,
+                "label": "FIGURE 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.596566,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.817068,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 603,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "page-proximity-and-caption-cues"
+      },
+      {
+        "id": "Figure 6f",
+        "caption": "demonstrating a direct correlation. This indicated",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_011_fig_figure_6f.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_011_fig_figure_6f.png",
+          "width": 1653,
+          "height": 1101,
+          "size_bytes": 391115,
+          "label": "Figure 6f",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "reject",
+            "quality_reason_codes": [
+              "large_text_block_suspected",
+              "low_visual_body_ratio"
+            ],
+            "page_coverage_ratio": 0.506675,
+            "visual_rect_count": 0,
+            "visual_body_ratio": 0.0,
+            "paragraph_text_chars": 6948,
+            "table_body_rows": 0,
+            "caption_text_chars": 811,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "reject_visual_quality"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 11,
+            "score": 8,
+            "matched_terms": [
+              "figure 6f",
+              "demonstrating",
+              "direct",
+              "correlation",
+              "indicated"
+            ],
+            "snippet": "e relationship between oxygen vacancy concentration and catalytic performance is shown in Figure 6f , demonstrating a direct correlation. This indicated that oxygen vacancies act as the pri",
+            "images": [],
+            "figure_assets": [
+              {
+                "filename": "page_011_fig_figure_6f.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_011_fig_figure_6f.png",
+                "width": 1653,
+                "height": 1101,
+                "size_bytes": 391115,
+                "label": "Figure 6f",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected",
+                    "low_visual_body_ratio"
+                  ],
+                  "page_coverage_ratio": 0.506675,
+                  "visual_rect_count": 0,
+                  "visual_body_ratio": 0.0,
+                  "paragraph_text_chars": 6948,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 811,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 9,
+            "score": 2,
+            "matched_terms": [
+              "correlation",
+              "indicated"
+            ],
+            "snippet": "these composites was then compared under the same reaction conditions to investigate the correlation between wettability and catalytic activity (Figure 5b ). The results demonstrated that hy",
+            "images": [
+              {
+                "filename": "page_009_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_img_01.jpeg",
+                "width": 1500,
+                "height": 654,
+                "size_bytes": 112364
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_figure_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+                "width": 1434,
+                "height": 552,
+                "size_bytes": 286057,
+                "label": "FIGURE 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.220732,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.549669,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 240,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 10,
+            "score": 2,
+            "matched_terms": [
+              "correlation",
+              "indicated"
+            ],
+            "snippet": "educed Z/C and water-treated Z/C-P (1:1). (e) EPR signals of the different catalysts. (f) Correlation between the oxygen vacancy concentration and methanol space–time yield (STY). (g) In situ",
+            "images": [
+              {
+                "filename": "page_010_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_img_01.jpeg",
+                "width": 2050,
+                "height": 1990,
+                "size_bytes": 519607
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_010_fig_figure_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_fig_figure_6.png",
+                "width": 1434,
+                "height": 1570,
+                "size_bytes": 1082628,
+                "label": "FIGURE 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.627242,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.804393,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 778,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      }
+    ]
+  },
+  "figure_table_manifest": {
+    "decisions_path": "D:\\.cloude code\\文献阅读\\paper3_workdir\\paper3_figure_table_decisions.json",
+    "decisions": [
+      {
+        "item_id": "figure:FIGURE 1",
+        "source_id": "FIGURE 1",
+        "kind": "figure",
+        "label": "FIGURE 1",
+        "caption": "Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performance",
+        "pages": [
+          4
+        ],
+        "section_id": "sec:model",
+        "decision": "insert",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "skip_reason": "",
+        "visual_quality_status": "usable_candidate",
+        "priority": 2,
+        "target_section": "关键结果",
+        "plan_kind": "main_result",
+        "source_image_filename": "page_004_fig_figure_1.png",
+        "relative_markdown_embed": "![FIGURE 1](images/page_004_fig_figure_1.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+        "materialization_status": "pending"
+      },
+      {
+        "item_id": "figure:Figure S3",
+        "source_id": "Figure S3",
+        "kind": "figure",
+        "label": "Figure S3",
+        "caption": "demonstrating the distinct appearances of each com-",
+        "pages": [
+          4
+        ],
+        "section_id": "sec:model",
+        "decision": "low_priority",
+        "reason": "caption_detected_but_not_selected_by_figure_plan",
+        "skip_reason": "",
+        "visual_quality_status": "",
+        "priority": 99,
+        "target_section": ""
+      },
+      {
+        "item_id": "figure:FIGURE 2",
+        "source_id": "FIGURE 2",
+        "kind": "figure",
+        "label": "FIGURE 2",
+        "caption": "Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HRTEM, and EDS mapping images of Z/C",
+        "pages": [
+          6
+        ],
+        "section_id": "sec:model",
+        "decision": "insert",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "skip_reason": "",
+        "visual_quality_status": "usable_candidate",
+        "priority": 2,
+        "target_section": "关键结果",
+        "plan_kind": "main_result",
+        "source_image_filename": "page_006_fig_figure_2.png",
+        "relative_markdown_embed": "![FIGURE 2](images/page_006_fig_figure_2.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+        "materialization_status": "pending"
+      },
+      {
+        "item_id": "figure:FIGURE 3",
+        "source_id": "FIGURE 3",
+        "kind": "figure",
+        "label": "FIGURE 3",
+        "caption": "Hydrophobicity characterization of Z/C-P (1:1) catalyst and PDVB. (a) Water adsorption-desorption analysis and (b) H2 O-TPD-mass",
+        "pages": [
+          7
+        ],
+        "section_id": "sec:model",
+        "decision": "insert",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "skip_reason": "",
+        "visual_quality_status": "usable_candidate",
+        "priority": 3,
+        "target_section": "深度分析",
+        "plan_kind": "supporting_figure",
+        "source_image_filename": "page_007_fig_figure_3.png",
+        "relative_markdown_embed": "![FIGURE 3](images/page_007_fig_figure_3.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3.png",
+        "materialization_status": "pending"
+      },
+      {
+        "item_id": "figure:Figure 3a",
+        "source_id": "Figure 3a",
+        "kind": "figure",
+        "label": "Figure 3a",
+        "caption": "[ 52, 53 ]. In summary, these results clearly demonstrated",
+        "pages": [
+          7
+        ],
+        "section_id": "sec:model",
+        "decision": "visual_defect",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "skip_reason": "visual_quality_gate_rejected_candidate",
+        "visual_quality_status": "reject_visual_quality",
+        "priority": 2,
+        "target_section": "关键结果",
+        "plan_kind": "main_result",
+        "source_image_filename": "page_007_fig_figure_3a.png",
+        "relative_markdown_embed": "![Figure 3a](images/page_007_fig_figure_3a.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3a.png"
+      },
+      {
+        "item_id": "figure:Figure 3c",
+        "source_id": "Figure 3c",
+        "kind": "figure",
+        "label": "Figure 3c",
+        "caption": "illustrates the inherent hydrophobic nature of PDVB.",
+        "pages": [
+          7
+        ],
+        "section_id": "sec:model",
+        "decision": "placeholder",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "skip_reason": "asset_candidate_missing",
+        "visual_quality_status": "",
+        "priority": 3,
+        "target_section": "深度分析",
+        "plan_kind": "supporting_figure"
+      },
+      {
+        "item_id": "figure:FIGURE 4",
+        "source_id": "FIGURE 4",
+        "kind": "figure",
+        "label": "FIGURE 4",
+        "caption": "Stability and outstanding performance of Z/C-P (1:1). (a) The performance of 200 h stability test of Z/C-P (1:1) catalyst. (b) 13 C NMR",
+        "pages": [
+          8
+        ],
+        "section_id": "sec:model",
+        "decision": "insert",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "skip_reason": "",
+        "visual_quality_status": "usable_candidate",
+        "priority": 2,
+        "target_section": "关键结果",
+        "plan_kind": "main_result",
+        "source_image_filename": "page_008_fig_figure_4.png",
+        "relative_markdown_embed": "![FIGURE 4](images/page_008_fig_figure_4.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4.png",
+        "materialization_status": "pending"
+      },
+      {
+        "item_id": "figure:Figure 4a",
+        "source_id": "Figure 4a",
+        "kind": "figure",
+        "label": "Figure 4a",
+        "caption": "the catalytic performance remained stable throughout",
+        "pages": [
+          8
+        ],
+        "section_id": "sec:model",
+        "decision": "visual_defect",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "skip_reason": "visual_quality_gate_rejected_candidate",
+        "visual_quality_status": "reject_visual_quality",
+        "priority": 2,
+        "target_section": "关键结果",
+        "plan_kind": "main_result",
+        "source_image_filename": "page_008_fig_figure_4a.png",
+        "relative_markdown_embed": "![Figure 4a](images/page_008_fig_figure_4a.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4a.png"
+      },
+      {
+        "item_id": "figure:FIGURE 5",
+        "source_id": "FIGURE 5",
+        "kind": "figure",
+        "label": "FIGURE 5",
+        "caption": "Evaluation of physically mixed Z/C catalyst with inert materials of varying wettability. (a) Water droplet contact angles on various inert",
+        "pages": [
+          9
+        ],
+        "section_id": "sec:model",
+        "decision": "insert",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "skip_reason": "",
+        "visual_quality_status": "usable_candidate",
+        "priority": 3,
+        "target_section": "深度分析",
+        "plan_kind": "supporting_figure",
+        "source_image_filename": "page_009_fig_figure_5.png",
+        "relative_markdown_embed": "![FIGURE 5](images/page_009_fig_figure_5.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+        "materialization_status": "pending"
+      },
+      {
+        "item_id": "figure:Figure 4e",
+        "source_id": "Figure 4e",
+        "kind": "figure",
+        "label": "Figure 4e",
+        "caption": "presents a comparative assessment of the methanol",
+        "pages": [
+          9
+        ],
+        "section_id": "sec:model",
+        "decision": "placeholder",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "skip_reason": "asset_candidate_missing",
+        "visual_quality_status": "",
+        "priority": 3,
+        "target_section": "深度分析",
+        "plan_kind": "supporting_figure"
+      },
+      {
+        "item_id": "figure:FIGURE 6",
+        "source_id": "FIGURE 6",
+        "kind": "figure",
+        "label": "FIGURE 6",
+        "caption": "Investigation of the role of water and the reaction mechanism. (a) XRD patterns of reduced Z/C, water-treated Z/C, and water-treated",
+        "pages": [
+          10
+        ],
+        "section_id": "sec:model",
+        "decision": "insert",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "skip_reason": "",
+        "visual_quality_status": "usable_candidate",
+        "priority": 3,
+        "target_section": "深度分析",
+        "plan_kind": "supporting_figure",
+        "source_image_filename": "page_010_fig_figure_6.png",
+        "relative_markdown_embed": "![FIGURE 6](images/page_010_fig_figure_6.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_fig_figure_6.png",
+        "materialization_status": "pending"
+      },
+      {
+        "item_id": "figure:Figure 6f",
+        "source_id": "Figure 6f",
+        "kind": "figure",
+        "label": "Figure 6f",
+        "caption": "demonstrating a direct correlation. This indicated",
+        "pages": [
+          11
+        ],
+        "section_id": "sec:model",
+        "decision": "visual_defect",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "skip_reason": "visual_quality_gate_rejected_candidate",
+        "visual_quality_status": "reject_visual_quality",
+        "priority": 3,
+        "target_section": "深度分析",
+        "plan_kind": "supporting_figure",
+        "source_image_filename": "page_011_fig_figure_6f.png",
+        "relative_markdown_embed": "![Figure 6f](images/page_011_fig_figure_6f.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_011_fig_figure_6f.png"
+      },
+      {
+        "item_id": "figure:FIGURE 7",
+        "source_id": "FIGURE 7",
+        "kind": "figure",
+        "label": "FIGURE 7",
+        "caption": "Schematic illustration of the hydrophobic properties and",
+        "pages": [
+          12
+        ],
+        "section_id": "sec:model",
+        "decision": "insert",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "skip_reason": "",
+        "visual_quality_status": "usable_candidate",
+        "priority": 3,
+        "target_section": "深度分析",
+        "plan_kind": "supporting_figure",
+        "source_image_filename": "page_012_fig_figure_7.png",
+        "relative_markdown_embed": "![FIGURE 7](images/page_012_fig_figure_7.png)",
+        "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_fig_figure_7.png",
+        "materialization_status": "pending"
+      }
+    ],
+    "caption_counts": {
+      "figures": 13,
+      "tables": 0
+    },
+    "planned_items": 12,
+    "requires_full_decision_table": true
+  },
+  "pdf_assets": {
+    "asset_root": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2",
+    "images_dir": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images",
+    "page_assets": [
+      {
+        "page_number": 1,
+        "searchable_text_chars": 4198,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 2,
+        "text_preview": "Advanced Science www.advancedscience.com RESEARCH ARTICLE Non-Destructive Hydrophobic Engineering of Inverse Catalysts for Methanol Synthesis from CO2 Dingran Wang1 Bingyan Sun1 Keran Wang1 Di Fu2 Ting Fan2 Yanghui Lu2 Tianfu Zhang2 Kaige W"
+      },
+      {
+        "page_number": 2,
+        "searchable_text_chars": 6970,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 0,
+        "text_preview": "hydrogenation activity under mild reaction conditions [ 12 ]. It has been reported that the inverse ZrO2 /Cu catalyst with a ZrO2 -Cu interface significantly enhanced methanol formation, achieving a methanol space-time yield (STYCH3OH ) of "
+      },
+      {
+        "page_number": 3,
+        "searchable_text_chars": 6114,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 0,
+        "text_preview": "was researched by powder X-ray diffraction (XRD). The analysis utilized Cu K α radiation ( λ = 1.542Å), operating at 40 kV and 40 mA, with a scanning rate of 5 ◦per minute. Transmission electron microscopy (TEM), high-resolution TEM (HRTEM)"
+      },
+      {
+        "page_number": 4,
+        "searchable_text_chars": 3337,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 1,
+        "text_preview": "FIGURE 1 Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performance testing. (b) XRD patterns and (c) N2 adsorption-desorption isotherms of catalysts with varying mass r"
+      },
+      {
+        "page_number": 5,
+        "searchable_text_chars": 7676,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 0,
+        "text_preview": "across all samples, indicating that the introduction of PDVB via physical mixing did not alter the electronic states of Zr or Cu species. This confirmed the absence of chemical bonding or charge transfer between PDVB and ZrO2 /Cu, validatin"
+      },
+      {
+        "page_number": 6,
+        "searchable_text_chars": 2542,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 1,
+        "text_preview": "FIGURE 2 Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HRTEM, and EDS mapping images of Z/C and Z/C-P (1:1) catalysts. (b) Water droplet contact angle (CA) of Z/C catalyst. (c) Water droplet contact "
+      },
+      {
+        "page_number": 7,
+        "searchable_text_chars": 4228,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 1,
+        "text_preview": "FIGURE 3 Hydrophobicity characterization of Z/C-P (1:1) catalyst and PDVB. (a) Water adsorption-desorption analysis and (b) H2 O-TPD-mass analysis of Z/C and Z/C-P (1:1) catalysts. (c) Hydrophobicity verification of PDVB. Specifically, 2 g "
+      },
+      {
+        "page_number": 8,
+        "searchable_text_chars": 2004,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 1,
+        "text_preview": "FIGURE 4 Stability and outstanding performance of Z/C-P (1:1). (a) The performance of 200 h stability test of Z/C-P (1:1) catalyst. (b) 13 C NMR spectra of the as-synthesized and the spent PDVB components. (c) TGA-DSC curves of PDVB. (d) Wa"
+      },
+      {
+        "page_number": 9,
+        "searchable_text_chars": 5641,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 1,
+        "text_preview": "FIGURE 5 Evaluation of physically mixed Z/C catalyst with inert materials of varying wettability. (a) Water droplet contact angles on various inert materials. (b) Catalytic performance of the Z/C catalyst mixed with various inert materials."
+      },
+      {
+        "page_number": 10,
+        "searchable_text_chars": 2437,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 1,
+        "text_preview": "FIGURE 6 Investigation of the role of water and the reaction mechanism. (a) XRD patterns of reduced Z/C, water-treated Z/C, and water-treated Z/C-P (1:1) catalysts. (b,c) Cu LMM spectra of water-treated Z/C, and water-treated Z/C-P (1:1). ("
+      },
+      {
+        "page_number": 11,
+        "searchable_text_chars": 7857,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 0,
+        "text_preview": "catalyst. Additionally, at 5 Mpa and 48,000 mL ⋅gcat − 1 ⋅h− 1 , the apparent activation energies of the Z/C-P(1:1) and Z/C catalysts were determined by varying the reaction temperature (Figure S18 ). The activation energy of the Z/C-P(1:1)"
+      },
+      {
+        "page_number": 12,
+        "searchable_text_chars": 5935,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 1,
+        "text_preview": "FIGURE 7 Schematic illustration of the hydrophobic properties and catalytic mechanism of the Z/C–P (1:1) catalyst. hydrogen spillover and the subsequent hydrogenation of formates to methoxy species. In contrast, the Z/C–P (1:1) catalyst exh"
+      },
+      {
+        "page_number": 13,
+        "searchable_text_chars": 7643,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 0,
+        "text_preview": "Data Availability Statement The data that support the findings of this study are available from the corresponding author upon reasonable request. References 1 . J. Zhu, Y. Su, J. Chai, V. Muravev, N. Kosinov, and E. J. Hensen, “Mechanism an"
+      },
+      {
+        "page_number": 14,
+        "searchable_text_chars": 7893,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 0,
+        "text_preview": "37 . P. Maksimov, A. Laari, V. Ruuskanen, T. Koiranen, and J. Ahola, “Methanol Synthesis Through Sorption Enhanced Carbon Dioxide Hydrogenation,” Chemical Engineering Journal 418 (2021): 129290. 38 . Z. Dehghani, M. Bayat, and M. Rahimpour,"
+      },
+      {
+        "page_number": 15,
+        "searchable_text_chars": 3608,
+        "text_extraction_method": "text",
+        "ocr_used": false,
+        "image_count": 0,
+        "text_preview": "with CO2 Hydrogenation to Methanol,” Journal of the American Chemical Society 143 (2021): 6767–6780. 75 . A. Dhakshinamoorthy, S. Navalón, A. Primo, and H. García, “Selective Gas-Phase Hydrogenation of CO2 to Methanol Catalysed by Metal- Or"
+      }
+    ],
+    "image_assets": [
+      {
+        "page_number": 1,
+        "image_index": 1,
+        "xref": 1,
+        "filename": "page_001_img_01.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_01.png",
+        "ext": "png",
+        "width": 228,
+        "height": 45,
+        "colorspace": 1,
+        "size_bytes": 156,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 1,
+        "image_index": 2,
+        "xref": 2,
+        "filename": "page_001_img_02.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_001_img_02.png",
+        "ext": "png",
+        "width": 228,
+        "height": 45,
+        "colorspace": 3,
+        "size_bytes": 4202,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 4,
+        "image_index": 1,
+        "xref": 96,
+        "filename": "page_004_img_01.jpeg",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_img_01.jpeg",
+        "ext": "jpeg",
+        "width": 2050,
+        "height": 1674,
+        "colorspace": 3,
+        "size_bytes": 430328,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 6,
+        "image_index": 1,
+        "xref": 151,
+        "filename": "page_006_img_01.jpeg",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_img_01.jpeg",
+        "ext": "jpeg",
+        "width": 2050,
+        "height": 1923,
+        "colorspace": 3,
+        "size_bytes": 629279,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 7,
+        "image_index": 1,
+        "xref": 161,
+        "filename": "page_007_img_01.jpeg",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_img_01.jpeg",
+        "ext": "jpeg",
+        "width": 1500,
+        "height": 1184,
+        "colorspace": 3,
+        "size_bytes": 256493,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 8,
+        "image_index": 1,
+        "xref": 183,
+        "filename": "page_008_img_01.jpeg",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_img_01.jpeg",
+        "ext": "jpeg",
+        "width": 1750,
+        "height": 2128,
+        "colorspace": 3,
+        "size_bytes": 378642,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 9,
+        "image_index": 1,
+        "xref": 196,
+        "filename": "page_009_img_01.jpeg",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_img_01.jpeg",
+        "ext": "jpeg",
+        "width": 1500,
+        "height": 654,
+        "colorspace": 3,
+        "size_bytes": 112364,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 10,
+        "image_index": 1,
+        "xref": 221,
+        "filename": "page_010_img_01.jpeg",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_img_01.jpeg",
+        "ext": "jpeg",
+        "width": 2050,
+        "height": 1990,
+        "colorspace": 3,
+        "size_bytes": 519607,
+        "extraction_level": "xref"
+      },
+      {
+        "page_number": 12,
+        "image_index": 1,
+        "xref": 270,
+        "filename": "page_012_img_01.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_img_01.png",
+        "ext": "png",
+        "width": 1000,
+        "height": 804,
+        "colorspace": 3,
+        "size_bytes": 502735,
+        "extraction_level": "xref"
+      }
+    ],
+    "figure_assets": [
+      {
+        "filename": "page_004_fig_figure_1.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_1.png",
+        "page_number": 4,
+        "label": "FIGURE 1",
+        "kind": "figure",
+        "caption_text": "FIGURE 1 Catalyst preparation, characterization, and performance evaluation. (a) Schematic diagram of catalyst preparation and performance testing. (b) XRD patterns and (c) N2 adsorption-desorption isotherms of catalysts with varying mass ratios. The XPS spectra of the reduced catalysts: (d) Zr 3d and (e) Cu 2p. (f) and (g) Performance of the catalysts at 240◦C, 5 MPa, and 48,000 mL gcat − 1 h− 1 .",
+        "width": 1434,
+        "height": 1267,
+        "size_bytes": 1052733,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "usable",
+          "quality_reason_codes": [],
+          "page_coverage_ratio": 0.506224,
+          "visual_rect_count": 1,
+          "visual_body_ratio": 0.838422,
+          "paragraph_text_chars": 0,
+          "table_body_rows": 0,
+          "caption_text_chars": 401,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_004_fig_figure_s3.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_004_fig_figure_s3.png",
+        "page_number": 4,
+        "label": "Figure S3",
+        "kind": "figure",
+        "caption_text": "Figure S3 , demonstrating the distinct appearances of each com- ponent and the homogeneous morphology after mixing. Z/C was prepared via a two-step oxalate co-precipitation method, followed by physical mixing with PDVB to obtain the target catalysts. The physical mixing involved blending Z/C and PDVB powders and subsequently granulating. Finally, the catalytic performance was assessed in a multi-channel fixed-bed reactor. As shown in Figure 1b , XRD results reveal that the calcined and reduced Z/C samples exhibit characteristic peaks corresponding to CuO and Cu, respectively [ 2, 5 , 18, 30 ]. Specifically, the pre-reduced catalysts were denoted as p-r catalysts, while the non-reduced cat- alysts were denoted as n-r catalysts. The physically mixed Z/C-P samples also displayed the same metallic signatures, accompa-",
+        "width": 1653,
+        "height": 703,
+        "size_bytes": 240627,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "reject",
+          "quality_reason_codes": [
+            "large_text_block_suspected",
+            "low_visual_body_ratio"
+          ],
+          "page_coverage_ratio": 0.3235,
+          "visual_rect_count": 0,
+          "visual_body_ratio": 0.0,
+          "paragraph_text_chars": 1647,
+          "table_body_rows": 0,
+          "caption_text_chars": 825,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_006_fig_figure_2.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_006_fig_figure_2.png",
+        "page_number": 6,
+        "label": "FIGURE 2",
+        "kind": "figure",
+        "caption_text": "FIGURE 2 Characterization and performance comparison of Z/C and Z/C-P (1:1) catalysts. (a) SEM, HRTEM, and EDS mapping images of Z/C and Z/C-P (1:1) catalysts. (b) Water droplet contact angle (CA) of Z/C catalyst. (c) Water droplet contact angle (CA) of Z/C-P (1:1) catalyst. (d) Catalytic performance of Z/C and Z/C-P (1:1) catalysts at different temperatures and GHSV. (e) Catalytic performance of the Z/C-P (1:1) catalyst at 240◦C and 48 000 mL gcat − 1 h− 1 with varying GHSV. (f) Effect of different mixing methods on catalyst performance. (g) Schematic diagram of the corresponding mixing methods.",
+        "width": 1434,
+        "height": 1494,
+        "size_bytes": 1865709,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "usable",
+          "quality_reason_codes": [],
+          "page_coverage_ratio": 0.596566,
+          "visual_rect_count": 1,
+          "visual_body_ratio": 0.817068,
+          "paragraph_text_chars": 0,
+          "table_body_rows": 0,
+          "caption_text_chars": 603,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_007_fig_figure_3.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3.png",
+        "page_number": 7,
+        "label": "FIGURE 3",
+        "kind": "figure",
+        "caption_text": "FIGURE 3 Hydrophobicity characterization of Z/C-P (1:1) catalyst and PDVB. (a) Water adsorption-desorption analysis and (b) H2 O-TPD-mass analysis of Z/C and Z/C-P (1:1) catalysts. (c) Hydrophobicity verification of PDVB. Specifically, 2 g of CuSO4 ⋅5H2 O was homogeneously mixed with 2 mg of PDVB and purged with N2 at 100 ◦C at a flow rate of 20 mL min− 1 . A represents the presence of PDVB, while B indicates the absence of PDVB.",
+        "width": 1434,
+        "height": 940,
+        "size_bytes": 869071,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "usable",
+          "quality_reason_codes": [],
+          "page_coverage_ratio": 0.375699,
+          "visual_rect_count": 1,
+          "visual_body_ratio": 0.584408,
+          "paragraph_text_chars": 0,
+          "table_body_rows": 0,
+          "caption_text_chars": 433,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_007_fig_figure_3a.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_007_fig_figure_3a.png",
+        "page_number": 7,
+        "label": "Figure 3a",
+        "kind": "figure",
+        "caption_text": "Figure 3a [ 52, 53 ]. In summary, these results clearly demonstrated that the modified Z/C-P (1:1) catalyst effectively suppressed water adsorption and promoted the rapid desorption of surface- adsorbed water, which was crucial for maintaining active catalytic sites in water-sensitive reactions.",
+        "width": 1653,
+        "height": 298,
+        "size_bytes": 77064,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "reject",
+          "quality_reason_codes": [
+            "large_text_block_suspected",
+            "low_visual_body_ratio"
+          ],
+          "page_coverage_ratio": 0.13751,
+          "visual_rect_count": 0,
+          "visual_body_ratio": 0.0,
+          "paragraph_text_chars": 492,
+          "table_body_rows": 0,
+          "caption_text_chars": 296,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_008_fig_figure_4.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4.png",
+        "page_number": 8,
+        "label": "FIGURE 4",
+        "kind": "figure",
+        "caption_text": "FIGURE 4 Stability and outstanding performance of Z/C-P (1:1). (a) The performance of 200 h stability test of Z/C-P (1:1) catalyst. (b) 13 C NMR spectra of the as-synthesized and the spent PDVB components. (c) TGA-DSC curves of PDVB. (d) Water droplet contact angle (CA) comparison of fresh and 200-h tested Z/C-P (1:1) catalysts. (e) Catalytic performance comparison of various catalysts from the literature under conditions similar to 240◦C, 5 MPa, and 48 000 mL gcat − 1 h− 1 .",
+        "width": 1434,
+        "height": 1602,
+        "size_bytes": 728265,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "usable",
+          "quality_reason_codes": [],
+          "page_coverage_ratio": 0.639623,
+          "visual_rect_count": 1,
+          "visual_body_ratio": 0.719857,
+          "paragraph_text_chars": 0,
+          "table_body_rows": 0,
+          "caption_text_chars": 480,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_008_fig_figure_4a.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_008_fig_figure_4a.png",
+        "page_number": 8,
+        "label": "Figure 4a",
+        "kind": "figure",
+        "caption_text": "Figure 4a , the catalytic performance remained stable throughout the duration of the test, indicating that the Z/C–P (1:1) catalyst possessed good thermal stability. Given that PDVB might undergo thermal degradation or melting at elevated temperatures, the 13 C NMR (Figure 4b ) and TG-DSC results (Figure 4c ) reveal that",
+        "width": 1653,
+        "height": 275,
+        "size_bytes": 94939,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "reject",
+          "quality_reason_codes": [
+            "large_text_block_suspected",
+            "low_visual_body_ratio"
+          ],
+          "page_coverage_ratio": 0.126981,
+          "visual_rect_count": 0,
+          "visual_body_ratio": 0.0,
+          "paragraph_text_chars": 967,
+          "table_body_rows": 0,
+          "caption_text_chars": 322,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_009_fig_figure_5.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_009_fig_figure_5.png",
+        "page_number": 9,
+        "label": "FIGURE 5",
+        "kind": "figure",
+        "caption_text": "FIGURE 5 Evaluation of physically mixed Z/C catalyst with inert materials of varying wettability. (a) Water droplet contact angles on various inert materials. (b) Catalytic performance of the Z/C catalyst mixed with various inert materials.",
+        "width": 1434,
+        "height": 552,
+        "size_bytes": 286057,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "usable",
+          "quality_reason_codes": [],
+          "page_coverage_ratio": 0.220732,
+          "visual_rect_count": 1,
+          "visual_body_ratio": 0.549669,
+          "paragraph_text_chars": 0,
+          "table_body_rows": 0,
+          "caption_text_chars": 240,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_010_fig_figure_6.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_010_fig_figure_6.png",
+        "page_number": 10,
+        "label": "FIGURE 6",
+        "kind": "figure",
+        "caption_text": "FIGURE 6 Investigation of the role of water and the reaction mechanism. (a) XRD patterns of reduced Z/C, water-treated Z/C, and water-treated Z/C-P (1:1) catalysts. (b,c) Cu LMM spectra of water-treated Z/C, and water-treated Z/C-P (1:1). (d) O 1s XPS spectra of reduced Z/C and water-treated Z/C-P (1:1). (e) EPR signals of the different catalysts. (f) Correlation between the oxygen vacancy concentration and methanol space–time yield (STY). (g) In situ DRIFTS spectra of Z/C-P (1:1) during CO2 hydrogenation at 240 ◦C with and without water. (h) The trend of the normalized intensities of the key intermediates over time for the Z/C-P(1:1) and Z/C catalysts. The intensity of the species is normalized to the steady state of each corresponding infrared wavelength band [ 5 ].",
+        "width": 1434,
+        "height": 1570,
+        "size_bytes": 1082628,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "usable",
+          "quality_reason_codes": [],
+          "page_coverage_ratio": 0.627242,
+          "visual_rect_count": 1,
+          "visual_body_ratio": 0.804393,
+          "paragraph_text_chars": 0,
+          "table_body_rows": 0,
+          "caption_text_chars": 778,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_011_fig_figure_6f.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_011_fig_figure_6f.png",
+        "page_number": 11,
+        "label": "Figure 6f",
+        "kind": "figure",
+        "caption_text": "Figure 6f , demonstrating a direct correlation. This indicated that oxygen vacancies act as the primary active sites for CO2 hydrogenation to methanol, and the PDVB modification could effectively preserve oxygen vacancies. This hydrophobic effect prevented water from blocking the oxygen vacancies, thereby maintaining the availability of active sites crucial for CO2 acti- vation. Furthermore, CO2 -TPD analysis was performed on the reduced catalysts and the Z/C-P (1:1) and Z/C catalysts treated with 3% added water (Figure S20 ). The number of basic sites remained almost the same between the reduced Z/C and Z/C- P (1:1) catalysts, indicating that the intrinsic basicity of the Z/C catalyst was not altered by the addition of PDVB. And the results showed that, under the same water treatment conditions, the",
+        "width": 1653,
+        "height": 1101,
+        "size_bytes": 391115,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "reject",
+          "quality_reason_codes": [
+            "large_text_block_suspected",
+            "low_visual_body_ratio"
+          ],
+          "page_coverage_ratio": 0.506675,
+          "visual_rect_count": 0,
+          "visual_body_ratio": 0.0,
+          "paragraph_text_chars": 6948,
+          "table_body_rows": 0,
+          "caption_text_chars": 811,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      },
+      {
+        "filename": "page_012_fig_figure_7.png",
+        "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Non_Destructive_Hydrophobic_Engineering_of_Inverse_Catalysts_for_Methanol_Synthesis_from_CO2\\images\\page_012_fig_figure_7.png",
+        "page_number": 12,
+        "label": "FIGURE 7",
+        "kind": "figure",
+        "caption_text": "FIGURE 7 Schematic illustration of the hydrophobic properties and catalytic mechanism of the Z/C–P (1:1) catalyst.",
+        "width": 709,
+        "height": 652,
+        "size_bytes": 258941,
+        "extraction_level": "figure",
+        "quality_signals": {
+          "visual_quality_status": "usable",
+          "quality_reason_codes": [],
+          "page_coverage_ratio": 0.128881,
+          "visual_rect_count": 1,
+          "visual_body_ratio": 0.771551,
+          "paragraph_text_chars": 0,
+          "table_body_rows": 0,
+          "caption_text_chars": 114,
+          "other_caption_count": 0,
+          "other_caption_labels": []
+        }
+      }
+    ],
+    "ocr_available": false
+  },
+  "writing_contract": {
+    "language": "zh-CN",
+    "contract_role": "manifest_quality_contract",
+    "canonical_source": "SKILL.md defines the workflow; scripts/contracts.py defines machine-checkable contract data.",
+    "must_include_sections": [
+      "核心信息",
+      "原文摘要翻译",
+      "创新点",
+      "一句话总结",
+      "研究问题",
+      "数据与任务定义",
+      "方法主线",
+      "关键结果",
+      "深度分析",
+      "局限",
+      "我的笔记",
+      "引用"
+    ],
+    "note_plan_contract": {
+      "required_fields": [
+        "paper_type",
+        "paper_type_rationale",
+        "dominant_domain",
+        "must_cover",
+        "key_numbers",
+        "real_comparisons",
+        "central_claims",
+        "claim_boundaries",
+        "negative_or_limiting_results",
+        "mechanism_result_map",
+        "comparative_positioning",
+        "reuse_takeaways",
+        "followup_questions",
+        "section_plan"
+      ],
+      "artifact_preference": "short_json_planning_file",
+      "grounding_field": "section_plan[*].evidence_sources",
+      "analysis_coverage_field": "central_claims[*]"
+    },
+    "paper_type_selection": {
+      "source_of_truth": "note_plan.paper_type",
+      "suggested_paper_type_role": "none",
+      "allowed_paper_types": [
+        "AI_method",
+        "benchmark_or_dataset",
+        "clinical_or_psychology_empirical",
+        "humanities_or_social_science",
+        "survey_or_review"
+      ]
+    },
+    "contracts_by_paper_type": {
+      "AI_method": {
+        "paper_type": "AI_method",
+        "reader_lens": "面向能复现方法机制的技术读者",
+        "section_focus": [
+          "问题设置",
+          "方法机制",
+          "训练/推理流程",
+          "关键公式",
+          "比较基线",
+          "消融与失败边界"
+        ],
+        "required_checks": [
+          "需要说明机制流程、关键公式、实验设计、消融含义和失败边界。"
+        ],
+        "formula_rules": [
+          "仅保留理解方法必需的 1 到 3 个关键公式，并解释其工程含义。"
+        ],
+        "avoid_rules": [
+          "不要把非 AI_method 论文强行改写成模型架构。"
+        ],
+        "boundary_questions": [
+          "核心机制的收益由哪个实验或消融支撑，而不是只由主结果暗示？",
+          "哪些比较只能证明在当前数据、基线、算力或协议下有效，不能外推到通用场景？",
+          "论文是否给出失败、退化、不稳定或成本上升的证据；如果没有，结论边界是什么？"
+        ],
+        "section_semantics": {
+          "研究问题": "方法要解决的具体技术问题和现有方法短板。",
+          "数据与任务定义": "数据集、输入输出、评测任务和实验设置。",
+          "方法主线": "模型、算法、训练或推理机制。",
+          "关键结果": "主结果、强基线、消融和关键数字。",
+          "深度分析": "方法为什么有效、何处脆弱、复现和扩展代价。"
+        },
+        "recommended_subsections": {
+          "方法主线": [
+            "机制流程",
+            "模型结构",
+            "训练目标",
+            "推理与采样链路",
+            "关键实现细节"
+          ],
+          "关键结果": [
+            "主结果与强基线",
+            "消融到底说明了什么",
+            "失败或不稳定设置"
+          ],
+          "深度分析": [
+            "为什么有效",
+            "复杂度与扩展性",
+            "复现注意点"
+          ]
+        },
+        "mechanism_flow_contract": {
+          "apply_when_paper_type_in": [
+            "AI_method"
+          ],
+          "required_step_count": "3_to_4",
+          "required_step_fields": [
+            "input",
+            "operation",
+            "output_destination"
+          ]
+        }
+      },
+      "benchmark_or_dataset": {
+        "paper_type": "benchmark_or_dataset",
+        "reader_lens": "面向要判断 benchmark/dataset 可用性和偏差边界的研究者",
+        "section_focus": [
+          "任务拆分",
+          "数据来源与构建流程",
+          "标注协议",
+          "评测指标",
+          "覆盖范围与偏差",
+          "样本统计与数据开放限制"
+        ],
+        "required_checks": [
+          "需要说明数据来源、构建/标注流程、评测指标、基线表现、样本统计、数据开放或隐私限制和适用边界。"
+        ],
+        "formula_rules": [
+          "仅保留核心评测指标、采样规则或划分定义。"
+        ],
+        "avoid_rules": [
+          "不要把数据构建流程写成模型 pipeline。"
+        ],
+        "boundary_questions": [
+          "这个 benchmark/dataset 实际测量的构念是什么，哪些能力只是间接近似？",
+          "任务、标签、采样、过滤或评测协议会引入哪些覆盖缺口或偏差？",
+          "基线结果证明了评测集有区分度，还是只证明某类模型适应该协议？",
+          "样本时长、语料长度、人口统计、类别分布、数据可访问性或隐私限制如何影响复现和外推？"
+        ],
+        "section_semantics": {
+          "研究问题": "这个 benchmark/dataset 想补足的评测或数据缺口。",
+          "数据与任务定义": "数据来源、任务拆分、标签/题目定义、样本范围。",
+          "方法主线": "数据构建、筛选、标注和评测协议，不写成模型 pipeline。",
+          "关键结果": "基线表现、难度分布、覆盖范围和偏差。",
+          "深度分析": "它真正测到了什么，以及不能代表什么。"
+        },
+        "recommended_subsections": {
+          "数据与任务定义": [
+            "数据来源",
+            "任务拆分",
+            "标注/筛选协议"
+          ],
+          "方法主线": [
+            "构建流程",
+            "评测协议",
+            "Baseline 设置"
+          ],
+          "关键结果": [
+            "基线表现",
+            "难度分布",
+            "覆盖与偏差"
+          ],
+          "深度分析": [
+            "benchmark 真正测到了什么",
+            "适用边界"
+          ]
+        }
+      },
+      "clinical_or_psychology_empirical": {
+        "paper_type": "clinical_or_psychology_empirical",
+        "reader_lens": "面向关注临床/心理学样本、变量关系和外推边界的研究读者",
+        "section_focus": [
+          "样本来源",
+          "纳排标准",
+          "变量或量表",
+          "分析管线",
+          "效应量与不确定性",
+          "样本统计、伦理和数据可访问性"
+        ],
+        "required_checks": [
+          "需要区分相关、预测、组间差异和因果解释，说明样本统计、伦理/隐私约束与外推边界。"
+        ],
+        "formula_rules": [
+          "仅保留核心统计模型、效应量、置信区间或量表定义。"
+        ],
+        "avoid_rules": [
+          "不要把相关性、预测性能或组间差异写成未经证明的因果结论。"
+        ],
+        "boundary_questions": [
+          "样本来源、纳排标准、测量工具和标注流程如何限制外推？",
+          "结果支持相关、预测、组间差异还是因果解释；不要越过论文设计能证明的范围。",
+          "临床或心理学意义是否依赖未观测混杂、量表阈值、文本/语音缺失或场景约束？",
+          "样本构成、数据缺失、隐私限制或材料不可公开会怎样限制复现与再分析？"
+        ],
+        "section_semantics": {
+          "研究问题": "临床、心理学或行为科学中的研究问题、假设或变量关系。",
+          "数据与任务定义": "样本来源、纳排标准、变量/量表、测量方式。",
+          "方法主线": "研究设计、分组、测量流程和统计分析路径。",
+          "关键结果": "主要效应、相关性、组间差异、不确定性或显著性。",
+          "深度分析": "结果解释、因果边界、临床/心理学意义和外推限制。"
+        },
+        "recommended_subsections": {
+          "数据与任务定义": [
+            "样本与纳排标准",
+            "变量与量表",
+            "测量流程"
+          ],
+          "方法主线": [
+            "研究设计",
+            "分析模型",
+            "主要比较"
+          ],
+          "关键结果": [
+            "主要效应",
+            "不确定性与显著性",
+            "临床或心理学解释"
+          ],
+          "深度分析": [
+            "因果解释边界",
+            "外推限制"
+          ]
+        }
+      },
+      "humanities_or_social_science": {
+        "paper_type": "humanities_or_social_science",
+        "reader_lens": "面向关注理论框架、材料解释和论证结构的研究读者",
+        "section_focus": [
+          "研究对象",
+          "材料来源",
+          "理论框架",
+          "论证路径",
+          "概念贡献",
+          "解释边界"
+        ],
+        "required_checks": [
+          "需要区分作者论证、材料证据、规范性判断和实验事实。"
+        ],
+        "formula_rules": [
+          "通常不强行保留公式；仅保留核心形式化定义或编码规则。"
+        ],
+        "avoid_rules": [
+          "不要把规范性判断、文本解释或案例分析写成实验事实。"
+        ],
+        "boundary_questions": [
+          "作者的解释依赖哪些材料、案例或理论前提？",
+          "是否存在同样能解释材料的替代解释，论文如何排除或没有排除？",
+          "哪些结论是概念贡献或规范性判断，而不是可直接当作经验事实？"
+        ],
+        "section_semantics": {
+          "研究问题": "作者要解释的社会、文化、历史、制度或理论问题。",
+          "数据与任务定义": "材料、案例、文本、访谈、档案或语料范围，不写成 ML task。",
+          "方法主线": "理论框架、概念区分和论证路径。",
+          "关键结果": "核心解释性发现、概念贡献或对既有观点的修正。",
+          "深度分析": "论证强度、材料边界、解释替代性和可迁移性。"
+        },
+        "recommended_subsections": {
+          "数据与任务定义": [
+            "材料范围",
+            "选择标准",
+            "案例或语料边界"
+          ],
+          "方法主线": [
+            "理论框架",
+            "概念区分",
+            "论证路径"
+          ],
+          "关键结果": [
+            "核心解释性发现",
+            "概念贡献"
+          ],
+          "深度分析": [
+            "论证强度",
+            "替代解释",
+            "材料边界"
+          ]
+        }
+      },
+      "survey_or_review": {
+        "paper_type": "survey_or_review",
+        "reader_lens": "面向需要梳理综述脉络、分类体系和证据边界的研究读者",
+        "section_focus": [
+          "综述范围",
+          "纳入排除标准",
+          "主题分类",
+          "方法谱系",
+          "共识与分歧",
+          "开放问题"
+        ],
+        "required_checks": [
+          "需要说明综述范围、文献选择、分类体系、共识分歧和开放问题。"
+        ],
+        "formula_rules": [
+          "仅保留分类轴、纳入排除准则、证据汇总规则或 meta-analysis 统计量。"
+        ],
+        "avoid_rules": [
+          "不要把综述中的代表性结论写成作者自己完成的单项实验结果。"
+        ],
+        "boundary_questions": [
+          "检索范围、纳入排除标准或分类轴会遗漏哪些研究路线？",
+          "综述给出的是领域共识、作者分类，还是尚未解决的分歧？",
+          "哪些趋势结论来自覆盖范围内的文献分布，不能直接当作技术成熟度判断？"
+        ],
+        "section_semantics": {
+          "研究问题": "综述试图整理的领域问题、争议或知识缺口。",
+          "数据与任务定义": "纳入文献范围、检索/筛选标准和综述对象。",
+          "方法主线": "分类体系、综述组织方式和证据综合逻辑，不写成单篇方法架构。",
+          "关键结果": "领域共识、分歧、趋势、代表性方向和开放问题。",
+          "深度分析": "综述覆盖的盲区、分类体系的解释力和未来研究机会。"
+        },
+        "recommended_subsections": {
+          "数据与任务定义": [
+            "综述范围",
+            "纳入/排除标准",
+            "文献覆盖"
+          ],
+          "方法主线": [
+            "分类体系",
+            "方法谱系",
+            "证据组织方式"
+          ],
+          "关键结果": [
+            "代表性方向",
+            "共识与分歧",
+            "开放问题"
+          ],
+          "深度分析": [
+            "分类体系的局限",
+            "未覆盖区域",
+            "后续研究机会"
+          ]
+        }
+      }
+    },
+    "grounding_contract": {
+      "source_of_truth": "source_manifest",
+      "accepted_reference_forms": [
+        "section_id",
+        "pages"
+      ],
+      "required_sections": [
+        "研究问题",
+        "数据与任务定义",
+        "方法主线",
+        "关键结果",
+        "深度分析",
+        "局限"
+      ],
+      "note_plan_depth_requirements": {
+        "required_section_focus_min_chars": 20,
+        "required_section_focus_fields": [
+          "focus",
+          "reading_goal",
+          "purpose"
+        ],
+        "generic_focus_phrases": [
+          "use the raw source to explain",
+          "paper-specific role of",
+          "explain the paper-specific role",
+          "explain this section",
+          "summarize this section"
+        ]
+      },
+      "reject_old_references": [
+        "synthesis_bundle.evidence",
+        "bundle.evidence",
+        "synthesis_bundle.candidate_chunks",
+        "synthesis_bundle.section_texts",
+        "synthesis_bundle.summary",
+        "bundle.candidate_chunks",
+        "bundle.section_texts",
+        "bundle.summary"
+      ],
+      "lint_command": "scripts/lint_grounding.py --note-plan ... --source-manifest ... --bundle-json ..."
+    },
+    "figure_table_contract": {
+      "placeholder_first": true,
+      "visual_quality_gate": "fail_closed",
+      "decision_table_required": true,
+      "decision_values": [
+        "insert",
+        "placeholder",
+        "low_priority",
+        "visual_defect",
+        "skip"
+      ],
+      "usable_insert_candidate": {
+        "kinds": [
+          "figure",
+          "table"
+        ],
+        "visual_quality_status": "usable_candidate",
+        "requires_source_image_path": true
+      },
+      "allowed_usable_placeholder_reasons": [
+        "visual_defect",
+        "materialization_blocked"
+      ],
+      "manual_visual_review_required_statuses": [
+        "usable_candidate",
+        "needs_visual_quality_check",
+        "review"
+      ],
+      "automatic_fail_closed_visual_statuses": [
+        "reject_visual_quality",
+        "asset_candidate_missing"
+      ],
+      "manual_review_claim_requires_image_inspection": true
+    },
+    "analysis_coverage_contract": {
+      "central_claim_fields": [
+        "claim",
+        "supporting_evidence",
+        "what_it_actually_proves",
+        "what_it_does_not_prove"
+      ],
+      "required_plan_fields": [
+        "central_claims",
+        "claim_boundaries",
+        "negative_or_limiting_results",
+        "mechanism_result_map",
+        "comparative_positioning",
+        "reuse_takeaways",
+        "followup_questions"
+      ],
+      "final_quality_review_checks": [
+        "central_claims_are_supported_by_raw_sections_or_pages",
+        "key_experimental_settings_and_numbers_are_present",
+        "mechanisms_or_protocol_choices_are_mapped_to_results",
+        "comparisons_explain_positioning_against_alternatives",
+        "discussion_or_limitation_claims_are_explained_mechanistically",
+        "proven_claims_are_separated_from_unproven_or_unvalidated_claims",
+        "research_or_engineering_takeaways_are_specific_and_reusable",
+        "followup_questions_are_specific_to_replication_or_extension"
+      ]
+    }
+  }
+}

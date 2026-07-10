@@ -1,0 +1,58 @@
+﻿SOURCE: [甲烷]Insight into plasma-catalytic CO2 methanation mechanism at Ni-Ov-Ni .pdf
+TOTAL PAGES: 13
+CHARS: 56691
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+Journal of Energy Chemistry 112 (2026) 170–182
+Contents lists available at ScienceDirect
+Journal of Energy Chemistry
+journal homepage: www.elsevier.com/locate/jechem
+Insight into plasma-catalytic CO methanation mechanism at Ni-O -Ni
+2 v
+and basic sites in NaF-modified Ni/La O catalysts with excellent activity
+2 3
+⁎
+Cenxin Maa , Jin Zhangb,c , Ke Yina, Ziwei Wanga , Daiqi Yea,c,d,
+a School of Environment and Energy, South China University of Technology, Guangzhou, Guangdong, 510006 China
+b Faculty of Environmental Science and Engineering, Kunming University of Science and Technology, Kunming, Yunnan, 650500 China
+c National Engineering Laboratory for VOCs Pollution Control Technology and Equipment, Guangzhou Higher Education Mega Centre, Guangzhou, Guangdong, 510006 China
+d Guangdong Provincial Engineering and Technology Research Centre for Environmental Risk Prevention and Emergency Disposal, South China University of Technology, Guangzhou
+Higher Education Mega Centre, Guangzhou, Guangdong, 510006 China
+a r t i c l e i n f o a b s t r a c t
+Article history: Large-scale CO emissions have exacerbated the greenhouse effect, reinforcing the critical need for effi-
+2
+Received 17 June 2025 cient CO mitigation methods. Plasma-catalytic technology enables CO conversion under mild condi-
+2 2
+Revised 24 August 2025 tions, especially for CO methanation (the Sabatier reaction), which has attracted significant attention
+2
+Accepted 25 August 2025
+due to its economic benefits and the potential for safe energy transportation via existing natural gas pipe-
+Available online 2 September 2025
+lines. The development of high-performance CO methanation catalysts remains an ongoing and long-
+2
+term objective, and there is a lack of adequate in-situ characterization techniques to investigate the
+Keywords:
+mechanisms. This study focuses on the Ni/La O (LN) catalyst and introduces two CO activation strate-
+NaF-Ni/La2O3 catalysts
+gies through F and Na modifications: the Ni-
+2
+O
+3
+-N i site activation with electron trans
+2
+fe r from Ni0 under
+Ni-Ov-Ni activity site
+low-power conditions and basic site activati
+v
+on under high-power conditions. The LN-NaF catalysts
+Dual CO2 activation sites
+Plasma-catalytic CO2 methanation enhance CO 2 methanation activity across the entire power range compared to LN, achieving a CO 2 con-
+Plasma-catalytic in-situ DRIFTs version of 86.3 % and CH 4 selectivity of 99.4 %. Additionally, LN-F(h) reaches a CH 4 yield 4.15 times higher
+than that of LN at low power. Furthermore, in-situ diffuse reflectance infrared Fourier transform (DRIFT)
+spectroscopy with a self-made reactor are performed under plasma-catalytic conditions to reveal the CO
+2
+adsorption and conversion mechanisms, indicating that different dopants (F, Na, and NaF) exhibit pro-
+moting effects on different intermediates, resulting in variations in CO methanation activity. This study
+2
+provides valuable insights for improving catalyst performance and a thorough comprehens

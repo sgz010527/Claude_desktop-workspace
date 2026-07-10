@@ -1,0 +1,119 @@
+============================================================
+Origin 2021 绘图说明
+============================================================
+
+由于Origin Python Automation的兼容性问题，建议使用以下方法绘制图表：
+
+方法一：在Origin中运行Python脚本
+------------------------------------------------------------
+1. 打开Origin 2021
+2. 菜单：Tools -> Python -> Run Script
+3. 选择文件：D:\.cloude code\origin_internal_script.py
+4. 点击Run执行
+
+方法二：手动导入Excel数据绘图
+------------------------------------------------------------
+1. 打开Origin 2021
+2. 菜单：File -> Import -> Excel
+3. 选择文件：D:\.cloude code\DFT_Calculation_Data.xlsx
+4. 选择要导入的工作表
+5. 选中数据列，使用Plot菜单创建图表
+
+方法三：使用Origin C脚本
+------------------------------------------------------------
+在Script Window中输入以下命令：
+
+// 导入Excel数据
+impASC fname="D:\.cloude code\DFT_Calculation_Data.xlsx"
+       options.ImpMode:=1;
+
+// 创建柱状图
+set ngp;
+win -t graph column;
+layer -g; plotxy iy:=(1,2,3,4) plot:=200;
+rescale;
+
+// 保存图表
+expgraph fname="D:\.cloude code\origin_figures\Fig3.png" type=png dpi=300;
+
+============================================================
+Excel数据文件位置
+============================================================
+D:\.cloude code\DFT_Calculation_Data.xlsx
+
+包含以下工作表：
+- 吸附能柱状图数据（用于图3）
+- 能量剖面图数据（用于图4）
+- 态密度数据（用于图6）
+- COHP分析数据（用于图9）
+- 收敛性测试数据（用于图10）
+- 温度影响数据（用于图11）
+- d带中心数据（用于图12）
+
+============================================================
+需要绘制的图表列表
+============================================================
+图1: 催化剂结构示意图（从MS导出）
+图2: 吸附构型图（从MS导出）
+图3: 吸附能柱状图（吸附能柱状图数据）
+图4: 能量剖面图（能量剖面图数据）
+图5: 过渡态结构图（从MS导出）
+图6: DOS图（态密度数据）
+图7: 差分电荷密度图（从DFT软件导出）
+图8: 催化剂对比图（手动创建数据）
+图9: COHP图（COHP分析数据）
+图10: 收敛性测试图（收敛性测试数据）
+图11: 温度影响图（温度影响数据）
+图12: d带中心图（d带中心数据）
+
+============================================================
+Origin绘图样式建议
+============================================================
+图表类型：
+- 柱状图：Plot -> Column/Bar
+- 线图：Plot -> Line
+- 散点图：Plot -> Symbol
+- 线+符号：Plot -> Line + Symbol
+
+颜色方案：
+- 蓝色：#4472C4
+- 橙色：#ED7D31
+- 绿色：#70AD47
+- 黄色：#FFC000
+- 紫色：#7030A0
+
+字体设置：
+- 英文：Arial 或 Times New Roman
+- 中文：宋体
+- 字号：9-10pt
+
+导出设置：
+- 格式：PNG 或 TIFF
+- 分辨率：300 dpi
+- 勾选Anti-aliasing
+
+============================================================
+Python绘图脚本位置
+============================================================
+D:\.cloude code\origin_internal_script.py
+
+此脚本需要在Origin内部运行（Tools -> Python -> Run Script）
+
+============================================================
+已生成的Python绘图（使用matplotlib）
+============================================================
+D:\.cloude code\figures\ 目录下已有12张图表：
+- Fig1_catalyst_structure.png
+- Fig2_adsorption_configs.png
+- Fig3_adsorption_energy.png
+- Fig4_energy_profile.png
+- Fig5_transition_state.png
+- Fig6_dos.png
+- Fig7_charge_density.png
+- Fig8_comparison.png
+- Fig9_cohp.png
+- Fig10_convergence.png
+- Fig11_temperature.png
+- Fig12_dband.png
+
+这些图表已使用matplotlib生成，可直接使用或作为Origin绘图的参考。

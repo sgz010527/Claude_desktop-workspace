@@ -1,0 +1,1384 @@
+{
+  "status": "ok",
+  "script": "plan_figures.py",
+  "paper_id": "doi:10.1016/j.apcatb.2023.123656",
+  "figure_plan": {
+    "paper_id": "doi:10.1016/j.apcatb.2023.123656",
+    "figures": [
+      {
+        "id": "Fig 1",
+        "caption": "Catalytic performance in the synthesis of methanol from CO2 hydrogenation over inverse catalysts. (a) Schematic illustration of the preparation of inverse",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_003_fig_fig_1.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_003_fig_fig_1.png",
+          "width": 1472,
+          "height": 1637,
+          "size_bytes": 1094417,
+          "label": "Fig. 1",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.661529,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.847436,
+            "paragraph_text_chars": 310,
+            "table_body_rows": 0,
+            "caption_text_chars": 862,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 3,
+            "score": 8,
+            "matched_terms": [
+              "fig. 1",
+              "catalytic",
+              "performance",
+              "synthesis",
+              "methanol",
+              "hydrogenation"
+            ],
+            "snippet": "to the peak in XRD pattern. CO2-temperature-programmed desorption (CO2-TPD) measurements Fig. 1. Catalytic performance in the synthesis of methanol from CO2 hydrogenation over inverse c",
+            "images": [
+              {
+                "filename": "page_003_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_003_img_01.jpeg",
+                "width": 2150,
+                "height": 2139,
+                "size_bytes": 1568131
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_003_fig_fig_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_003_fig_fig_1.png",
+                "width": 1472,
+                "height": 1637,
+                "size_bytes": 1094417,
+                "label": "Fig. 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.661529,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.847436,
+                  "paragraph_text_chars": 310,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 862,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 8,
+            "matched_terms": [
+              "fig. 1",
+              "catalytic",
+              "performance",
+              "synthesis",
+              "methanol",
+              "hydrogenation"
+            ],
+            "snippet": "ronment and Energy 344 (2024) 123656 6 Zn:Cu is 30:20:50 reported in the literature [32], Fig. 1g). The low temperature catalytic performance of ZrZnOx/Cu (9:4:87) is also compared with",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_img_01.jpeg",
+                "width": 1500,
+                "height": 1451,
+                "size_bytes": 2032233
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1099,
+                "size_bytes": 1750830,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.444115,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.597626,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 387,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "catalytic",
+              "performance",
+              "synthesis",
+              "methanol",
+              "hydrogenation"
+            ],
+            "snippet": "the selectivity of methanol at such condition [15–17]. As a result, the trade-off between catalytic activity and selectivity is one of the major challenges for conventional copper/oxide cat",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 25347
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 2",
+        "caption": "The comparison of methanol production activity of ZrZnOx/Cu inverse catalyst with Cu-based reference catalysts. (a) comparison of CO2 hydrogenation",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_005_fig_fig_2.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_005_fig_fig_2.png",
+          "width": 1472,
+          "height": 1813,
+          "size_bytes": 844213,
+          "label": "Fig. 2",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.732706,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.802243,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 1530,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 5,
+            "score": 8,
+            "matched_terms": [
+              "fig. 2",
+              "comparison",
+              "methanol",
+              "production",
+              "activity",
+              "zrznox"
+            ],
+            "snippet": "Applied Catalysis B: Environment and Energy 344 (2024) 123656 5 Fig. 2. The comparison of methanol production activity of ZrZnOx/Cu inverse catalyst with Cu-bas",
+            "images": [
+              {
+                "filename": "page_005_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_005_img_01.jpeg",
+                "width": 2150,
+                "height": 2243,
+                "size_bytes": 1692240
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_005_fig_fig_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_005_fig_fig_2.png",
+                "width": 1472,
+                "height": 1813,
+                "size_bytes": 844213,
+                "label": "Fig. 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.732706,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.802243,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 1530,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 8,
+            "matched_terms": [
+              "fig. 2",
+              "methanol",
+              "production",
+              "activity",
+              "zrznox"
+            ],
+            "snippet": "Zn/Al2O3-com’l, 55 mol% Cu, purchased from Alfa Aesar) under the same reaction condition (Fig. 2a). The space time yield of the ZrZnOx/Cu inverse catalyst at 200 ◦C reached 710 gMeOH⋅kgc",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_img_01.jpeg",
+                "width": 1500,
+                "height": 1451,
+                "size_bytes": 2032233
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1099,
+                "size_bytes": 1750830,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.444115,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.597626,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 387,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "methanol",
+              "activity",
+              "zrznox"
+            ],
+            "snippet": "eserved. Cu-supported nano-ZrZnOx as a highly active inverse catalyst for low temperature methanol synthesis from CO2 hydrogenation Yangzhi Xu a,1, Zirui Gao b,1, Yao Xu b, Xuetao Qin b, X",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 25347
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 7",
+        "caption": "Surface intermediates investigation by in situ DRIFTs characterization. (a-d) DRIFTs results of the ZrZnOx/Cu inverse catalyst and contrasted Cu/ZnO/ZrO2",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_009_fig_fig_7.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_009_fig_fig_7.png",
+          "width": 1472,
+          "height": 1587,
+          "size_bytes": 1087111,
+          "label": "Fig. 7",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.641404,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.719494,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 731,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 9,
+            "score": 8,
+            "matched_terms": [
+              "fig. 7",
+              "surface",
+              "intermediates",
+              "investigation",
+              "situ",
+              "drifts"
+            ],
+            "snippet": "be attributed to asymmetrically coordinated formate at the oxide-metal inverse interface (Fig. 7a) [33,61]. In com­ parison, no signals for the asymmetrically coordinated formate (1350 c",
+            "images": [
+              {
+                "filename": "page_009_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_009_img_01.jpeg",
+                "width": 1800,
+                "height": 2103,
+                "size_bytes": 2201179
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_fig_7.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_009_fig_fig_7.png",
+                "width": 1472,
+                "height": 1587,
+                "size_bytes": 1087111,
+                "label": "Fig. 7",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.641404,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.719494,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 731,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 10,
+            "score": 8,
+            "matched_terms": [
+              "fig. 7",
+              "intermediates",
+              "investigation",
+              "drifts"
+            ],
+            "snippet": "eaction network for the CO2 hydrogena­ tion reaction over the ZrZnOx/Cu inverse catalyst (Fig. 7f) [62]. The apparent activation energy of ZrZnOx/Cu, commercial Cu/ZnO/ Al2O3, ZnO/Cu and",
+            "images": [
+              {
+                "filename": "page_010_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_010_img_01.jpeg",
+                "width": 1800,
+                "height": 730,
+                "size_bytes": 508305
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_010_fig_fig_8.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_010_fig_fig_8.png",
+                "width": 1457,
+                "height": 565,
+                "size_bytes": 257465,
+                "label": "Fig. 8",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.226175,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.70788,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 150,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 8,
+            "score": 7,
+            "matched_terms": [
+              "fig. 7",
+              "surface",
+              "drifts"
+            ],
+            "snippet": "f low- temperature CO2 hydrogenation on the ZrZnOx/Cu (Zr:Zn:Cu=9:4:87) inverse catalyst (Fig. 7), with the Cu/ZnO/ZrO2 (Cu:Zn:Zr=9:4:87) catalyst as a comparison. The ZrZnOx/Cu (Zr:Zn:C",
+            "images": [
+              {
+                "filename": "page_008_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_img_01.jpeg",
+                "width": 2150,
+                "height": 1256,
+                "size_bytes": 1173599
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_fig_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_fig_fig_6.png",
+                "width": 1472,
+                "height": 1022,
+                "size_bytes": 492972,
+                "label": "Fig. 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.412888,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.797137,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 688,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 3",
+        "caption": "Electron microscopy characterization of spent ZrZnOx/Cu inverse catalyst. (a) STEM-HAADF imaging and corresponding EELS elemental mappings of Cu, Zr",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_006_fig_fig_3.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_fig_fig_3.png",
+          "width": 1472,
+          "height": 1099,
+          "size_bytes": 1750830,
+          "label": "Fig. 3",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.444115,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.597626,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 387,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 6,
+            "score": 8,
+            "matched_terms": [
+              "fig. 3",
+              "electron",
+              "microscopy",
+              "characterization",
+              "spent",
+              "zrznox"
+            ],
+            "snippet": "u inverse catalyst to identify the active sites responsible for the enhanced performance (Fig. 3). EELS elemental mappings show the spatial distributions of the Zr, Zn and Cu elements in",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_img_01.jpeg",
+                "width": 1500,
+                "height": 1451,
+                "size_bytes": 2032233
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1099,
+                "size_bytes": 1750830,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.444115,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.597626,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 387,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 2,
+            "matched_terms": [
+              "characterization",
+              "zrznox"
+            ],
+            "snippet": "n that of commercial Cu/ZnO/Al2O3 catalysts under the same conditions. Detailed structure characterization and performance evaluation demonstrate that the ZrZnOx mixed oxide serves as the most act",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 25347
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          },
+          {
+            "page_number": 7,
+            "score": 2,
+            "matched_terms": [
+              "electron",
+              "zrznox"
+            ],
+            "snippet": "rface composition of ZrZnOx/Cu inverse catalyst (Fig. 4 and Figs. S3–4). The Cu LMM Auger electron spectroscopy suggests that Cu is fully reduced to Cu (0) (K.E.=918.4 eV) after reduction",
+            "images": [
+              {
+                "filename": "page_007_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_img_01.jpeg",
+                "width": 1050,
+                "height": 796,
+                "size_bytes": 354558
+              },
+              {
+                "filename": "page_007_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_img_02.jpeg",
+                "width": 1500,
+                "height": 1336,
+                "size_bytes": 1145101
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_fig_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_4.png",
+                "width": 1472,
+                "height": 996,
+                "size_bytes": 474157,
+                "label": "Fig. 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.402642,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.606863,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 291,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_fig_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_5.png",
+                "width": 727,
+                "height": 663,
+                "size_bytes": 154009,
+                "label": "Fig. 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.132404,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.769765,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 214,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 4",
+        "caption": "The XPS profiles of (a) Zr 3d region, (b) the variation of binding energy of Zr 3d as a function of time on different streams during AP-XPS measurement and (c)",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_007_fig_fig_4.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_4.png",
+          "width": 1472,
+          "height": 996,
+          "size_bytes": 474157,
+          "label": "Fig. 4",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.402642,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.606863,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 291,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "fig. 4",
+              "profiles",
+              "region",
+              "variation",
+              "binding",
+              "energy"
+            ],
+            "snippet": "d to study the chemical properties and surface composition of ZrZnOx/Cu inverse catalyst (Fig. 4 and Figs. S3–4). The Cu LMM Auger electron spectroscopy suggests that Cu is fully reduced",
+            "images": [
+              {
+                "filename": "page_007_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_img_01.jpeg",
+                "width": 1050,
+                "height": 796,
+                "size_bytes": 354558
+              },
+              {
+                "filename": "page_007_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_img_02.jpeg",
+                "width": 1500,
+                "height": 1336,
+                "size_bytes": 1145101
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_fig_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_4.png",
+                "width": 1472,
+                "height": 996,
+                "size_bytes": 474157,
+                "label": "Fig. 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.402642,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.606863,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 291,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_fig_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_5.png",
+                "width": 727,
+                "height": 663,
+                "size_bytes": 154009,
+                "label": "Fig. 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.132404,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.769765,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 214,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 3,
+            "score": 2,
+            "matched_terms": [
+              "profiles",
+              "energy"
+            ],
+            "snippet": "at a WHSV of 48000 mL⋅gcat −1⋅h−1 at 220 ◦C; (e) CO2 conversion and (f) CH3OH selectivity profiles of different Zr: Zn: Cu molar ratio for the synthesis of methanol from CO2 hydrogenation;",
+            "images": [
+              {
+                "filename": "page_003_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_003_img_01.jpeg",
+                "width": 2150,
+                "height": 2139,
+                "size_bytes": 1568131
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_003_fig_fig_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_003_fig_fig_1.png",
+                "width": 1472,
+                "height": 1637,
+                "size_bytes": 1094417,
+                "label": "Fig. 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.661529,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.847436,
+                  "paragraph_text_chars": 310,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 862,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 2,
+            "matched_terms": [
+              "region",
+              "energy"
+            ],
+            "snippet": "he oxide particles. The detailed analysis of spatial-resolved EELS spectra highlights the regions of containing only Zr (gray), Zn (green) and coexisting Zr and Zn (purple) (Fig. 3b) and",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_img_01.jpeg",
+                "width": 1500,
+                "height": 1451,
+                "size_bytes": 2032233
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1099,
+                "size_bytes": 1750830,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.444115,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.597626,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 387,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 5",
+        "caption": "STY of methanol over varied Cu-based inverse catalysts in CO2 hydro­",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_007_fig_fig_5.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_5.png",
+          "width": 727,
+          "height": 663,
+          "size_bytes": 154009,
+          "label": "Fig. 5",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.132404,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.769765,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 214,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "fig. 5",
+              "methanol",
+              "over",
+              "varied",
+              "cu-based",
+              "inverse"
+            ],
+            "snippet": "l mixed catalysts of 4 mol% ZnO/ Cu + 9 mol% ZrO2/Cu catalyst at CO2 conversion below 4% (Fig. 5). The methanol formation rates of 4 mol% ZnO/Cu inverse catalyst, 9 mol% ZrO2/Cu and phys",
+            "images": [
+              {
+                "filename": "page_007_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_img_01.jpeg",
+                "width": 1050,
+                "height": 796,
+                "size_bytes": 354558
+              },
+              {
+                "filename": "page_007_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_img_02.jpeg",
+                "width": 1500,
+                "height": 1336,
+                "size_bytes": 1145101
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_fig_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_4.png",
+                "width": 1472,
+                "height": 996,
+                "size_bytes": 474157,
+                "label": "Fig. 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.402642,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.606863,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 291,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_fig_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_007_fig_fig_5.png",
+                "width": 727,
+                "height": 663,
+                "size_bytes": 154009,
+                "label": "Fig. 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.132404,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.769765,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 214,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 8,
+            "score": 8,
+            "matched_terms": [
+              "fig. 5",
+              "methanol",
+              "varied",
+              "inverse"
+            ],
+            "snippet": "ts (Fig. 6c), which is consistent with the change of performance of meth­ anol synthesis (Fig. 5). With the increasing loading of ZrZnOx, the in­ tensity of high-temperature desorption p",
+            "images": [
+              {
+                "filename": "page_008_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_img_01.jpeg",
+                "width": 2150,
+                "height": 1256,
+                "size_bytes": 1173599
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_fig_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_fig_fig_6.png",
+                "width": 1472,
+                "height": 1022,
+                "size_bytes": 492972,
+                "label": "Fig. 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.412888,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.797137,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 688,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "methanol",
+              "over",
+              "cu-based",
+              "inverse"
+            ],
+            "snippet": "eserved. Cu-supported nano-ZrZnOx as a highly active inverse catalyst for low temperature methanol synthesis from CO2 hydrogenation Yangzhi Xu a,1, Zirui Gao b,1, Yao Xu b, Xuetao Qin b, X",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 25347
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 6",
+        "caption": "Study of CO2 adsorption site and ability to activate CO2 of different catalysts. (a-b) The CO2-TPD profiles in varied Cu-base catalysts; (c) the amount of weak",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_008_fig_fig_6.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_fig_fig_6.png",
+          "width": 1472,
+          "height": 1022,
+          "size_bytes": 492972,
+          "label": "Fig. 6",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.412888,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.797137,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 688,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 8,
+            "score": 8,
+            "matched_terms": [
+              "fig. 6",
+              "adsorption",
+              "site",
+              "ability",
+              "activate",
+              "different"
+            ],
+            "snippet": "n:Cu molar ratio to delve into the adsorption behavior of CO2 on different surface sites (Fig. 6a-b and Fig. S5). As shown in Fig. S5, CO2 adsorption is almost undetectable on bare ZnO,",
+            "images": [
+              {
+                "filename": "page_008_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_img_01.jpeg",
+                "width": 2150,
+                "height": 1256,
+                "size_bytes": 1173599
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_fig_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_fig_fig_6.png",
+                "width": 1472,
+                "height": 1022,
+                "size_bytes": 492972,
+                "label": "Fig. 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.412888,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.797137,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 688,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "adsorption",
+              "site",
+              "ability"
+            ],
+            "snippet": "e for CO2 hydrogenation. The ZrZnOx/Cu inverse catalyst increases the weak and medium CO2 adsorption sites which are further demonstrated responsible to the methanol productivity. In situ DR",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 25347
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          },
+          {
+            "page_number": 6,
+            "score": 2,
+            "matched_terms": [
+              "site",
+              "ability"
+            ],
+            "snippet": "n, indicating the oxide particles are highly stable under reaction condition. 3.2. Active sites identification High angle angular dark field scanning transmission electron mi­ croscopy",
+            "images": [
+              {
+                "filename": "page_006_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_img_01.jpeg",
+                "width": 1500,
+                "height": 1451,
+                "size_bytes": 2032233
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1099,
+                "size_bytes": 1750830,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.444115,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.597626,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 387,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 8",
+        "caption": "Apparent activation energy measurements of ZrZnOx/Cu, Cu/ZnO/Al2O3, ZrO2/Cu, and ZnO/Cu catalysts. (a) methanol-based Ea; and (b) CO-based Ea.",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_010_fig_fig_8.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_010_fig_fig_8.png",
+          "width": 1457,
+          "height": 565,
+          "size_bytes": 257465,
+          "label": "Fig. 8",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.226175,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.70788,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 150,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 10,
+            "score": 8,
+            "matched_terms": [
+              "fig. 8",
+              "apparent",
+              "activation",
+              "energy",
+              "measurements",
+              "zrznox"
+            ],
+            "snippet": "of ZrZnOx/Cu, commercial Cu/ZnO/ Al2O3, ZnO/Cu and ZrO2/Cu catalysts were also measured (Fig. 8). Expect for ZrO2/Cu catalyst, the Ea of the other three catalysts are similar for methan",
+            "images": [
+              {
+                "filename": "page_010_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_010_img_01.jpeg",
+                "width": 1800,
+                "height": 730,
+                "size_bytes": 508305
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_010_fig_fig_8.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_010_fig_fig_8.png",
+                "width": 1457,
+                "height": 565,
+                "size_bytes": 257465,
+                "label": "Fig. 8",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.226175,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.70788,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 150,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "activation",
+              "energy",
+              "zrznox"
+            ],
+            "snippet": "formate intermediates and prevents the generation of CO. The combination of enhanced CO2 activation capability and accelerated hydrogenation rate of intermediates over the ZrZnOx/Cu inverse",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 25347
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          },
+          {
+            "page_number": 8,
+            "score": 3,
+            "matched_terms": [
+              "activation",
+              "energy",
+              "zrznox"
+            ],
+            "snippet": "ative correlation of Cu sites and the activity of catalysts also demonstrate the hydrogen activation (generally occurs on Cu surface) is not the crucial factors for methanol synthesis from C",
+            "images": [
+              {
+                "filename": "page_008_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_img_01.jpeg",
+                "width": 2150,
+                "height": 1256,
+                "size_bytes": 1173599
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_fig_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Cu_supported_nano_ZrZnOx_as_a_highly_active_inverse_catalyst_for_low_temperature_methanol_synthesis_from_CO2_hydrogenation\\images\\page_008_fig_fig_6.png",
+                "width": 1472,
+                "height": 1022,
+                "size_bytes": 492972,
+                "label": "Fig. 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.412888,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.797137,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 688,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      }
+    ]
+  }
+}

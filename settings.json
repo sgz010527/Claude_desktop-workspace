@@ -1,0 +1,23 @@
+{
+    "claudeCode.environmentVariables": [
+        {
+            "name": "ANTHROPIC_BASE_URL",
+            "value": "https://token.sensenova.cn"
+        },
+        {
+            "name": "ANTHROPIC_AUTH_TOKEN",
+            "value": "sk-n9kt4vY3l7TgwNWjbQmuvk3li8vlHuHA"
+        },
+        {
+            "name": "ANTHROPIC_MODEL",
+            "value": "deepseek-v4-flash"
+        }
+    ],
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.autoApplyEdits": true,
+    "claudeCode.showThinkingToggle": false,
+    "claudeCode.allowDangerouslySkipPermissions": true,
+    "claudeCode.initialPermissionMode": "bypassPermissions",
+    "terminal.integrated.mouseWheelScrollSensitivity": 3,
+    "terminal.integrated.gpuAcceleration": "off"
+}

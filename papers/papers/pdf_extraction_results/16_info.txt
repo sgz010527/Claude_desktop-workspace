@@ -1,0 +1,73 @@
+﻿SOURCE: Methanol synthesis from CO2 using Ni and Cu supported Fe catalytic system .pdf
+TOTAL PAGES: 11
+CHARS: 44313
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+| |
+Received:18May2020 Revised:8January2021 Accepted:12January2021
+DOI:10.1002/ppap.202000104
+FULL PAPER
+Methanol synthesis from CO using Ni and Cu supported
+2
+Fe catalytic system: Understanding the role of
+nonthermal plasma surface discharge
+Nitesh Joshi | Sivachandiran Loganathan
+LaboratoryofPlasmaChemistryand
+Abstract
+Physics(LPCP),Departmentof
+Chemistry,FacultyofEngineeringand The present study combines nonthermal plasma (NTP) and thermal catalysis to
+Technology,SRMInstituteofScienceand
+exploitthesynergismfordirectconversionofCO toCH OHusingH .Seriesof
+Technology,Chennai,India 2 3 2
+catalyst, that is, CuO/QW, NiO/QW, Fe O /QW, NiO/Fe O /QW, CuO/Fe O /
+2 3 2 3 2 3
+Correspondence QW have been tested for CO conversion and CH OH selectivity. And it was
+2 3
+SivachandiranLoganathan,Laboratoryof
+observed that 5 wt% CuO/Fe O /QW exhibited better CO conversion and
+PlasmaChemistryandPhysics(LPCP), 2 3 2
+DepartmentofChemistry,SRMInstitute CH 3 OHselectivityascomparedtoothercatalysts.With5wt%CuO/Fe 2 O 3 /QW,at
+ofScienceandTechnology, 200°Cand2‐WNTPinputpower(100ml/minfeedflowand1:3ratioofCO and
+2
+Kattankulathur,Chennai602203,India.
+H )about16.7%CO conversionand32.7%CH OHselectivityhavebeenreached.
+Email:lsivaorgchem@gmail.com 2 2 3
+Indeed, the highest of 9.32mmolh −1gcat −1 of CH OH space‐time yield is ob-
+3
+Fundinginformation tained over CuO/Fe 2 O 3 /QW,
+ScienceandEngineeringResearchBoard, which is about two times higher
+Grant/AwardNumber:ECR/2016/001457
+than the reported value in the lit-
+erature (4.41mmolh
+−1gcat −1
+of
+CH OH using Cu/ZnO/Al O ,
+3 2 3
+30°C,feedflow40ml/min,and30‐
+W input power).
+KEYWORDS
+CH OHsynthesis,CO conversion,CuO/Fe O /QW,nonthermalplasma,synergisticeffect
+3 2 2 3
+1 | INTRODUCTION atmosphere the CO molecule is very stable and requires
+2
+about 5.1‐eV energy to reduce and/or convert into useful
+The CO is one of the greenhouse gases (GHG), which chemicals.
+2
+contributesabout25%ofglobalwarmingnexttowatervapor The CO and H O are the byproducts of the fossil fuel
+2 2
+(60%).[1] The huge surge of CO in the atmosphere has combustion process (the standard Gibbs free energy of for-
+2
+evokedanumberofconsequencesforlivingbeingsonearth. mation for CO is ΔGo=−394.4kJ/mol). Despite extreme
+2 f
+The concentration of CO is gradually increasing, and cur- inertnessofCO moleculeandkineticbarrierrestrictions,[3,4]
+2 2
+rently, it has crossed the 400‐ppm mark. Various methods it has been demonstrated that thermal catalysis, especially
+havebeenreportedforCO capture,storage,andconversion metalcatalysts,couldbeusedforCO utilization.Transition
+2 2
+to value‐added products. The carbon capture and seques- metal oxides have been used for CO hydrogenation reac-
+2
+tration (CCS) has drawbacks, such as high investment cost, tion.Saeidietal.[5]andPorosoffetal.[6]reviewedthecurrent
+unavailabilityofstoragesites,growingpublicresistance,and status, challenges, and opportunities on CO hydrogenation
+2
+addedcostforregularinspectionofthestoragesite.[2]Inthe

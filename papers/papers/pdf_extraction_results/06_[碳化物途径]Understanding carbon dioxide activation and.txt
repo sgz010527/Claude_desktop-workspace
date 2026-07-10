@@ -1,0 +1,1050 @@
+源文件: [碳化物途径]Understanding carbon dioxide activation and carbon–carbon coupling over nickel.pdf
+总页数: 10
+提取字符数: 49748
+============================================================
+
+--- PAGE 1 ---
+ARTICLE
+OPEN
+https://doi.org/10.1038/s41467-019-12858-3
+Understanding carbon dioxide activation and
+–
+carbon carbon coupling over nickel
+Charlotte Vogt 1,4, Matteo Monai 1,4, Ellen B. Sterk1,4, Jonas Palle1, Angela E.M. Melcherts 1,
+Bart Zijlstra 2, Esther Groeneveld3, Peter H. Berben3, Jelle M. Boereboom1, Emiel J.M. Hensen 2,
+Florian Meirer 1, Ivo A.W. Filot 2* & Bert M. Weckhuysen 1*
+Carbon dioxide is a desired feedstock for platform molecules, such as carbon monoxide or
+higherhydrocarbons,fromwhichwewillbeabletomakemanydifferentuseful,value-added
+chemicals. Its catalytic hydrogenation over abundant metals requires the amalgamation of
+theoretical knowledge with materials design. Here we leverage a theoretical understanding
+of structure sensitivity, along with a library of different supports, to tune the selectivity of
+methanation in the Power-to-Gas concept over nickel. For example, we show that carbon
+dioxide hydrogenation over nickel can and does form propane, and that activity and selec-
+tivity can be tuned by supporting different nickel particle sizes on various oxides. This the-
+oretical and experimental toolbox is not only useful for the highly selective production of
+methane, but also provides new insights for carbon dioxide activation and subsequent
+carbon–carbon coupling towards value-added products thereby reducing the deleterious
+effects of this environmentally harmful molecule.
+1InorganicChemistryandCatalysisgroup,DebyeInstituteforNanomaterialsScience,UtrechtUniversity,Universiteitsweg99,3584CGUtrecht,The
+Netherlands.2SchuitInstituteofCatalysis,DepartmentofChemicalEngineeringandChemistry,EindhovenUniversityofTechnology,POBox5135600MB
+Eindhoven,TheNetherlands.3BASFNederlandB.V.,Strijkviertel61,3454PKDeMeern,TheNetherlands.4Theseauthorscontributedequally:Charlotte
+Vogt,MatteoMonai,EllenB.Sterk.*email:I.A.W.Filot@tue.nl;B.M.Weckhuysen@uu.nl
+NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications 1
+;,:)(0987654321
+
+--- PAGE 2 ---
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+A
+s we enter the era of small molecule activation, the main system (see section ‘Supplementary data catalyst samples’ and
+questionstoanswerforheterogeneouscatalystresearchers Supplementary Note 1),under a wide range of different reaction
+in the 21st century involve hydrogen (hydrogenation conditions (temperatures varying from 200 to 500°C, and
+catalysis), and the coupling of carbon fragments1,2. As discussed pressures ranging from 5 to 20bar). As to be expected, methane
+in recent literature3, there are CO mitigation strategies that can is the main, or often the only product readily reported for the
+2
+and should be applied as soon as possible. Those aimed at point hydrogenation of CO over Ni21,22. However, measuring under
+2
+sources of CO (an example is methanation, which will be methanation conditions(1:4CO toH atvarying pressuresand
+2 2 2
+introduced below), and those that will play a role in the farther temperatures) and using a high sensitivity operando GC/FT-IR
+future, i.e., direct air capture (DAC) of CO , and the production setup, we have also observed the formation of ethane, CO, and
+2
+of increasingly complex (and thus value added) carbon- (which is rather unusual) low quantities of propane, whereas no
+containing molecules. However, it is important to stress that alcoholswereobserved.Moreethaneformsthanpropane,andno
+the latter processes cannot play a role in maintaining the 1.5°C ethanol forms (Fig. 1).
+global temperature increase mark due to the laws of energy- Firstly, examining the effect of Ni particle size on selectivity
+technology deployment3,4. more closely, by looking at the turnover frequencies (TOFs)
+CO conversion into CH (further denoted as CO methana- plottedinFig.1a–c,ethaneformationviaC–Ccouplingseemsto
+2 4 2
+tion) is a process with high technological readiness levels. Its be structure insensitive for many of the measured temperatures,
+reactionoverNiistheclassicalreactiondiscoveredbytheFrench i.e.,thereisnochangeinsurface-normalizedactivityfordifferent
+chemistPaulSabatierintheearly1900s5,6(alsoreferredtoasthe Ni particle sizes. At 400°C, however, a saddle point in the
+Sabatier reaction) and one that can be applied in the so-called surface-normalized activity versus Ni particle size is observed.
+Power-to-Gas (PtG)
+principle7–9.
+Here, point source CO emis- Theobservedtrendistheexactinverseoftheobservedtrendsfor
+2
+sions can be employed as cheap, or even negative cost carbon methane activity at these reaction conditions (shown in the
+feedstock to demodulate the mismatch in renewable electricity ethane trend in Fig. 1a versus methane in 1c, but also other
+demand and supply, while reducing harmful CO emissions in literature3,19). Based on these trends, a maximum in methane
+2
+the atmosphere via a closed-cycle process10,11. While hydrogen activity where there is a minimum in ethane activity, we may
+producedviatheelectrolysisofwatercoulddirectlybeusedasan conclude that the coupling of C fragments on the Ni surface is
+energy carrier, technical requirements for its large-scale storage competing with the hydrogenation of the C fragments into
+deemitanexpensivesolutionforlarge-scale(seasonal)storageof methane. Furthermore, it is interesting to see that small Ni
+electricity. For this reason, small molecules, such as ammonia, particlesproducemoreCO(Fig.1b),whichmightbeexplainedas
+methanol and methane, are considered for this specific toosmallNiparticlescannotdissociateCO,whileCO musthave
+2
+application8,11,12.Theadvantageofmethanationisthatitcanbe been activated on them to form CO. Hence likely, the CO
+carried out under relatively mild conditions, that is, starting at hydrogenationstepisthusmorestructuresensitivethantheCO
+2
+atmospheric pressure and between 300 and 450°C, and is syn- hydrogenationstep.COisunwantedinsyntheticnaturalgas,and
+thesizedoverthecost-effectivenon-noblemetalNi13.Asitisone we may thus practically tune the selectivity of this reaction, for
+ofthetechnologiesthatmaybeappliedinthenearfutureitisof example, by using slightly larger Ni nanoparticles.
+greatimportancetotunethisreactionwithpracticaltoolswehave Secondly, examining the effect of catalyst support by studying
+athand.Thatis,forexamplebyvaryingthesupport14–18,andby
+Ni nanoparticles on different oxides, we observe that the
+varying particle size19,20. intermediates detected by FT-IR spectroscopy and the product
+Inthisworkwewilluseacombinationofexperimentandtheory distributionchangeswithreducibilityofthesupport(seeFig.1d).
+to determine what the different pathways for carbon dioxide acti- Most notably, there is a bathochromic shift in the vibrational
+vation are, and how carbon–carbon couplingproceeds on a nickel frequency of intermediates in the formate region with increased
+surface. This knowledge will allow usto not only tune the activity reducibility of the support, and the yields to different end
+and selectivity of the Sabatier reaction in the Power-to-Gas fra- products change for the different supports accordingly.
+mework, but also gain fundamental knowledge about some basic More specifically, it seems that by delocalizing the electrons
+principles of heterogeneous catalysis on non-noble metal catalysts. around adsorbed CO (e.g. adding support-H* to the adsorbed
+As of yet, to the best of our knowledge, no systematic study has CO* or CO *), the rate-determining step is affected leading to
+2
+beendonetofullycatalogandidentifyexperimentalandtheoretical higher activity (increased yield, e.g. for Ni/TiO ). On the other
+2
+activity and selectivity descriptors in catalytic CO methanation hand, Ni/Al O is shown to produce CO with high selectivity
+2 2 3
+overNi.TheultimatedesiretovalorizeCO emissions,andtouse (93%) at low temperature (200°C), which opens up possibilities
+2
+them as a feedstock even for the production of value-added plat- for CO to syngas conversion. Highly interestingly, propane
+2
+form molecules, such as CO or higher hydrocarbons, over non- formsonNi/CeO catalysts.CeO cancooperatewithNitoform
+2 2
+scarce metals requires the successful combination of theoretical CO from CO via surface vacancies23, and thus increases the
+2
+knowledge with materials design. availability of C–containing intermediates on or near the Ni
+surface. Theeffectof different supportsdeserves furtherfocus in
+CO valorizationresearch,especiallyintermsofthepossibilityto
+2
+Results exploit strong metal-support interactions to expose different
+Particle size and support-based tuning of carbon dioxide active metal sites thus changing the selectivity of supported
+conversion. We have synthesized a set of well-defined SiO nanoparticles.
+2
+supportedNicatalystswithparticlesizesvaryingfrom1to6nm, Nevertheless, it is valuable to theoretically understand and
+and Ni catalysts supported on different metal oxides with dif- therefore better leverage these observed effects. Figure 1e–g
+feringdegreesofreducibility:Al O ,CeO ,ZrO ,andTiO .More summarizes the experimental descriptors we have found in the
+2 3 2 3 2
+detailsonthecharacterizationresultsandapproachtakencanbe operando FT-IR spectroscopy experiments (see also Supplemen-
+found in the Supplementary data ‘Catalyst Samples’ (Supple- tary Fig. 7). We have previously established that there is a CO
+mentaryFigs.1–11andSupplementaryTable1)andliterature19. adsorption strength dependence with particle size, and that
+CO conversion was carried out in different catalytic setups; this correlates with catalyst activity19 (see also Fig. 1e), we now
+2
+both by high temperature, high pressure operando FT-IR see that the bathochromic shift in the region 1600–1550cm −1
+spectroscopy and GC analysis, and in a multi-tubular reactor over different supports also correlates with TOF (Fig. 1f).
+2 NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications
+
+--- PAGE 3 ---
+100
+10
+1
+0.1
+0.01
+Tem
+pera
+5
+tur
+0
+e 4
+0
+( 0 Co 3 0 ) 00 200 7 6 Pa 5 rticle 4 size 3 (nm 2 ) 1
+Notably, the shift going from Ni/SiO to Ni/TiO is in the order effect of the support is then to influence the Ni particle size and
+2 2
+of30–40cm −1,whichistheexpecteddifferencebetweenformate shape, which leads to more or less active sites of some sort
+−
+(HCOO *) and a formyl (HCO*) adsorbates, as shown by (disregarding CeO where we know the interface plays an active
+2
+theoreticalcalculations(seethebelow).Furthermore,byexamin- role). This will influence the pre-factor, which is the product of
+ing catalyst activity at different temperatures for the different theentropicfactorintheArrheniusequationandtheamountof
+supportedcatalystswecanseethattheapparentactivationenergy active sites. From these experiments, we can take two working
+fromCO toCH isvirtuallyirrespectiveofthedifferentsupports hypotheses to evaluate theoretically. Firstly, that the rate-
+2 4
+(Fig. 1g). An obvious explanation for this would be that the determining step is the hydrogen-assisted dissociation of carbon
+reactions predominantly take place on the Ni nanoparticles. The monoxide. Secondly, that Ni particles with an optimal size
+)1–nim(
+FOT
+HC ot
+OC
+4
+2
+5 bar Methane
+1E–4 1
+2 T 0 em 0 pe 3 r 0 a 0 ture 4 ( 0 oC 0 ) 500 7 6 Par 5 ticl 4 e s 3 ize 2 (nm)
+)1–nim(
+FOT
+HC
+ot OC
+6 2
+2
+1 Ethane
+5 bar 1E–2
+0.1
+1E–2 1E–3
+1 2 Pa 3 rticle 4 siz 5 e (n 6 m) 7
+)1–nim(
+FOT
+OC ot
+OC 2
+400 °C CO
+1E–3
+5
+Pressure 1 ( 0 ba 1 r) 5 20
+2200 2000 1800 1600 1400
+Wavenumber (cm–1)
+).u.a(
+ytisnetnIΔ
+d
+100 °C
+SiO
+125 °C 2
+Propane
+150 °C
+Ethane
+175 °C
+CO
+200 °C
+225 °C CH 4
+250 °C Al 2 O 3
+275 °C
+300 °C
+325 °C
+350 °C
+375 °C ZrO
+2
+400 °C
+CeO
+2
+TiO
+2
+×10 for propane and ethane
+0 10 20 30
+Yield (%)
+)1–s .
+1–lom
+.
+lom(
+knl
+ecafrus
+iN
+4HC
+–2 –3
+–4
+–5
+–6
+–7
+1.80 1.85 1.90 1.95 2.00
+1000 . T–1 (K–1)
+FOT
+)1–s . 1–mota
+ecafrus
+iN
+. selucelom
+HC( 4
+e f g
+0.1
+0.01
+1590 1580 1570 1560 1550
+Wavenumber (cm–1)
+FOT
+)1–s . 1–mota
+ecafrus
+iN
+. selucelom
+HC( 4
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+a b c
+SiO HCO* Ea (kJ . mol–1) TiO 2 2 HCO 2 –* T S i i O O 2 - - 8 8 9 4 . . 7 2 CeO 2
+0.1 ZrO 2 CeO 2 - 77.0 Al 2 O 2 3 Z A r l O O 2 - - 8 8 2 0 .8 .7 2 3
+SiO 2 TiO
+2
+CeO 2 ZrO
+2
+AlO
+2 3
+0.01
+2200 2100 2000 1900 1800
+Max wavenumber CO (cm–1)
+NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications 3
+
+--- PAGE 4 ---
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+Fig.1StructuresensitivityandsupporteffectsfortuningselectivityandactivityinthecarbondioxidehydrogenationoverNi.a–cTheparticlesize
+dependenceoftheturnoverfrequency(TOF)forCO hydrogenationtowardsmethane,ethane,andCOoverSiO -supportedNicatalystsat5bar,with
+2 2
+varyingtemperaturesandat400°C,withvaryingpressures.dThesupportdependenceofCO hydrogenationasmeasuredbyoperandoFT-IR
+2
+spectroscopyfrom100to400°Cwithcorrespondingyield(measuredinahigh-throughputreactorsystem,correspondingwelltoonlinevaluesfor
+operandoFT-IRspectroscopy)at300°C.eTOFofCO methanationat400°Cplottedagainstthewavenumberatwhichthemaximumabsorbanceis
+2
+observedintheCOregion(2200–1800cm−1).ErrorbarsineandfaredefinedasstandarddeviationinparticlesizeinTOFcalculation.fTOFofCO
+2
+methanationat400°Cplottedagainstthewavenumberatwhichthemaximumabsorbanceisobservedintheformateregion(1550–1600cm−1)for
+catalystsshowingcomparablewavenumberofmaximumabsorbanceintheCO region(range:2019–2023cm−1).Therangesindicatedinblueintheplot
+ads
+arethecalculatedfundamentalvibrationalfrequenciesofeachmoststableadsorbate(ofHCO *andHCO*)onNi(111),witha5%errorbarindicatedon
+2
+thetopofthefigure.gApparentactivationenergybarrierscalculatedfromoperandoFT-IRmeasurementsatdifferenttemperatures,forthedifferent
+supports.
+(2–3nm) must have a higher concentration of sites facilitating knownonNi’s(next)neighborsintheperiodictable;CuandFe36
+exactly this reaction step. but have not yet been shown to exist on Ni. Supplementary
+Table 2 shows all literature values of intermediates from these
+different proposed pathways, and at the same time illustrates the
+Theoreticalcalculationsexplainstructuresensitivityincarbon
+necessity for an extensive DFT study of methanation over Ni.
+dioxide activation. This experimental information gives us
+Supplementary Table 3 shows our calculated most stable
+enough input to make approximations to link our experimental
+chemisorption energy of each of the intermediates shown in
+descriptors to theoretical descriptors, to ultimately understand
+Fig. 2a, represented by dots, on each of the 4 Ni facets, and for
+and thus be able to further manipulate desired activities and
+different adsorption sites (Fig. 2b, Supplementary Fig. 13). Full
+selectivities. To this end, computational catalysis (Density Func-
+details (all chemisorption energies and adsorption geometries of
+tional Theory, DFT24,25) was applied to understand these con-
+all intermediates, on all facets and adsorption sites) can also be
+cepts. Through calculations, e.g. the application of microkinetic
+found in the Supplementary information (Supplementary
+modeling26,adetailedstudyofsurfacereactionsatthemolecular
+level can be made possible27,28. A caveat here is that some Tables 2–4, Supplementary Figs. 14–17). Figure 2c shows the
+chemisorption energy of CO on the different facets. The
+approximations have to be made. Though the development of 2
+force-fields is in full speed as of yet, one simply cannot include chemisorptionenergy clearly differs greatly notonly per exposed
+Ni facet, but also for the different adsorption sites on each facet.
+support effects to a realistic slab model for large Ni particles.
+Stepped surfaces apparently stabilize CO better than terrace
+Nickelclustersofafewatomsmaybemodeledinthiswaywhere 2
+surfaces,whichmeansthatthefirstreactionstep,independentof
+full shape effects are taken into account. However, it is well-
+whichreactionpathwayisfollowed(carbide,formate,orcarboxyl,
+established that particles that are larger than ~1nm (as used in
+Fig. 2a), is facet sensitive19. A density of states analysis (read
+ourexperimentalstudies)arewell-describedbyperiodicslabs.In
+nickel, quantum effects may be expected to influence such an below) is further elaborated on in the Methods section and
+approximation up to ~560 Ni
+atoms29–31,
+or ~2.5nm. We com-
+Supplementary information.
+pare3.6–6nmNinanoparticlesizesacrossthedifferentsupports, When comparing chemisorption energies of a givenadsorbate
+or ~2570–10,864 atoms. Supplementary Figure 12 and Supple- between one facet versus another, comparing less stable
+fragments (CH*, or CO *) to highly stable fragments such as
+mentary Note 2 give more information on DFT modeling of 2
+e.g. C* or O* or e.g. any singular adatom on a Ni(100) surface,
+catalytic reactions over nanoparticles. Thus to simulate the
+because of highly stable hcp hole sites, can be misleading.
+availability of different active sites on a Ni nanoparticle (fcc
+Therefore, and to obtain a better idea about the possibility of
+structure), two terrace facets, (Ni(111), and Ni(100)), and two
+formation of a given intermediate, we compare formation
+stepped facets, (Ni(211), and Ni(110)) were examined. These
+enthalpies starting from singular adatoms, making use of the
+facets represent the plethora of available sites on nanoparticles,
+calculated chemisorption energies, as defined in Eq. 1. Here, E
+which can largely be grouped into under-coordinated (stepped) A*
+is the chemisorption energy of reactant A, E that of the
+and highly coordinated (terrace) sites (see also Supplementary A*B*
+Fig. 13). This approximation will prove to be justifiable if our formedproductandE slab istheenergyofabareslabofNi(with
+noadsorbates).These“recombinationenergies”or,theformation
+theoretical calculations can be linked to our experimentally
+enthalpies starting from adsorbed O*, H* and C*, are shown in
+observed kinetic and vibrational values.
+Fig. 2d, e for Ni(111) and Ni(110), respectively, and in
+Chemisorption energies (i.e. the energy required to remove an
+Supplementary Fig. 18 for Ni(100) and Ni(211).
+adsorbateinagivenpositionfromasurface)giveagoodindication
+o
+vi
+f
+br
+t
+a
+h
+t
+e
+ion
+st
+a
+a
+l
+bi
+f
+l
+r
+it
+e
+y
+qu
+o
+e
+f
+nc
+e
+i
+a
+e
+c
+s
+h
+o
+r
+f
+ea
+H
+c
+C
+tio
+O
+n
+2 *
+in
+a
+t
+n
+er
+d
+m
+H
+ed
+C
+ia
+O
+te
+*
+.
+t
+T
+h
+h
+e
+e
+reb
+fu
+y
+nd
+o
+a
+b
+m
+tai
+e
+n
+n
+e
+t
+d
+al
+,
+ΔH nA(cid:1)þmB(cid:1)!xAB(cid:1) ¼ð
+(cid:3)
+uð
+ð
+E
+xE
+Slab (cid:3)
+(cid:3)
+E
+E
+A Þþ
+Þ
+mðE Slab (cid:3)E B ÞÞ ð1Þ
+show thatthe more reducible a supportis inourexperiments, the Slab AB
+morethenatureofFT-IRpeaksshifttowardsaHCO*intermediate From these recombination plots on both a stepped and terrace
+insteadofaHCO *.Thenatureofthisfindingcanbemuchbetter facet we can draw several conclusions. First, the stability of the
+2
+understood in the light of a full mechanistic understanding of first intermediate in each pathway is inversely correlated to the
+processes leading from CO toCH over Ni. degree of conjugation: in ascending order (CO*, HCOO*,
+2 4
+Experimental evidence suggests CO activation proceeds via COOH*). Second, we see that the formation of the first
+2
+two parallel particle size-dependent mechanisms over Ni19. The intermediate of the carboxyl pathway (COOH*) is thermodyna-
+firststep inthe hydrogenationofCO overNiisthe dissociation mically unfavorable and each of the following intermediates is
+2
+ofCO toCO,eitherviaaformateintermediate(formatepathway, generallyevenhigherinenergy.Thisisagoodindicationofwhy
+2
+Fig. 2a), or directly via adsorbed CO (CO *). CO can then be Ni does notgenerally formalcohols, asopposed to e.g. Cuor Fe
+2 2
+furtherdissociated,ordirectlyhydrogenatedtoformCH (carbide catalysts, which do.
+4
+pathway,Fig.2a)19,32–35.Whilethesepathwayshaveshowntobe
+Though Fig. 2d, e give a good overview to compare different
+active, so-called carboxyl, or alcohol pathways (Fig. 2a) are well reaction pathways, reaction barriers are needed for catalytic
+4 NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications
+
+--- PAGE 5 ---
+b
+Ni(211)
+Step edge Lower edge Upper edge
+T T T
+1 2 3
+T
+h1
+F T
+f1
+B T
+2 f2
+B T
+1 h2
+B B
+3 4
+50 0
+–50
+understanding. To this end, nudged elastic band (NEB) calcula- shouldbeequallyfacileonallNifacets.Nevertheless,bycomparing
+tions were performed, which yield activation energies (E ) for the position of the Fermi-level corrected MO’s of CO ǂ in Fig. 3b,
+a 2
+each respective reaction step. Figure 2f–h show the potential (here ǂ denotes the transition state in CO * → CO*+O*, more
+2
+energy diagram for each reaction pathway and each examined informationinSupplementaryFig.23andSupplementaryTable5),
+facet (Supplementary Fig. 19 lists the values for all forward- wehaveatooltoranknickelfacetsinorderofactivatingeffectper
+and backward-activation barriers). From the potential energy MO. For 2Ʃ the order is 111<110<211<100. From a DOS
+u
+diagrams,ofthethreepathways,thecarbidepathwayisthelowest analysis of CO* and O* (depicted in Fig. 3c and Supplementary
+in energy. The activation energy of the CO dissociation step Figs.24–27),weunderstandthatMO2Ʃ isseparatedfrom4Ʃ and
+2 u g
+(CO * → CO*+O*) in this lowest-energy pathway vary greatly 3Ʃ toformCO*andO*,respectively.WenowunderstandwhyNi
+2 g
+over the different facets, with no trend in terrace vs. stepped (100)activatesCO thebest(inCO *→CO*+O*):itactivatesthe
+2 2
+facets(Fig.2f–h,depictedindetailinSupplementaryFig.20).The 2Ʃ molecular orbital the best.
+u
+E is in the order Ni(100)<Ni(110)<Ni(111)<Ni(211). Nevertheless, other factors should be taken into account to
+a
+ToobtainadescriptorforthefacilityofCO activation,ahighly fully describe the trend in activation of CO * for all four facets
+2 2
+important reaction step in any CO utilization process37,38, an in- understudy.WhenconsideringthegeometricaspectsofCO ǂ on
+2 2
+depthdensityofstatesanalysis(DOS)wasperformed.Supplemen- each surface, see Fig. 3d (and Supplementary Fig. 28, Supple-
+taryFigure21showstheinitial-transition-andfinalstatesofthe mentary Table 6 for more information), the final descriptor is
+elementary reaction steps relevant in CO hydrogenation. To found;i.e.thetransitionstate(TS)stabilityduetothebond-order
+2
+activate a C–O bond in CO *, we understand (e.g. from the conservation (BOC) principle stating that a transition state with
+2
+molecular orbital (MO) diagram and DOS analysis in Fig. 3a, and fewersharedmetalatomsyieldsincreasedTSstabilityandthusa
+SupplementaryFigs.22and23)thatdonationinto4Ʃ*shouldbe lower E . While on Ni(100) and Ni(110) the TS shares no metal
+g a
+considered. Yet (as Fig. 3b, and Supplementary Fig. 22 show) atoms, it shares 1 and 2 atoms on Ni(111) and Ni(211)
+there is proper overlap between the anti-bonding orbitals of the respectively,correspondingwelltothesecondhighestandhighest
+adsorbate (CO *) with the d-orbitals of each metal facet under E , in direct CO dissociation. We now understand exactly how
+2 a 2
+studyandthusitseemsthatadecreaseofthebond-orderofCO * CO isactivatedoverNi.Furthermore,inFig.3f,gweseethatthe
+2 2
+)lom/Jk( ygrenE
+a
+COOH COH HCOH H 2COH
+Carboxylate pathway
+CO
+Carbide pathway
+2
+CO C CH CH CH CH
+2 3 4
+Formate pathway
+HCOO HCO H 2CO H 3CO
+c TBT 1 T 1 T 1 f T TT B 1 1 1 T 0 2B1 T 1 T T 1 2 T 2 B 1 T h1 d e C H a 2 r O bide P C a C H t H h 2 w C a H y 3 HCOO H F C o O r H m 2C a O te P H C a 3 O t C h O w O H ay N C ic O k C H e ar l b o 1 xy 1 la t 0 e
+TB T T T 1 T T 1T T 1 1B 1 T 1 T 1 B 1 T 1 B T 3 f B 2 B 1 T T 11 2 T 3 B 4 100 50 0 –50 –100–150 100 50 C H O 0 C O O – H 2 50 – C 1 O 00–150 H H C 2C O O H H P a th w a y
+100 211
+Recombination energy (kJ/mol) Recombination energy (kJ/mol)
+CH
+CH 3* 4(g)
+CO 2(g) CO 2*(+ C O O *) * (+ O C * * ) CH* CH 2* 1 1 1 2 1 0 1 1 1 0 0 1 CO 2(g) CO 2* HCOO* HCO* H 2CO* H 3C 1 1 1 2 O 1 0 1 1 * 1 0 0 1 CO 2(g) CO 2* COOH* COH* HCOH H 2 1 1 1 2 C 1 0 1 1 O 1 0 0 1 H
+)lom/Jk(
+ygrenE
+200
+100
+0 –100
+–200
+)lom/Jk(
+ygrenE
+200
+100
+0 –100
+–200
+)lom/Jk(
+ygrenE
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+Carbide Pathway For H m 2 a C t O e Pathway Nickel 111 H C 2 H O 4 OH C C H H2 CH3 HCO H O CO H C 3C O O OH C arboxylate P
+CO H O 2 CO COH H H C 2 O C H OH athw ay C
+f g h
+200
+100
+0 –100 Carbide pathway Formate pathway Carboxylate pathway
+–200
+Fig.2TheoreticalcalculationsofCO activationoverNi.aSchematicincludingallpossiblereactionpathwaysforthecarbondioxidehydrogenationinpink,all
+2
+intermediatesarerepresentedasgraydots.Graylinesindicateplausiblelinksbetweentheprimarypathways.bSchematicrepresentationofavailablesites(T,
+1
+T ,B,…)onaNi(211)surface.cChemisorptionenergiesofCO ondifferentavailablesitesofNi(111),Ni(100),Ni(110),andNi(211)crystalfacets(T:top,B:
+f1 1 2
+bridge).d,eRecombinationenergiesofthecarbide,formateandcarboxylpathwaysonaterraceNi(111),andasteppedNi(110)crystalfacet.Theleftpanelin
+eachrespectivefigureshowstheC,H,andOadatomsfromwhicheachintermediateisrecombined,aswellasreactionintermediatesOHandHO.Themost
+2
+stableadsorptionsiteissetatzero-energy.f–hPotentialenergydiagramsfor(f)thecarbidepathway(g)theformatepathway,and(h)thecarboxylpathwayon
+terracefacetsNi(111)andNi(100),andsteppedfacetsNi(110)andNi(211)ofCO hydrogenationascalculatedbynudgedelasticband(NEB).
+2
+NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications 5
+
+--- PAGE 6 ---
+100
+Fermi level
+50
+0
+Energy (eV)
+c
+Fermi level Ni(111)
+Ni(211) Ni(110)
+E forCO*→C*andHCOO* →HCO*arethehighestineach methanation over Ni39. It is thus interesting to study this
+a
+respectivereactionpathway.Thisisinverygoodagreementwith behavior for Ni from a fundamental point of view26,40.
+experimental observations where CO* and HCOO* are con- Fromexperimentalstudiesweknowthathighsurfacecoverageof
+tinuously observed in operando studies of CO hydrogenation CO* is often observed under methanation conditions19,34. To
+2
+overNi19,34.However,thehighestenergybarrierisactuallyinthe circumvent the high activation energy barrier of CO* → C*, H-
+lowest-energy pathway (the pathway with the most stable assisted CO dissociation via either the formate pathway (CO* →
+intermediates), namely the carbide pathway (CO* → C*). This HCO*→CH*)orviathecarboxylpathway(CO*→COH*→C*)
+isnotanuncommonoccurrenceanditisbelievedtoexistalsoin may occur. As Fig. 3e shows, the overall reaction barrier (2 steps
+e.g.theFischer-TropschSynthesis(FTS)processoverCo26orCO for H-assisted CO dissociation; the addition of H to CO, and
+).u.a(
+SOD
+).u.a(
+SOD
+).u.a(
+SOD
+a b
+100
+3∑
+u
+and 1∏
+g
+50 3∑ g 4∑ g 1∏ u 3∑ g 2∑ u 4∑ g
+2∑
+u
+0
+–30 –20 –10 0 10 –30 –20 –10 0 10
+Energy (eV)
+d
+1000
+300
+d-band
+CO*
+200 O*
+CO*
+O* 500
+100 3∑ 2∑ 4∑
+g u g
+0 0
+–30 –20 –10 0 10
+Energy (eV)
+snortcele
+fo rebmuN
+snortcele
+fo rebmuN
+Ni(100)
+e
+f
+)lom/Jk(
+ygrenE
+200
+100
+0 –100
+–200
+1.00
+0.80
+0.60
+0.40
+0.20
+0.00
+500
+]–[
+egarevoC
+)lom/Jk(
+ygrenE
+]–[
+tneiciffeoc
+CRD
+200
+100
+0 –100
+–200
+)lom/Jk(
+ygrenE
+200
+100
+0 –100
+–200
+)lom/Jk(
+ygrenE
+CO* C* + O*
+HCO* HC* + O*
+COH* C* + OH*
+200
+100
+0 –100
+–200
+g
+1.40
+1.00
+0.60
+0.20
+–0.20
+–0.60
+600 500 600
+Temperature (K) Temperature (K)
+472
+722 = 8+831
+163
+=
+081+181
+111 E a 100 E a E a E a
+851
+632
+= 261+47
+042
+= 88+251
+232
+481 =
+89+68
+512 = 16+451
+110
+871
+462
+= 761+79
+132
+= 09+141
+Fermi levels 111
+100
+110
+211 d-bands
+211
+{ { {
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+Fig.3CO ǂtransitionstateanalysisandmicrokineticmodelingshowtheeffectofHassistanceonCO*dissociation.aThedensityofstates(DOS)and
+2
+integratedDOSofCO .Eachpeakcorrespondstoamolecularorbital.bDOSanalysisoftransitionstateCO ǂinCO *→CO*+O*onNi(111),Ni(100),
+2(g) 2 2
+Ni(110),andNi(211).cDOSofthefinalstateofCO *→CO*+O*onNi(100).dGeometriesofCO onfournickelfacetsintheinitialandtransitionstate
+2 2
+fordirectCO dissociationonthefourNifacets.Sharedatomsareindicatedbyacross.eEnergybarriersof(H-assisted)COdissociationonNi(111),Ni
+2
+(100),Ni(110),andNi(211).f,gMicrokineticmodelingofindividualreactionstepsontheNi(110)surfaceinatemperaturerangefrom440to660K.
+fCoverageasafunctionoftemperature(green,CO;gray,emptyadsorptionsite*)gdegreeofratecontrol(DRC)coefficients(red,HCO*+*↔CH*+O*;
+green,COH*+*↔CO*+H*;orange,OH*+H*↔H O*+*;yellow,CH *+H*↔CH +*;gray,CO *+H*↔COOH*+*).
+2 2 3 2
+6 NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications
+
+--- PAGE 7 ---
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+the ultimate cleavage of O) can be lower than the direct reduced40. By doing so, sub-oxide support species creep up over
+dissociation of CO. the nanoparticle affecting the exposed surface, and consequently
+A detailed microkinetic model, which can be constructed using theelectronicstructure(Fig.4b).InFig.4c–dthiseffectisshown
+the theoretical input described above, yields insights into the usinga6wt%NicatalystsupportedonTiO .Whenthecatalystis
+2
+transient chemical behavior of the chemical system. This can give reduced at 600°C, versus at 400°C, we see increased C–C
+important details such as the rate limiting step, most abundant coupling and even formation of butane, while methane produc-
+reaction intermediate, and E ultimately linking theory and tion decreases (Fig. 4c, d). This bolsters the experimental and
+a
+experiment. Details on the microkinetic model can be found in theoretical findings presented here as suppressing the hydro-
+the Supporting information (section ‘Microkinetic modeling’, genation activity (for which methane production is a qualitative
+Supplementary Figs. 29–40 and Supplementary Tables 7–8). The measure) through SMSI increases C–C coupling.
+outcome yields some important conclusions.Firstly, that the most
+methane is produced on Ni(110) facets (in the order 110>211> Discussion
+111>100).Figure3f,gshowthecoverageofintermediates,andthe InthevalorizationofCO towardsplatformmolecules,weneedto
+2
+rate of CH 4 production on Ni(110) as a function of temperature. improve current catalytic systems. Classical single-metal catalyst
+Secondly, that the most abundant reaction intermediate for the systemsareoftenstillnotfullymappedintermsoftheoreticaland
+most active facets (Ni(110), Ni(211), and Ni(111)) is CO and that experimental descriptors for activity. By evaluating the two main
+the rate limiting step is its (hydrogen assisted) dissociation, on Ni parametersathandtotunetheelectronicandgeometricproperties
+(100)itisH 2 CO*(SupplementaryFigs.29–40andSupplementary of classical single-metal heterogeneous catalytic systems, a broad
+Tables7and8).AnoptimumintheNiparticlesize,withsufficient
+understanding can be developed through which new systems may
+terrace facets to supply H* and sufficient step sites with highest be designed. Electronic and geometric effects can be tuned by two
+activity,isthustheoreticallyexpected;andexperimentallyobserved. main ways; structure sensitivity, and support. It is apparent from
+Theseconclusionsconfirmourexperimentalfindingsandshowthat
+the results presented in this work that, neglecting the individual
+the assumptions made for our theoretical model hold valid. contribution of supports that can inherently activate CO , the
+2
+This information we have now obtained (the highest E a is the apparent active reaction pathway is very similar across different
+direct dissociation of CO* to C*, and that an excellent way to supports and particle sizes. Another conceptually important con-
+circumvent this is by the addition of H to the adsorbed CO*) clusionisthatsuppressingthehydrogenationactivityofNileadsto
+might be leveraged by introducing more reducible supports. C–C coupled products. Selective suppression of hydrogenation
+These,atthenickel-supportinterface,canincreasetheactivation activityisarguablythebiggestchallengeincatalysisresearchinthe
+ofCO* viae.g. theadditionof H*fromthesupport. Thisrelates activationofsmallmolecules,oneofthemostpressingfieldsinthe
+back to experiments in Fig. 1, where the observed experimental clean energy transition.
+descriptors for catalytic activity are both linked to an optimal In this work we have shown that via a complete theoretical
+degreeofCObondactivation(Fig.1e),andtothebondorderof mechanistic understanding of CO hydrogenation over a classical
+2
+HCO(O)* intermediates (Fig. 1f). monometallic catalystsystem,Ni onsilica,weare enteringthe era
+Fromliteraturewealsoknowthatethaneformationdoesoccur of rational design and are able to tune the selectivity of CO con-
+(albeit in very small quantities) for CO 2 methanation over Ni21, version experimentally. These concepts are important not o 2 nly in
+and we have shown in Fig. 1 that C–C coupling (yielding C n>1 the selective production of methane e.g. in the Power-to-Methane
+hydrocarbons, e.g. ethane, and even some propane) does occur concept,butalsofortheultimatevalorizationofCO asafeedstock
+2
+and seems to be structure insensitive or hydrogenation-rate for value-added chemicals, such as higher hydrocarbons, aiding in
+limited(Fig.1d).Carboxylformation(e.g.methanolorethanol)is themitigationofitsharmfuleffectontheenvironment.Atthesame
+not reported in literature for silica-supported Ni catalysts to the time,westresstherealitythattoovercomethechallengesinsmall
+bestofourknowledge.TheconceptofCOinsertionisinteresting molecule activation, classical heterogeneous catalytic systems will
+thus,assumingherethatanyalcoholthatwouldbeformedisnot notsuffice.Rather,nanostructuring,bifunctionality,orforexample
+formed via the carboxyl pathway described in Fig. 2a, as functional ligands should be introduced for which studies such as
+intermediates in this pathway are not stable on Ni (Fig. 2d, e, the current could forma theoretical fundament.
+and Supplementary Figs. 18–20) and the pathway is high in
+energy (Fig. 2f–h). The recombination energies for the coupling
+of carbon on Ni via CH –CH * fragments and CO* insertion in Methods
+x x DFTcalculations.AllDFTcalculationswereperformedusingtheViennaAb-
+C* are given in Fig. 4a. CO insertion is endothermic (i.e., initioSimulationPackage(VASP)24,42withtheprojector-augmentedwave(PAW)
+thermodynamically unfavorable) on each surface from theory, method42,43.ThePerdew-BeckeErnzerhof(PBE)exchange-correlationfunctional
+thus now we are fully able to explain why Ni, in principle, does wasused44.Thebulklatticeconstantofnickel(facecenteredcubiccrystalstruc-
+notformalcohols.C–Ccoupling,ontheotherhand,isfavorable ture)wasoptimized,yieldingavalueof3.521Å,whichcorrespondstothe
+experimentalbulklatticeconstantof3.5Å.Thefournickelfacetsweremodeled
+in many cases and does not seem to have any preference for
+withthisoptimizedNi-Nidistanceusingperiodicboundaryconditions.Allatoms
+terracesorfacets.Thus,theonlyreasonfortheever-reportedhigh wereallowedtorelax.Thekineticenergycutofffortheplanewavebasissetwas
+methane selectivity forNi catalysts should indeedbe a veryhigh 400eV.TheMonkhorst-Packmeshk-pointsof(5×5×1)forNi(111),Ni(100)and
+relativehydrogenationrate,whichcorrelatestotheinversetrend Ni(110)and(3×3×1)forNi(211)wereused.Betweeneachslaba10-Åvacuum,
+perpendiculartothesurfacebetweenthelayers,wasappliedinordertoprevent
+to methane TOF at 400°C we observed in Fig. 1a. Accordingly,
+interactionofintermediatesbetweenabottom-sideandatop-sideofoverlying
+Ni/CeO 2 catalysts, on which H spillover from Ni is known to supercells.Dipole-dipoleinteractionsbetweensuper-cellswasavoidedbybifacial
+occur41, showed the most C–C coupling activity. adsorptionofintermediatesatthesurfaceworkingfromacenterofinversion.All
+In a showcase to leverage this gained knowledge from recombinationenergiesshowninthemaintextandsupportinginformationhave
+experiments and theory (that C–C coupling over Ni is likely to thusbeencorrectedforbydividingtheoutcomeofEq.1by2.Anenergycriterion
+wasusedfortheionicconvergenceusingtheconjugategradientalgorithm.Geo-
+behydrogenationratelimitedandstructureinsensitive),tryingto metrieswereconvergedto10−4eVandelectronicconvergencewassetat10−5eV.
+make even more C–C coupled products, one may wish to cover Forthegas-phasecalculationsofCO,CO,H,andHOonlyaGcenteredgridfor
+2 2 2
+part of the Ni nanoparticles, and have sufficient CO already k-pointsamplingwasused.Themoleculeswereplacedatthecenterofa10×10×
+presentforthecarbidemechanismtobeinitiated.Theformer,in 10Åunitcell.Forelectronsmearing,aGaussiansmearingwithawidthof0.00002
+eVwasused.Thereactionpathwaysdiscussedinthemaintext(Fig.1)havebeen
+turn, can be done by inducing strong metal-support interactions
+calculatedbythenudgedelasticband(NEB)approachasimplementedin
+(SMSI), believed to occur when reducible supports are partially VASP45,46.Afrequencyanalysiswasperformedtoconfirmthatalltransition
+NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications 7
+
+--- PAGE 8 ---
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+a
+Nickel 110 Nickel 211
+CH 3 CH CCO
+CHCH CCH
+3 2
+CHC
+CCO 3
+CHC
+3
+CCH
+CHCH
+3 2
+CO CH 2 CH 2
+CH CO 2 CH 2 CH 2
+C x
+–150 –100 –50 0 50 100 150
+Recombination energy (kJ/mol)
+Nickel 111 Nickel 100
+CCO
+CCH
+CCO
+CHCH
+3 2 CHCH
+CCH 3 2
+CHC
+3
+CHCH
+2 2 CH 3 C CH 2 CH 2
+–150 –100 –50 0 50 100 150
+Recombination energy (kJ/mol)
+b
+No SMSI SMSI
+c d
+1E–5 Methane (x0.01)
+–1
+g
+) Ethane 97%
+Ni Propane
+–1
+ol
+·
+s
+·
+7.5E–6
+n-Butane
+Selectivity
+0
+2
+0
+.
+.
+.
+2
+1
+7
+%
+%
+%
+m
+X 400 ˚C reduction
+o
+O
+t 5E–6
+C
+O
+/2 91%
+C
+y ( 2.5E–6 5.7%
+cti
+vit
+Selectivity 2.4%
+A 0.7%
+600 ˚C reduction
+0
+Fig.4Strongmetal-supportinteraction(SMSI)inducedC–CcouplinginCO /COhydrogenationoverNi.a,bRecombinationenergiesrelevantforC–C
+2
+couplingandCOinsertion,onterraceNi(111),Ni(100),andsteppedNi(110),Ni(211)crystalfacet.bSchematicshowingsupposedSMSIeffectsona
+nanoparticle.Sub-oxidesarebelievedtocreepupovernanoparticles,affectingtheirexposedsurfaceareaandelectronicstructure.cActivity,dselectivity
+ofa6wt%Ni/TiO catalystreducedat400and600°CinCO /CO(3:1)hydrogenationat300°Cat4bar.
+2 2
+geometrieswereinafirst-ordersaddlepointonthepotentialenergysurface.The Catalystsynthesisandcharacterization.Silica-supportedNicatalystswere
+Hessianmatrixwasconstructedusingafinitedisplacementapproachwitha preparedbyhomogeneousdepositionprecipitation(HDP)oversilicagel(Sigma
+stepsizeof0.02ÅfordisplacementofindividualatomsalongeachCartesian Aldrich,150A200–425mesh,S.A.=325m2/g).Furtherinformationcanbefound
+coordinate.Thesefrequencieswereusedtodeterminethezero-pointenergy elsewhere19.NicatalystssupportedonTiO (DegussaP25,S.A.=60m2/g),CeO
+2 2
+(ZPE)correctiontotheenergyofthegeometriesoftheinitial,transition,andfinal (preparedbyprecipitationwithurea,videinfra),AlO (PuraloxTH100/150,
+2 3
+states. S.A.=196m2/g)andZrO (precipitation,videinfra)werepreparedfollowinga
+2
+8 NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications
+
+--- PAGE 9 ---
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+similarmethodusingureaasaprecipitatingagent.TheNiloadingwasfixedat6% 18. Abate,S.etal.Catalyticperformanceofγ-AlO-ZrO-TiO-CeO composite
+2 3 2 2 2
+forallcatalysts.Toobtainagoffinalcatalyst,297.27mgofNinitratehexahydrate oxidesupportedNi-basedcatalystsforCO methanation.Ind.Eng.Chem.Res.
+2
+(99.999%,SigmaAldrich)and1.6gurea(p.a.,Acros)weredissolvedin50mL 55,4451–4460(2016).
+water,followedbyadditionof940mgoftheselectedsupport.Thesystemwasthen 19. Vogt,C.etal.UnravellingstructuresensitivityinCO hydrogenationover
+2
+vigorouslystirredat95°Cfor20h,toinducehydrolysisofureaanddepositionof nickel.Nat.Catal.1,127–134(2018).
+Ni47.Finally,thesystemwascentrifugedandwashedwithwateruntilthepHofthe 20. Zhu,W.etal.ActiveandselectiveconversionofCO toCOonultrathinAu
+2
+supernatantwasneutral.Theobtainedpowderwasdriedat120°Cfor24h,and nanowires.J.Am.Chem.Soc.136,16132–16135(2014).
+reducedin-situat450°CbeforeCO 2 hydrogenationcatalyticexperiments,based 21. Abelló,S.,Berrueco,C.&Montané,D.High-loadednickel-aluminacatalyst
+onTemperatureProgrammedReduction(TPR)results(SupplementaryFig.5). fordirectCO hydrogenationintosyntheticnaturalgas(SNG).Fuel113,
+2
+CeO 2 andZrO 2 supportswerepreparedbyasimilar,scaledupprocedure.Ina 598–609(2013).
+typicalsynthesis,50gofcerium(III)nitratehexahydrate(99.99%tracemetalsbasis, 22. Kester,B.,Zagli,K.E.&Falconer,J.Methanationofcarbonmonoxideand
+SigmaAldrich)or25gofzirconium(IV)oxynitratehydrate(99.99%tracemetals carbondioxideonNi/AlO catalysts:effectsofnickelloading.Appl.Catal.22,
+basis,SigmaAldrich)weredissolvedin1.7LofDIwatertogetherwith750gurea. 311–319(1986). 2 3
+InthecaseofZr,thesolutionwasheatedto60°Ctoallowforcompletedissolution
+23. Aldana,P.A.U.etal.CatalyticCO valorizationintoCH onNi-basedceria-
+oftheprecursor.Thesolutionwasthenbroughtto95°Cfor20h,andthe 2 4
+zirconia.ReactionmechanismbyoperandoIRspectroscopy.Catal.Today
+precipitatewasthenfilteredandwashedwithwateruntilneutralpH.Theobtained
+215,201–207(2013).
+cakewasdriedat60°Cfor12handat120°Cfor24h,followedbycalcinationto
+24. Kresse,G.&Hafner,J.Abinitiomoleculardynamicsforliquidmetals.Phys.
+500°Cfor5h,5°C/minramp,understaticair.TheobtainedCeO andZrO
+2 2 Rev.B47,558(1993).
+powderhadasurfaceareaof88m2/gand68m2/g.
+25. Stadler,R.etal.Abinitiocalculationsofthecohesive,elastic,anddynamical
+ThereducedNisupportedcatalystswereexaminedwithtransmissionelectron
+propertiesofbypseudopotentialandall-electrontechniques.Phys.Rev.B-
+microscopy(TEM)inanFEITecnaiT12operatedat120kVorinanFEITecnai
+Condens.Matter54,1729–1734(1996).
+F20operatedat200kV.Sampleswerecrushedandsuspendedinethanolunder
+26. Filot,I.A.W.,vanSanten,R.A.&Hensen,E.J.M.Theoptimally
+ultrasonicvibration.Adropofthissuspensionwasdepositedonaholeycarbon
+filmona300meshcoppergrid.TEMimagesarereportedinSupplementaryFig.6. performingFischer-Tropschcatalyst.Angew.Chem.Int.Ed.53,
+12746–12750(2014).
+27. Honkala,K.etal.Ammoniasynthesisfromfirst-principlescalculations.
+Data availability Science307,555–558(2005).
+Allrelevantdataisavailablefromtheauthors. 28. Calle-Vallejo,F.etal.Findingoptimalsurfacesitesonheterogeneouscatalysts
+bycountingnearestneighbors.Science350,185–190(2015).
+Code availability 29. Filot,I.A.W.,Shetty,S.G.,Hensen,E.J.M.&vanSanten,R.A.Sizeand
+topologicaleffectsofrhodiumsurfaces,clustersandnanoparticlesonthe
+Allrelevantcodenotalreadyintheopenliteraturecanberequestedfromtheauthors. dissociationofCO.J.Phys.Chem.C115,14204–14212(2011).
+30. Kleis,J.etal.Finitesizeeffectsinchemicalbonding:Fromsmallclustersto
+Received: 14July2019; Accepted: 27September 2019; solids.Catal.Lett.141,1067–1071(2011).
+31. Li,L.etal.Investigationofcatalyticfinite-size-effectsofplatinummetal
+clusters.J.Phys.Chem.Lett.4,222–226(2013).
+32. Tao,F.etal.Break-upofsteppedplatinumcatalystsurfacesbyhighCO
+coverage.Science327,850–853(2010).
+33. Marwood,M.,Doepper,R.&Renken,A.In-situsurfaceandgas
+References phaseanalysisforkineticstudiesundertransientconditions-the
+1. Somorjai,G.A.&McCrea,K.Roadmapforcatalysisscienceinthe21st catalytichydrogenationofCO.Appl.Catal.AGen.151,223–246
+2
+century:apersonalviewofbuildingthefutureonpastandpresent (1997).
+accomplishments.Appl.Catal.AGen.222,3–18(2001). 34. Heine,C.,Lechner,B.A.J.,Bluhm,H.&Salmeron,M.RecyclingofCO:
+2
+2. Ertl,G.Reactionsatsurfaces:fromatomstocomplexity(Nobellecture). probingthechemicalstateoftheNi(111)surfaceduringthemethanation
+Angew.Chem.Int.Ed.47,3524–3535(2008). reactionwithambient-pressureX-rayphotoelectronspectroscopy.J.Am.
+3. Vogt,C.,Monai,M.,Kramer,G.J.&Weckhuysen,B.M.Therenaissanceof Chem.Soc.138,13246–13252(2016).
+theSabatierreactionanditsapplicationsonearthandinspace.Nat.Catal.2, 35. Vesselli,E.,Schweicher,J.,Bundhoo,A.,Frennet,A.&Kruse,N.Catalytic
+188–197(2019). CO hydrogenationonnickel:Novelinsightbychemicaltransientkinetics.J.
+2
+4. Kramer,G.J.&Haigh,M.Noquickswitchtolow-carbonenergy.Nature462, Phys.Chem.C115,1255–1260(2011).
+568–569(2009). 36. Behrens,M.etal.TheactivesiteofmethanolsynthesisoverCu/ZnO/AlO.
+2 3
+5. Sabatier,P.&Senderens,J.-B.Hydrogénationdirectedesoxydesducarbone Science336,893–898(2012).
+enprésencedediversmétauxdivisés.C.r.hebd.séancesAcad.sci.134, 37. Ulissi,Z.W.etal.Machine-learningmethodsenableexhaustivesearchesfor
+689–691(1902). activeBimetallicfacetsandrevealactivesitemotifsforCO reduction.ACS
+2
+6. Sabatier,P.&Senderens,J.-B.Nouvellessynthèsesduméthane.C.r.hebd. Catal.7,6600–6608(2017).
+séancesAcad.sci.134,514–516(1902). 38. Studt,F.etal.ThemechanismofCOandCO hydrogenationtomethanol
+2
+7. UnitedNations.ParisAgreement.1–6(2015). overCu-basedcatalysts.ChemCatChem7,1105–1111(2015).
+8. Schiermeier,Q.,Tollefson,J.,Scully,T.,Witze,A.&Morton,O.Electricity 39. Andersson,M.P.etal.Structuresensitivityofthemethanation
+withoutcarbon.Nature5,816–823(2008). reaction:H-inducedCOdissociationonnickelsurfaces.J.Catal.255,6–19
+2
+9. McGlade,C.&Ekins,P.Thegeographicaldistributionoffossilfuelsunused (2008).
+whenlimitingglobalwarmingto2°C.Nature517,187–190(2015). 40. Ojeda,M.etal.COactivationpathwaysandthemechanismofFischer-
+10. Schlögl,R.E-Mobilityandtheenergytransition.Angew.Chem.Int.Ed.56, Tropschsynthesis.J.Catal.272,287–297(2010).
+11019–11022(2017). 41. Sharma,V.,Crozier,P.A.,Sharma,R.&Adams,J.B.Directobservation
+11. Schlögl,R.Therevolutioncontinues:energiewende2.0.Angew.Chem.Int.Ed. ofhydrogenspilloverinNi-loadedPr-dopedceria.Catal.Today180,2–8
+54,4436–4439(2015). (2012).
+12. Studt,F.etal.DiscoveryofaNi-Gacatalystforcarbondioxidereductionto 42. Kresse,G.&Furthmüller,J.Efficiencyofab-initiototalenergycalculationsfor
+methanol.Nat.Chem.6,320–324(2014). metalsandsemiconductorsusingaplane-wavebasisset.Comput.Mater.Sci.
+13. Wang,W.,Wang,S.,Ma,X.&Gong,J.Recentadvancesincatalytic 6,15–50(1996).
+hydrogenationofcarbondioxide.Chem.Soc.Rev.40,3703–3727(2011). 43. Blöchl,P.E.Projectoraugmented-wavemethod.Phys.Rev.B50,17953–17979
+14. Larmier,K.etal.CO 2 -to-Methanolhydrogenationonzirconia-supported (1994).
+coppernanoparticles:reactionintermediatesandtheroleofthe 44. Kresse,G.&Joubert,D.Fromultrasoftpseudopotentialstotheprojector
+metal–supportinterface.Angew.Chem.Int.Ed.56,2318–2323(2017). augmented-wavemethod.Phys.Rev.BCondens.MatterMater.Phys.59,
+15. Kattel,S.etal.CO
+2
+hydrogenationoveroxide-supportedPtCocatalysts:the 1758–1775(1999).
+roleoftheoxidesupportindeterminingtheproductselectivity.Angew.Chem. 45. Perdew,J.P.,Burke,K.&Ernzerhof,M.Generalizedgradientapproximation
+Int.Ed.55,7968–7973(2016). madesimple.Phys.Rev.Lett.77,3865–3868(1996).
+16. Cargnello,M.etal.Controlofmetalnanocrystalsizerevealsmetal-support 46. Sheppard,D.,Xiao,P.,Chemelewski,W.,Johnson,D.D.&Henkelman,G.A
+interfaceroleforceriacatalysts.Science341,771–773(2013). generalizedsolid-statenudgedelasticbandmethod.J.Chem.Phys.136,
+17. Li,S.etal.TuningtheselectivityofthecatalyticCO 2 hydrogenationreaction 074103(2012).
+bystrongmetal-supportinteraction.Angew.Chem.Int.Ed.56,10761–10765 47. Geus,J.W.&VanDillen,A.J.InPreparationofSolidCatalysts(ed.deJong)
+(2017). 460–487(Wiley-VCH,Weinheim,2008).
+NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications 9
+
+--- PAGE 10 ---
+ARTICLE
+NATURECOMMUNICATIONS|https://doi.org/10.1038/s41467-019-12858-3
+Acknowledgements Additional information
+WethankBASFandNWOforaCHIPPresearchgrant.Theresearchpresentedinthis Supplementaryinformationisavailableforthispaperathttps://doi.org/10.1038/s41467-
+workwascalculatedontheCartesiusclusterandwegratefullyacknowledgeNWOfor 019-12858-3.
+computationaltime,andSurfSaraformaintenance.WealsothankARC-CBBC,an
+NWOfundedGravitationProgramMCECaswellastheStrategicAllianceUtrecht CorrespondenceandrequestsformaterialsshouldbeaddressedtoI.A.W.F.orB.M.W.
+University-EindhovenUniversityofTechnologyforresearchfunding.RobinBroos
+(TU/e)isthankedforassistancewithcalculationsandforusefuldiscussions,while PeerreviewinformationNatureCommunicationsthankstheanonymousreviewer(s)for
+WilbertVrijburg(TU/e)isthankedforhelpwithhigh-throughputexperiments. theircontributiontothepeerreviewofthiswork.Peerreviewerreportsareavailable.
+Reprintsandpermissioninformationisavailableathttp://www.nature.com/reprints
+Author contributions
+Publisher’snoteSpringerNatureremainsneutralwithregardtojurisdictionalclaimsin
+C.V.co-conceptualizedtheprojectperformed,supervisedtheexperimentsandtheore- publishedmapsandinstitutionalaffiliations.
+ticalcalculations,analyzedandinterpreteddata,andwrotethemanuscript.E.B.S.per-
+formedthetheoreticalcalculationsandconceptualizedtheday-to-dayapproachforthe
+DFTcalculations.M.M.performedandanalyzedthehigh-throughputexperiments,and
+synthesizedandperformedthe‘variedcatalystsupportexperiments’togetherwithA.E. OpenAccessThisarticleislicensedunderaCreativeCommonsAttri-
+M.M.;I.A.W.F.co-conceptualizedtheproject,supervised,providedresourcesand bution4.0InternationalLicense,whichpermitsuse,sharing,adaptation,
+methodology,andhelpedwiththeanalysisoftheDFTresults.E.J.M.H.,E.G.,andP.H.B. distributionandreproductioninanymediumorformat,aslongasyougiveappropriate
+providedresourcesanddiscussionstotheproject.B.Z.andJ.M.B.providedday-to-day credittotheoriginalauthor(s)andthesource,providealinktotheCreativeCommons
+validationforDFTexperiments.J.P.performedtheC–Ccouplingexperiments,forwhich license,andindicateifchangesweremade.Theimagesorotherthirdpartymaterialinthis
+F.M.wrotesoftwaretoanalyze.B.M.W.co-conceptualizedtheproject,provided
+articleareincludedinthearticle’sCreativeCommonslicense,unlessindicatedotherwisein
+resources,discussions,validation,strategy,andsupervisedthroughouttheprojectand
+acreditlinetothematerial.Ifmaterialisnotincludedinthearticle’sCreativeCommons
+writingofthemanuscript. license and your intended use is not permitted by statutory regulation or exceeds the
+permitteduse,youwillneedtoobtainpermissiondirectlyfromthecopyrightholder.To
+viewacopyofthislicense,visithttp://creativecommons.org/licenses/by/4.0/.
+Competing interests
+Theauthorsdeclarenocompetinginterests. ©TheAuthor(s)2019
+10 NATURECOMMUNICATIONS| (2019) 10:5330 |https://doi.org/10.1038/s41467-019-12858-3|www.nature.com/naturecommunications

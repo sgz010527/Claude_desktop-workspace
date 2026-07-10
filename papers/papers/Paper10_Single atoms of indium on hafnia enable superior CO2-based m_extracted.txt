@@ -1,0 +1,1850 @@
+Source: Single atoms of indium on hafnia enable superior CO2-based methanol synthesis
+Total pages: 23
+================================================================================
+
+--- Page 1 ---
+nature nanotechnology
+Article https://doi.org/10.1038/s41565-026-02135-y
+Single atoms of indium on hafnia enable
+superior CO -based methanol synthesis
+2
+Received: 27 August 2025 Yung-Tai Chiang 1,2, Milica Ritopecki 3,4, Patrik O. Willi1,2, Katja Raue 2,5,
+Jordi Morales-Vidal 3, Tangsheng Zou 1,2, Mikhail Agrachev2,5,
+Accepted: 22 January 2026
+Henrik Eliasson 6, Jianyang Wang1,2, Rolf Erni 6, Wendelin J. Stark 1,2,
+Published online: xx xx xxxx Gunnar Jeschke 2,5, Robert N. Grass 1,2, Núria López 3,
+Sharon Mitchell 1,2 & Javier Pérez-Ramírez 1,2
+Check for updates
+Indium–zirconium oxides rank among the most selective and stable
+catalysts for CO hydrogenation to methanol. Yet, despite extensive
+2
+research, the mechanistic origin of the exceptional role of monoclinic
+zirconia remains unresolved and continues to set the benchmark in the
+field. Here we show that monoclinic hafnia, a wide-bandgap oxide rarely
+explored in catalysis, can outperform this benchmark. Nanostructured
+indium–hafnium oxides synthesized via flame spray pyrolysis achieve
+up to 70% higher indium-specific methanol productivity than indium–
+zirconium oxides, with the largest gains observed for single atoms of
+indium. Experimental and theoretical analyses reveal that a combination of
+stable monoclinic support surfaces, flexible chemical potential of indium
+single atoms and the presence of a cooperative hydride–proton reservoir
+collectively enhance CO activation and intermediate hydrogenation.
+2
+Crucially, the precise control of surface hydroxylation is required. These
+findings establish a new benchmark for green methanol synthesis and
+provide generalizable design principles for next-generation oxide supports
+in single-atom catalysis.
+Green methanol synthesis via CO hydrogenation is a key technological (t-ZrO) achieves only a 9-fold boost4,13–15. Proposed explanations
+2 2
+pillar towards net-zero chemical and fuel production1,2. Copper-based include enhanced oxygen vacancy generation11,13–15, interfacial lattice
+syngas-to-methanol catalysts exhibit high activity, but suffer from strain13,16 and electronic interactions11,14,17. Theory also suggests that
+modest methanol selectivity and irreversible deactivation by water3,4. cooperative hydride–proton stabilization, akin to frustrated Lewis
+By contrast, indium oxide (InO)-based systems have emerged as pairs18,19, is required for methanol formation. Yet, the mechanistic origin
+2 3
+selective and stable alternatives4–6, with activity linked to anisotropic of the unique promotional effect of m-ZrO remains unresolved, and
+2
+oxygen-vacancy formation in partially reduced InO clusters7–10. Sup- no alternative support has matched its performance in over a decade4.
+x
+porting InO on oxides improves stability by preventing over-reduction Guided by this, we hypothesized that effective supports should
+2 3
+and sintering4,9–12. In particular, impregnating InO (~5 wt%) on mono- combine (1) a stable monoclinic lattice, (2) a wide bandgap to stabilize
+2 3
+clinic zirconia (m-ZrO) increases indium-specific methanol space– the charged hydrogen species and (3) the ability to stabilize low-valence
+2
+time yields (STY) 17-fold versus bulk InO, whereas tetragonal zirconia In species associated with oxygen vacancies. A survey of the Materials
+2 3
+1Institute for Chemical and Bioengineering, Department of Chemistry and Applied Biosciences, ETH Zurich, Zurich, Switzerland. 2NCCR Catalysis,
+Zurich, Switzerland. 3Institute of Chemical Research of Catalonia (ICIQ-CERCA), The Barcelona Institute of Science and Technology, Tarragona, Spain.
+4Universitat Rovira i Virgili, Tarragona, Spain. 5Institute of Molecular Physical Science, Department of Chemistry and Applied Biosciences, ETH Zurich,
+Zurich, Switzerland. 6Electron Microscopy Center, Empa—Swiss Federal Laboratories for Materials Science and Technology, Dubendorf, Switzerland.
+e-mail: jpr@chem.ethz.ch
+Nature Nanotechnology
+
+--- Page 2 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+In 2 O 3 content InO x nanoparticle
+Isolated InO species InO monolayer
+x x
+b
+InO (wt%)
+2 3
+Project database identified hafnium oxide (HfO) as the only practical, representing a 70% improvement over InZrO, and exceeding all
+2 x
+non-toxic support satisfying these criteria (Supplementary Table 1)20. previously reported supported InO catalysts (Supplementary Fig. 1
+2 3
+HfO typically crystallizes in the same monoclinic baddeleyite struc- and Supplementary Table 4)15,29. This enhancement reaches up to
+2
+ture as ZrO due to closely matching ionic radii (0.76 Å versus 0.78 Å), 66% per gram of catalyst, and ~2–3 times per unit surface area, high-
+2
+valency (6s25d2 versus 5s24d2), and Pauling electronegativity (1.30 lighting the superior intrinsic reactivity of the In−O−Hf interface
+versus 1.33) of Hf and Zr (refs. 21,22). Its wide bandgap and high dielec- (Supplementary Fig. 2). The optimal catalyst demonstrates stable
+tric constant make it a leading high-κ dielectric in semiconductor and performance over 150 h (Supplementary Fig. 3), and resists CO poi-
+ferroelectric devices23,24, but these same properties have contributed soning under hybrid CO/CO feeds (up to 1:1; Supplementary Fig. 4).
+2
+to the perception of catalytic inertness, with prior studies limited to Unlike InZrO, which shows limited sensitivity to InO content
+x 2 3
+acid–base chemistry25,26. To evaluate its potential, we prepared indium– (1–5 wt%), InHfO exhibits strong compositional dependence (Fig. 1c,d).
+x
+hafnium oxides (InHfO) with distinct nanostructures by varying At low InO content (2 wt%), the improved STY of InHfO arises from
+x 2 3 x
+the InO content, harnessing flame spray pyrolysis (FSP) to enhance both higher CO conversion (~5% versus 3%) and methanol selectiv-
+2 3 2
+the dispersion of supported metal species and oxygen-vacancy ity (57% versus 35%); however, at higher InO contents (5–10 wt%),
+2 3
+formation15,27,28. Strikingly, InHfO outperforms indium–zirconium improvements are driven primarily by higher methanol selectivity (80%
+x
+oxides (InZrO) across all nanostructures, enabled by the structural and versus 60%). At 10 wt% of InO, performance converges with InZrO,
+x 2 3 x
+electronic stability of HfO. Our findings show that stabilizing indium indicating a shift towards the dominance of bulk In−O−In motifs.
+2
+single atoms on HfO is crucial to unlocking its exceptional promotional Kinetic analyses show lower apparent activation energies
+2
+effect, validated through experimental and theoretical analyses. (E ) for methanol formation versus CO formation over InHfO
+a,app x
+catalysts, highlighting preferential methanol synthesis pathways
+Nanostructured InHfO unlocks superior CO (Supplementary Fig. 5). By contrast, 2InZrO favours CO formation via
+x 2 x
+hydrogenation performance the reverse water–gas shift (RWGS), consistent with prior reports30,31.
+We prepared a series of nanostructured InHfO catalysts (1–10 wt% These findings suggest that the In−O−Hf interface steers reaction
+x
+of In O, indicated as a prefix where relevant) via FSP. This com- energetics, prompting structural and mechanistic investigations into
+2 3
+positional range enabled the evaluation of interactions between unveiling the architecture governing InHfO performance.
+x
+distinct InO nanostructures and the HfO support, and the
+x 2
+impact on CO hydrogenation performance (Fig. 1a). Inductively Interfacial architecture and support structure of
+2
+coupled plasma optical emission spectroscopy confirms that InHfO
+x
+the measured compositions closely match the nominal values To probe changes in support structures and indium speciation with
+(Supplementary Table 2). Under CO hydrogenation conditions InO content, all catalysts were characterized in fresh and equilibrated
+2 2 3
+(T = 553 K, P = 5 MPa, GHSV = 24,000 cm3 h−1 g −1, H/CO = 4), InHfO (after 20 h of use in CO hydrogenation) forms. X-ray diffraction analysis
+cat 2 2 x 2
+catalysts consistently outperform benchmark InZrO across all (XRD) reveals that at low InO content, the support structure is domi-
+x 2 3
+In O contents (Fig. 1b and Supplementary Table 3). The highest nated by monoclinic hafnia (m-HfO), with increasing tetragonal (t)
+2 3 2
+indium-specific STY of 9.3 g h−1 g −1 occurs at 2 wt% of In O , or cubic (c) fractions at higher InO content (Fig. 2a,b). Overlapping
+MeOH In 2 3 2 3
+Nature Nanotechnology
+)1–
+g
+1–h
+g(
+YTS
+nI
+HOeM
+)%(
+X
+2OC
+)%(
+S
+HOeM
+a InO x
+nanostructure
+Oxide–oxide
+interaction
+Support
+structure
+10 c 10 d 100
+InHfO InZrO
+x x
+8 8 80
+6 6 60
+InHfO x
+4 4 40
+InO/HfO(FSP),WI 2 3 2
+InZrO
+x
+2 2 20
+InHfO,CP
+x
+InO/HfO(P),WI
+0 2 3 2 0 0
+0 2 4 6 8 10 1 2 5 10 1 2 5 10
+InO (wt%) InO (wt%)
+2 3 2 3
+Fig. 1 | CO hydrogenation performance of InHfO and InZrO catalysts. InO/HfO,WI and InHfO,CP, prepared by wet impregnation of HfO(P)
+2 x x 2 3 2 x 2
+a, Approach to elucidate structure–performance relations in InHfO catalysts and coprecipitation, respectively, and InO/HfO(FSP),WI, obtained by wet
+x 2 3 2
+by varying InO content via FSP, focusing on InO and support structures, impregnation of HfO(FSP). The highlighted area shows the difference in
+2 3 x 2
+and their interfacial interaction. b–d, Methanol STY (b), CO conversion X promotional effect between the InHfO and InZrO systems. In d, GHSV was varied
+2 CO2 x x
+(c) and methanol selectivity S (d) over InHfO and InZrO catalysts with between 24,000 and 48,000 cm3 h−1 g −1 to achieve a constant CO conversion.
+MeOH x x cat 2
+varying InO content. Reaction conditions: T = 553 K, P = 50 bar, H/CO = 4, c,d, Bars show mean values from repeated measurements (n = 3); error bars
+2 3 2 2
+GHSV = 24,000 cm3 h−1 g −1, tos = 20 h. The reference catalysts in b include indicate the standard deviation. Individual data points are overlaid as dots.
+cat
+
+--- Page 3 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+a b c
+Fresh
+10InHfO
+x
+61 m2 g−1 10InHfO x 10InHfO x
+5InHfO x 61 m2 g−1
+2InHfO
+x
+55 m2 g−1 5InHfO x 5InHfO
+x
+55 m2 g−1
+HfO(FSP)
+2
+51 m2 g−1 2InHfO x 2InHfO
+m-HfO x
+2
+49 m2 g−1
+c-InO
+2 3
+m-HfO
+c-HfO 2 59 m2 g−1 HfO 2 (FSP) 2
+63 m2 g−1 c-HfO 2
+t-HfO
+2
+20 30 40 50 60 70 0 20 40 60 80 100 200 400 600 800
+2θ (°) HfO phase (wt%) Raman shift (cm–1)
+2
+d
+2InHfO 2InHfO, 150 h 5InHfO 10InHfO
+x x x x
+InO
+x
+monolayer
+2 nm
+In Hf
+10 nm
+reflections hinder the precise quantification of these secondary to m-ZrO (0.11 eV f.u.−1; Supplementary Note 1, Supplementary Fig. 7
+2
+phases32,33. The formation of these polymorphs is probably due to the and Supplementary Table 5). Indium incorporation with simultaneous
+rapid quenching rate during FSP15,27, as they are absent in materials syn- oxygen-vacancy formation stabilizes the cubic and tetragonal phases
+thesized via other routes (as shown below). Compared with equilibrated of HfO and ZrO (Supplementary Fig. 8). The absence of shifts in the
+2 2
+InZrO catalysts, InHfO consistently exhibits a higher monoclinic measured support reflections indicates a minimal bulk incorporation
+x x
+fraction (Supplementary Fig. 6), consistent with density functional of indium (Supplementary Fig. 9)27, consistent with the DFT predictions
+theory (DFT) Perdew–Burke–Ernzerhof (PBE) simulations, indicat- that such incorporation into m-HfO is strongly endothermic (>2 eV),
+2
+ing a higher intrinsic stability of m-HfO (ΔH = 0.17 eV f.u.−1) relative even when oxygen vacancy formation is considered.
+2 f
+Nature Nanotechnology
+).u.a(
+ytisnetnI
+).u.a(
+ytisnetnI
+Monoclinic Tetragonal/cubic Equilibrated
+Equilibrated
+Fresh
+Fig. 2 | Bulk and surface structures of InHfO catalysts. a–c, XRD patterns monoclinic lattice is observed at the surface except at high InO content.
+x 2 3
+(a), derived phase composition and specific surface areas (b) and Raman d, High-angle annular dark-field STEM images and representative elemental
+spectra (c) of selected fresh (purple lines) and equilibrated (after 20 h CO maps of fresh InHfO catalysts and 2InHfO after 150 h of CO hydrogenation. The
+2 x x 2
+hydrogenation, grey lines) catalysts, identifying the presence of monoclinic indicated scale values apply to all images in the same row. Reaction conditions in
+and tetragonal or cubic HfO as bulk crystalline phases, whereas exclusively, the a–c are the same as those in Fig. 1.
+2
+
+--- Page 4 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+a In In + V In In + V b 2
+sub sub O ads ads O
+1
+m-HfO
+2
+0
+−1
+m-ZrO 2 −2
+−3
+In In + V In In + V
+sub sub O ads ads O
+Raman spectroscopy (325-nm excitation) confirms dominant observed enrichment of the tetragonal polymorph at higher InO con-
+2 3
+m-HfO surface modes (A + B = 136 cm−1, A = 502 cm−1) in fresh tents, especially for InZrO. Across all configurations, the surface seg-
+2 1g 1g g x
+and equilibrated InHfO at low InO content (Fig. 2c)34,35, which regation of indium is preferred over bulk incorporation, with a stronger
+x 2 3
+weaken at higher contents as broad features characteristic of c-HfO driving force on HfO than ZrO (ΔE = 0.41 eV; Supplementary Fig. 18).
+2 2 2 seg
+emerge, consistent with previous reports on heterovalent-doped This implies fewer inactive bulk-incorporated indium species in HfO,
+2
+c-HfO (ref. 32). InZrO systems undergo tetragonal-to-monoclinic consistent with X-ray photoelectron spectroscopy (XPS) analysis evi-
+2 x
+surface transformation, leaving a minor residual tetragonal fraction dencing slightly higher indium surface concentration in 2InHfO com-
+x
+(Supplementary Fig. 10), similar to previous reports15,31. Thus, InHfO pared with 2InZrO (Supplementary Table 6).
+x x
+retains a higher monoclinic character both at the surface and in the Surface-anchored, partially oxyhydroxylated InO(OH) adatoms
+x y
+bulk, consistent with the higher monoclinic-to-tetragonal transition (x + y < 3) are thermodynamically favoured, with In(OH) being the
+3
+temperature of HfO than ZrO (~500 K)22,36. most stable configuration (–1.5 eV on m-HfO versus −1.3 eV on
+2 2 2
+Aberration-corrected high-angle annular dark-field scan- m-ZrO relative to In, H and HO) (Fig. 3, Extended Data Fig. 2 and
+2 2 2
+ning transmission electron microscopy (STEM) imaging and Supplementary Figs. 19 and 20). Aggregation of these species is endo-
+energy-dispersive X-ray (EDX) spectroscopy mapping reveal a clear thermic by ~2 eV, demonstrating that isolated single atoms are intrinsi-
+nanoscale resemblance between 2InHfO and 2InZrO, exhibiting lattice cally favoured (Supplementary Table 7). By contrast, the adsorption of
+x x
+fringes of the monoclinic supports (Extended Data Fig. 1). For 2InZrO, bare indium atoms is endothermic (by 1.2–1.3 eV), underscoring the role
+x
+isolated indium atoms are directly visible, whereas the detection of In of hydroxylation in stabilizing isolated species. Oxygen removal from
+atoms is more challenging for 2InHfO due to the high atomic number surface-anchored In(OH) to form In(OH) and a hydroxyl on the support
+x 3 2
+of Hf; however, EDX maps confirm the high dispersion of indium species surface is energetically accessible (approximately –0.58 eV), indicat-
+and absence of sintering after 150 h on stream (Fig. 2d). Increasing the ing flexible indium coordination environments (Supplementary Note
+InO content induces a progression from single atoms to InO patches 1 and Supplementary Fig. 21). Ab initio thermodynamics shows that
+2 3 x
+and ultimately nanoparticles in 5InHfO and 10InHfO catalysts, paral- In(OH) species adjacent to a single oxygen vacancy are the most stable
+x x 3
+leling the behaviour in InZrO (Supplementary Fig. 11). under CO hydrogenation conditions (Supplementary Figs. 22–26).
+x 2
+This speciation trend reflects strong interfacial interaction These isolated oxyhydroxylated indium species represent the preferred
+between InO and m-HfO , enabling epitaxial growth similar to architecture on both supports, though their stability depends on the
+x 2
+recent reports on m-ZrO supports and electronic coupling11–14,16, support polymorph and oxygen vacancy configuration.
+2
+as suggested by X-ray absorption near-edge structure spectra
+(Supplementary Fig. 12). The oxidic state of indium is maintained over Synthesis-dependent reducibility and local
+HfO, which promotes the formation of atomically dispersed active environments
+2
+sites10–12. At low InO content, the system achieves the highest indium To assess the influence of the synthesis approach on the excep-
+2 3
+utilization among supported InO catalysts (Supplementary Fig. 1). tional performance of InHfO we prepared 2 wt% of InO reference
+2 3 x 2 3
+catalysts via coprecipitation (InHfO ,CP) and wet impregna-
+x
+Theoretical description of single-atom InO sites tion of HfO (P), synthesized by precipitation (In O /HfO (P),WI;
+x 2 2 3 2
+Although HfO and ZrO share structural similarity, the superior perfor- Supplementary Table 2). Both catalysts showed negligible activity
+2 2
+mance of indium single atoms on HfO underscores the need to resolve (Fig. 1b), hinting that flame-synthesized materials possess distinct
+2
+the atomic-level interactions in InHfO. We, therefore, conducted surface properties. To determine whether this effect arises from the
+x
+DFT-PBE simulations to map the energetics governing the formation support or the mixed indium–hafnium oxide, we prepared a third refer-
+and associated catalytic behaviour of indium single atoms on HfO and ence via wet impregnation of the indium precursor onto FSP-derived
+2
+ZrO polymorphs, comparing substitutional incorporation and surface HfO(FSP) (InO/HfO(FSP),WI), which exhibited improved, but still
+2 2 2 3 2
+anchoring (Supplementary Note 1 and Supplementary Figs. 13–15). lower, performance (~25% methanol STY of 2InHfO). This confirms
+x
+Substitution is energetically more favourable when indium replaces Hf that the direct flame synthesis of the mixed oxide is required to fully
+or Zr cations, accompanied by the formation of a neighbouring oxygen unlock superior performance.
+vacancy (Fig. 3, Extended Data Fig. 2 and Supplementary Figs. 16 and 17), XRD and Raman measurements show predominantly monoclinic
+particularly in the tetragonal phase. This agrees with the experimentally HfO for all reference catalysts (Extended Data Fig. 3), implying that the
+2
+Nature Nanotechnology
+)Ve(
+E
+m-HfO
+2
+m-ZrO
+2
+Fig. 3 | Stabilization of atomically dispersed InO sites on monoclinic without (In) an oxygen vacancy (dashed circle) in monoclinic HfO and ZrO.
+x 2 2
+supports. a, Schematic of DFT-PBE structures of the lowest-energy Colour code of DFT models: Hf, blue; Zr, green; In, red; O, pink. b, Corresponding
+configurations containing single indium atom species substituted into the potential energy (E) values of the systems shown in a.
+support surface (In ) or adsorbed as In(OH) adatoms (In ) with (In-V) or
+sub 3 ads O
+
+--- Page 5 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+b c
+E = −1.38 eV
+ads
+2InHfO x
+E = −0.15 eV ads
+400 600 800 1,000
+T (K) T (K)
+monoclinic phase alone is insufficient for high performance. STEM-EDX than on substitutional indium sites (Fig. 4c). Accordingly, hydrox-
+mapping confirms the presence of atomically dispersed indium spe- ylated indium adatoms are taken to best represent FSP-derived
+cies in all catalysts (Supplementary Figs. 27 and 28), and compara- 2InHfO, whereas substitutional models better describe InHfO,CP
+x x
+ble specific surface area and In K-edge X-ray absorption near-edge and In O /HfO (P),WI. These differences originate from distinct
+2 3 2
+structure spectra (Supplementary Fig. 29) exclude the aggregation thermal histories. In FSP, the mismatch in melting points between
+of InO and over-reduction to the metallic phase as the determining InO (2,180 K) and HfO (3,031 K) or ZrO (2,988 K), combined with
+x 2 3 2 2
+factors. Instead, these observations suggest that the local coordina- high flame temperatures (2,500–3,000 K) and rapid quenching in air,
+tion environment of surface InO species is synthesis dependent and promotes independent nucleation and anchoring of hydroxylated
+x
+controls reactivity. indium species on the support surface. By contrast, the absence of
+We, therefore, examined CO and H activation, as the initial hydroxyl groups on the surface of precipitated HfO due to the high
+2 2 2
+steps of CO hydrogenation5,14,31. All catalysts exhibit comparable calcination temperature (973 K) precludes the formation of hydroxy-
+2
+H–D exchange temperatures (T ), suggesting similar H activa- lated indium species. To confirm whether surface hydroxylation,
+2 2 exc 2
+tion capability (Supplementary Fig. 30). By contrast, CO chem- and not another aspect of the FSP synthesis, is the key factor, we
+2
+isorption varies substantially: 2InHfO displays strong CO uptake, accessed monoclinic HfO via controlled hydrothermal treatment
+x 2 2
+whereas InO/HfO(P),WI and InHfO,CP show negligible adsorption followed by calcination at a lower temperature (673 K). The resulting
+2 3 2 x
+(Extended Data Fig. 4a). Temperature-programmed reduction of H InO/HfO(H),WI catalyst retains surface hydroxyls and matches the
+2 2 3 2
+(H-TPR) reveals a broad reduction feature in 2InHfO starting at ~400 K methanol productivity of 2InHfO (Supplementary Fig. 33), demon-
+2 x x
+(Fig. 4a), characteristic of oxygen vacancies associated with confined strating that a hydroxylated surface, not the synthesis method, is
+InO species29,30,37. These signals are weaker or absent in the reference decisive for high performance.
+x
+catalysts, indicating lower reducibility.
+Temperature-programmed desorption of CO (CO-TPD) confirms Electronic structure and oxygen-vacancy
+2 2
+two desorption features (at 380 K and 760 K), assigned to CO chem- formation
+2
+isorbed on hydroxyl groups and oxygen vacancies, respectively4,29,38–40. Although surface hydroxylation explains the synthesis-dependent
+Both features are diminished in reference systems (Fig. 4b), sug- performance, it does not fully account for the superior performance of
+gesting reduced oxygen-vacancy density and surface basicity. 2InHfO over 2InZrO. In particular, H-TPR profiles show broader and
+x x 2
+In situ diffuse-reflectance infrared Fourier transform spectroscopy more complex reduction features for indium single atoms anchored
+(DRIFTS) reveals intense OH-stretching bands (2,500–3,700 cm−1) in on HfO (~400–800 K; Extended Data Fig. 5) than on ZrO, suggest-
+2 2
+flame-made catalysts, which are notably weaker in the reference materi- ing differences in oxygen-vacancy chemistry. These are paralleled by
+als (Extended Data Fig. 4b)41,42. Given that the CO-TPD profiles of binary wider CO-TPD peaks at ~760 K. In situ X-ray absorption spectroscopy
+2 2
+oxides resemble those of bare HfO supports, these observations indi- (XAS) at the In K-edge evidences a decrease in the oxidation state of
+2
+cate that surface hydroxylation plays a critical role in CO activation. indium in both systems during thermal treatment in He, attributed
+2
+Hydrogen–deuterium (H–D) exchange experiments further demon- to oxygen-vacancy formation (Fig. 5a and Supplementary Fig. 36)31,43.
+strate a threefold higher surface OH density in HfO(FSP) versus HfO(P) On subsequent CO hydrogenation (CO + H), 2InHfO maintains a
+2 2 2 2 2 x
+(Extended Data Fig. 4c,d), corroborated by increased hydroxylated stable oxidation state, whereas 2InZrO undergoes further reduction,
+x
+oxygen species observed in the XPS profiles (Supplementary Fig. 31). indicating a greater redox stability of indium on HfO. Consistently,
+2
+Finally, NH-TPD analysis reveals a higher density of Lewis acidic sites in indium remains highly oxidized in InHfO following sequential treat-
+3 x
+reference catalysts (Supplementary Fig. 32), resulting in a competitive ment under more reducing conditions (H + He), whereas the white-line
+2
+inhibition of CO activation. intensity of 2InZrO was further reduced. Extended X-ray absorption
+2 x
+DFT simulations corroborate these observations: CO adsorp- fine structure spectra confirm indium remains atomically dispersed
+2
+tion is 1.23 eV more exothermic on hydroxylated indium adatoms in both catalysts throughout all treatments (Supplementary Fig. 37).
+Nature Nanotechnology
+).u.a(
+ekatpu
+H 2
+).u.a(
+noitulove
+OC 2
+a
+Catalyst Support
+2InHfO x
+InO/HfO(FSP),WI
+2 3 2
+InO/HfO(FSP),WI 2 3 2
+InHfO x ,CP InHfO x ,CP
+In 2 O 3 /HfO 2 (P),WI In 2 O 3 /HfO 2 (P),WI
+400 600 800 1,000
+Fig. 4 | Impact of synthesis approach on CO adsorption. a,b, H-TPR profiles the HfO supports. c, DFT-PBE-simulated CO adsorption energies on oxygen-
+2 2 2 2
+(a) and CO-TPD profiles (b) of 2InHfO and reference catalysts, highlighting the defficient In(OH)-m-HfO (indium adatoms anchored on the support surface)
+2 x 3 2
+lower extent of chemisorbed CO on catalysts in which HfO was prepared by and In@m-HfO (indium atoms substituted in the support lattice) models,
+2 2 2
+precipitation routes. The grey dashed lines indicate the respective profiles of illustrating how surface hydroxylation impacts the CO adsorption strength.
+2
+
+--- Page 6 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+a b
+V •
+O
+40 min CO 2 + H 2
+He + H, 553 K
+2 2
+0 min H 2
+40 min
+CO 2
+CO + H, 553 K 2 2
+0 min
+In
+He
+553 K
+InO Fresh 2 3 He
+313 K
+27,850 27,900 27,950 28,000 28,050 3.20 3.25 3.30 3.35 3.40
+E (eV) B (×103 G)
+g
+0.4
+2InHfO HfO(FSP)
+x 2
+0.2
+0
+22 20 18 16 14 300 400 500
+BE (eV) Wavelength (nm)
+E (eV)
+Electron paramagnetic resonance spectroscopy (EPR) fur- near indium centres, rather than the coupled paramagnetic states in
+ther highlights the difference in oxygen-vacancy chemistry 2InZrO. Moreover, the higher atomic number of Hf could facilitate
+x
+(Supplementary Table 8). Only an isotropic signal from EPR-silent a strong spin–orbit coupling, broadening the magnetic responses
+trapped electrons at the colour centres (g = 2.004, V ●) is detected in of unpaired electrons and rendering such vacancies undetectable
+iso O
+fresh 2InHfO, whereas 2InZrO exhibits an additional broad ferromag- by EPR44.
+x x
+netic feature associated with the formation of coupled oxygen vacan- DFT (HSE-13) simulations explain this behaviour. In HfO, dia-
+2
+cies (Fig. 5b and Supplementary Figs. 38 and 39). Under CO, H and magnetic Hf4+-V ●● configurations are preferred by 0.09 eV over
+2 2 O
+CO + H treatments, the spectra of 2InHfO remain largely unchanged, EPR-active Hf3+-V ● (0.07 eV with PBE; Fig. 5c,d), whereas in ZrO ,
+2 2 x O 2
+suggesting the limited formation of paramagnetic vacancies and a the trend is reversed. This suggests that oxygen vacancies in InHfO
+x
+high stability of indium atoms. Comparatively, 2InZrO undergoes may localize electrons in a way that maintains indium in higher
+x
+dynamic interconversion between V ●, Zr3+ (g = g = 1.98, g = 1.96) oxidation states, echoing in situ XAS results. This aligns with XPS
+O xx yy zz
+and superoxide species (O●−, g = 2.035, g = 2.01, g = 2.002), evidenc- analysis, which substantiates positive binding energy shifts on In3d
+2 zz yy xx
+ing an increased formation of redox-active coupled vacancies under and Hf4f after a reaction in 2InHfO (Fig. 5e,f), but not in 2InZrO
+x x
+reducing conditions (Supplementary Table 9 and Supplementary Note (Supplementary Fig. 40), or in InHfO catalysts with a higher InO
+x 2 3
+3)15,31. This contrast is unexpected, as the broader H-TPR reduction content (Supplementary Fig. 41). Interestingly, when catalysts are
+2
+peaks and the lower indium-associated oxygen-vacancy formation exposed to air after in situ EPR experiments, we observe stronger signals
+energies predicted by DFT suggest that vacancies should also form in associated with O●− radicals for 2InHfO than for 2InZrO (~1.5-fold
+2 x x
+2InHfO. The absence of observable paramagnetic signals may indicate higher), reflecting higher concentrations of reactive electrons localized
+x
+a distinct vacancy character, involving diamagnetic defects localized in oxygen vacancies (Supplementary Fig. 42).
+Nature Nanotechnology
+)Ve(
+E
+–
+E
+BV
+).u.a(
+I
+).u.a(
+I
+).u.a(
+I
+).u.a(
+I
+)stinu
+M–K(
+I
+)2/1–mc
+2/1Ve(
+2/1)vhα(
+c
+m-ZrO M = Hf or Zr m-HfO
+2 2
+M4+ O lat 2– M4+ O lat 2–
+EPR silent
+–1/2O 2 –1/2O 2
+M4+ O 2– M3+ V • lat O
+EPR active
+–0.04 eV +0.09 eV
+–0.07 eV +0.07 eV
+M4+ O 2– M4+ V •• lat O
+EPR silent
+d e
+4
+2
+HfO HfO + V ••
+2 2 O
+0
+f h
+1.6
+Fresh Equilibrated HfO(FSP), E = 5.45 eV
+2 g
+2InHfO, E= 5.10 eV
+−2 x g
+0.8
+−4
+Total DOS Total DOS 0
+456 454 452 450 448 446 444 442 2.5 3.5 4.5 5.5
+BE (eV)
+Fig. 5 | Oxygen-vacancy formation and electronic structure. a, Evolution of In grey were obtained with the HSE-13 and PBE density functionals, respectively.
+K-edge X-ray absorption near-edge structure spectra of 2InHfO under He (553 K, d, Total DOS for pristine and oxygen-deficient m-HfO (−111) surfaces computed
+x 2
+1.5 MPa), CO + H (553 K, 15 bar, H/CO = 4) and He + H (553 K, 15 bar, H/He = 4). at the PBE level. The DOS are aligned with respect to the valence band of the
+2 2 2 2 2 2
+b, In situ EPR spectra of fresh 2InHfO and after treatment in He (553 K, 10 bar), H pristine system. e,f, XPS core-level spectra of Hf4f (e) and In3d (f) of 2InHfO
+x 2 x
+(553 K, 10 bar), CO (553 K, 10 bar) and CO + H (553 K, 10 bar, H/CO = 4). c, DFT- catalysts in fresh and equilibrated forms. g,h, DR UV–vis absorption spectra of
+2 2 2 2 2
+derived oxygen-vacancy formation energies on m-HfO and m-ZrO, comparing 2InHfO and HfO-FSP (g) and the corresponding Tauc plots used to derive the
+2 2 x x
+the EPR active (M3+-V ●) and EPR silent (M4+-V ●●) ensembles. Values in black and bandgaps (h).
+O O
+
+--- Page 7 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+0 60 120 180 240
+t (min)
+The difference in vacancy energetics influences the band structure. Supplementary Note 3 and Supplementary Figs. 46–49)7,27,48. Simula-
+Diffuse-reflectance ultraviolet–visible (DR UV–vis) absorption analysis tions were performed for hydroxylated indium single atoms anchored
+reveals shallow defect states near the HfO conduction band (Fig. 5g,h), on m-HfO and m-ZrO (denoted as In(OH)-m-HfO and In(OH)-m-ZrO,
+2 2 2 3 2 3 2
+aligned with the density of states (DOS) calculations that attribute these respectively) incorporating an oxygen vacancy in the indium coordi-
+features to electrons confined in oxygen vacancies (Fig. 5d). Experi- nation sphere, representing the corresponding active structure of
+mentally, both 2InHfO and HfO(FSP) exhibit an absorption signal near 2InHfO and 2InZrO. Additional models included In(OH)-t-ZrO and
+x 2 x x 3 2
+the band edge (~250 nm), echoing the DFT results45–47. In particular, lattice-substituted In@HfO corresponding to reference catalysts
+2
+introducing indium causes a bathochromic shift in the absorption (Supplementary Fig. 50).
+edge, partially overlapping with the energy level of oxygen vacancies CO adsorption is more exothermic on In(OH) -m-HfO than
+2 3 2
+and effectively narrowing the bandgap (Supplementary Fig. 43)15. In(OH)-m-ZrO, consistent with the higher CO conversion measured
+3 2 2
+This overlap facilitates electronic transitions and strengthens cou- for 2InHfO (Fig. 1c). Thermodynamically methanol selectivity is slightly
+x
+pling between vacancies and hybridized atoms. As further evidence, higher over In(OH)-m-HfO (∆G = ‒0.75, ∆G = 0.99)
+3 2 CO2+H2→HCOO CO2+H2→CO2H
+5InHfO, which has a narrower bandgap than 2InHfO, shows no EPR compared with In(OH) -m-ZrO (∆G = ‒0.88,
+x x 3 2 CO2+H2→HCOO
+signal for isolated electrons, indicating that electrons are largely local- ∆G = 0.64), in line with the experimental results (Fig. 1d).
+CO2+H2→CO2H
+ized among different orbitals or exist as exchange-coupled magnetic Although activation energies are similar, the In(OH)-t-ZrO model
+3 2
+polarons (Supplementary Fig. 44). By contrast, in ZrO-based systems, overstabilizes HCOO, CHO and CHO intermediates, probably contrib-
+2 2 2 3
+oxygen-vacancy states lie far away from the conduction band, limiting uting to the lower catalytic performance of 2InZrO. Short molecular
+x
+electronic interactions with nearby atoms (Supplementary Fig. 45). dynamics (MD) simulations (5 ps) under relevant reaction tempera-
+tures (Supplementary Figs. 51–53 and Supplementary Videos 1–3) con-
+Dynamics and stabilization of reaction firmed that indium atoms remain confined within the first coordination
+intermediates shell of Hf/Zr cations, and their mobility decreases in the presence of
+To investigate the origin of the high reactivity of 2InHfO, we com- reaction intermediates adsorbed on the support surface, indicating
+x
+puted the reaction energy profiles for CO hydrogenation to methanol high single-atom stability. The In@HfO model exhibits compara-
+2 2
+via the formate pathway and the competing RWGS reaction (Fig. 6a, ble methanol selectivity to In(OH)-m-HfO, but hindered CO and H
+3 2 2 2
+Nature Nanotechnology
+)stinu
+M-
+K(
+I
+)stinu
+M-
+K(
+I
+).u.a(
+langiS
+a
+3
+2
++CO 2
+b c d
+2InHfOx 2InZrOx
+0.01 0.01
+HCOO*
+CO
+2
+HCOO
+HCOO*
+CHO*
+3 CHOH
+3
+CHO*
+3
+0 60 120 180 240 400 500 600 700 800
+t (min) T (K)
+)Ve(
+G
+RWGS In(OH) 3 -m-HfO 2
+TS
+TS In(OH) 3 -m-ZrO 2
+TS
+In(OH)-t-ZrO
+CO + 3 2
+CO 2 H H 2 O TS
+TS
+CO 2 H TS +H 2 CH 2 O
+TS TS
+−HO
+2
+1
+CO 2 +H 2 HCOO C C O O ,g CH 2 OOH CH 2 O + H 2 C O H 2 O TS CH 3 OH
++H 2 CH 3 OH CH 2 O 2
+−0 CHO
+3
+HCOO
+CO
+2
+CHOH,g
+3
+−1
+CO + H He + H CO + H He + H
+2 2 2 2 2 2
+Fig. 6 | Kinetic and mechanistic analyses. a, Gibbs free energy (G) profile for 2InZrO (c) catalysts during CO hydrogenation (shaded yellow; F = 20 cm3 min−1,
+x 2 T
+reaction paths for CO hydrogenation to CHOH and RWGS on the In(OH)- T = 553 K, P = 2.0 MPa, H/CO = 4; dwell time, 120 min) and subsequent
+2 3 3 2 2
+m-HfO, In(OH)-m-ZrO and In(OH)-t-ZrO model surfaces with one oxygen H/He flow (shaded purple; same conditions except that CO is replaced by He).
+2 3 2 3 2 2 2
+vacancy computed with PBE. TS, transition state. b,c, Evolution of the intensities d, Temperature-programmed surface reaction profiles showing the evolution of
+of formate (HCOO*, 2,876 cm−1; pink) and methoxy (CHO*, 2,827–2,837 cm−1; CO, formate and methanol signals over 2InHfO and 2InZrO catalysts. The y axis
+3 2 x x
+purple) bands derived from in situ DRIFTS measurements over 2InHfO (b) and is plotted on a logarithmic scale to highlight the full range of signal intensities.
+x
+
+--- Page 8 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+activation steps, verifying the superior reactivity of surface-anchored, (T = 573 K, P = 5 MPa, GHSV = 24,000 cm3 h−1 g −1 and H/CO = 4),
+cat 2 2
+hydroxylated InO species. GaHfO and ZnHfO showed metal-specific methanol productivity
+x x x
+In situ DRIFTS corroborates the DFT results, showing characteris- 268 and 137 times higher than pristine GaO and ZnO, respectively.
+2 3
+tic bands for formate (HCOO*; 1,385, 1,600, 2,876 and 2,978 cm−1) and Detailed characterization reveals that this generalized promotional
+methoxy (CHO*; 1,054, 1,176, 2,837 and 2,939 cm−1) species on both effect arises from a dual-site mechanism: HfO primarily facilitates
+3 2
+2InHfO and 2InZrO (Supplementary Figs. 54 and 55)31. Carbonate and CO activation, whereas Ga and Zn single atoms split H during
+x x 2 2
+hydroxyl signals are also observed, but DFT-PBE simulations indicate the reaction (Supplementary Note 5, Supplementary Table 15 and
+they exert a minimal influence on the reaction landscape, except in Supplementary Figs. 63–71). However, consistent with their lower activ-
+In(OH)-t-ZrO (Supplementary Note 3, Supplementary Table 10 and ity, oxygen-vacancy formation occurs less readily on GaHfO and ZnH-
+3 2 x
+Supplementary Figs. 56–58). Time-resolved analyses reveal approxi- fO, as corroborated by DFT and XPS analyses (Supplementary Table 16
+x
+mately two times higher formate (2,876 cm−1) coverage on 2InH- and Supplementary Figs. 72 and 73). These findings demonstrate the
+fO, substantiating the superior reactant activation (Fig. 6b,c and broad applicability of the promotional effect of HfO across multiple
+x 2
+Extended Data Fig. 6). On switching from CO + H to He + H, formate metal oxide systems.
+2 2 2
+decreases and methoxy increases on both catalysts, but with a more These results position InHfO as a benchmark CO hydrogenation
+x 2
+drastic intensity change on 2InHfO. Methoxy signals reach maxima catalyst. In particular, the effectiveness of HfO arises from the same
+x 2
+at 210 min for 2InHfO, suggesting more efficient hydrogenation, electronic attributes that have made it transformative in microelec-
+x
+whereas its desorption appears kinetically limited on 2InZrO as the tronics (Extended Data Fig. 9): a wide bandgap and a high dielectric
+x
+signal remains roughly constant. constant. These features enable the simultaneous stabilization of
+Temperature-programmed surface reaction of CO (CO-TPSR) protons on surface anions and the suppression of electron leakage from
+2 2
+further confirms a slightly weaker CO desorption signal for 2InHfO hydrides into the conduction band, preserving surface hydride–proton
+2 x
+during heating (Fig. 6d), with a higher formate signal, linking the pairs required to close the catalytic cycle. Although this makes hetero-
+enhanced formation of this key intermediate to a reduced activation lytic H activation intrinsically difficult, the limitation is overcome by
+2
+barrier. Methanol production is also higher for 2InHfO, probably aided introducing single-atom hydrogen splitters (In, Ga or Zn). These met-
+x
+by weaker methanol binding evidenced by methanol (MeOH) TPD, als, particularly indium, exhibit flexible coordination environments
+showing a 200-K lower desorption temperature (Supplementary Fig. 59 that allow variable O/H stoichiometries at nearly equivalent chemical
+and Supplementary Table 11). These experimental results align with the potentials, enabling dynamic redox cycling.
+DFT-derived energetics for the In(OH)-m-HfO model and overstabi- High dispersion of these single atoms relies on precise synthe-
+3 2
+lized intermediates on In(OH)-t-ZrO. sis control and the asymmetric monoclinic structure of HfO, which
+3 2 2
+Another factor that may contribute to the superior hydro- suppresses InO aggregation. This structural requirement is under-
+x
+genation performance of 2InHfO is the H-storage capacity of HfO scored by the inactivity of InO species supported on high-bandgap
+x 2 2 x
+(refs. 49–51). DFT simulations indicate that the In(OH) -m-HfO but symmetric oxides like LaO and CeO, which fail to promote
+3 2 2 3 2
+model promotes hydrogenation of both formate and formaldehyde CO-to-methanol conversion and are unstable under reaction condi-
+2
+(CHO) intermediates. Experimentally, a negative H-TPR signal from tions (Supplementary Fig. 74). Additionally, hydroxylated surfaces
+2 2
+HfO(FSP) is observed (confirmed to be H by mass spectrometry; obtained by FSP or hydrothermal synthesis, promote the forma-
+2 2
+Extended Data Fig. 5c). H-TPD (Extended Data Fig. 5d) and H chem- tion and stabilization of single-atom hydrogen-splitting sites. The
+2 2
+isorption (Supplementary Table 12) analyses corroborate the enhanced unique combination of electronic structure, surface stability and
+H uptake. This property arises from the wide bandgap and high dielec- synthesis-controlled hydroxyl chemistry render HfO a compelling
+2 2
+tric constant of HfO, which enable neighbouring hydride–proton pair platform for next-generation CO hydrogenation catalysts.
+2 2
+formation that facilitates hydrogenating species transfers, efficiently
+completing the catalytic cycle and promoting methanol formation. Conclusions
+Building on a previously established kinetic framework for Monoclinic HfO, a wide-bandgap, high-κ dielectric rarely explored in
+2
+CO hydrogenation over reducible oxide catalysts27,31, we devel- heterogeneous catalysis, unlocks superior methanol productivity in
+2
+oped two-site Langmuir–Hinshelwood models for 2InHfO and InO systems, breaking a decade-long stagnation in catalyst design.
+x 2 3
+2InZrO, following the same DFT-PBE-derived elementary steps. This promotional effect reflects improved indium utilization, where
+x
+The model predictions reproduce the experimental performance indium single atoms anchored on the support surface act as highly effi-
+(Supplementary Fig. 60), and the fitted parameters support the mecha- cient hydrogenation centres. This challenges the prevailing view that
+nistic picture (Supplementary Tables 13 and 14). Reaction orders for InO patches or clusters are the optimal active sites for CO-to-methanol
+x 2
+CO (n ) and H (n ) are ~0.05 lower for 2InHfO, consistent with conversion. Combined experimental and theoretical analyses attribute
+2 CO2 2 H2 x
+easier CO activation and hydrogenation (Supplementary Fig. 61). the exceptional performance of InHfO to (1) higher monoclinic surface
+2 x
+The intrinsic kinetic constant for methanol formation (k ) is stability, (2) surface hydroxylation favoured by FSP and (3) electronic
+MeOH,ref
+higher for 2InHfO, whereas the RWGS activation barrier (E ) for stabilization of surface hydride–proton pairs. Although the scarcity of
+x a,RWGS
+CO formation is lower for 2InZrO, reflecting reduced formate stabili- HfO may constrain large-scale deployment21,22, these findings establish
+x 2
+zation. Overall, 2InHfO delivers superior CO conversion, methanol a generalizable design strategy for supported reducible oxides on
+x 2
+selectivity and methanol STY across all practical operating conditions wide-bandgap dielectrics, validated through the extension to GaO
+2 3
+(Extended Data Fig. 7 and Supplementary Fig. 62). and ZnO systems. Beyond CO hydrogenation, the approach opens
+2
+broader opportunities for applying dielectric-supported single-atom
+Generalization of HfO promotional effect motifs across other challenging chemical transformations. Looking
+2
+To explore whether the promotional effect of flame-made HfO extends ahead, combining interface engineering, descriptor-guided design
+2
+beyond indium, we synthesized analogous GaHfO and ZnHfO cata- and data-driven exploration may unlock a wider class of asymmetric
+x x
+lysts (2 wt% of GaO and ZnO). Although GaO and ZnO are commonly wide-bandgap dielectrics, ranging from pentavalent transition metal
+2 3 2 3
+explored as alternatives to InO, they generally exhibit lower activity oxides to distorted perovskites, as next-generation catalytic supports.
+2 3
+for CO-to-methanol conversion27,52–54. The resulting materials feature
+2
+similar surface areas and monoclinic support structures to InHfO, Online content
+x
+and remain structurally stable post-reaction (Extended Data Fig. 8 Any methods, additional references, Nature Portfolio reporting sum-
+and Supplementary Table 2). Under CO hydrogenation conditions maries, source data, extended data, supplementary information,
+2
+Nature Nanotechnology
+
+--- Page 9 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+acknowledgements, peer review information; details of author con- 21. Coster, D. & Hevesy, G. On the new element hafnium. Nature 111,
+tributions and competing interests; and statements of data and code 182–182 (1923).
+availability are available at https://doi.org/10.1038/s41565-026-02135-y. 22. Curtis, C. E., Doney, L. M. & Johnson, J. R. Some properties of
+hafnium oxide, hafnium silicate, calcium hafnate, and hafnium
+References carbide. J. Am. Ceram. Soc. 37, 458–465 (1954).
+1. González-Garay, A. et al. Plant-to-planet analysis of CO-based 23. Cheema, S. S. et al. Ultrathin ferroic HfO-ZrO superlattice gate
+2 2 2
+methanol processes. Energy Environ. Sci. 12, 3425–3436 (2019). stack for advanced transistors. Nature 604, 65–71 (2022).
+2. Jiang, X. et al. Recent advances in carbon dioxide hydrogenation 24. Schroeder, U., Park, M. H., Mikolajick, T. & Hwang, C. S. The
+to methanol via heterogeneous catalysis. Chem. Rev. 120, fundamentals and applications of ferroelectric HfO. Nat. Rev.
+2
+7984–8034 (2020). Mater. 7, 670 (2022).
+3. Beck, A., Newton, M. A., van de Water, L. G. A. & van Bokhoven, 25. Koehle, M. & Lobo, R. F. Lewis acidic zeolite Beta catalyst for
+J. A. The enigma of methanol synthesis by Cu/ZnO/AlO-based the Meerwein-Ponndorf-Verley reduction of furfural. Catal. Sci.
+2 3
+catalysts. Chem. Rev. 124, 4543–4678 (2024). Technol. 6, 3018–3026 (2016).
+4. Martin, O. et al. Indium oxide as a superior catalyst for methanol 26. Luo, H. Y., Lewis, J. D. & Román-Leshkov, Y. Lewis acid zeolites for
+synthesis by CO hydrogenation. Angew. Chem. Int. Ed. 55, biomass conversion: perspectives and challenges on reactivity,
+2
+6261–6265 (2016). synthesis, and stability. Annu. Rev. Chem. Biomol. 7, 663–692
+5. Araújo, T. P., Mitchell, S. & Pérez-Ramírez, J. Design principles (2016).
+of catalytic materials for CO hydrogenation to methanol. Adv. 27. Araújo, T. P. et al. Design of flame-made ZnZrO catalysts for
+2 x
+Mater. 36, 2409322 (2024). sustainable methanol synthesis from CO. Adv. Energy Mater. 13,
+2
+6. Wang, J. Y. et al. CO hydrogenation to methanol over InO-based 2204122 (2023).
+2 2 3
+catalysts: from mechanism to catalyst development. ACS Catal. 28. Araújo, T. P. et al. Flame spray pyrolysis as a synthesis platform to
+11, 1406–1423 (2021). assess metal promotion in InO-catalyzed CO hydrogenation.
+2 3 2
+7. Frei, M. S. et al. Mechanism and microkinetics of methanol Adv. Energy Mater. 12, 2103707 (2022).
+synthesis via CO hydrogenation on indium oxide. J. Catal. 361, 29. Xu, L. L. et al. Interfacial-confined oxygen vacancy clusters in
+2
+313–321 (2018). ZrO-supported InO catalysts boost methanol production from
+2 2 3–x
+8. Ye, J. Y., Liu, C. J., Mei, D. H. & Ge, Q. F. Active oxygen vacancy site CO. Angew. Chem. Int. Ed. 64, e202508091 (2025).
+2
+for methanol synthesis from CO hydrogenation on InO (110): a 30. Chen, T. Y. et al. Unraveling highly tunable selectivity in CO
+2 2 3 2
+DFT study. ACS Catal. 3, 1296–1306 (2013). hydrogenation over bimetallic In-Zr oxide catalysts. ACS Catal. 9,
+9. Cao, A., Wang, Z. B., Li, H. & Norskov, J. K. Relations between 8785–8797 (2019).
+surface oxygen vacancies and activity of methanol formation 31. Zou, T. et al. Descriptors of InZrO vs ZnZrO catalysts for CO
+x x 2
+from CO hydrogenation over InO surfaces. ACS Catal. 11, hydrogenation to methanol. Adv. Energy Mater. 15, 2404967 (2025).
+2 2 3
+1780–1786 (2021). 32. Chen, G. H., Hou, Z. F., Gong, X. G. & Li, Q. Effects of Y doping on
+10. Tsoukalou, A. et al. Structural evolution and dynamics of the structural stability and defect properties of cubic HfO.
+2
+an InO catalyst for CO hydrogenation to methanol: an J. Appl. Phys. 104, 074101 (2008).
+2 3 2
+operando XAS-XRD and in situ TEM study. J. Am. Chem. Soc. 141, 33. Lee, C. K., Cho, E. N., Lee, H. S., Hwang, C. S. & Han, S. W.
+1349713505 (2019). First-principles study on doping and phase stability of HfO. Phys.
+2
+11. Zhang, X. Q. et al. Support effect and surface reconstruction Rev. B 78, 012102 (2008).
+in InO/m-ZrO catalyzed CO hydrogenation. ACS Catal. 12, 34. Li, C. W., McKerns, M. M. & Fultz, B. Raman spectrometry study of
+2 3 2 2
+3868–3880 (2022). phonon anharmonicity of hafnia at elevated temperatures. Phys.
+12. Tsoukalou, A. et al. X-ray absorption spectroscopy identifies Rev. B 80, 054304 (2009).
+a monoclinic ZrO:In solid solution as the active phase for the 35. Méndez-Castillo, M. D. et al. Structural, morphological and
+2
+hydrogenation of CO to methanol. ACS Catal. 10, 10060–10067 luminescence properties of hafnia nanoparticles obtained by
+2
+(2020). hydrothermal synthesis. Ceram. Int. 49, 41123–41132 (2023).
+13. Frei, M. S. et al. Role of zirconia in indium oxide-catalyzed CO 36. Voronko, Y. K., Sobol, A. A. & Shukshin, V. E. Monoclinic-tetragonal
+2
+hydrogenation to methanol. ACS Catal. 10, 1133–1145 (2020). phase transition in zirconium and hafnium dioxides: a
+14. Yang, C. S. et al. Strong electronic oxide-support interaction over high-temperature Raman scattering investigation. Phys. Solid
+InO/ZrO for highly selective CO hydrogenation to methanol. State 49, 1963–1968 (2007).
+2 3 2 2
+J. Am. Chem. Soc. 142, 19523–19531 (2020). 37. Wang, J. Y. et al. Confinement-Induced indium oxide nanolayers
+15. Araújo, T. P. et al. Flame-made ternary Pd-InO-ZrO catalyst with formed on oxide support for enhanced CO hydrogenation
+2 3 2 2
+enhanced oxygen vacancy generation for CO hydrogenation to reaction. J. Am. Chem. Soc. 146, 5523–5531 (2024).
+2
+methanol. Nat. Commun. 13, 5610 (2022). 38. Rui, N. et al. CO hydrogenation to methanol over Pd/InO:
+2 2 3
+16. Eliasson, H. et al. Tracking dynamics of supported indium oxide effects of Pd and oxygen vacancy. Appl. Catal. B 218, 488–497
+catalysts in CO hydrogenation to methanol by in situ TEM. Adv. (2017).
+2
+Mater. 37, 2419859 (2025). 39. Pokrovski, K., Jung, K. T. & Bell, A. T. Investigation of CO and CO
+2
+17. Vera, C. Y. R. et al. Mechanistic understanding of support effect adsorption on tetragonal and monoclinic zirconia. Langmuir 17,
+on the activity and selectivity of indium oxide catalysts for CO 4297–4303 (2001).
+2
+hydrogenation. Chem. Eng. J. 426, 131767 (2021). 40. Keskitalo, T. J., Niemelä, M. K. V. & Krause, A. O. I. Modeling of the
+18. Stephan, D. W. The broadening reach of frustrated Lewis pair adsorption and desorption of CO on Cu/ZrO and ZrO catalysts.
+2 2
+chemistry. Science 354, aaf7229 (2016). Langmuir 23, 7612–7619 (2007).
+19. Stephan, D. W. & Erker, G. Frustrated Lewis pair chemistry: 41. Liu, M. H., Zou, R. & Liu, C. J. Improvement in the activity of Ru/
+development and perspectives. Angew. Chem. Int. Ed. 54, ZrO for CO methanation by the enhanced hydrophilicity of
+2 2
+6400–6441 (2015). zirconia. Appl. Catal. B 360, 124549 (2025).
+20. Jain, A. et al. Commentary: the Materials Project: a materials 42. de Souza, P. M. et al. Effect of zirconia morphology on
+genome approach to accelerating materials innovation. APL hydrodeoxygenation of phenol over Pd/ZrO. ACS Catal. 5,
+2
+Mater. 1, 011002 (2013). 7385–7398 (2015).
+Nature Nanotechnology
+
+--- Page 10 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+43. Araújo, T. P. et al. Reaction-induced metal-metal oxide 51. Sklénard, B., Cvitkovich, L., Waldhoer, D. & Li, J. Oxygen vacancy
+interactions in Pd-InO/ZrO catalysts drive selective and stable and hydrogen in amorphous HfO. J. Phys. D: Appl. Phys. 56,
+2 3 2 2
+CO hydrogenation to methanol. Angew. Chem. Int. Ed. 62, 245301 (2023).
+2
+e202306563 (2023). 52. Wang, J. J. et al. High-performance MZrO (M = Cd, Ga)
+a x a
+44. Khudyakov, I. V., Serebrennikov, Y. A. & Turro, N. J. solid-solution catalysts for CO hydrogenation to methanol. ACS
+2
+Spin-orbit-coupling in free-radical reactions—on the way to Catal. 9, 10253–10259 (2019).
+heavy-elements. Chem. Rev. 93, 537–570 (1993). 53. Wang, J. J. et al. A highly selective and stable ZnO-ZrO solid
+2
+45. Takeuchi, H., Ha, D. & King, T. J. Observation of bulk HfO defects solution catalyst for CO hydrogenation to methanol. Sci. Adv. 3,
+2 2
+by spectroscopic ellipsometry. J. Vac. Sci. Technol. A 22, 1337– e1701290 (2017).
+1341 (2004). 54. Al Abdulghani, A. J. et al. Realizing synergy between Cu, Ga, and
+46. Cho, Y. J. et al. Spectroscopic ellipsometry characterization Zr for selective CO hydrogenation to methanol. Appl. Catal. B
+2
+of high-k dielectric HfO thin films and the high-temperature 355, 124198 (2024).
+2
+annealing effects on their optical properties. Appl. Phys. Lett. 80,
+1249–1251 (2002). Publisher’s note Springer Nature remains neutral with regard
+47. Papernov, S. et al. Optical properties of oxygen vacancies in HfO to jurisdictional claims in published maps and institutional
+2
+thin films studied by absorption and luminescence spectroscopy. affiliations.
+Opt. Express 26, 17608–17623 (2018).
+48. Frei, M. S. et al. Atomic-scale engineering of indium oxide Springer Nature or its licensor (e.g. a society or other partner)
+promotion by palladium for methanol production via CO holds exclusive rights to this article under a publishing agreement
+2
+hydrogenation. Nat. Commun. 10, 3377 (2019). with the author(s) or other rightsholder(s); author self-archiving
+49. Duncan, D., Magyari-Köpe, B. & Nishi, Y. Hydrogen doping in HfO of the accepted manuscript version of this article is solely
+2
+resistance change random access memory. Appl. Phys. Lett. 108, governed by the terms of such publishing agreement and
+043501 (2016). applicable law.
+50. Lyons, J. L., Janotti, A. & Van de Walle, C. G. The role of
+oxygen-related defects and hydrogen impurities in HfO and ZrO. © The Author(s), under exclusive licence to Springer Nature Limited
+2 2
+Microelectron. Eng. 88, 1452–1456 (2011). 2026
+Nature Nanotechnology
+
+--- Page 11 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Methods Surface adsorption and reactivity
+Catalyst preparation CO uptake was measured by volumetric chemisorption (Micromeritics
+2
+yInMO catalysts (M = Hf or Zr) with varying In O content 3Flex Surface Characterization analyser) after in situ pretreatment in H
+x 2 3 2
+(y = 1–10 wt%) were prepared by FSP15. Metal precursors in the desired (m = 0.15 g, 573 K, 1 h). After cooling to 313 K, CO was dosed stepwise
+cat 2
+molar ratio were dissolved in 2-ethylhexanoic acid and tetrahydro- (13.3-kPa increments, up to 93.3 kPa). The adsorption strength was
+furan (1/3 mass content). The resulting solutions (total metal con- evaluated using the dual-isotherm method; the uptake was calculated
+centration, 0.40 mol kg−1) were pumped through a nozzle (0.4-mm via Sinfelt extrapolation. CO adsorption was further investigated by
+2
+diameter at 5.0 cm3 min−1), dispersed into a fine spray by flowing CO-TPD (Micromeritics AutoChem HP II analyser) with mass spec-
+2
+oxygen (1.5 bar, 5.0 l min−1), and ignited using a supporting flame trometry detection (m/z = 44, Pfeiffer Vacuum OmniStar). Catalysts
+formed from a premixed flow of oxygen (2.4 l min−1) and methane (0.1 g) were pretreated in He (553 K, 10 K min−1, 1 h), cooled to 313 K,
+(1.2 l min−1). The resulting powders were collected on a glass fibre filter saturated with 5%CO/He (1 h), purged for 20 min under He and then
+2
+(GF/A-6) and used for CO hydrogenation without further purifica- heated to 1,073 K (10 K min−1) under He. Gas flows were 20 cm3 min−1.
+2
+tion or treatment. GaHfO and ZnHfO catalysts, as well as reference CO temperature-programmed surface reaction followed the same
+x x 2
+HfO(FSP) and ZrO(FSP) supports, were prepared analogously using procedure but used H in the final temperature ramp (313–973 K),
+2 2 2
+the corresponding metal precursors. monitoring m/z = 44 (CO), 45 (formate) and 31 (methanol). MeOH-TPD
+2
+The HfO(P) support was synthesized by precipitation, where was conducted using the same setup by pulsing methanol-saturated
+2
+aqueous NH OH (25 wt%, 5 cm3 min−1) was added to an aqueous solu- He (30 pulses, each 0.5 cm3, 2-min separation), followed by purging
+4
+tion of HfCl (4.8 g in 200-cm3 deionized water) under vigorous stir- (313 K, 60 min) and ramping under He to 1,073 K (10 K min−1), monitor-
+4
+ring until reaching a pH of 10. The resulting slurry was aged (48 h, ing m/z = 31 (methanol). Temperature-programmed H–D exchange
+2 2
+363 K, ramp of 3 K min−1), and the resulting precipitate was washed (H–D TPE) was performed using the same setup, exposing the samples
+2 2
+with deionized water (10 l) using high-pressure filtration, dried in (m = 0.05 g) to a 50% H/D mixture (10 cm3 min−1, 423 K, 60 min) and
+cat 2 2
+a vacuum oven (323 K, 12 h), and calcined in air (973 K, 2 K min−1, then cooling to 313 K and monitoring m/z = 2(H), 3 (HD) and 4 (D) on
+2 2
+2 h). Coprecipitated InHfO,CP catalysts were synthesized follow- heating to 700 K. The reducibility of the catalysts was studied by H-TPR
+x 2
+ing the same protocol, except that In(NO)·HO (0.15 g) was added (Micromeritics AutoChem HP III). After identical pretreatment, sam-
+3 3 2
+together with the HfCl precursor. The HfO(H) support was syn- ples were exposed to a 5% H/Ar mixture (20 cm3 min−1) and heated to
+4 2 2
+thesized by a hydrothermal route. In brief, CO(NH) (60 g) was dis- 1,073 K (10 K min−1), monitoring evolved gases by thermal conductivity
+2 2
+solved in an aqueous solution of HfCl (30 g in 400-cm3 deionized detection. D-H-TPE was used to quantify the hydroxyl group density
+4 2
+water). The transparent mixture was subsequently transferred into of distinct supports.
+a 30-ml Teflon-lined stainless steel autoclave and heated (473 K,
+3 K min−1, 20 h). Products were then separated by centrifugation, Electronic structure
+washed with deionized water (1 l) and dried at 80 °C for 12 h. Finally, XPS analyses (Physical Electronics Quantum 2000 spectrometer)
+the obtained samples were calcined in air (473 K, 3 K min−1, 20 h). For were conducted using monochromatic Al Kα radiation (15-kV elec-
+wet-impregnated catalysts, InO/HfO(P),WI, InO/HfO(FSP),WI and tron beam), using a hemispherical capacitor electron-energy ana-
+2 3 2 2 3 2
+InO/HfO(H),WI, In(NO)·HO (48 mg) was dissolved in deionized lyser (46.95-eV pass energy, 45° electron take-off angle). Samples were
+2 3 2 3 3 2
+water (124 cm3) followed by the addition of HfO(P), HfO(FSP) or mounted on aluminium foils. Binding energies were calibrated to
+2 2
+HfO(H) (2 g), respectively. The suspension was stirred (700 r.p.m., the C1s aliphatic peak, set to 284.8 eV. Spectra were analysed using
+2
+24 h, ambient conditions) before removing the solvent gradually CasaXPS (v2.3.23PR1.0; Casa Software Ltd). XAS measurements were
+under reduced pressure (323 K, Büchi Rotavap R-114), and the result- performed at the Swiss-Norwegian Beam Line at the European Syn-
+ing powders were dried and calcined in air (773 K, 2 K min−1, 3 h). All chrotron Radiation Facility using a liquid-nitrogen-cooled Si(111)
+chemicals, suppliers and purities are listed in Supplementary Table 17. double-crystal monochromator. Spectra were calibrated against In
+Catalyst nomenclature and synthesis procedures are summarized in foil (27.9399 keV). The incident and transmitted intensities were moni-
+Supplementary Table 2. tored using N-filled ionization chambers. Fluorescence signals were
+2
+collected using a Peltier-cooled, single-element silicon drift detector.
+Catalyst composition and phase structure In K-edge spectra (27.6–28.6 keV) were acquired in the continuous-scan
+Metal contents were quantified by inductively coupled plasma optical mode (0.5-eV step, 150-s scan duration; beam spot, 3 mm × 0.2 mm).
+emission spectroscopy (Horiba Ultra 2 spectrometer, photomulti- Catalysts (10 mg) were packed in 1-mm-outer-diameter quartz capil-
+plier tube detector) after digestion in a 2:1 HSO:HNO mixture under laries (0.02-nm wall thickness), secured between quartz plugs. Oper-
+2 4 3
+microwave irradiation. Bulk crystalline structures were examined by ando XAS involved (1) recording the fresh catalyst spectra, (2) heating
+XRD (Rigaku SmartLab diffractometer, D/teX Ultra 250 detector) using in He to 553 K (20 cm3 min−1, 10 K min−1, 2 MPa), (3) switching to CO
+2
+Cu Kα radiation (λ = 0.1541 nm) in the Bragg–Brentano geometry (2θ hydrogenation conditions (20 cm3 min−1, 553 K, 2 MPa, H/CO = 4) for
+2 2
+range of 10–80°, step size of 1° and 60 s per step). Average crystal sizes 120 min and (4) switching to reducing conditions (20 cm3 min−1, 553 K,
+of m-MO phases were estimated via the Scherrer equation (K = 0.94) 1.5 MPa, H/He = 4) for 120 min, followed by cooling in He. High-purity
+2 2
+applied to selected diffraction peaks (Match! software, v3.15 Crystal gases were dosed using Bronckhorst digital mass flow controllers, and
+Impact, instrumental broadening corrected using the LaB standard). the effluent gases were monitored by mass spectrometry (Pfeiffer
+6
+The phase composition was estimated using the reference internal Vacuum OmniStar). Ex situ XAS was conducted with the same geom-
+ratio method. Catalyst surface structures were confirmed by Raman etry. Reference InO and In foils were measured in the transmission
+2 3
+spectroscopy (Horiba LabRAM HR system, 325-nm He–Cd laser, 2.5-mW mode. Data processing (energy calibration, background corrected and
+power, ×40 objective lens, 0.95 numerical aperture, 1,800 lines mm−1 normalized) was performed using Athena (v0.9.26) from the Demeter
+grating). Spectra were acquired in a single run (60 s). Porous proper- software package.
+ties were determined by N sorption at 77 K (Micromeritics TriStar In situ EPR spectroscopy was conducted using a custom
+2
+II analyser) after degasification (473 K, 12 h, vacuum). InO disper- setup (Supplementary Table 8). Catalysts (20 mg) were loaded in
+x
+sion and nanostructure were characterized by aberration-corrected 2.8-mm-inner-diameter quartz tubes (Wilmad), positioned at the cen-
+STEM and EDX (probe-corrected FEI Titan Themis, Super-X detector, tre of a water-cooled high-temperature resonator55, within a Bruker
+300 kV) analysis of catalyst powders dusted on lacey-carbon-coated EMX continuous-wave EPR spectrometer operating at X-band frequen-
+copper grids. cies. Gases were dosed with Bronkhorst digital mass flow controllers,
+Nature Nanotechnology
+
+--- Page 12 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+a O n m d n th iS e t e a f r f ) l . u T e h n e t w re a a s c m to o r n w ito a r s e f d ir b s y t p m r a e s s s s s u p r e iz c e t d ro t m o e 1 t 0 r y b ( a P r f u ei n f d fe e r r V H ac e u a u n m d w (X h ) e , s re e l n e o C c u 2t H t i6v i i s t y th (S e ) k , n y o ie w ld n ( f Y lo ) w an o d f C m 2 e H t 6 h a a t n t o h l e p r r e o a d c u to ct r i o o u n t r l a e t t e . C (r onve ) r w si e o r n e
+i i i MeOH
+measured at room temperature (fresh catalyst). In situ time-resolved derived using equations (3)–(6):
+spectra were recorded continuously using the two-dimensional acqui-
+sition mode during the following steps: (1) heating to 553 K in He and nin−nout
+stabilizing for 30 min, (2) cooling to room temperature in He, (3) reheat-
+Xi= i
+nin
+i , (3)
+i
+ing to 553 K in He until the spectra stabilized, (4) switching to a He–H
+2
+flow (210 cm3 min−1) for 90 min, (5) cooling to room temperature in a
+nout
+H
+(7
+e
+)
+–
+s
+H
+w
+2
+i t
+f
+c
+lo
+h
+w
+in
+,
+g
+(6
+t
+)
+o
+r e
+a
+h
+H
+e
+e
+a
+–
+ti
+C
+n
+O
+g t o
+fl o
+55
+w
+3
+(
+K
+11
+i
+0
+n
+c
+a
+m
+H
+3
+e
+m
+–H
+in
+2
+−
+f
+1
+l
+)
+o
+f
+w
+o r
+u
+9
+n
+0
+ti l
+m
+st
+i
+a
+n
+b
+,
+i
+(
+l
+8
+iz
+)
+a
+c
+t
+o
+io
+o
+n
+l-
+, Si=
+nin −
+i
+nout
+, (4)
+2 CO2 CO2
+ing to room temperature in a He–CO flow, (9) reheating to 553 K in a
+2
+He–CO flow until stabilization of the EPR spectra, (10) switching to a
+2 nout
+r
+H
+o
+2
+o
+–
+m
+CO
+te
+2 f
+m
+lo
+p
+w
+e r
+(2
+a
+0
+tu
+0
+r e
+c m
+in
+3
+a
+m
+H
+i
+2
+n
+–
+−
+C
+1,
+O
+H
+2
+2 /
+f
+C
+lo
+O
+w
+2
+f
+=
+o
+4
+r
+)
+t h
+fo
+e
+r
+f i
+9
+n
+0
+a l
+m
+E
+i
+P
+n
+R
+a
+s
+n
+p
+d
+e
+(
+c
+1
+t
+1
+r
+)
+u
+c
+m
+oo
+. E
+li
+x
+n
+s
+g
+i
+t
+t
+o
+u
+Yi=XCO2 ×Si=
+ni
+C
+i
+n
+O2
+, (5)
+continuous-wave EPR spectra were acquired on a Bruker Elexsys E500
+spectrometer equipped with an Oxford helium (ESR900) cryostat oper-
+nout
+a
+(S
+ti
+u
+n
+p
+g
+p
+a
+l
+t
+e
+X
+m
+-b
+e
+a
+n
+n
+ta
+d
+r
+f
+y
+re
+T
+q
+a
+u
+b
+e
+le
+n c
+9
+i
+)
+e
+.
+s
+A
+u
+l
+s
+l
+i
+s
+n
+p
+g
+e
+a
+c
+E
+tr
+R
+a
+4
+w
+12
+e
+2
+r
+S
+e
+H
+an
+Q
+a
+E
+l y
+B
+s
+r
+e
+u
+d
+k e
+u
+r
+s
+E
+in
+P
+g
+R r
+E
+e
+a
+s
+s
+o
+y
+n
+S
+a
+p
+t
+i
+o
+n
+r
+,
+ri=
+m
+i
+cat
+. (6)
+and g-factors were offset-corrected against a known standard (free
+radical 1,1-diphenyl-2-picrylhydrazyl)56. The in situ spectra at room The methanol STY is the product of r and the molar weight
+MeOH
+temperature were fitted using the pepper function in EasySpin. The (MW) of methanol (32.04 g mol−1), as detailed in equation (7):
+data were optimized for g-values, linewidth and weights for the spin
+concentrations of the different spin species using the particle swarm STY=rMeOH×MWMeOH. (7)
+optimization method. DR UV absorption spectra (JASCO V-770 spec-
+trophotometer equipped with an ILN-725 integrating sphere) were The carbon balance was calculated for each experiment as
+recorded in the 220–800-nm range (internal, 0.5 nm).
+DRIF
+T
+T
+h
+S
+e
+u
+r
+s
+e
+in
+a
+g
+c t
+a
+i o
+c
+n
+u s
+m
+to
+e
+m
+ch
+-m
+an
+a
+i
+d
+s
+e
+m
+s e
+a
+t
+n
+u
+d
+p
+k
+p
+in
+re
+e
+v
+t
+i
+i
+o
+c
+u
+s
+s
+w
+ly
+e
+d
+re
+e s
+s
+c
+tu
+ri
+d
+b
+i
+e
+e
+d
+d
+. T
+b
+h
+y
+e
+in
+u n
+si
+d
+tu
+i-
+εC=(1− no C u O t 2
+n
++
+in
+no M u
++
+e t O
+n
+H
+in
++no C u O t ) (8)
+luted catalyst (~25 mg) was loaded into a high-temperature reaction
+CO2 CO
+chamber with ZnSe windows (Harrick Scientific HVC-DWM-3), mounted and was always within a 5% difference.
+in a Praying Mantis accessory (Harrick Scientific). After purging with He
+(30 min), the cell was pressurized (2 MPa) for a leak test and then heated Computational methods
+to the reaction temperature (5 K min−1). For background acquisition, DFT simulations were conducted using the Vienna ab initio simu-
+spectra were collected continuously (2 cm−1 resolution, 256 scans per lation package (VASP, v5.4.4) using the PBE exchange–correlation
+60 s). The gas feed was then switched to the H/CO = 4 reaction mixture functional58–60. We used a plane-wave basis set with a kinetic energy
+2 2
+(F = 20 cm3 min−1) for 120 min, followed by H/He = 4 (F = 20 cm3 min−1) cut-off of 500 eV to represent the valence electrons, and core electrons
+T 2 T
+for another 120 min. Time-resolved signal evolution was analysed using were described using projector augmented-wave pseudopotentials61,62.
+the Bruker OPUS (v8.2) software. Ex situ DRIFTS was performed using The Monkhorst–Pack method was used to generate a Γ-centred mesh
+KBr as the background. with a reciprocal grid size narrower than 0.040 Å−1 to sample the
+Brillouin zone63. Spin polarization was included when required.
+Catalytic evaluation Lattice parameters of different bulk polymorphs of HfO and ZrO
+2 2
+CO hydrogenation to methanol was performed in a continuous-flow were optimized with a higher kinetic cut-off energy of 700 eV, and they
+2
+high-pressure system with four parallel fixed-bed reactors (PID are in line with the experimental values (Supplementary Table 18). For
+Eng&Tech), described elsewhere57. Catalyst powders (100 mg; HfO, we assessed monoclinic (m), tetragonal (t) and cubic (c) poly-
+2
+0.2–0.4-mm particle size) were loaded into reactor tubes (4-mm morphs corresponding to the space groups P21/c, P42/nmc and Fm3m,
+internal diameter) with quartz wool and frit. After purging with He respectively (Supplementary Note 1). Analogous polymorphs were
+(40 cm3 STP min−1, PanGas, 4.6, 30 min), the pressure was gradually investigated for ZrO. The possibility of substituting indium in all poly-
+2
+elevated to 5.5 MPa for leak testing under an identical flow. Reactors morphs was explored by replacing one metal atom (Hf or Zr) by In in
+were then heated to 553 K (5 K min−1), and testing proceeded at 553 K, supercells with dimensions of 2 × 2 × 2 (monoclinic and cubic)
+5 MPa, under the H/CO reaction mixture (4:1 molar ratio, 40 vol% CO) and 2 × 2 × 3 (tetragonal). The same supercells were used to assess
+2 2 2
+at a GHSV of 24,000 cm3 h−1 g −1. Product analysis was performed by the oxygen-vacancy formation in both pure supports and
+cat
+online gas chromatography every 1 h (parallel) or 15 min (single reac- indium-containing systems.
+tors). Response factors (F) for each compound i were determined rela- We used periodic boundary conditions to represent the
+i
+tive to an internal standard (20 vol% of CH in He) using equation (1): most stable surfaces of m-MO (–111) and t-MO (101) poly-
+2 6 2 2
+morphs (Supplementary Fig. 13 and Supplementary Note 1)64–66.
+Fi=
+AC2
+A
+H
+i
+6
+/
+/
+n
+n
+i i n
+i C n 2H6,
+(1)
+O
+an
+x
+d
+y g
+r
+e
+e
+n
+p
+-
+r
+t
+e
+e
+s
+r
+e
+m
+n
+i
+t
+n
+e
+a
+d
+t e
+w
+d
+i t
+s
+h
+la
+p
+b
+(
+s
+1
+w
+×
+e
+1
+r
+)
+e
+a
+c
+n
+le
+d
+a
+p
+v
+(
+e
+1
+d
+×
+f r
+2
+o
+)
+m
+ex
+o
+p
+p
+a
+t
+n
+im
+si
+i
+o
+z
+n
+e
+s
+d
+f
+b
+o
+u
+r
+l k
+m
+s
+o
+tr
+n
+u
+o
+c
+c
+t
+l
+u
+in
+re
+ic
+s
+and tetragonal polymorphs, respectively (Supplementary Fig. 13).
+where A is the integrated peak area of compound i, and n is the molar All slabs contained four layers, the two outermost being allowed to
+i i
+flow at the reactor inlet. An average of five points around the expected relax and the two bottom ones fixed to their bulk positions. For the
+analyte concentration were used. The unknown effluent molar flow of monoclinic polymorph, each slab layer consisted of 12 atomic layers
+compound i (nout) was determined using equation (2): arranged as O‒O‒O‒Zr‒O‒Zr‒Zr‒O‒Zr‒O‒O‒O, whereas the tetragonal
+i
+counterpart consisted of five atomic layers with the sequence O‒O‒
+nout= Ai×Fi ×nout , (2) Zr 2 ‒O‒O. Despite their structural differences, both slabs contained
+i AC2H6 C2H6 four formula units of MO
+2
+per layer and maintained the identical
+Nature Nanotechnology
+
+--- Page 13 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+ratios of relaxed to fixed atoms. We introduced a vacuum region of 59. Kresse, G. & Furthmüller, J. Efficient iterative schemes for ab initio
+15 Å perpendicular to the slab surface (z axis) with a dipole correction total-energy calculations using a plane-wave basis set. Phys. Rev.
+along the same direction to compensate for the asymmetry of relaxa- B 54, 11169–11186 (1996).
+tions67. The most favourable surface configurations of isolated indium 60. Perdew, J. P., Burke, K. & Ernzerhof, M. Generalized gradient
+atoms were assessed using three strategies: (1) by substituting one of approximation made simple. Phys. Rev. Lett. 77, 3865–3868
+the non-equivalent support metal atoms in the two outermost layers (1996).
+of the slab (surface and subsurface), (2) by adsorbing a hydroxylated 61. Blochl, P. E. Projector augmented-wave method. Phys. Rev. B 50,
+In(OH) species on top of pristine m- and t-MO surfaces and (3) by 17953–17979 (1994).
+3 2
+adsorbing an isolated In adatom (Supplementary Figs. 14 and 19). 62. Kresse, G. & Joubert, D. From ultrasoft pseudopotentials to the
+Additionally, in the case of the adsorption of hydroxylated In species, projector augmented-wave method. Phys. Rev. B 59, 1758–1775
+the surface unit was increased to twice the size with respect to previous (1999).
+systems. Oxygen-vacancy formation was explored in all pristine and 63. Monkhorst, H. J. & Pack, J. D. Special points for Brillouin-zone
+In-containing slabs models (Supplementary Fig. 15). Moreover, differ- integrations. Phys. Rev. B 13, 5188–5192 (1976).
+ent amounts of hydrogen, oxygen and indium atoms were explored in 64. Christensen, A. & Carter, E. A. First-principles study of the
+systems with adsorbed hydroxylated In species using ab initio ther- surfaces of zirconia. Phys. Rev. B 58, 8050–8064 (1998).
+modynamics to assess their relative stability at different conditions 65. Ricca, C., Ringuedé, A., Cassir, M., Adamo, C. & Labat, F. A
+(Supplementary Note 1). comprehensive DFT investigation of bulk and low-index surfaces
+To assess the electronic properties of 2InHfO and 2InZrO, we of ZrO polymorphs. J. Comput. Chem. 36, 9–21 (2015).
+x x 2
+computed the bandgaps of bulk and surface HfO and ZrO mod- 66. Mukhopadhyay, A. B., Sanz, J. F. & Musgrave, C. B. First-principles
+2 2
+els, considering oxygen vacancies as well as different types of In investigation of hydroxylated monoclinic HfO surfaces. Chem.
+2
+doping. The bandgaps obtained using the PBE density functional Mater. 18, 3397–3403 (2006).
+were benchmarked against the hybrid HSE03 functional with 13% of 67. Makov, G. & Payne, M. C. Periodic boundary conditions in ab-initio
+non-local Hartree–Fock exchange and the meta-generalized gradi- calculations. Phys. Rev. B 51, 4014–4022 (1995).
+ent approximation r2SCAN functional (Supplementary Tables 19– 68. Heyd, J., Scuseria, G. E. & Ernzerhof, M. Hybrid functionals based
+21)68–70. The results indicate that PBE provides a good cost–accuracy on a screened Coulomb potential. J. Chem. Phys. 124, 8207–8215
+trade-off and is an appropriate density functional for compar- (2006).
+ing the catalytic performance of Hf- and Zr-based oxides from a 69. Hegner, F. S., Cardenas-Morcoso, D., Gimenez, S., López, N.
+computational standpoint. & Galan-Mascaros, J. R. Level alignment as descriptor for
+Energy profiles for methanol synthesis via CO hydrogenation semiconductor/catalyst systems in water splitting: the case of
+2
+and its competitive RWGS reaction were computed at the PBE level hematite/cobalt hexacyanoferrate photoanodes. ChemSusChem
+using the models containing both incorporated and adsorbed In with 10, 4552–4560 (2017).
+one oxygen vacancy (Supplementary Note 3). Gas-phase CO, H and 70. Furness, J. W., Kaplan, A. D., Ning, J., Perdew, J. P. & Sun, J.
+2 2
+HO molecules, as well as clean surfaces, were used as thermodynamic Accurate and numerically efficient r2SCAN meta-generalized
+2
+sinks. Transition states were located using the climbing image nudged gradient approximation. J. Phys. Chem. Lett. 11, 8208–8215
+elastic band method (CI-NEB)71, and their nature was confirmed by (2020).
+computing numerical frequencies with a step size of ±0.015 Å. Vibra- 71. Henkelman, G., Uberuaga, B. P. & Jónsson, H. A climbing-image
+tional contributions to enthalpy and entropy were included for the nudged elastic band method for finding saddle points and
+adsorbed species, whereas rotational and translational contributions minimum energy paths. J. Chem. Phys. 113, 9901–9904 (2000).
+were also considered for gas-phase molecules only. Gibbs free ener- 72. Chiang, Y.-T., et al. Data for ‘Single atoms of indium on hafnia
+gies were computed at 553 K in line with experimental reaction CO enable superior CO-based methanol synthesis’. Zenodo
+2 2
+hydrogenation conditions. https://doi.org/10.5281/zenodo.16881810 (2026).
+73. Alvarez-Moreno, M. et al. Managing the computational chemistry
+Data availability big data problem: the ioChem-BD Platform. J. Chem. Inf. Model.
+The data presented in the Article are available via Zenodo (https:// 55, 95–103 (2015).
+doi.org/10.5281/zenodo.16881810)72. All DFT structures, inputs and 74. Bo, C., Maseras, F. & López, N. The role of computational results
+outputs can be found online in the ioChem-BD repository73,74 at https:// databases in accelerating the discovery of catalysts. Nat. Catal. 1,
+doi.org/10.19061/iochem-bd-1-387 (ref. 75). Further data supporting 809–810 (2018).
+the findings of this study are available in the Article and its Supplemen- 75. Ritopecki, M. et al. Data for ‘Single atoms of indium on hafnia
+tary Information. All other relevant source data are available from the enable superior CO2-based methanol synthesis’. ioChem-BD
+corresponding author upon request. Source data are provided with https://doi.org/10.19061/iochem-bd-1-387 (2026).
+this paper.
+Acknowledgements
+References This project was carried out as part of NCCR Catalysis (grant number
+55. Zichittella, G. et al. Quantification of redox sites during catalytic 225147), a National Center of Competence in Research funded by the
+propane oxychlorination by operando EPR spectroscopy. Angew. Swiss National Science Foundation. N.L., M.R. and J.M.-V. acknowledge
+Chem. Int. Ed. 60, 3596–3602 (2021). support from Generalitat de Catalunya and AGAUR (2023 CLIMA
+56. Stoll, S. & Schweiger, A. EasySpin, a comprehensive software 00105), the Spanish Ministry of Science and Innovation (PID2024-
+package for spectral simulation and analysis in EPR. J. Magn. 157556OB-I00 funded by MICIU/AEI/10.13039/501100011033/
+Reson. 178, 42–55 (2006). FEDER, UE), and Severo Ochoa Excellence Accreditation (CEX2024-
+57. Araújo, T. P. et al. Impact of hybrid CO-CO feeds on methanol 001469-S funded by MCIU/AEI/10.13039/501100011033). M.R. also
+2
+synthesis over InO-based catalysts. Appl. Catal. B 285, 119878 thanks ‘la Caixa’ Foundation (ID 100010434) for a fellowship (LCF/
+2 3
+(2021). BQ/DI24/12070004). H.E. and R.E. acknowledge funding from the
+58. Kresse, G. & Furthmüller, J. Efficiency of ab-initio total energy Swiss National Science Foundation (200021_196381). We thank
+calculations for metals and semiconductors using a plane-wave the Barcelona Supercomputing Center-MareNostrum (BSC-RES)
+basis set. Comp. Mater. Sci. 6, 15–50 (1996). for computing resources, the Swiss-Norwegian Beam Line at the
+Nature Nanotechnology
+
+--- Page 14 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+European Synchrotron Radiation Facility (ESRF, proposal numbers Competing interests
+A31-1-273 and A31-1-305) for beamtime and XAS support, the Swiss The authors declare no competing interests.
+Federal Laboratories for Materials Science and Technology (EMPA) for
+access to TEM and XPS facilities and the Laboratory for Multifunctional Additional information
+Materials at ETH Zurich for access to DR UV–vis spectroscopy. P. Extended data is available for this paper at
+Hoffmann and F. Remi are thanked for assistance with catalyst testing https://doi.org/10.1038/s41565-026-02135-y.
+and characterization.
+Supplementary information The online version
+Author contributions contains supplementary material available at
+J.P.-R. conceived the idea of InHfO catalysts. J.P.-R., S.M. and N.L. https://doi.org/10.1038/s41565-026-02135-y.
+x
+supervised the research. Y.-T.C. synthesized the catalysts (except
+FSP-prepared) and performed all catalyst characterization and Correspondence and requests for materials should be addressed to
+evaluation with assistance from J.W., except for the techniques Javier Pérez-Ramírez.
+specified below. P.O.W., R.N.G. and W.J.S. prepared the catalysts by
+FSP. M.R., J.M.-V. and N.L. conducted the DFT simulations. K.R., M.A. Peer review information Nature Nanotechnology thanks Jian Liu and
+and G.J. performed the electron paramagnetic resonance studies. H.E. the other, anonymous, reviewer(s) for their contribution to the peer
+and R.E. conducted the electron microscopy analyses. T.Z. performed review of this work. Peer reviewer reports are available.
+the kinetic modelling. Y.-T.C., M.R. and S.M. co-wrote the manuscript
+with input from all authors, who provided data, discussed the results Reprints and permissions information is available at
+and revised the manuscript. www.nature.com/reprints.
+Nature Nanotechnology
+
+--- Page 15 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 1 | Nanostructures of 2InHfO and 2InHfO catalysts. Representative HAADF-STEM images (left) and corresponding EDS elemental maps (right)
+x x
+of fresh 2InHfO and 2InZrO catalysts, highlighting the observation of the monoclinic lattice and the uniform high dispersion of indium across both catalysts.
+x x
+Nature Nanotechnology
+
+--- Page 16 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 2 | Stabilization of atomically dispersed InO on tetragonal vacancy (positions indicated by white circle) in tetragonal HfO and ZrO. Colour
+x 2 2
+supports. a, Schematic DFT-PBE structures of the lowest-energy configurations code of DFT models: Hf - blue; Zr – green; In - red; O - pink. b, Corresponding
+containing single-atom indium species substituted into the support surface potential energy (E) values of the systems shown in a.
+(In ) or adsorbed as In(OH) adatoms with (In-V) or without (In) an oxygen
+sub 3 O
+Nature Nanotechnology
+
+--- Page 17 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 3 | Bulk and surface structure of reference catalysts. a, XRD respective supports are indicated by light grey lines. The crystalline structures
+patterns b, Derived phase composition and specific surface areas, and c, Raman of the catalysts largely resemble those of the pure supports, while the surface
+spectra of InO/HfO(P),WI, InHfO,CP, and InO/HfO(FSP),WI catalysts in fresh only exhibits the monoclinic phase in all cases. Reaction conditions as indicated
+2 3 2 x 2 3 2
+(purple lines) and equilibrated (dark grey lines) forms. In (a), the profiles of the in Fig. 1.
+Nature Nanotechnology
+
+--- Page 18 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 4 | Synthesis-dependent hydroxyl group density in InHfO catalysts. c, D/OH exchange analysis of HfO supports prepared by flame spray
+x 2 2
+catalysts. a, Indium-specific methanol STY as a function of volumetric CO pyrolysis and precipitation, respectively. d, Normalized density of surface OH
+2
+uptake over 2InHfO, InO/HfO(FSP),WI, InHfO, CP, InO/HfO,WI, and 2InZrO groups on the supports estimated from the HD peak area in D/OH exchange
+x 2 3 2 x 2 3 2 x 2
+catalysts. b, Corresponding ex-situ DRIFT spectra of the hydroxyl region of the experiments.
+Nature Nanotechnology
+
+--- Page 19 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 5 | Catalyst reducibility and hydrogen storage ability. a,b, H-TPR profiles of InHfO (a) and InZrO (b) catalysts prepared by FSP, with the pure
+2 x x
+oxide supports serving as references. c, H-TPR coupled to mass spectrometry profile and d, H-TPD profile of HfO(FSP), confirming its capacity for hydrogen uptake
+2 2 2
+and release.
+Nature Nanotechnology
+
+--- Page 20 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 6 | Reaction mechanism and intermediate evolution. intermediates. Spectra are shown over time-on-stream indicated by colour
+In-situ DRIFT spectra of 2InHfO and 2InZrO catalysts a,b, under reaction gradients. Full spectra are provided in Supplementary Figs. 54-55. Treatment
+x x
+conditions (CO + H) and c,d, after sequential treatment in H + He. The bands conditions: (F = 20 cm3 min−1, T = 553 K, P = 20 bar, H/CO and H/He = 4, and
+2 2 2 T 2 2 2
+at 2876-2879 and 2837-2838 cm−1 correspond to adsorbed methoxy species, dwell time = 120 min).
+while the 2978 cm−1 band observed for 2InZrOₓ indicates formate-derived
+Nature Nanotechnology
+
+--- Page 21 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 7 | Kinetic modelling of 2InHfO and 2InZrO catalysts. hourly space velocity (GHSV = 24,000 cm3 h−1 g −1). The contour maps highlight
+x x cat
+Predicted CO conversion, methanol selectivity, and indium-specific methanol the higher intrinsic activity and selectivity of 2InHfO compared to 2InZrO at
+2 x x
+space–time yield from kinetic modelling of CO hydrogenation over a, 2InHfO different operating conditions.
+2 x
+and b, 2InZrO catalysts as a function of pressure and temperature at the same gas
+x
+Nature Nanotechnology
+
+--- Page 22 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 8 | Generalization of the HfO promotional effect. ZnHfO and GaHfO catalysts. Representative elemental maps of fresh d, GaHfO
+2 x x x
+a, Methanol STY per mole of active metal (M = In, Ga, or Zn) over InHfO, and e, ZnHfO catalysts, highlighting the uniform dispersions of metal centres
+x x
+ZnHfO, and GaHfO containing 2 wt% InO, ZnO, or GaO compared to the on m-HfO support. In (a), bars show mean values from repeated measurements
+x x 2 3 2 3 2
+bulk metal oxides. Reaction conditions: T = 573 K, P = 50 bar, H:CO = 4, (n = 20).
+2 2
+GHSV = 24,000 cm3 h−1 g −1, tos = 20 h. b, XRD patterns and c, Raman spectra of
+cat
+Nature Nanotechnology
+
+--- Page 23 ---
+Article https://doi.org/10.1038/s41565-026-02135-y
+Extended Data Fig. 9 | Design principles of high-κ dielectric catalysts. A wide Zn), which split H. The high-κ dielectric prevents leakage of hydride-derived
+2
+bandgap combined with a high dielectric constant, provided most effectively electrons from the surface into the bulk conduction band, maintaining frustrated
+by monoclinic HfO, enables the surface stabilization of proton-hydride pairs Lewis pairs of protons bound to O2− anions in the valence band and hydride
+2
+essential for high methanol productivity over indium-based catalysts in CO electrons at the surface. This property is crucial for promoting hydrogenation
+2
+hydrogenation. Hydroxylated support surfaces anchor atomically dispersed steps leading to methanol, while its absence favours CO formation via the reverse
+metals with flexible coordination environments (In and to a lesser extent Ga or water-gas shift pathway.
+Nature Nanotechnology

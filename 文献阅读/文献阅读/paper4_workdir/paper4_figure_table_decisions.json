@@ -1,0 +1,355 @@
+{
+  "status": "ok",
+  "script": "plan_figure_table_decisions.py",
+  "paper_id": "doi:10.1016/j.apcatb.2025.125334",
+  "decisions": [
+    {
+      "item_id": "figure:Fig 1",
+      "source_id": "Fig 1",
+      "kind": "figure",
+      "label": "Fig 1",
+      "caption": "Schematic diagram of the ZnO/Cu-MOF-IM catalyst synthesized from the HKUST-1 precursor. Step 1: Impregnation with Zn2+; Step 2: Calcination,",
+      "pages": [
+        3
+      ],
+      "section_id": "sec:introduction",
+      "decision": "insert",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "",
+      "visual_quality_status": "usable_candidate",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure",
+      "source_image_filename": "page_003_fig_fig_1.png",
+      "relative_markdown_embed": "![Fig 1](images/page_003_fig_fig_1.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_003_fig_fig_1.png",
+      "materialization_status": "pending"
+    },
+    {
+      "item_id": "figure:Figure S2",
+      "source_id": "Figure S2",
+      "kind": "figure",
+      "label": "Figure S2",
+      "caption": "where the combustion of the organic ligand (BTC) in air oc­",
+      "pages": [
+        4
+      ],
+      "section_id": "sec:introduction",
+      "decision": "low_priority",
+      "reason": "caption_detected_but_not_selected_by_figure_plan",
+      "skip_reason": "",
+      "visual_quality_status": "",
+      "priority": 99,
+      "target_section": ""
+    },
+    {
+      "item_id": "figure:Fig 2",
+      "source_id": "Fig 2",
+      "kind": "figure",
+      "label": "Fig 2",
+      "caption": "Material structure characterization based on HKUST-1 precursor. (a) XRD patterns of HKUST-1 and (Zn)HKUST-1; SEM images of (b) HKUST-1 and (c)",
+      "pages": [
+        4
+      ],
+      "section_id": "sec:introduction",
+      "decision": "insert",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "",
+      "visual_quality_status": "usable_candidate",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure",
+      "source_image_filename": "page_004_fig_fig_2.png",
+      "relative_markdown_embed": "![Fig 2](images/page_004_fig_fig_2.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_004_fig_fig_2.png",
+      "materialization_status": "pending"
+    },
+    {
+      "item_id": "figure:Fig 3",
+      "source_id": "Fig 3",
+      "kind": "figure",
+      "label": "Fig 3",
+      "caption": "The crystal structure and morphology of catalysts. In situ XRD patterns and evolution of particle size of Cu and ZnO: (a) ZnO/Cu-MOF-IM, (b) ZnO-CuO-",
+      "pages": [
+        5
+      ],
+      "section_id": "sec:introduction",
+      "decision": "insert",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "",
+      "visual_quality_status": "usable_candidate",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure",
+      "source_image_filename": "page_005_fig_fig_3.png",
+      "relative_markdown_embed": "![Fig 3](images/page_005_fig_fig_3.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_005_fig_fig_3.png",
+      "materialization_status": "pending"
+    },
+    {
+      "item_id": "figure:Fig 3d",
+      "source_id": "Fig 3d",
+      "kind": "figure",
+      "label": "Fig 3d",
+      "caption": "the ZnO/Cu-MOF-IM catalyst exhibits a close distribution of",
+      "pages": [
+        6
+      ],
+      "section_id": "sec:introduction",
+      "decision": "visual_defect",
+      "reason": "这张图更像任务设定或数据说明，放在数据与任务定义最合适。",
+      "skip_reason": "visual_quality_gate_rejected_candidate",
+      "visual_quality_status": "reject_visual_quality",
+      "priority": 3,
+      "target_section": "数据与任务定义",
+      "plan_kind": "data_or_task",
+      "source_image_filename": "page_006_fig_fig_3d.png",
+      "relative_markdown_embed": "![Fig 3d](images/page_006_fig_fig_3d.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_006_fig_fig_3d.png"
+    },
+    {
+      "item_id": "figure:Fig 4",
+      "source_id": "Fig 4",
+      "kind": "figure",
+      "label": "Fig 4",
+      "caption": "Electronic structure of ZnOx/Cu interfacial sites. quasi in situ XPS of (a) Zn LMM and (b) O 1 s; (c) EPR characterization; (d) XANES spectra and; (e) the",
+      "pages": [
+        6
+      ],
+      "section_id": "sec:introduction",
+      "decision": "insert",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "",
+      "visual_quality_status": "usable_candidate",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure",
+      "source_image_filename": "page_006_fig_fig_4.png",
+      "relative_markdown_embed": "![Fig 4](images/page_006_fig_fig_4.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_006_fig_fig_4.png",
+      "materialization_status": "pending"
+    },
+    {
+      "item_id": "figure:Fig 4a",
+      "source_id": "Fig 4a",
+      "kind": "figure",
+      "label": "Fig 4a",
+      "caption": "b display the Zn LMM and O 1 s spectra of the catalysts. The",
+      "pages": [
+        7
+      ],
+      "section_id": "sec:method",
+      "decision": "visual_defect",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "visual_quality_gate_rejected_candidate",
+      "visual_quality_status": "reject_visual_quality",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure",
+      "source_image_filename": "page_007_fig_fig_4a.png",
+      "relative_markdown_embed": "![Fig 4a](images/page_007_fig_fig_4a.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_007_fig_fig_4a.png"
+    },
+    {
+      "item_id": "figure:Fig 5",
+      "source_id": "Fig 5",
+      "kind": "figure",
+      "label": "Fig 5",
+      "caption": "Reaction performance of CO2 hydrogenation to methanol. (a) CO2 conversion as a function of temperature; (b) Methanol selectivity as a function of CO2",
+      "pages": [
+        7
+      ],
+      "section_id": "sec:method",
+      "decision": "insert",
+      "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+      "skip_reason": "",
+      "visual_quality_status": "usable_candidate",
+      "priority": 2,
+      "target_section": "关键结果",
+      "plan_kind": "main_result",
+      "source_image_filename": "page_007_fig_fig_5.png",
+      "relative_markdown_embed": "![Fig 5](images/page_007_fig_fig_5.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_007_fig_fig_5.png",
+      "materialization_status": "pending"
+    },
+    {
+      "item_id": "figure:Fig 5a",
+      "source_id": "Fig 5a",
+      "kind": "figure",
+      "label": "Fig 5a",
+      "caption": "illustrates the relationship between CO₂ conversion and re­",
+      "pages": [
+        8
+      ],
+      "section_id": "sec:method",
+      "decision": "placeholder",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "asset_candidate_missing",
+      "visual_quality_status": "",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure"
+    },
+    {
+      "item_id": "figure:Fig 6",
+      "source_id": "Fig 6",
+      "kind": "figure",
+      "label": "Fig 6",
+      "caption": "In situ DRIFTS characterization of reduced catalysts. (a)In situ DRIFTS spectra of the ZnO/Cu-MOF-IM catalyst during CO2 hydrogenation and N2/H2",
+      "pages": [
+        8
+      ],
+      "section_id": "sec:method",
+      "decision": "low_priority",
+      "reason": "caption_detected_but_not_selected_by_figure_plan",
+      "skip_reason": "",
+      "visual_quality_status": "",
+      "priority": 99,
+      "target_section": ""
+    },
+    {
+      "item_id": "figure:Fig 5d",
+      "source_id": "Fig 5d",
+      "kind": "figure",
+      "label": "Fig 5d",
+      "caption": "As the Zn/Cu ratio increases from 0.125 to 2.0, the CO2 con­",
+      "pages": [
+        9
+      ],
+      "section_id": "sec:method",
+      "decision": "visual_defect",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "visual_quality_gate_rejected_candidate",
+      "visual_quality_status": "reject_visual_quality",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure",
+      "source_image_filename": "page_009_fig_fig_5d.png",
+      "relative_markdown_embed": "![Fig 5d](images/page_009_fig_fig_5d.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_009_fig_fig_5d.png"
+    },
+    {
+      "item_id": "figure:Fig 5e",
+      "source_id": "Fig 5e",
+      "kind": "figure",
+      "label": "Fig 5e",
+      "caption": "compares the methanol STY and methanol selectivity of the",
+      "pages": [
+        9
+      ],
+      "section_id": "sec:method",
+      "decision": "placeholder",
+      "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+      "skip_reason": "asset_candidate_missing",
+      "visual_quality_status": "",
+      "priority": 3,
+      "target_section": "深度分析",
+      "plan_kind": "supporting_figure"
+    },
+    {
+      "item_id": "figure:Fig 6b",
+      "source_id": "Fig 6b",
+      "kind": "figure",
+      "label": "Fig 6b",
+      "caption": "shows the behavior of adsorption intermediates on the ZnO-",
+      "pages": [
+        9
+      ],
+      "section_id": "sec:method",
+      "decision": "low_priority",
+      "reason": "caption_detected_but_not_selected_by_figure_plan",
+      "skip_reason": "",
+      "visual_quality_status": "",
+      "priority": 99,
+      "target_section": ""
+    },
+    {
+      "item_id": "figure:Figure S23b",
+      "source_id": "Figure S23b",
+      "kind": "figure",
+      "label": "Figure S23b",
+      "caption": "shows that H2 reaction orders are much higher than CO2",
+      "pages": [
+        10
+      ],
+      "section_id": "sec:method",
+      "decision": "low_priority",
+      "reason": "caption_detected_but_not_selected_by_figure_plan",
+      "skip_reason": "",
+      "visual_quality_status": "",
+      "priority": 99,
+      "target_section": ""
+    },
+    {
+      "item_id": "figure:Figure S25",
+      "source_id": "Figure S25",
+      "kind": "figure",
+      "label": "Figure S25",
+      "caption": "shows that there is not a clear correlation between nZnOx and",
+      "pages": [
+        10
+      ],
+      "section_id": "sec:method",
+      "decision": "low_priority",
+      "reason": "caption_detected_but_not_selected_by_figure_plan",
+      "skip_reason": "",
+      "visual_quality_status": "",
+      "priority": 99,
+      "target_section": ""
+    },
+    {
+      "item_id": "figure:Fig 7",
+      "source_id": "Fig 7",
+      "kind": "figure",
+      "label": "Fig 7",
+      "caption": "Relationship between ZnOx/Cu sites and performance. (a) SCu and nZnOx obtained by CO2-N2O-tit; (b) The correlation between nZnOx and the CO2",
+      "pages": [
+        10
+      ],
+      "section_id": "sec:method",
+      "decision": "insert",
+      "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+      "skip_reason": "",
+      "visual_quality_status": "usable_candidate",
+      "priority": 2,
+      "target_section": "关键结果",
+      "plan_kind": "main_result",
+      "source_image_filename": "page_010_fig_fig_7.png",
+      "relative_markdown_embed": "![Fig 7](images/page_010_fig_fig_7.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_010_fig_fig_7.png",
+      "materialization_status": "pending"
+    },
+    {
+      "item_id": "table:Table 1",
+      "source_id": "Table 1",
+      "kind": "table",
+      "label": "Table 1",
+      "caption": "Physicochemical properties of the catalysts.",
+      "pages": [
+        10
+      ],
+      "section_id": "sec:method",
+      "decision": "insert",
+      "reason": "这是关键结果表，适合放在关键结果部分辅助定位核心数值。",
+      "skip_reason": "",
+      "visual_quality_status": "usable_candidate",
+      "priority": 2,
+      "target_section": "关键结果",
+      "plan_kind": "table_result",
+      "source_image_filename": "page_010_fig_table_1.png",
+      "relative_markdown_embed": "![Table 1](images/page_010_fig_table_1.png)",
+      "source_image_path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Optimizing_CO2_hydrogenation_to_methanol_by_enriching_ZnOxCu_interfacial_sites_in_Zn_dispersed_HKUST_1_derived_catalysts\\images\\page_010_fig_table_1.png",
+      "materialization_status": "pending"
+    }
+  ],
+  "summary": {
+    "total_items": 17,
+    "by_decision": {
+      "insert": 7,
+      "low_priority": 5,
+      "placeholder": 2,
+      "skip": 0,
+      "visual_defect": 3
+    }
+  }
+}

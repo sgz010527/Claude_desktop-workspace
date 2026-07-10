@@ -1,0 +1,1172 @@
+﻿SOURCE: Atomic-scale CuOx–Fe3O4₋x--TiO2 heterostructures with defect synergy for highly selective and efficient reverse water–gas shift reaction.pdf
+TOTAL PAGES: 16
+CHARS: 87894
+============================================================
+
+--- PAGE 1 ---
+Chemical Engineering Journal 530 (2026) 173387
+Contents lists available at ScienceDirect
+Chemical Engineering Journal
+journal homepage: www.elsevier.com/locate/cej
+Atomic-scale CuO –Fe O ₋ /TiO heterostructures with defect synergy for
+x 3 4 x 2
+highly selective and efficient reverse water–gas shift reaction
+Po-Wen Chenga, Fa-Chih Paia, Chien-Yi Liua, Chih-Wei Hub,1,*, Ching-Yi Chouc,
+Guo-Wei Leed, Chia-Shing Wud, Chun-Hong Kuoc, Kuang-Kuo Wange, Po-Chun Chenf,
+Tsan-Yao Chena,g,h,i,1,**
+aDepartment of Engineering and System Science, National Tsing Hua University, Hsinchu, 30013, Taiwan
+bNational Synchrotron Radiation Research Center, 101, Hsin-An Rd., Hsinchu, 300044, Taiwan
+cDepartment of Applied Chemistry, National Yang Ming Chiao Tung University, Hsinchu, 30013, Taiwan
+dTaiwan Space Agency, 8F, 9 Prosperity 1st Road, Hsinchu Science Park, HsinChu City, 300, Taiwan
+eDepartment of Materials and Optoelectronic, National Sun Yat-sen University, Taiwan
+fDepartment of Materials Science and Engineering, National Taiwan University of Science and Technology, Taipei, 106335, Taiwan
+gInstitute of Analytical and Environmental Science, National Tsing Hua University, Hsinchu, 30013, Taiwan
+hInstitute of Nuclear Engineering and Science, National Tsing Hua University, Hsinchu, 30013, Taiwan
+iDepartment of Chemical Engineering, Chung-Yuan Christian University, Taoyuan City, 32314, Taiwan
+A B S T R A C T
+The reverse water–gas shift (RWGS) reaction, which converts CO2 and H2 into CO, is a pivotal step in carbon-neutral energy cycles and chemical feedstock pro-
+duction. While Cu-based catalysts exhibit near-ideal CO selectivity, their activity is limited; conversely, non–Cu-based catalysts, particularly Ni and Co, often suffer
+from excessive hydrogenation to CH4, leading to a fundamental activity–selectivity trade-off. Here, we report a TiO2-supported Fe3O4 ₋ x catalyst uniformly decorated
+with atomic-scale CuOx clusters via a combined chemical adsorption–reduction and spontaneous oxidation strategy. Notably, introducing only 0.75 wt% Cu increases
+the CO and CH₄ production yield of Fe/TiO2 by 653% and 57-fold, respectively—demonstrating exceptional promotional efficiency with minimal Cu loading. The
+design integrates (i) interfacial electronic modulation through multiple Ti–O–Fe–Cu heterointerfaces to precisely tune lattice oxygen bond energies and stabilize
+*COOH intermediates; (ii) defect synergy among TiO2 oxygen vacancies, CuOx defect sites, and Fe oxide defect sites to cooperatively promote CO2 activation, Oads
+removal, and H2 dissociation; and (iii) reaction-pathway optimization to enhance CO yield, suppress CH4 formation, and lower the apparent activation energy,
+enabling high CO selectivity and productivity below 300 ◦C. Comprehensive HAADF-STEM, XRD, XAS, and XPS analyses reveal dynamic interfacial electron
+redistribution and vacancy regeneration under reaction conditions, establishing a direct structure–function relationship. This work provides a mechanistically
+informed strategy for the rational design of next-generation RWGS catalysts that simultaneously maximize activity, selectivity, and economic viability.
+1. Introduction base-metal catalysts, however, severe side reactions—most notably
+excessive C–O bond cleavage—frequently occur during CO2 hydroge-
+The reverse water–gas shift (RWGS) reaction, which converts nation, leading to undesirable CH4 formation [6–9]. This issue is
+greenhouse gas CO2 and H₂ into CO, serves as a pivotal step for pro- particularly pronounced for Ni-based catalysts, whose inherently strong
+ducing synthetic fuels and a variety of bulk chemical intermediates. hydrogenation capability drives the reaction almost entirely toward
+Within carbon recycling and carbon-neutral energy schemes, RWGS CH4, thus undermining their applicability for selective CO production in
+offers a strategic advantage over methanation due to its superior ther- RWGS. Over the past decade, numerous strategies have been explored to
+modynamic compatibility and product controllability, enabling direct suppress such side reactions, including lowering metal loading to
+integration with downstream processes such as Fischer–Tropsch (FT) attenuate hydrogenation strength, employing metal carbides or phos-
+synthesis [1,2], methanol production, and other C1 –Cx hydrocarbon phides to tune electronic structures, introducing surface overlayers to
+pathways for high-value chemical conversion [3–5]. For cost-effective inhibit deep hydrogenation, engineering particle size at the nanoscale to
+* Correspondence to: C.-W. Hu, National Synchrotron Radiation Research Center, 101, Hsin-An Rd., Hsinchu, 300044, Taiwan.
+** Correspondence to: T.-Y. Chen, Department of Engineering and System Science, National Tsing Hua University, Hsinchu, 30013, Taiwan.
+E-mail addresses: hu.cw@nsrrc.org.tw(C.-W. Hu), tsanyao@mx.nthu.edu.tw(T.-Y. Chen).
+1 Chih-Wei Hu and Tsan-Yao Chen co-correspond to this paper.
+https://doi.org/10.1016/j.cej.2026.173387
+Received 3 October 2025; Received in revised form 31 December 2025; Accepted 23 January 2026
+Available online 24 January 2026
+1385-8947/© 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+
+--- PAGE 2 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+modulate reaction kinetics, and tailoring catalyst supports to introduce selectivity approaching 100%, validating the feasibility and effective-
+acid–base sites and defect-mediated effects. Although these approaches ness of precise structure–performance tuning. Despite these advances,
+have improved CO selectivity to some extent, they often come at the challenges remain regarding the long-term stability and spatial unifor-
+expense of active-site density and surface reaction kinetics, leading to an mity of OVs, as well as avoiding prolonged passivation of vacancy sites
+intrinsic trade-off between activity and selectivity. Therefore, achieving by adsorbed oxygen species (Oads). Furthermore, the intrinsic limitation
+simultaneously high CO selectivity and high activity on non–Cu-based of pure Fe oxides in H2 dissociation suggests that incorporating trace
+catalysts—while establishing a synergistic balance among structural amounts of promoters such as Ni or Ru could further accelerate the
+configuration, electronic modulation, and reaction-pathway con- hydrogenation step and enhance overall RWGS efficiency [14,23–26].
+trol—remains a central challenge and frontier in RWGS catalyst design. Motivated by these mechanistic insights, we have developed a
+Titanium dioxide (TiO2), as a prototypical reducible oxide support, combined chemical adsorption–reduction and spontaneous oxidation
+possesses excellent thermal stability and tunable oxygen-vacancy con- strategy to uniformly embed atomic-scale CuOx clusters onto the surface
+centrations, making it widely employed in RWGS catalysis [10–13]. of TiO2-supported Fe3O4₋x (Scheme 1) [5,27–30]. This design offers four
+Recent studies have demonstrated that introducing a co-catalyst can key advantages: (1) Interfacial electronic modulation – multiple heter-
+profoundly modify the electronic structure and surface reaction ointerfaces between Fe3O4₋x and CuOx anchored on TiO2 induce electron
+behavior of TiO2-based systems, thereby enhancing CO2 conversion redistribution across Ti–O–Fe–Cu linkages, enabling precise tuning of
+performance. For instance, incorporating small amounts of Cu or Co into lattice oxygen bond energies, stabilizing intermediates, and facilitating
+Fe/TiO2 induces strong interfacial electronic coupling and redistributes *COOH formation [3,31,32]; (2) Defect synergy – OVs on TiO2 activate
+oxygen vacancies (OVs), resulting in markedly increased CO2 conversion CO2, CuOx defect sites provide additional CO2 adsorption capacity and
+yield and CO selectivity [14–16]. In Ni/TiO2 and Co/TiO2 systems, al- serve as Oads traps, while Fe oxide defect sites promote H2 dissociation
+kali metals such as K or Cs effectively suppress excessive hydrogenation and hydrogen atom supply, together establishing a highly cooperative
+tendencies, shifting the product distribution from nearly 100% CH4 to- reaction network [3,30]; (3) Reaction-pathway optimization – the
+ward more than 50% CO. Furthermore, Mn promoters facilitate the catalyst enhances CO yield while suppressing over‑hydrogenation to
+sequential “RWGS → CO hydrogenation” pathway, exhibiting substan- CH4, lowering the apparent activation energy of RWGS and enabling
+tially higher promotional effects at low temperatures compared to Co- or simultaneously high CO selectivity and productivity at mid-to-low
+Cu-based promoters [16]. Collectively, these findings underscore the temperatures (<300 ◦C); and (4) Resource and cost advantages – Fe
+pivotal role of synergistic catalysis in steering reaction pathways and and Ti are earth-abundant and inexpensive, with stable supply chains
+modulating activation barriers, and they motivate the atomic-level en- and synthesis costs far lower than precious-metal systems, offering
+gineering of support–promoter interfaces as a promising route to design strong potential for industrial-scale applications [33,34].
+highly active and selective RWGS catalysts. In combination with HAADF-STEM, XRD, XAS, and XPS analyses to
+Hydrogen spillover and heterointerface engineering represent crit- resolve interfacial electronic states and the evolution of reaction in-
+ical yet often underappreciated mechanistic pathways in the RWGS re- termediates, this work establishes a precise structure–function rela-
+action [17]. Active metals efficiently dissociate H2 molecules and tionship that provides clear guidance for the rational design of next-
+subsequently transfer the resulting atomic hydrogen to the TiO2 surface generation high-performance RWGS catalysts.
+via spillover, where it reduces lattice oxygen to generate OVs [14]. These
+vacancies actively participate in CO2 activation and facilitate CO for- 2. Experimental
+mation through a regenerative Mars–van Krevelen cycle. Throughout
+this process, interfacial electron transfer and the dynamics of defect TiO2 supported Fe3O4-x nanostructure with Atomic Cu oxide deco-
+regeneration directly govern CO productivity and catalytic stability. ration are synthesized by following steps
+Moreover, the crystalline phase and heterostructural configuration of
+TiO2 profoundly influence the interfacial electronic states. For example, 1. Adsorption of Fe2+ on TiO₂ surface: To adsorb Fe2+ on TiO2, 60 mg of
+Co/TiO2 catalysts supported on rutile predominantly yield CH4, whereas TiO2 nanoparticle (P25, comprising ~80% anatase and ~ 20% rutile
+those on anatase favor CO production; Ni supported on pure anatase- phases) was dispersed in 2.0 g of deionized water and sonicated by
+phase TiO2 nanotubes can even achieve 100% CO selectivity [18]. 30 s with subsequent stirring at 200 rpm for 1 h to form a 3.0 wt%
+These distinct behaviors stem from variations in interfacial band struc- suspension. Then, 5.5 g of Ferric chloride precursor solution con-
+tures and CO desorption energies, underscoring the decisive role of taining 0.01 M FeCl3 (97.0%, Sigma-Aldrich) was added and stirred
+heterostructure design and interfacial charge transfer in dictating at 25 ◦C for 4 h to facilitate the adsorption of Fe2+ onto the TiO2
+product selectivity and distribution [19–22].
+Oxygen-vacancy engineering has emerged as a pivotal strategy for
+enhancing RWGS catalytic performance. Anion/cation doping (e.g., N,
+S, or C into TiO2) or constructing heterostructures with easily reducible
+oxides (e.g., MoO2) can markedly increase oxygen-vacancy concentra-
+tions while preserving lattice stability under reaction conditions [17].
+High-density and stable vacancies facilitate CO2 adsorption and the
+formation of *COOH intermediates, thereby lowering activation barriers
+and mitigating catalyst deactivation. This approach is particularly crit-
+ical for Ni- and Fe-based systems, whose intrinsic selectivity and kinetics
+for CO2 hydrogenation still offer substantial room for improvement. The
+influence of metal loading on product distribution has been consistently
+evident over the past decade: Cu/TiO2 almost exclusively produces CO;
+Co/TiO2 and Ni/TiO2 show a strong preference for CH4 formation; and
+Fe/TiO2 exhibits an intermediate behavior, generating CO alongside
+minor amounts of higher hydrocarbons [14,18]. Without structural
+modification, Ni- and Co-based catalysts generally suffer from low CO
+selectivity, whereas Cu-based catalysts display nearly ideal selectivity
+but limited activity. Through the combined use of promoters and va- Scheme 1. Schematic representation for the configuration of TiO2 supported
+cancy engineering, certain Ni- and Fe-based systems have achieved CO Fe3O4-x with atomic CuOx decoration.
+2
+
+--- PAGE 3 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+surface (denoted as
+Fe3+_ads–TiO2).
+Based on calculations, the 2.3. Determination of CO2 methanation performance
+adsorbed
+Fe2+
+content was approximately 0.51 mmol (3 mg), cor-
+responding to a Fe/TiO2 mass ratio of ~5.0 wt%. The catalytic activity of experimental samples under investigation
+2. Formation of the Fe3O4-x Shell Layer: Subsequently, 2.5 mL of an was evaluated by a previously reported protocol [35]. In detail, the
+aqueous NaBH4 solution (containing 0.03 g NaBH4, purity 99%, standard gases, such as H2 and CO at 200 ppm each, along with CH4,
+ACROS) was rapidly injected into the mixture, followed by vigorous C2H6, and C3H8 at 100 ppm each, balanced in helium, were procured
+stirring for 10 s. This reduction step transiently produced metastable from ECGAS Asia (Taiwan). The catalytic reaction bed, enclosed in a
+zero-valent Fe nano-shell (Fe–TiO2), which were immediately con- heating block operated at near-atmospheric pressure, consisted of 12 mg
+verted to a FeOHx shell due to the excess NaBH4 present in the so- of catalyst mixed with 23 mg of silica gel (60/80 mesh, Alltech, USA),
+lution. The sample will then turn to TiO2 supported Fe oxide (TiO2- placed inside a glass tube (2 mm inner diameter ×3 mm outer diameter,
+FeOx) by interacting with the O2 molecules in the water solution. 100 mm length) with quartz wool plugs at both ends. During the CO2
+3. Incorporation of Cu Clusters: In the third step, 0.076 g of aqueous methanation reaction, the temperature was gradually increased from
+copper precursor solution containing 0.0076 mmol
+Cu2+
+(corre- room temperature to 573 K, with a sampling interval of 50 K. At each
+sponding to a Cu/TiO₂ mass ratio of ~0.075 wt%, prepared from temperature step, the system was held for 30 min to ensure that surface
+0.01 M CuSO4 (98%, Alfa Aesar) was added into the above TiO2-FeOx chemical reactions on the catalyst reached equilibrium prior to gas
+suspension. Due to the residual NaBH4 from the previous step, the sampling and analysis. As the first step, N2 gas (50 mL/min) was
+highly reducing environment facilitated the rapid reduction of
+Cu2+
+introduced into the reactor bed at RT for one hour to remove moisture in
+ions, resulting in the formation of dispersed copper oxide (CuₓOᵧ) the catalyst, followed by feeding gas of CO2 – H2 mixture (CO2: H2 =1:
+atomic clusters. The reaction time was strictly limited to <10 s to 3) at 20 mL/min to the reaction bed in the temperature ranging from RT
+ensure the formation of ultra-small and highly dispersed Cu species. to 573 K. Details for the instrumental setup of Gas Chromatography (GC)
+After completion, the product was washed sequentially with acetone, system are provided in the electronic supplementary information (ESI)
+isopropanol (IPA), and deionized water, centrifuged, and dried at note 1.
+70 ◦C to yield the final TiO2@FeCu powder namely FC5–004 and
+FC5–0075 containing 0.4 and 0.75 wt% of Cu, respectively. 3. Results and discussion
+3.1. Microstructure and crystal structure analysis on TiO2 supported
+2.1. Control sample preparation Fe3O4-x with atomic CuOx cluster decoration
+To investigate the individual effects of Fe and Cu modification, Regions (i) in Fig. 1(a), (b), and (c) present the HAADF-STEM images
+TiO₂@Fe (Fe5) and TiO₂@Cu (Cu0075) control catalysts were synthe- of TiO2-supported iron nanoparticles (Fe5), and Fe samples decorated
+sized using similar procedures. Specifically, TiO2 was immersed in either with 0.4 wt% (FC5–004) and 0.75 wt% (FC5–0075) of Cu atoms,
+Fe3+ or Cu2+ precursor solution at 25 ◦C for 4 h, followed by reduction respectively. Corresponding Fe elemental mappings (in red) are shown
+with NaBH4. In TiO2@Fe, the actual Fe loading was ~3.0 mg (calculated in regions (ii), while regions (iii) display the distribution of either Ti
+from
+Fe2+
+), while in TiO2@Cu, the Cu loading was ~0.45 mg (based on (cyan in (a-iii)) or Cu (green in (b-iii) and (c-iii)). Region (iv) shows the
+Cu2+
+precursor). All samples underwent identical washing, ion-removal, overlay of Fe (red) and Cu (green) elemental maps. In the Fe5 sample,
+and drying protocols. The resulting powders were collected for subse- iron atoms are not only homogeneously dispersed on the TiO2 nano-
+quent structural characterization and catalytic performance evaluations. particle surfaces but also tend to aggregate into high-density clusters.
+This behavior is attributed to a typical process in which metal ions are
+2.2. Physical structure characterizations first chemisorbed onto the hydrophilic oxide support surface and sub-
+sequently reduced by a strong reductant. During the chemisorption
+The physical properties of the experimental samples were analyzed stage, Fe ions are stabilized in a metastable hydrated hydroxide state
+using electron microscopy and X-ray spectroscopic techniques. Surface uniformly spread across the TiO2 surface. Upon introduction of a potent
+morphology and elemental distributions were characterized by high- reducing agent, these species undergo rapid multipoint nucleation fol-
+angle annular dark-field scanning transmission electron microscopy lowed by crystal growth into metallic Fe domains. Fe species that are not
+(HAADF-STEM) and energy-dispersive X-ray spectroscopy (EDS) in direct contact with the TiO2 surface are subsequently drawn into
+elemental mapping, conducted on a Talos (Thermo Fisher) instrument at aggregative domains by adjacent nucleating metallic particles, forming
+National Sun Yat-sen University (Taiwan). For STEM sample prepara- atomic-scale FeOx clusters. Once the reducing agent is consumed, Fe
+tion, catalyst powders were ultrasonically dispersed in isopropanol atoms either anchored on TiO2 or within aggregated domains are
+(IPA), drop-cast onto 200-mesh copper grids, and subsequently dried at exposed to ambient air, resulting in the formation of sub-nanometric Fe
+120 ◦C for 48 h. To avoid contamination, all samples were plasma- oxide films and crystalline iron oxide nanoparticles, respectively. In
+cleaned prior to insertion into the TEM chamber. X-ray diffraction contrast, Cu modification in FC5–004 and FC5–0075 significantly alters
+(XRD) patterns were collected at the BL-01C2 beamline of the National the Fe distribution behavior due to concentration-dependent effects. In
+Synchrotron Radiation Research Center (NSRRC) using incident X-rays FC5–004, the presence of Cu limits Fe aggregation during reduction,
+with a wavelength of 0.6888 Å (18.0 keV). The obtained patterns were inducing localized thin-film formation with partial aggregation. This
+converted to diffraction angles corresponding to the Cu Kα radiation for restriction suppresses crystalline growth, resulting in poorly crystalline
+subsequent analysis. X-ray absorption spectroscopy (XAS) measure- Fe oxides upon air exposure, as confirmed in Fig. S1. In FC5–0075, the
+ments were performed at the BL-17C beamline of NSRRC. For extended higher Cu loading imposes even greater limitations on Fe aggregation,
+X-ray absorption fine structure (EXAFS) analysis, background subtrac- leading to thinner, more discontinuous Fe structures with pronounced
+tion was applied to the pre- and post-edge regions, followed by surface inhomogeneity, which upon oxidation, yields the least crystal-
+normalization to the edge jump. The spectra were converted into k-space line iron oxide phase among the samples. These morphological trends
+and weighted by k3 to enhance backscattering contributions from are supported by the XRD patterns (Figs. 2b and d). Despite clear Cu
+different coordination shells. Model fitting was carried out using the signals in the EDS mappings, the Cu species predominantly form
+Artemis software, employing atomistic models constructed based on the amorphous or poorly crystalline film-like structures. Consequently, no
+experimental structural characterizations, and theoretical scattering corresponding diffraction peaks are observed in the XRD spectra,
+paths generated via the FEFF8.0 code. The X-ray photoelectron spec- consistent with the inherently lower crystallinity of Cu oxide phases
+troscopy (XPS) measurements were performed at the BL-24 A beamline. compared to iron oxides.
+3
+
+--- PAGE 4 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+Fig. 1. HAADF-STEM images and corresponding EDS elemental mappings of (a) Fe5, (b) FC5–004, and (c) FC5–0075 samples. (i) HAADF-STEM images showing the
+morphology and Z-contrast of each sample; (ii) Fe elemental mapping (red); (iii) Ti or Cu elemental mapping (cyan in (a-iii) for Ti; green in (b-iii) and (c-iii) for Cu);
+(iv) overlay of Fe (red) and Cu (green) elemental distributions.
+Fig. 2compares the X-ray powder diffraction (XRD) patterns of the growth process, low-index planes with lattice constants close to TiO2
+reference TiO2 nanoparticle sample (commercial P25) and experimental allow for internal stress relaxation and defect density reduction, which
+samples (Fe5, FC5–004, and FC5–0075). Panels 2(a)–2(f) present the narrows the peak width. Conversely, high-index planes with higher
+diffraction profiles within the 2θ ranges of 24–28◦, 29–35◦, 35–40◦, surface energy may undergo partial atomic restructuring during oxide
+40–45◦, 46–50◦, and 52–60◦, respectively. The labeled diffraction peaks formation, reducing coherent length. Figs. 2(g) and (h) display the
+A, D, E, F, H, I, and K correspond to the (101), (103), (004), (112), (200), calculated differences in coherent domain size (ΔD, %) for anatase and
+(105), and (211) planes of anatase TiO2 (TiO2-A), while peaks B, C, F, O, rutile phases, based on the full width at half maximum (FWHM) values
+J, and L arise from the (110), (101), (111), (210), (211), and (220) of the diffraction peaks, as calculated using Eq. (1).
+d
+pl
+o
+a
+m
+ne
+a
+s
+in
+o
+s
+f
+i z
+r
+e
+u
+(
+t
+c
+il
+o
+e
+h e
+T
+r
+i
+e
+O
+n
+2
+t l
+(
+e
+T
+n
+i
+g
+O
+t
+2
+h
+-
+)
+R
+c
+).
+o m
+Th
+pa
+e
+re
+r
+d
+e la
+to
+ti v
+P
+e
+2 5
+v a
+fo
+ri
+r
+a
+a
+ti
+n
+o
+a
+n
+t
+s
+a s
+i
+e
+n
+an
+co
+d
+h
+r
+e
+u
+r
+t
+e
+i
+n
+le
+t
+ΔD=
+D(hkl) (i)(cid:0) D(hkl) (0)
+×100% (1)
+phases are summarized in Figs. 2(g) and (h), respectively. All experi-
+D(hkl) (0)
+mental samples exhibit a biphasic anatase/rutile structure similar to that
+where D(hkl) (i) and D(hkl) (0) respectively denote the coherent length of
+of P25. In the Fe5 sample, no significant shift in TiO2 peak positions is
+selected facets in comparison and facet with lowest miller index for
+observed, and only a slight decrease in intensity is noted, suggesting that
+the Fe incorporation process—including ion adsorption, reduction,
+TiO2-A and TiO2-R. Fig. 2(h) shows that most rutile planes exhibit a
+nucleation, and oxidation—does not induce cationic substitution (e.g.,
+larger reduction in D(hkl) than those of anatase. Second, the anatase
+Fe3++TiO2 → Ti1 ₋ xFexO2 ₋ δ +xTi4+ , where x ≪ 1), nor does it promote p
+en
+h
+c
+a
+e
+s
+s
+e ,
+a
+w
+sm
+hi
+a
+c
+l
+h
+l e
+i
+r
+s
+d
+m
+e
+a
+g
+i
+r
+n
+e
+l
+e
+y
+o
+l
+f
+o
+p
+ca
+e
+t
+r
+e
+tu
+d
+r
+i
+b
+n
+a t
+t
+i
+h
+o
+e
+n .
+i n
+B
+t
+e
+e
+c
+r
+a
+io
+u
+r
+s e
+o f
+t h
+P
+e
+2
+a
+5
+n
+p
+a
+a
+ta
+rt
+s
+i
+e
+c l
+c
+e
+o
+s
+r
+,
+e
+e
+i
+x
+s
+p
+l
+e
+e
+r
+s
+i
+s
+-
+significant Fe diffusion or lattice doping into TiO2. Several new
+directly exposed to Fe precursors, defect generation induced by reduc-
+diffraction peaks appearing in Fe5 and Cu-modified samples—such as
+those at 2θ =33.196◦ (Y), 36.656◦ (Z), 43.158◦ (N), 57.075◦ (P), and tion is largely confined to the surface rutile region, resulting in a rela-
+59.050◦(Q)—are assigned to the (104), (110), (511), and (440) planes tively stable anatase lattice and only limited D(hkl) reduction, as
+evidenced by the smaller changes observed for most anatase planes in
+o ar f e s p in in d e e l x - e ty d p t e o γ t - h F e e ( 2 2 O 2 3 0 ( ) J a C n P d D ( S 3 1 3 1 9 ) – 1 p 3 la 4 n 6 e ) s . o A f d γ d - i F t e io 3 n O a 4 l , l y in , d p i e c a a k ti s n g X t a h n a d t F M e F o i b g s . e r 2 v ( e g d ). f T or h i a r d li , m i i n t e C d u n -c u o m n b ta e i r n o in f g an s a a t m as p e l e p s l , a n a e s s l . i g T h h t i s i n tr c e r n e d a s s e u g in g e D st (h s k t l h ) a is t
+forms a mixed oxide phase on the TiO2 surface, with γ-Fe3O4 being the
+Cu can mitigate Fe-induced galvanic corrosion in a physically reason-
+dominant component. The unchanged positions of TiO2 peaks across all
+able manner: owing to its higher standard reduction potential compared
+samples (see Table S1) further confirm that neither Fe nor Cu enters the
+with Fe, Cu suppresses partial Fe → Ti galvanic replacement, thereby
+TiO2 lattice via substitutional doping. Interestingly, enhanced diffrac-
+reducing surface structural perturbation caused by Fe insertion and
+tion peak intensities (e.g., Figs. 2(a), (c)–(f)) suggest improved crystal-
+diminishing defect formation in near-surface anatase regions. This effect
+line ordering facilitated by heterogeneous nucleation and crystal growth
+is modest and appears only for a few crystallographic planes, and is
+at coherent or semi-coherent interfaces. This process may induce
+therefore described conservatively in the main text. Overall, the D(hkl)
+atomic-scale reordering that heals surface defects in TiO2, enhancing
+behaviors shown in Figs. 2(g) and (h) consistently support that surface
+local crystallinity and increasing the structure factor, thus intensifying
+rutile domains are most strongly affected by Fe nucleation, defect for-
+diffraction signals. Moreover, with increasing Cu content, γ-Fe3O4 peaks
+mation, and reduction treatment, while the anatase core remains
+diminish while γ-Fe2O3 peaks become more prominent, implying that Cu
+comparatively stable, and that the presence of Cu moderates Fe–TiO₂
+restricts Fe aggregation and promotes the stabilization of γ- Fe2O3,
+interfacial reactions. These observations are fully consistent with the
+consistent with STEM-EDS observations. During the heterogeneous
+proposed synthesis-induced surface defect generation and
+4
+
+--- PAGE 5 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+Fig. 2. (a–f) The X-ray powder diffraction (XRD) patterns of the reference sample (commercial TiO₂ nanoparticles, P25) and the experimental samples (Fe5, FC-004,
+and FC-0075). Peaks A, D, E, F, H, I, and K correspond to the diffraction lines of the (101), (103), (004), (112), (200), (105), and (211) facets of anatase TiO2 (TiO2-A),
+respectively. Peaks B, C, F, O, J, and L are assigned to the (110), (101), (111), (210), (211), and (220) facets of rutile TiO₂ (TiO₂-R). Additional diffraction peaks
+appearing at 2θ =33.196◦(Y), 36.656◦(Z), 43.158◦(N), 57.075◦(P), and 59.050◦(Q)—absent in pristine TiO2 but observed in Fe5 and CuOx-modified samples—are
+indexed to the (104), (110), (511), and (440) planes of spinel-type γ-Fe2O3 (JCPDS 39–1346). The differences in coherent lengths for the anatase and rutile phases
+across different crystal planes, relative to P25, are summarized in Figs. 2g and h. Peaks X and M are assigned to the (220) and (311) facets of γ-Fe3O4, respectively.
+5
+
+--- PAGE 6 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+heterogeneous nucleation processes. systematic decrease in structural order is observed with increasing Cu
+Fig. 3(a) presents Fe K-edge X-ray absorption near-edge structure content, suggesting that Cu atoms—likely incorporated as atomic clus-
+(XANES) spectra of reference samples (Fe2O3 and Fe3O4) and experi- ters—introduce significant lattice disorder into the iron oxide matrix.
+mental samples (Fe5, FC5–004, and FC5–0075). The spectra are divided These structural distortions will be further confirmed by subsequent
+into three characteristic regions: the pre-edge (X), the main absorption qualitative and quantitative analyses of the EXAFS spectra.
+peak (A), and the post-edge region (C), corresponding to the Fe 3d Fig. 3(b) shows the Fourier-transformed EXAFS spectra of the sam-
+orbital configuration, the 4 s/4p hybridized electronic structure and ples at the Fe K-edge. The corresponding structural parameters derived
+valence bandwidth, and the degree of local structural ordering, from model fitting are presented in Fig. S3a and Table S2. The increased
+respectively. These features are modulated by the bonding strength and intensity of peak C in all experimental samples compared to the refer-
+geometry between the Fe atom and its nearest neighbors. In the pre-edge ence indicates a higher oxygen coordination number (CN) around Fe
+region, the height-to-width ratio (HX/WX) of peak X serves as an indi- atoms in the first coordination shell. Since the oxidation state of Fe in
+cator of the local structural symmetry surrounding Fe. For easy inter- these samples remains close to that of Fe3O4, as evidenced by only minor
+pretation, corresponding spectra for reference samples are shown in edge energy shifts in the XANES spectra, the changes in peak A intensity
+Fig. S5. The energy position of the first derivative peak in this region can be primarily attributed to variations in Fe–O coordination. Quan-
+(Fig. 3b) correlates linearly with the Fe oxidation state. The intensity of titative analysis reveals that the average Fe–O CN increases from 6.24
+peak A (HA) reflects the vacancy density in the Fe 4 s/4p orbitals, while to 7.08 as Cu content increases to 0.075 wt% (Fig. S3a), suggesting that
+the height-to-width ratio of the scattering hump in the post-edge region the incorporation of Cu induces structural defects, which in turn pro-
+(HP/WP) is indicative of the degree of local structural order in the iron mote the adsorption of additional oxygen atoms around Fe centers. This
+oxide lattice. For clarity, a magnified view of the pre-edge region is inference is consistent with the enhanced and modified iron oxide
+provided in the inset. Based on the intensity and shape of peak X, the Fe diffraction patterns observed in the XRD results. Furthermore, the shape
+3d electronic structure in Fe5 lies between that of Fe2O3 and Fe3O4, of radial peak D progressively shifts toward the spectral features of
+which is consistent with the mixed-valence character observed in XRD Fe2O3 with increasing Cu concentration, reinforcing the XANES obser-
+analysis. With increasing Cu content, the 3d electron density of Fe vation of Fe oxidation state migration. The concomitant decrease in the
+(proportional to the scattering peak intensity) gradually decreases, intensity of peak D reflects a reduction in both Fe–O and Fe–Fe coor-
+suggesting electron localization at Cu sites or Cu-induced defect regions dination numbers, as quantified in Fig. S3a and Table S1. These results
+(near Ti atoms). This behavior is further corroborated by the first de- further confirm that the incorporation of Cu leads to the formation of a
+rivative spectra in the pre-edge region (Fig. S2a). The shape of peak A substantial number of Fe vacancies and associated structural disorder in
+further indicates that the Fe 4 s/4p hybridization state in Fe5 resembles the iron oxide lattice.
+that of Fe3O4, but gradually evolves toward that of Fe2O3 upon Cu Fig. 3(d) compares the Ti K-edge XANES spectra of pristine TiO2 and
+modification. The first derivative spectra in the A region (Fig. S2b) show the Cu-modified experimental samples. To better resolve the effect of Cu
+progressive increases in the intensity and energy position of features Y incorporation on the Ti 3d orbital electronic structure, an enlarged view
+and Y″, which reflect chemical shifts toward higher energies and support of the pre-edge region (X) is provided as an inset. The corresponding
+the preferential localization of electrons around Cu atoms in FC5–004 shapes and intensities of the scattering peaks (HX) are summarized in
+and FC5–0075. Even in the presence of only subtle changes in oxidation Figs. S4a and S4b. Relative to pristine TiO2, the pre-edge features of the
+state, the HX/WX ratio remains a sensitive probe for tracking electronic experimental samples exhibit slight red shifts, indicating a mild reduc-
+localization effects. Fig. S2d displays the evolution of the HP/WP ratio of tion in the Ti 3d orbital energy level, i.e., a slight decrease in oxidation
+the post-edge scattering hump across the experimental samples. A state (Fig. S4a) [36]. With increasing Cu content, the intensity of the pre-
+Fig. 3. X-ray Absorption Near-edge Structure spectra of TiO2 supported FeOx nanolayer with atomic Cu oxide decoration and reference samples at (a) Fe K-edge.
+Corresponding 1st deviation curves for XANES spectra and extended X-ray absorption fine structure spectra are shown in (b) and (c).
+6
+
+--- PAGE 7 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+edge peak (HX) gradually decreases, while the main absorption peak features. Here, Δk(Ti), defined as the FWHM in the k-space domain
+height (HB) increases. These trends suggest a reduction in the 3d elec- for the first and second coordination shells, is used to quantify the de-
+tron density of Ti atoms, accompanied by an increase in the vacancy gree of local structural order around Ti. Compared to pristine TiO₂, the
+density in the 4 s/4p orbitals. This behavior can be attributed to the Fe-modified sample exhibits a broadened Δk in the first shell (from
+heterointerface coupling effect between the surface-grown metal oxide 10.49 to 11.83 Å (cid:0) 1), suggesting reduced local order and increased co-
+layers (e.g., Fe oxides) and the TiO2 substrate. The electronegativity ordination variability upon Fe incorporation. This effect becomes more
+differences between Ti and the adjacent metal species (e.g., Cu or Fe) pronounced in the bimetallic samples FC5–004 and FC5–0075, where
+promote electron redistribution, causing Ti electrons to localize prefer- Δk increases further to 13.52 and 13.99 Å (cid:0) 1, respectively, indicating
+entially near bonding sites associated with Cu atoms or defect structures. substantial degradation in Ti–O short-range order due to heterogeneous
+Such a scenario can be consistently revealed by the decreasing of peak bonding (e.g., Ti–Fe, Ti–Cu) and defect formation. In contrast, the
+energy in the 1st deviation curve of Ti K-edge XANES spectra (see broadening in the second coordination shell is relatively minor (Δk in-
+Fig. 3e)。As structural defects (e.g., OVs and Fe-site vacancies) increase creases from 8.80 to 9.33 Å (cid:0) 1), suggesting that although Ti–M (M =Fe,
+in the Fe oxide phase, this electronic localization becomes more pro- Cu) hetero-bonding occurs, its influence on long-range order is miti-
+nounced, highlighting the role of Cu-induced defects as the dominant gated—likely due to the shielding effect of increased oxygen coordina-
+factor governing Ti electronic structure modulation. Moreover, this tion in the first shell. Additionally, subtle shifts in the radial distance (R-
+defect-induced charge redistribution promotes increased oxygen coor- axis) are evident in the WT contour maps, further indicating that metal
+dination around Ti atoms. This is confirmed by the Ti K-edge Fourier- modification alters the local bond length distribution around Ti, with
+transformed EXAFS spectra (Fig. 3f), where both the first-shell (peak FC5–0075 showing the most pronounced deviation. These results
+E) and higher-order coordination shells (peaks F and G) show enhanced collectively demonstrate that Cu incorporation exerts the strongest
+intensity relative to pristine TiO2, corresponding to increased Ti–O modulation of the local Ti coordination environment among all samples.
+coordination numbers (Fig. S3b and Table S2). These results are This observation aligns with XRD and EDS results, which confirm that
+consistent with oxygen adsorption facilitated by local structural defects. Cu promotes a more homogeneous distribution of Fe species. Conse-
+Fig. 4presents the wavelet-transformed EXAFS (WT-EXAFS) patterns quently, Cu incorporation facilitates the passivation of OVs and under-
+at the Fe and Ti K-edges for the reference samples (Fe3O4 and TiO2) and coordinated sites at the TiO₂ surface through local structural reordering.
+the experimental samples (Fe5, FC5–004, and FC5–0075). In the WT Figs. 4(e–h) display the wavelet-transformed EXAFS (WT-EXAFS)
+maps, the X-axis (R) denotes the radial distance in real space (Å), cor- contour plots at the Fe K-edge for the Fe3O4, Fe5, FC5–004, and
+responding to the distance between the absorbing and scattering atoms, FC5–0075 samples, respectively. The k-space full width at half
+while the Y-axis (k) represents the photoelectron wave number (Å (cid:0) 1), maximum (Δk) values for the first and second coordination shells are
+which reflects the frequency components of the EXAFS oscillations [37]. summarized in Fig. S6b, providing a comparative assessment of the local
+The magnitude and spread of k relate to the atomic number and scat- structural order around Fe atoms. As the reference material, Fe3O4 ex-
+tering strength of the neighboring atoms; heavier elements contribute hibits the narrowest Δk values in both the first (12.13 Å (cid:0) 1) and second
+more strongly at higher k values. The full width at half maximum (8.45 Å (cid:0) 1) coordination shells, indicative of a highly ordered Fe–O and
+(FWHM) of the WT features along the k-axis is inversely related to the Fe–Fe coordination environment, consistent with its well-defined
+structural order: narrower peaks indicate uniform bond distances, low crystalline structure and minimal local disorder. In contrast, the Fe5
+thermal vibration (low Debye–Waller factors), and chemically homo- sample shows a marked increase in the Δk of the first shell to 13.29 Å (cid:0) 1,
+geneous scattering environments, while broader peaks imply structural suggesting that the coordination environment around Fe becomes more
+disorder, bond length variation, multiple scattering species, or dynamic disordered upon deposition onto the TiO2 surface. This disruption of
+effects—commonly observed in amorphous systems, ultra-thin oxides, short-range Fe–O order likely arises from interfacial reconstruction,
+atomic clusters, or single-atom catalysts. Figs. 4a–d and the corre- defect formation, or atomic-scale heterogeneity introduced during
+sponding analysis in Fig. S6a summarize the Ti K-edge WT-EXAFS metal–oxide integration. For the FC5–004 sample, the Δk values further
+Fig. 4. Wavelet transformed EXAFS (WT-EXAFS) patterns of (a) TiO2, (b) Fe5, (c) FC5–004 and (d) FC5–0075 at Ti K-edge. (e) – (h) respectively demonstrates the
+WT-EXAFS patterns of Fe3O4, Fe5, FC5–004 and FC5–0075 at Fe K-edge.
+7
+
+--- PAGE 8 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+increase to 13.41 Å (cid:0) 1 (first shell) and 9.21 Å (cid:0) 1 (second shell), indicating lattice. Moreover, oxygen atoms associated with defect-rich bimetallic
+that even a small amount of Cu incorporation enhances structural dis- oxide phases may facilitate the healing of surface OVs and reconstruction
+order in the local Fe environment. This trend may reflect the disruption of the TiO2 lattice. Additionally, a shortening of the Ti–O bond dis-
+of continuous Fe–O–Fe linkages due to Cu substitution, resulting in tances in the first and second shells is observed in the WT-EXAFS maps,
+greater bond length variation and defect-induced inhomogeneity. At a implying increased bond strength due to structural reordering after
+higher Cu loading of 0.75 wt% (FC5–0075), the first-shell Δk reaches its defect passivation. The influence of Cu on the local coordination struc-
+maximum value among all samples, signifying the highest degree of ture around Fe is further validated by the WT-EXAFS maps at the Fe K-
+local disorder around Fe. This broadening likely stems from a combi- edge (Figs. 4e–h). Compared to Fe3O4 (Fig. 4e), the Fe5 sample (Fig. 4f)
+nation of bond length compression, and increased defect density, exhibits a slight outward shift and increased intensity of the first shell
+reflecting severe structural perturbations and potential charge redistri- peak (A), likely due to enhanced Fe–O coordination driven by defect
+bution in the Fe coordination sphere. formation. Meanwhile, the notable reduction in second shell intensity
+The radial shift (ΔR) and intensity changes of the scattering peaks in suggests that although local symmetry may improve, the average coor-
+the wavelet-transformed EXAFS (WT-EXAFS) maps in Fig. 4 provide dination number is reduced due to nanoscale particle size effects and
+additional insight into local structural perturbations induced by Fe and surface disorder. As the Cu content increases, both coordination shell
+Cu incorporation. Compared with pristine TiO2 (Fig. 4a), the Fe5 sample intensities continue to decline, and the peak shapes become increasingly
+(Fig. 4b) exhibits reduced intensities in the first three coordination peaks distorted. Notably, no Fe–Ti scattering paths are detected in the EXAFS
+(A, B, and C), indicating that partial Fe incorporation during oxide fitting models (Table S2), confirming that Cu incorporation primarily
+growth perturbs the local Ti coordination environment, lowering its induces structural defects and coordination distortion around Fe rather
+short-range structural order. Upon Cu modification (Fig. 4c and d), all than promoting Fe–Ti bonding. This result aligns with earlier XANES
+three coordination shell peaks show significant intensity recovery. This analysis, which indicated significant changes in Fe electronic structure
+observation supports previous XRD and EXAFS findings that a surface and orbital electron localization.
+CuOx layer can inhibit Fe agglomeration and interdiffusion into the TiO2 Figs. 5(a–d) present the high-resolution XPS spectra and
+Fig. 5. XPS spectra and corresponding fitting curves of (i) TiO2, (ii) Fe5, (iii) FC5–004 and (iv) FC5–0075 at (a) Ti-2p, (b) O-1 s, (c) C-1 s and (d) Fe-2p orbitals.
+8
+
+--- PAGE 9 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+corresponding fitting curves for Ti 2p, O 1 s, C 1 s, and Fe 2p orbitals in Fe, but rather that Ti becomes more electron-rich. This supports the
+the reference and experimental samples. The quantitative fitting results hypothesis that electron enrichment around Ti originates from localized
+are summarized in Fig. S7. In Fig. 5a, the photoelectron peaks at 459.66 interactions at Ti–OL, Ti–OV, and Ti–Oads bonding configurations,
+and 465.17 eV correspond to the Ti 2p₃/₂ and Ti 2p₁/₂ orbitals, respec- modulated by structural defects and Cu-induced interfacial effects,
+tively. The pristine TiO₂ sample shows a typical Ti4+ spectrum consistent rather than direct charge donation from Fe.
+with commercial P25. In contrast, the Fe5 sample exhibits a mixed- Fig. 5c-i displays the XPS spectrum of the C 1 s orbital for the TiO₂
+valence Ti state, with
+Ti3+
+accounting for 20.45% and
+Ti4+
+for sample. The deconvoluted peaks correspond to common surface-bound
+79.55% (Fig. S7d). This partial reduction of Ti can be attributed to carbon species: C–C / C–H (main peak), COₓads (adsorbed carbonates
+electron transfer from Fe atoms or defect-rich regions, as supported by and bicarbonates), C–O, C ––O, and O–C=O. These species are typically
+the lower Fe–Fe2nd coordination number observed in EXAFS (Fig. S3a) formed due to ambient exposure of TiO₂ nanoparticles, leading to
+and the slightly increased Ti–O coordination number (Fig. S3b) [38]. physisorption and chemisorption of CO₂ and residual alcohols. The
+Upon increasing Cu content to 0.75 wt% (FC5–0075), the Ti3+ fraction COₓads signal arises from interactions between surface hydroxyls and
+rises to 35.03%, suggesting that Cu incorporation further promotes atmospheric CO₂ or alcohol-derived species, forming carbonate or bi-
+electron transfer from Fe to Ti. This is corroborated by the negative carbonate groups, making it a key indicator of CO2 adsorption capacity.
+binding energy shift of the Ti4+ signal ((cid:0) 0.226 eV) in Fe5 compared to In addition, signals such as Ti–C–O, Ti–O–C=O, and Ti–C=O are
+TiO₂, indicating increased electron density at the Ti site. Reference data considered intermediates or derivatives formed during carbonate
+from atomic Cu cluster–modified TiO₂ (Cu0075) show negligible change adsorption. Upon Fe oxide loading, the C 1 s spectrum shifts signifi-
+in Ti oxidation state and only minor energy shifts (Fig. S7), confirming cantly, and the species distribution includes M–C, COₓads, sp2 C, C–O,
+that Cu alone does not alter the Ti valence distribution. Therefore, the and O–C=O. The sp2 C peak (~284.4 eV) originates from thermally
+presence of both Cu and Fe oxides in FC5–004 is essential for enhancing decomposed carbonaceous residues (e.g., graphitic carbon or carbide-
+interfacial electronic interactions. In FC5–004, Ti3+ and Ti4+ binding like films) formed by reactions of alcohols or ketones with Fe surfaces.
+energies shift by (cid:0) 0.612 eV and + 0.068 eV, respectively, relative to The M–C peak indicates direct metal–carbon bonds, likely formed at
+Fe5, indicating that Cu atoms at the Fe–TiO2 interface modify the defect-rich sites during high-temperature treatment. In the Fe5 sample,
+electronic environment via electronegativity-driven charge redistribu- the COₓads signal is markedly reduced, suggesting that Fe oxides are less
+tion. The slight increase in
+Ti4+
+energy may be attributed to direct effective in CO2 adsorption. Moreover, Fe coverage partially suppresses
+Cu–TiO₂ interactions. In FC5–0075, the Ti3+ and Ti4+ binding energies the exposure of reactive TiO2 sites, thereby limiting surface-accessible
+decrease by 0.554 eV and 0.164 eV, respectively, compared to Fe5, CO2 activation. Upon incorporation of 0.4 wt% Cu (FC5–004), the
+reflecting further enhancement of Fe-to-Ti electron transfer due to ho- M–C fraction decreases, indicating partial Cu coverage over Fe sites,
+mogeneously distributed Cu and Fe species. However, based on EXAFS thereby reducing direct Fe–C bonding. The sp2 C signal also decreases
+data (Fig. S3), FC5–0075 also shows the lowest Fe–Fe coordination significantly, suggesting fewer carbonaceous residues on the surface and
+number and lowest Fe–O coordination, alongside the highest Ti–Ti CN, a tendency toward small-molecule reaction pathways. Simultaneously,
+indicating a high density of OVs. These findings suggest that Fe alone the COₓads signal increases, implying enhanced CO₂ adsorption affinity
+cannot fully account for the observed
+Ti3+
+enrichment, and that electron introduced by Cu clusters and an increase in available adsorption sites,
+localization induced by structural defects—particularly OVs—is the further reflected in the higher proportion of C–O bonding (intermediate
+dominant factor contributing to the Ti valence shift. In this context, species from CO2 activation). Notably, the binding energies of both M–C
+defect-induced electron localization around Ti plays a more significant and C–O species decrease upon Cu incorporation, indicating weakened
+role than direct Fe-to-Ti charge transfer. metal–carbon/oxygen bonding, which facilitates desorption of in-
+Fig. 5b-i displays the high-resolution XPS spectrum of the O 1 s termediates like CO and CH4. This correlates with the observed increase
+orbital in the pristine TiO2 sample, along with the corresponding fitting in product yield across the FC5 catalyst series. At 0.75 wt% Cu loading
+curves. The deconvoluted peaks are assigned to lattice oxygen (OL), OV, (FC5–0075), the M–C fraction reaches its maximum, indicating the
+and surface-adsorbed species such as H₂O or molecular oxygen (Oads), highest density of surface metal sites directly bonded to carbon species,
+with relative contributions of 24%, 40%, and 37%, respectively. In which may underpin the highest CO yield observed for this sample.
+comparison, the Fe5 sample exhibits OL, OV, and Oads ratios of 23%, Additionally, the slight increase in COₓads binding energy suggests
+46%, and 31%, respectively. Among these, the contributions from Fe longer surface residence time for CO intermediates, enhancing their
+and Ti to the lattice oxygen peak are estimated as 12% (OL(Fe)) and 34% reactivity with H to form CH₄. These binding energy shifts in the C 1 s
+(OL(Ti)), respectively. Based on the theoretical probing depth of XPS, spectra are consistent with the electron transfer behavior observed in Fe
+this suggests that the Fe oxide layer predominantly resides near the and Ti 2p spectra. Cu incorporation promotes Fe oxidation from 3+to
+surface, but is insufficient in thickness or coverage to fully obscure the mixed 3+/4+states, with the lost electrons becoming localized at lattice
+underlying TiO2. Furthermore, the clustered distribution of Fe observed defect sites such as Ti–OV, Ti–OL, Fe–OL, and Cu/Fe–OV. Electron
+in EDS mapping supports the conclusion that a significant fraction of localization at Ti–OV sites can lower CO adsorption energy, favoring
+TiO2 remains exposed on the outer surface. Compared to pristine TiO2, higher CO surface concentration, while Fe–OV facilitates Oads capture.
+the binding energy of OL(Ti) in Fe5 shifts to lower values, implying that Cu enhances CO2 adsorption density, thereby increasing local reactant
+electron transfer occurs not only around Ti centers but also along Ti–O concentration. H2 dissociates on metal sites to form Hads, which reacts
+lattice bonds, indicating lattice-wide electronic redistribution. In with Oads to form H2O, regenerating active CO2 adsorption sites. These
+contrast, the binding energies of OV and Oads increase, particularly at the mechanistic interpretations from XPS are further supported by CO
+outermost surface, suggesting a modified chemical environment stripping experiments.
+potentially influenced by surface defect states or adsorbates. In the Cu- Taken together, the combined XPS and XAS analyses consistently
+modified samples, with Cu content increased to 0.75 wt%, the OL(Ti) support an inter-elemental electron-transfer scenario induced by Cu
+binding energy further decreases slightly, while the OL(Fe) contribution modification. The spectroscopic signatures indicate that CuOₓ species do
+rises markedly from 12% to 31%. Meanwhile, the Oads component de- not act as simple spectators but instead function as electronic mediators
+creases modestly to 24.0%. Under these conditions, all oxygen species that redistribute charge among Fe, Ti, and lattice oxygen under charge-
+(OL, OV, and Oads) exhibit significant binding energy reductions relative neutrality constraints. Specifically, Cu incorporation promotes electron
+to TiO2, indicating enhanced electron localization at oxygen-related depletion in the Fe 4 s/4p orbitals, accompanied by a slight increase in
+sites induced by Cu incorporation. Importantly, as shown in Figs. 5d-ii the effective Fe oxidation state, while concurrently facilitating electron
+and d-iii, the Fe 2p binding energies in the bimetallic samples increase accumulation at Ti sites, as reflected by the downward shift in the Ti K-
+relative to Fe5, suggesting that electrons are not transferred from Ti to edge features. This charge redistribution is intrinsically coupled to the
+9
+
+--- PAGE 10 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+formation of OVs within the FeOₓ domains, arising from the coexistence Ti 2p spectra), reinforcing the structure–function correlation where
+of Cu, Fe, and Ti species with different preferred valence states. The electron transfer and site cooperation govern the CO2 reduction
+strong oxygen affinity of Cu further stabilizes these vacancies and in- performance.
+creases the local oxygen coordination around Fe and Ti, thereby Fig. 7(a) presents the CO production yield (μmol gc (cid:0) a 1 t) of various
+providing effective vacancy-bridged pathways for electron migration catalysts during CO2 reduction at different temperatures. The Cu0075
+from Fe toward Ti. Overall, the inter-elemental electron transfer inferred sample, consisting solely of nanoscale copper oxide structures, is
+here is not driven by simple oxidation–reduction effects, but rather by a included as a reference. Its CO yields at 523 K and 573 K are 10.0 and
+synergistic interplay between Cu-induced defect formation, local coor- 58.3 μmol•gc (cid:0) a 1 t, respectively, both significantly lower than those of Fe5
+dination restructuring, and electronic mediation across the and FC5–0075. The Fe5 catalyst shows the lowest CO yield, suggesting
+FeOₓ–CuOₓ–TiO₂ interface. that although surface active sites are present, the limited H₂ dissociation
+Fig. 6 presents the CO stripping voltammetry profiles of TiO2, capability restricts the regeneration of reactive hydrogen species (*H),
+Cu0075, and experimental samples after H2 reduction at 280 ◦C for 30 thereby reducing RWGS reaction efficiency. FC5–004 exhibits a mod-
+min. For pristine TiO2, a weak oxidation current is observed within the erate CO production, indicating that while the incorporation of Cu can
+range of 0.5 V to 1.0 V (vs. RHE), attributed to surface OVs and exposed partially modulate the surface electronic structure and CO2 adsorption,
+Ti sites formed during hydrogen reduction. These defect-rich sites serve it is not yet sufficient to enhance H₂ activation and promote efficient CO
+as moderate CO adsorption centers. The Cu0075 sample exhibits distinct generation. Remarkably, FC5–0075 exhibits the highest CO yields at
+CO oxidation peaks at approximately 0.8 V (peak B″) and 1.13 V (peak both temperatures—362.1 μmol•gc (cid:0) a 1 t at 523 K and 2727.6 μmol•gc (cid:0) a 1 t at
+D), indicating the presence of active sites derived from Cu clusters 573 K. These values far exceed the corresponding CH₄ yields, indicating
+interacting with different surface configurations. The overall current that this composition preferentially facilitates the reverse water–gas
+density is lower than that of TiO2, suggesting a uniform Cu coverage that shift (RWGS) reaction over methanation [11]. This result implies that
+passivates accessible TiO2 sites, and subsequent oxidation may hinder the atomic-level Cu–Fe–Ti oxide interface formed at higher Cu content
+CO adsorption site regeneration. In contrast, the Fe5 sample shows a enhances CO2 activation and favors CO desorption, while maintaining
+notably low current in the 0.4–0.85 V region, followed by a sharp in- efficient conversion of reaction intermediates. Moreover, the CO yield of
+crease above 0.85 V. This behavior implies a strong CO binding on Fe FC5–0075 is several orders of magnitude higher than those of single-
+oxide surfaces, which inhibits CO oxidation at lower poten- metal catalysts (Fe5 and Cu0075), despite having identical total metal
+tials—consistent with its low catalytic activity in CO2 methanation loadings. This clearly underscores the critical role of copper oxide
+[33,39,40]. Upon introducing 0.4 wt% Cu (FC5–004), the oxidation nanostructure decoration and the interfacial synergistic effects between
+potential at peak B″ increases by ~0.04 V, indicating a slight enhance- Cu, Fe oxides, and TiO₂ in finely tuning both the catalytic activity and
+ment in CO binding strength. Conversely, the high-potential oxidation reaction selectivity.
+peak D shifts negatively by ~0.1 V, suggesting that part of the adsorbed Fig. 7(b) presents the CH4 production yield of five different catalysts
+CO is more readily oxidized at lower potentials. These shifts are attrib- during CO2 methanation at various temperatures (323–573 K). It is
+uted to electron localization effects arising from Cu–Fe–Ti oxide in- evident that below 473 K, the CH4 yields are negligible for all samples,
+terfaces, which modulate the electronic structure of Cu active sites and indicating that the reaction is kinetically limited and requires elevated
+enhance their CO affinity—thus promoting subsequent hydrogenation temperatures to overcome the activation energy barrier associated with
+steps leading to CH4 formation. The overall current density of FC5–004 methanation. Upon increasing the temperature to 523 K, a significant
+also increases significantly, reflecting a higher density of CO adsorption rise in catalytic activity is observed, particularly in the bimetallic cata-
+sites. These sites originate from both OVs in CuOx clusters and exposed lysts FC5–004 and FC5–0075. At 573 K, these two samples yield 156.6
+Cu atoms, both contributing to accelerated CO2 activation and conver- and 348.2 μmol•gc (cid:0) a 1 t of CH4, respectively—substantially (57-folds)
+sion. In FC5–0075, the oxidation potential of peak B″ is further elevated, higher than the single-metal-loaded Fe5 and Cu0075 samples. This
+indicating an even stronger CO binding interaction. Although its current enhancement strongly suggests a synergistic effect between Fe and Cu
+density is slightly lower than FC5–004, the increased adsorption species. STEM-EDS, XRD, XAS, XPS, and CO stripping analyses collec-
+strength and potential synergy between neighboring defect-rich Cu and tively confirm the formation of nanoscale Fe3O4 ₋ x domains on TiO2
+Fe sites contribute to improved CH4 selectivity. These findings align well surfaces, accompanied by atomic-scale Cu clusters uniformly distributed
+with the XPS-derived electronic structure analysis (particularly C 1 s and across both Fe oxide and TiO2 interfaces, generating abundant Fe defect
+structures (inset Fig. S3 and Table S2). The Cu–Fe heterointerface fa-
+cilitates more efficient capture of Oads and regeneration of CO2 activa-
+tion sites. Notably, the pure Cu-loaded catalyst (Cu0075) shows no CH4
+production over the entire temperature range, and Fe5 exhibits only
+~1–2% of the CH4 yield obtained from bimetallic samples. This high-
+lights the critical role of direct heterojunction formation in enabling
+effective transfer of reaction intermediates across active sites with
+varying affinity. Further insights from Fig. 7(c) reveal that both Fe5 and
+Cu0075 maintain high CO selectivity (~98%), while the bimetallic
+catalysts exhibit a slightly reduced CH4 selectivity (~84%). This shift
+reflects the presence of additional active sites introduced by Cu oxide
+clusters, which enhance CO2 adsorption and promote H₂ dissociation at
+defect-rich interfaces. The ternary CuOx –Fe3O4-x –TiO₂ oxide junction
+not only accelerates the removal of surface Oads but also supports active
+site regeneration [37]. Although the CO adsorption energy remains
+relatively unchanged, the redistribution of surface electronic structure
+and OV density in bimetallic systems effectively regulates the competi-
+tive kinetics between CO formation (in several orders improvement) and
+CH4 generation, accounting for the observed enhancement in metha-
+Fig. 6. CO stripping curves for TiO2 compared with control (Cu0075) and nation performance (Scheme 2).
+experimental samples (TiO2 supported Fe3O4-x nanolayer decorating with In this study, atomic-scale CuOₓ clusters were introduced as highly
+atomic Cu oxide clusters. efficient CO₂ activation centers. The substantially increased density of
+10
+
+--- PAGE 11 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+Fig. 7. (a) CO and (b) CH4 production yield of TiO2, Cu0075, Fe5, FC5–004 and FC5–0075. (c) selectivity and (d) corresponding activation energy (Ea) of CO and
+CH4 for samples in comparison. As the first step, N2 gas (50 mL/min) was introduced into the reactor bed at RT for one hour to remove moisture in the catalyst,
+followed by feeding gas of CO2 – H2 mixture (CO2: H2 =1: 3) at 20 mL/min to the reaction bed in the temperature ranging from RT to 573 K with a sampling interval
+of 50 K.
+such active sites elevates the local surface concentration of reactants, cooperative reaction pathways compensates for—and outweighs—the
+thereby accelerating the reaction rate even without a pronounced modest increase in activation energy, leading to an overall enhancement
+reduction in the apparent activation energy. Moreover, CuOₓ clusters in RWGS kinetics. These results demonstrate that, in multi-interface
+possess an intrinsic ability to dissociate hydrogen, which facilitates catalysts, activation energy alone is insufficient to predict catalytic
+partial reduction of Fe species during the CO₂ RWGS process and enables performance, as electronic structure modulation and active-site coop-
+metallic Fe-related sites to actively participate in the reaction. These erativity play a decisive role in governing the reaction rate. For easy
+physicochemical effects do not necessarily induce a large change in the clarification on the advantages of proposed FeOx –CuOx –TiO₂ in-
+Arrhenius-derived activation energy, yet they significantly enhance the teractions on CO2 conversion, a benchmark table for the performance of
+reaction rate by increasing reactant availability and turnover frequency TiO2 supported Fe based catalysts is provided in the Table S3.
+at the catalyst surface. Consistent with this interpretation, although the Fig. 8illustrates the catalytic performance of FC5–0075 in the cycle
+FC5–0075 catalyst exhibits a slightly higher apparent activation energy stability test, showing the CO and CH₄ production yield (Fig. 8(a)) and
+than Fe5, it delivers a markedly higher CO₂-to-CO conversion rate. This their corresponding selectivity (Fig. 8(b)). The HAADF-STEM image and
+enhancement cannot be attributed to differences in microstructure or elemental mappings of Fe (red), Ti (blue), and Cu (green) for the post-
+morphology, as both catalysts share comparable Fe₂O₃ domain sizes, cycled sample are presented in Fig. 8(c). The cycling test was conduct-
+TiO₂ support structures, lattice coherence lengths, and textural proper- ed by introducing reaction gases at room temperature under continuous
+ties. Instead, the improved performance originates from atomic- and flow, stabilized for 15 min, followed by heating at 5 ◦C min (cid:0) 1 to 300 ◦C,
+electronic-level modifications introduced by CuOₓ decoration. The holding for 30 min, and then cooling to room temperature. This pro-
+incorporation of atomically dispersed CuOₓ clusters induces OVs cedure was repeated for 100 cycles. The results indicate that both CO
+through charge compensation, which promotes interfacial electron and CH₄ production gradually increased by ~5% per cycle during the
+redistribution from FeOₓ toward TiO₂ and facilitates CO₂ adsorption, initial stage, reaching a maximum at the 18th cycle (CO = 3862
+bending, and initial activation. In parallel, synergistic Fe–Cu–TiO₂ in- μmol•gc (cid:0) a 1 t; CH₄ =409 μmol•gc (cid:0) a 1 t), and subsequently declined at ~2.6%
+teractions generate bifunctional catalytic motifs in which Fe sites drive per cycle until approaching the initial efficiency. Post-cycling EDS and
+CO₂ dissociation, CuOₓ clusters stabilize polarized CO₂-derived in- STEM analyses, compared with the as-prepared state (Fig. 1), confirmed
+termediates, and vacancy-rich regions accelerate oxygen removal via that the spatial distributions of Cu and Fe remained unchanged. These
+hydrogenation. The resulting increase in active-site density and findings suggest that the initial performance enhancement arises from
+11
+
+--- PAGE 12 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+Scheme 2. Schematic representation for the (a) localized synergetic collaboration facilitated CO production at the TiO2 supported Fe oxide nanostructure with
+atomic CuOx decoration and the (b) Gas Chromatography equipped with gas flow system and catalyst bed for CO2 methanation reaction.
+the activation of defect sites near Fe and Cu atoms by dissociated H with partial reduction of Fe- and Cu-based oxides by hydrogen, which
+atoms derived from H₂, which increased the number of active sites. The increases the intrinsic activity of the reaction sites. In contrast, the
+subsequent gradual deactivation is likely attributed to the oxidation of subsequent decline in performance can be reasonably attributed to
+these newly generated sites by O atoms formed during CO₂ dissociation. carbon accumulation on the catalyst surface, as inferred from the carbon
+To further clarify the source of performance degradation, the catalytic EDS mapping (Fig. S9).
+cycling tests were extended to 200 cycles (see Fig. S9). Beyond Fig. 9 compares the In-situ Diffuse Reflectance Infrared Fourier
+approximately 100 cycles, the CO production rate decreases at a rate of Transform (DRIFT) Spectra of (a) Fe5 and (b) FC5–0075 under H₂ +CO₂
+~13 μmol⋅g_cat (cid:0) 1 per cycle. As evidenced by the EDS mapping results in atmosphere at different temperatures. The in-situ DRIFT spectra of the
+Fig. S9, Fe and Cu remain homogeneously distributed without discern- Fe5 catalyst under a H₂ +CO₂ atmosphere reveal a distinct temperature-
+ible aggregation, indicating that the activity loss does not originate from dependent evolution of surface intermediates. At room temperature and
+agglomeration of active metal species. The initial enhancement in ac- 150 ◦C, only weak formate/carbonate signals were observed, suggesting
+tivity observed during the first ~15 thermal cycles is likely associated limited CO₂ activation on the pristine surface. With increasing
+12
+
+--- PAGE 13 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+Fig. 8. (a) Production rate of CO and CH4 with (b) corresponding selectivity for FC5–0075 in thermal cycle test from room temperature to 300 ◦C. (c) The HAADF-
+STEM image and elemental mappings for Fe (red), Ti (blue) and Cu (green) for the post-cycle test sample (100 cycles).
+temperature to 200–250 ◦C, the intensity of the formate bands hydrogen pretreatment at 250 ◦C (H₂_250) strongly suppressed the
+(1300–1600 cm (cid:0) 1) reached a maximum, accompanied by the emergence appearance of formate and carbonate species, while attenuating CO
+of linear and bridged CO adsorption bands (~2100–2200 and ~ adsorption bands, suggesting that the reduced surface is dominated by
+1900–2000 cm (cid:0) 1, respectively). These results indicate that CO₂ is metallic Fe sites with diminished CO₂ binding affinity. Such modifica-
+initially stabilized in the form of surface formate, which subsequently tion alters the mechanistic pathway by reducing the stability of formate
+decomposes into adsorbed CO species. At 300 ◦C, the formate features intermediates and promoting a more direct CO-dominated route.
+diminished drastically, while CO and OH-related bands became more Overall, these observations suggest that CO₂ methanation over Fe5 fol-
+pronounced, implying the decomposition of intermediates and the lows the classical formate → CO → –CHₓ → CH₄ pathway, but requires
+progressive hydrogenation of CO toward CH₄ formation. Notably, elevated temperatures (>200 ◦C) to proceed effectively. Compared with
+13
+
+--- PAGE 14 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+Fig. 9. In-situ DRIFT Spectra of (a) Fe5 and (b) FC5–0075 under H₂ +CO₂ atmosphere at different temperatures.
+Cu-promoted systems (e.g., FC5–0075), the relatively weak formate interfacial charge redistribution within FC5–0075 stabilize the COOH*
+intensity and delayed CO appearance highlight the essential role of Cu in intermediate and facilitate rapid CO desorption. This implies that a
+lowering the activation barrier and facilitating CO₂ activation at lower higher apparent Ea may correlate with enhanced intermediate stabili-
+temperatures, thereby enhancing overall methanation efficiency. In situ zation and selective reaction control, rather than diminished catalytic
+DRIFT spectra of FC5–0075 under a H₂ +CO₂ atmosphere at different performance. Notably, FC5–0075 also achieved the highest CH₄ and CO
+temperatures is demonstrated in Fig. 9(b). Red, green, and yellow bands yields simultaneously at 573 K (544.5 and 2727.6 μmol•gc (cid:0) a 1 t, respec-
+highlight the regions of formate/carbonate (1300–1600 cm (cid:0) 1), linearly/ tively). Its CH₄ formation pathway exhibited a lower Ea of 89.2 kJ
+bridged CO (~2100–2200 / 1900–2000 cm (cid:0) 1), and surface –OH mol (cid:0) 1, suggesting that under elevated temperatures, the catalyst not
+(~3600–3700 cm (cid:0) 1), respectively. Formate bands emerge already at only promotes efficient CO2-to-CO conversion via the reverse water–gas
+150–200 ◦C and peak at 200–250 ◦C, concomitant with the appearance shift (RWGS) pathway but also facilitates subsequent hydrogenation to
+of adsorbed CO and intensified –OH signals, indicating efficient CO₂ CH₄ [14]. Although FC5–0075 exhibits a slightly higher apparent acti-
+activation assisted by interfacial H-spillover. At 300 ◦C, formate features vation energy than Fe5, its superior RWGS activity arises from atomic-
+diminish markedly while CO/OH signals persist, consistent with inter- scale electronic restructuring rather than morphological differences.
+mediate decomposition and progressive hydrogenation toward CH₄. H₂ Both catalysts share identical Fe₂O₃ particle sizes, TiO₂ support struc-
+pretreatment at 250 ◦C suppresses formate stability and shifts the tures, and textural properties; therefore, the performance enhancement
+pathway toward a more CO-dominated route. Overall, Cu promotion originates from the distinct contributions of TiO₂, Fe, Cu, and OVs at the
+lowers the activation temperature and enhances the CO₂ → formate → CO/ multi-interface region. The incorporation of atomically dispersed CuOx
+–CHₓ → CH₄ sequence. For further clarification on the aforementioned clusters induces OVs in FeOx through charge compensation. These va-
+reaction pathway, the DRIFT spectra of the control samples (TiO2, cancies donate electrons and promote electron transfer from FeOx to
+Cu0075, FC5–004) and FC5–0075 are demonstrated in Fig. S9. TiO₂, generating interfacial Ti3+ sites that enhance reducibility at the
+In this study, FC5–0075 exhibited an exceptionally high CO pro- Fe–O–Ti boundary. Fe sites remain the primary centers for CO₂ disso-
+duction yield of 2727.6 μmol•gc (cid:0) a 1 t at 573 K, despite its relatively high ciation and *CO formation, but operate more efficiently in this electron-
+apparent activation energy (Ea) of 128.7 kJ mol (cid:0) 1. Rather than indi- enriched environment. Meanwhile, CuOx clusters provide additional
+cating low catalytic efficiency, this elevated Ea reflects the selective CO₂ adsorption and *COOH-forming sites with high polarizability,
+nature of the rate-determining step (RDS) within the reaction mecha- increasing the effective activation-site density and improving CO₂ sur-
+nism, particularly the formation of the COOH* intermediate. As illus- face coverage. OVs further accelerate *O removal through facilitated
+trated in the proposed energy profile, CO2 molecules are initially hydrogenation to H₂O, preventing site blocking and sustaining high
+adsorbed onto the catalyst surface and subsequently activated at the turnover. Thus, the enhanced RWGS performance of FC5–0075 results
+TiO2 –Fe3O4-x –CuOx heterojunction interface to form COOH*, which from the synergistic coupling between Fe (dissociation), CuOx (CO₂
+represents the highest energy barrier in the entire reaction pathway activation), OVs (electron donation and *O removal), and TiO₂ (electron
+(Scheme 2) [37]. During CO2 conversion, CuOx is the active site for CO2 sink and interfacial promoter). This cooperative effect shortens the
+activation and FeOx will relocate Oads to regenerate the CuOx. Although overall catalytic cycle, explaining why FC5–0075 outperforms Fe5
+the activation barrier for this step is substantial, the abundant OVs and despite its slightly higher apparent activation energy. These findings
+14
+
+--- PAGE 15 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+highlight the superior bifunctional performance of the catalyst and un- Appendix A. Supplementary data
+derscore the critical role of Ti–Fe–Cu interfacial synergy and electron
+transfer in optimizing both activity and selectivity for CO₂ reduction. Supplementary data to this article can be found online at https://doi.
+org/10.1016/j.cej.2026.173387.
+4. Conclusion
+Data availability
+The CO₂ conversion performances of TiO2-supported Fe oxide
+decorating with atomic CuOx clusters were systematically evaluated. Data will be made available on request.
+Among all samples, FC5–0075 exhibiting the highest CO and CH4 pro-
+duction yield of 2727.6 and 544.5 μmol•gc (cid:0) a 1 t, respectively, at 573 K. References
+Notably, introducing only 0.75 wt% Cu increases the CO and CH₄ pro-
+duction yield of the Fe/TiO₂ catalyst by 653% and 57-fold, [1] P.K. Swain, L.M. Das, S.N. Naik, Biomass to liquid: a prospective challenge to
+respectively—a remarkable improvement achieved with a minimal research and development in 21st century, Renew. Sust. Energ. Rev. 15 (9) (2011)
+4917–4933, https://doi.org/10.1016/j.rser.2011.07.061.
+promoter loading, underscoring the high efficiency of our interfacial and
+[2] I. Dimitriou, H. Goldingay, A.V. Bridgwater, Techno-economic and uncertainty
+defect engineering approach. This exceptional activity surpasses that of analysis of biomass to liquid (BTL) systems for transport fuel production, Renew.
+monometallic Fe5 and Cu0075 catalysts by more than an order of Sust. Energ. Rev. 88 (2018) 160–175, https://doi.org/10.1016/j.rser.2018.02.023.
+magnitude, highlighting the synergistic interaction among Fe3O4 ₋ x, [3] L
+W
+.
+.
+Z
+W
+ho
+a
+u
+n
+,
+g
+H
+,
+.
+T
+W
+.Y
+.
+.
+T
+C
+sa
+h
+i
+e
+,
+n
+T
+,
+. W
+At
+.
+o
+K
+m
+u
+i
+o
+c
+,
+l
+J
+a
+.
+y
+C
+e
+.
+r
+K
+ed
+ao
+Z
+,
+n
+Y
+O
+.C
+b
+. L
+et
+o
+w
+, J
+e
+.
+e
+M
+n
+.
+c
+C
+u
+h
+n
+a
+a
+n
+n
+g
+o
+,
+p
+T
+a
+.H
+rt
+.
+i c
+C
+l
+h
+es
+ia
+a
+n
+n
+g
+d
+, S
+a
+.
+P
+D
+V
+ai
+P
+, K.
+CuOx clusters, and the TiO2 interface. Structural analyses via XRD, polymer layer enable exceptional selectivity and stability in electrocatalytic CO2
+XANES, FT-EXAFS, WT-EXAFS, and XPS confirm that Cu incorporation reduction to C2H4, Adv. Sci. (2025), https://doi.org/10.1002/advs.202501642.
+[4] W. Gao, Y. Xu, H. Xiong, X. Chang, Q. Lu, B. Xu, CO binding energy is an
+induces substantial atomic defects around Fe and Ti, increases OV con-
+incomplete descriptor of cu-based catalysts for the electrochemical CO2 reduction
+centration, and promotes electron transfer from Fe to Ti through defect- reaction, Angew. Chem. Int. Ed. 62 (47) (2023), https://doi.org/10.1002/
+assisted bonding (Ti–OV, Fe–OL). XPS C 1 s spectra further reveal anie.202313798.
+enhanced CO₂ adsorption and activation at Cu-modified sites, corre- [5] Y. Jia, Y. Ding, T. Song, Y. Xu, Y. Li, L. Duan, F. Li, L. Sun, K. Fan, Dynamic surface
+lating with increased COx ads species and reduced carbonate decomposi- r e e le c c o t n r s o t c r h u e c m tio ic n a l o f C a O m 2 p re h d o u te c r t i i c o n m t e o t a C l 2 ( + Zn p , r o A d l u ) c d t o s, p A ed d v C . u S 2 c O i. f 1 o 0 r ( e 2 ffi 8 c ) i ( e 2 n 0 t 23), https://
+tion barriers. CO stripping profiles indicate the generation of abundant doi.org/10.1002/advs.202303726.
+active CO-binding sites on FC5–0075, attributed to CuOx defect sites and [6] Y. Zhao, V. Girelli, O. Ersen, D.P. Debecker, CO2 methanation with high-loading
+CuOx –Fe3O4-x –TiO2 interfacial structures. Notably, although FC5–0075 i m n e si s g o h p t o s r , o J u . s C N at i a / l S . i O 42 2 6 c a (2 ta 0 l 2 ys 3 t ) s : 2 t 8 o 3 w – a 2 r 9 d 3 , h h ig t h tp s s p :/ e / c d ifi oi c . o a r c g t / iv 1 i 0 ty .1 a 0 n 1 d 6 / n j. e w mechanistic
+displays a higher apparent activation energy for CO production (128.7 jcat.2023.07.021.
+kJ mol (cid:0) 1), this barrier corresponds to the formation of the COOH in- [7] A. Lechkar, A. Barroso Bogeat, G. Blanco, J.M. Pintado, M. Soussi el Begrani,
+Methanation of carbon dioxide over ceria-praseodymia promoted Ni-alumina
+termediate, a rate-determining step stabilized by interfacial charge
+catalysts. Influence of metal loading, promoter composition and alumina modifier,
+redistribution. Meanwhile, a lower activation energy for CH4 generation Fuel 234 (2018) 1401–1413, https://doi.org/10.1016/j.fuel.2018.07.157.
+(89.2 kJ mol (cid:0) 1) suggests favorable hydrogenation kinetics at defect- [8] R.-P. Ye, Q. Li, W. Gong, T. Wang, J.J. Razink, L. Lin, Y.-Y. Qin, Z. Zhou,
+enriched Cu–Fe sites. The co-existence of high selectivity and high H. Adidharma, J. Tang, et al., High-performance of nanostructured Ni/CeO2
+catalyst on CO2 methanation, Appl. Catal. B Environ. Energy 268 (2020) 118474,
+conversion yield confirms that the engineered bimetallic interface and https://doi.org/10.1016/j.apcatb.2019.118474.
+hierarchical defect structures critically govern reaction energetics and [9] W.J. Lee, C. Li, H. Prajitno, J. Yoo, J. Patel, Y. Yang, S. Lim, Recent trend in thermal
+pathway selectivity in CO2 hydrogenation and reduction.
+(
+c
+2
+a
+0
+ta
+2
+l
+1
+y
+)
+ti c
+2 –
+lo
+1
+w
+9,
+t
+h
+e
+t
+m
+tp
+p
+s
+e
+:/
+r
+/
+a
+d
+tu
+o
+r
+i
+e
+.o
+C
+rg
+O
+/
+2
+1 0
+m
+.1
+e
+0
+th
+1
+a
+6
+n
+/
+a
+j.
+t
+c
+io
+a
+n
+tt
+:
+o
+a
+d .
+c
+2
+r
+0
+it
+2
+i
+0
+ca
+.0
+l
+2
+r
+.
+e
+0
+v
+1
+i
+7
+ew
+.
+, Catal. Today 368
+[10] R. Zhou, N. Rui, Z. Fan, C.-j. Liu, Effect of the structure of Ni/TiO2 catalyst on CO2
+CRediT authorship contribution statement methanation, Int. J. Hydrog. Energy 41 (47) (2016) 22017–22025, https://doi.org/
+10.1016/j.ijhydene.2016.08.093.
+[11] W. Li, G. Zhang, X. Jiang, Y. Liu, J. Zhu, F. Ding, Z. Liu, X. Guo, C. Song, CO2
+Po-Wen Cheng: Data curation. Fa-Chih Pai: Data curation. Chien- hydrogenation on unpromoted and M-promoted Co/TiO2 catalysts (M =Zr, K, Cs):
+Yi Liu: Data curation. Chih-Wei Hu: Data curation. Ching-Yi Chou: effects of crystal phase of supports and metal–support interaction on tuning
+Data curation. Guo-Wei Lee: Data curation. Chia-Shing Wu: Data product distribution, ACS Catal. 9 (4) (2019) 2739–2751, https://doi.org/
+10.1021/acscatal.8b04720.
+curation. Chun-Hong Kuo: Resources. Kuang-Kuo Wang: Data cura- [12] V.M. Shinde, G. Madras, CO methanation toward the production of synthetic
+tion. Po-Chun Chen: Funding acquisition. Tsan-Yao Chen: Writing – natural gas over highly active Ni/TiO2 catalyst, AICHE J. 60 (3) (2014)
+review & editing, Writing – original draft, Visualization, Validation, 1027–1035, https://doi.org/10.1002/aic.14304.
+Supervision, Resources, Project administration, Methodology, Investi-
+[13] P. Li, S. Zhang, Z. Xiao, H. Zhang, F. Ye, J. Gu, J. Wang, G. Li, D. Wang, Ni-TiO2
+catalysts derived from metal-organic framework for efficient photo-thermal CO2
+gation, Funding acquisition, Formal analysis, Data curation, methanation, Fuel 357 (2024) 129817, https://doi.org/10.1016/j.
+Conceptualization. fuel.2023.129817.
+[14] C.-X. Wang, H.-X. Liu, H. Gu, J.-Y. Li, X.-M. Lai, X.-P. Fu, W.-W. Wang, Q. Fu, F.
+R. Wang, C. Ma, et al., Hydroxylated TiO2-induced high-density Ni clusters for
+Declaration of competing interest breaking the activity-selectivity trade-off of CO2 hydrogenation, Nat. Commun. 15
+(1) (2024) 8290, https://doi.org/10.1038/s41467-024-52547-4.
+[15] N. Boreriboon, X. Jiang, C. Song, P. Prasassarakich, Fe-based bimetallic catalysts
+The authors declare that they have no known competing financial supported on TiO2 for selective CO2 hydrogenation to hydrocarbons, J. CO₂ Util. 25
+interests or personal relationships that could have appeared to influence (2018) 330–337, https://doi.org/10.1016/j.jcou.2018.02.014.
+the work reported in this paper. [16] G. Torres-Sempere, J. Gonz´alez-Arias, A. Penkova, J.L. Santos-Mun˜oz, L.
+F. Bobadilla, J.A. Odriozola, L. Pastor-P´erez, T.R. Reina, CO2 conversion via low-
+temperature RWGS enabled by multicomponent catalysts: could transition metals
+Acknowledgement outperform Pt? Top. Catal. 68 (1) (2025) 114–125, https://doi.org/10.1007/
+s11244-024-01935-7.
+The authors thank the staff of the National Synchrotron Radiation
+[17] M. Tommasi, S.N. Degerli, G. Ramis, I. Rossetti, Advancements in CO2
+methanation: a comprehensive review of catalysis, reactor design and process
+Research Center (NSRRC), Hsinchu, Taiwan for helping in various optimization, Chem. Eng. Res. Des. 201 (2024) 457–482, https://doi.org/10.1016/
+synchrotron-based spectroscopies and diffraction analysis (BL-01C1, BL- j.cherd.2023.11.060.
+01C2, BL-07 A, BL-16 A and BL-17C). T.-Y. Chen acknowledges the [18] Y. Zang, X. Lin, J. Qu, F. Gao, J. Gu, T. Wei, R. Wang, Modulation of CO2
+hydrogenation selectivity through microstructural phase evolution-induced
+funding support from the National Science and Technology Council, electronic transfer on Ni/TiO2, Fuel 385 (2025) 134151, https://doi.org/10.1016/
+Taiwan (NSTC 113-2112-M-007-014- and NSTC 114-2112-M-007-010-) j.fuel.2024.134151.
+and the industrial collaboration projects from the MA-tek (MA-tek 2024- [19] J. Liu, W. Zhang, C. Liu, J. Li, A. Chen, Z. Liu, H. Tang, Synergistic enhancement of
+T-018) and the Taiwan Space Agency (TASA-S-1120691 and TASA-S-
+water-gas shift reaction activity of Ru/CeO2 catalysts via TiO2 hybridization and
+UV irradiation, Appl. Surf. Sci. 712 (2025) 164228, https://doi.org/10.1016/j.
+1140062). apsusc.2025.164228.
+15
+
+--- PAGE 16 ---
+P.-W. Cheng et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 530 (2026) 173387
+[20] S.B.T. Tran, H. Choi, S. Oh, J.Y. Park, Defective Nb2O5-supported Pt catalysts for [30] J. Kim, Y. Yu, T.W. Go, J.-J. Gallet, F. Bournel, B.S. Mun, J.Y. Park, Revealing CO2
+CO oxidation: promoting catalytic activity via oxygen vacancy engineering, dissociation pathways at vicinal copper (997) interfaces, Nat. Commun. 14 (1)
+J. Catal. 375 (2019) 124–134, https://doi.org/10.1016/j.jcat.2019.05.017. (2023) 3273, https://doi.org/10.1038/s41467-023-38928-1.
+[21] L.F. Bobadilla, J.L. Santos, S. Ivanova, J.A. Odriozola, A. Urakawa, Unravelling the [31] J. Huang, Y. Yang, X. Liang, B. Chen, Y. Shen, Y. Chen, J. Yang, Y. Yu, F. Huang,
+role of oxygen vacancies in the mechanism of the reverse water–gas shift reaction H. He, et al., Highly selective electroreduction of CO2 to CH4 on cu–Pd alloy
+by operando DRIFTS and ultraviolet–visible spectroscopy, ACS Catal. 8 (8) (2018) catalyst: the role of palladium-adsorbed hydrogen species and blocking effect, Adv.
+7455–7467, https://doi.org/10.1021/acscatal.8b02121. Sci. 12 (19) (2025) 2417247, https://doi.org/10.1002/advs.202417247.
+[22] G.R. Lee, K. Song, D. Hong, J. An, Y. Roh, M. Kim, D. Kim, Y.S. Jung, J.Y. Park, [32] H.-W. Chang, T. Yang, C. Yan, P.-H. Chiu, C.-Y. Wu, H.-W. Yen, D. Bhalothia, K.-
+Unraveling oxygen vacancy-driven catalytic selectivity and hot electron generation W. Wang, P.-C. Chen, T.-Y. Chen, Oxidized Ti Single Atoms and Co₃O₄ with
+on heterointerfaces using nanostructured platform, Nat. Commun. 16 (1) (2025) Abundant Oxygen Vacancies Collaborating with Adjacent Pd Sites for an Efficient
+2909, https://doi.org/10.1038/s41467-025-57946-9. and Stable Oxygen Reduction Reaction, Adv. Sci. n/a (n/a) (2025) 2417789,
+[23] Z. Xiao, H. Zhang, X. Tan, F. Ye, Y. Zhang, J. Gu, J. Li, K. Sun, S. Zhang, J.-J. Zou, et https://doi.org/10.1002/advs.202417789.
+al., Comprehensive insight into external field-driven CO2 reduction to CO: recent [33] M. Yamaoka, K. Tomozawa, K. Sumiyoshi, T. Ueda, S. Ogo, Efficient reverse water
+progress and future prospects, Adv. Energy Mater. 15 (19) (2025) 2500988, gas shift reaction at low temperatures over an iron supported catalyst under an
+https://doi.org/10.1002/aenm.202500988. electric field, Sci. Rep. 14 (1) (2024) 10216, https://doi.org/10.1038/s41598-024-
+[24] Z. Xiao, C. Zhang, J. Gu, E. Yuan, G. Li, J.-J. Zou, D. Wang, Designing Ni-in 61017-2.
+intermetallic alloy compounds for high activity and selectivity in low-temperature [34] Q. Qin, H. Suo, L. Chen, Y.X. Wang, J.Z. Wang, H.K. Liu, S.X. Dou, M. Lao, W.
+RWGS reaction, Chem. Eng. J. 507 (2025) 160529, https://doi.org/10.1016/j. H. Lai, Emerging cu-based tandem catalytic systems for CO2 electroreduction to
+cej.2025.160529. multi-carbon products, Adv. Mater. Interfaces 11 (13) (2024), https://doi.org/
+[25] Z. Xiao, L. Zhang, X. Tan, K. Sun, J. Li, L. Pan, J.-J. Zou, G. Li, D. Wang, Advances 10.1002/admi.202301049.
+in oxygen defect-mediated Photothermal catalytic CO2 hydrogenation reduction, [35] C. Yan, C.-H. Wang, M. Lin, D. Bhalothia, S.-S. Yang, G.-J. Fan, J.-L. Wang, T.-
+Adv. Funct. Mater. 35 (29) (2025) 2500339, https://doi.org/10.1002/ S. Chan, Y.-l. Wang, X. Tu, et al., Local synergetic collaboration between Pd and
+adfm.202500339. local tetrahedral symmetric Ni oxide enables ultra-high-performance CO2 thermal
+[26] C. Zhang, Z. Xiao, H. Zhang, X. Tan, J. Gu, F. Ye, E. Yuan, G. Li, J.-J. Zou, D. Wang, methanation, J. Mater. Chem. A 8 (25) (2020) 12744–12756, https://doi.org/
+Gallium-mediated switching in product selectivity for CO2 hydrogenation over Ni/ 10.1039/D0TA02957B.
+CeO2 catalysts, Sep. Purif. Technol. 358 (2025) 130388, https://doi.org/10.1016/ [36] H.-J. Liu, C.-Y. Chiang, Y.-S. Wu, L.-R. Lin, Y.-C. Ye, Y.-H. Huang, J.-L. Tsai, Y.-
+j.seppur.2024.130388. C. Lai, R. Munprom, Breaking the relation between activity and stability of the
+[27] Y. Jia, H.-S. Hsu, W.-C. Huang, D.-W. Lee, S.-W. Lee, T.-Y. Chen, L. Zhou, J.- oxygen-evolution reaction by highly doping Ru in wide-band-gap SrTiO3 as
+H. Wang, K.-W. Wang, S. Dai, Probing the roles of indium oxides on copper Electrocatalyst, ACS Catal. 12 (10) (2022) 6132–6142, https://doi.org/10.1021/
+catalysts for enhanced selectivity during CO2-to-CO electrochemical reduction, acscatal.1c05539.
+Nano Lett. 23 (6) (2023) 2262–2268, https://doi.org/10.1021/acs. [37] Y.-C. Huang, C. Yan, Y.-L. Lai, C.-S. Wu, T.-Y. Chen, Atomic CoOx-assisted CO2
+nanolett.2c04925. methanation performance of TiO2 supported Ni(OH)₂ nanolayer, J. Alloys Compd.
+[28] A. Beniwal, D. Bhalothia, Y.-R. Chen, J.-C. Kao, C. Yan, N. Hiraoka, H. Ishii, 1037 (2025) 182468, https://doi.org/10.1016/j.jallcom.2025.182468.
+M. Cheng, Y.-C. Lo, X. Tu, et al., Incorporation of atomic Fe-oxide triggers a [38] C. Di Valentin, G. Pacchioni, A. Selloni, Electronic structure of defect states in
+quantum leap in the CO2 methanation performance of Ni-hydroxide, Chem. Eng. J. hydroxylated and reduced rutile TiO2 (110) surfaces, Phys. Rev. Lett. 97 (16)
+493 (2024) 152834, https://doi.org/10.1016/j.cej.2024.152834. (2006) 166803, https://doi.org/10.1103/PhysRevLett.97.166803.
+[29] F. Shi, L. Xiao, Z. Zhou, X. Zhao, Y. Liu, J. Mao, J. Qin, Y. Deng, J. Yang, [39] Z. Bian, S. Das, M.H. Wai, P. Hongmanorom, S. Kawi, A review on bimetallic
+Accelerating the transformation of active β-NiOOH on NiFe layered double nickel-based catalysts for CO2 reforming of methane, ChemPhysChem 18 (22)
+hydroxide via cation–anion collaborative coordination for alkaline water oxidation (2017) 3117–3134, https://doi.org/10.1002/cphc.201700529.
+at high current densities, Adv. Funct. Mater. (2025), https://doi.org/10.1002/ [40] S.O. Akpasi, Y.M. Isa, T.P. Mahlangu, S.L. Kiambi, P.T. Ngema, Molybdenum-
+adfm.202501070. promoted nickel catalysts for CO2 methanation: a critical review and informetric
+perspective, Discov. Chem. Eng. 5 (1) (2025) 4, https://doi.org/10.1007/s43938-
+025-00076-x.
+16

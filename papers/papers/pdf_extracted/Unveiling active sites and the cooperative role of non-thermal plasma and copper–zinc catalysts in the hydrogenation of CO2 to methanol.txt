@@ -1,0 +1,1632 @@
+nature catalysis
+Article https://doi.org/10.1038/s41929-025-01477-5
+Unveiling active sites and the cooperative
+role of non-thermal plasma and copper–zinc
+catalysts in the hydrogenation of CO
+2
+to methanol
+Received: 2 September 2024 A list of authors and their affiliations appears at the end of the paper
+Accepted: 18 December 2025
+Methanol synthesis via non-thermal plasma (NTP) catalytic CO
+2
+Published online: 13 February 2026
+hydrogenation provides a sustainable approach to chemical and fuel
+Check for updates production with potential in carbon emissions reduction. However, the
+underlying mechanisms remain unclear. Here we evaluate the mechanism
+of NTP-catalytic CO hydrogenation over Cu–Zn/ZSM-5 through operando
+2
+X-ray absorption spectroscopy, diffuse reflectance infrared Fourier
+transform spectroscopy and in situ X-ray pair distribution function. We
+found that Zn enhances Cu dispersion and reducibility, as well as forming
+active Cu/ZnO interfacial sites. Beyond the conventional formate pathway
+on metallic Cu, these interfaces enable an additional CO hydrogenation
+route, enhancing methanol yield. NTP also promotes gas-phase CO
+2
+dissociation to CO, bypassing the reverse water–gas shift step required in
+thermal catalysis. No Cu/Zn alloy formation was observed, underscoring
+the importance of metallic Cu and Cu/ZnO interfaces under NTP conditions.
+Furthermore, NTP stabilizes reduced Cu species, preventing re-oxidation
+and ensuring sustained catalytic activity. These findings advance the
+mechanistic understanding of NTP-assisted catalysis.
+Methanol synthesis via catalytic CO hydrogenation is a key option for (STY) of 1.0 mmol g−1 h−1 over a Cu/γ-AlO catalyst using a dielectric
+2 2 3
+sustainable chemical and fuel production via carbon cycling, possibly barrier discharge (DBD) reactor with the water-cooled electrode at
+containing the social and environmental impacts from CO emissions. room temperature operating at 10 W (ref. 6). Another research group
+2
+Given the inherent intermittency of renewable energy sources, dis- demonstrated a 0.14 mmol g−1 h−1 methanol STY using a MnOx/ZrO
+2
+tributed technologies powered by renewable electricity are needed to catalyst under NTP conditions operating at 5 W (ref. 7). Despite these
+ensure flexible operation and to reduce the cost associated with CO promising proof-of-concept reports, little is known about the under-
+2
+capture, transportation and storage1–3. Compared with conventional lying mechanisms for methanol formation under NTP conditions, for
+thermal-catalytic CO hydrogenation to methanol (normally operated example, the interplay between NTP and the active sites or the evolution
+2
+at 220–300 °C and 50–150 bar), electrified non-thermal plasma (NTP) of catalyst structure (for example, the chemical state and alloy forma-
+catalysis enables methanol synthesis under milder conditions (for tion) due to the NTP discharge. Recently, using the density functional
+example, atmospheric pressure) with a short induction time due to theory method, the CO hydrogenation over a Cu/γ-AlO catalyst for
+2 2 3
+rapid activation within the gas discharge4,5, and is amenable to green methanol synthesis under plasma conditions was studied examining
+methanol production using sustainable electricity and green hydro- the individual energy barriers for different pathways and proposed
+gen. For example, one study reported a methanol space–time yield interfacial active sites between Cu and γ-AlO responsible for activation
+2 3
+e-mail: shanshan.xu@manchester.ac.uk; xiaolei.fan@manchester.ac.uk; andrew.beale@ucl.ac.uk; c.hardacre@manchester.ac.uk
+Nature Catalysis | Volume 9 | February 2026 | 134–147 134
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+of CO and stabilization of intermediates8. Similarly, density functional
+2 100 theory calculations on the Ni–Co/AlO catalyst in one study revealed
+2 3
+that the metallic Ni–Co interface was the active site for CO adsorption 90
+2 and hydrogenation9. 80
+NTP catalysis is a complex combination of chemical and physical 70
+phenomena including, not exhaustively, ionization or activation of 60
+molecules, species transport in different phases, adsorption and des-
+50
+orption, species formation and dissociation via surface and gas-phase
+reactions. Therefore, in addition to modelling approaches, the applica- 40
+tions of in situ and operando characterization techniques are indispen- 30
+sable to obtain the mechanistic information of various phenomena in 20
+NTP-catalytic systems, which allows rational design and optimization
+10
+of bespoke catalytic materials and NTP-catalytic systems. This was
+0
+e p o x a p e t e h m r w a p n a l d y if s o ie d d d u i b f r f i y u n r s g e e t c r h e e e n f N l t e r T c e P t l a e -c n v a a c t n e a t i l n s y t f t u r ic a d r m i e e e d s t o ( h I f R a s n ) u F a r o t f i a u o c r n e i e o r r e f t a C r c O a t n i 2 o s u n f s o s in r a m g n i d s n p r s e e i a t c u c t t r a i o n o s d n - NTP o nly C Z A Z S M-5 2 C u 2 C u1 Z n 2 C u2 Z n 2 C u 4 Z n 2 Z n 2 C u + 2 Z n
+copy (DRIFTS)10,11, and also by the evidence of plasma-induced heating
+of Pd nanoparticles (NPs) in NTP-catalytic CH oxidation by in situ X-ray
+4
+absorption fine structure (XAFS) measurements12.
+In this work, targeting methanol synthesis under mild conditions,
+we have developed a series of copper–zinc catalysts supported on
+ZSM-5 zeolite for NTP-catalytic CO hydrogenation. The activity data
+2
+show that the combination of Cu and Zn under the NTP conditions
+delivers a catalytic performance that is greater than that of either ele-
+ment alone, achieving a methanol selectivity of ~37.4% and methanol
+STY of ~5.1 mmol g−1 h−1. Extensive characterization including operando
+X-ray absorption spectroscopy (XAS), in situ X-ray pair distribution
+function (XPDF) and operando DRIFTS confirm the role of Zn addition
+in modifying the Cu phase and both metallic Cu and the Cu/ZnO inter-
+x
+facial sites contributed to the increased activity, promoting multiple
+reaction pathways to enhance methanol synthesis in the NTP catalysis.
+Operando XAS characterization of the NTP catalysis revealed the role of NTP in sustaining and regenerating the active state of Cu species for
+CO hydrogenation and the cooperative role of zinc species in hinder-
+2
+ing the re-oxidation of Cu. This work provides a deep understanding of
+NTP-catalytic CO hydrogenation regarding the identification of active
+2
+sites, the interplays between plasma, catalyst and surface reactions,
+and the reaction mechanism, serving as a guideline for developing
+mature NTP catalysis technology for potential practical adoptions.
+Results
+Cu/Zn promoted methanol synthesis in NTP-catalytic
+CO hydrogenation
+2
+Multicomponent copper/zinc oxide/alumina (CZA; Cu/ZnO/AlO)
+2 3 catalysts are widely used in industry in thermal-catalytic methanol
+synthesis (using CO + H + CO as the reaction feed), where the Cu and
+2 2
+Zn cooperation enhances the methanol formation13,14. However, the
+commercial CZA catalyst (by Alfa Aesar) achieved a notably low CO
+2
+conversion of ~2.9% under the NTP conditions, possibly due to its low
+surface micro-discharge15, necessitating a redesign of the catalysts
+specifically for NTP-catalytic conditions. Herein, a series of bimetallic
+Cu and Zn on ZSM-5 catalysts were prepared by wet impregnation. The
+Cu was kept constant at 2 wt% loading in all the synthesized catalysts
+and the Zn loading was varied. The bimetallic catalysts are denoted as
+2CuxZn (where x is the theoretical Zn wt% of 1, 2 or 4). ZSM-5 was used
+as the catalyst support due to its ability to promote the chemistry in
+plasma discharge (Fig. 1a). The 2 wt% monometallic catalysts (2Cu
+and 2Zn) were also synthesized as control specimens using the same
+method, and the relevant characterizations of these catalysts (including
+the bare ZSM-5 support) are presented in Table 1, Supplementary Figs. 1
+and 2 and Supplementary Tables 1 and 2. These data show that metal
+incorporation did not substantially affect the physical properties of of 15–20 °C (Supplementary Fig. 3). All the supported metal catalysts
+the ZSM-5 system (for example, MFI-topology, surface area and pore underwent a reductive pretreatment at 400 °C before the catalytic test-
+volume). NTP-catalytic CO hydrogenation was performed in a bespoke ing, with the optimal reduction temperature based on the preliminary
+2
+DBD reactor with oil coolant to maintain a constant system temperature activity data (Supplementary Fig. 4). Figure 1 shows that gas discharge
+Nature Catalysis | Volume 9 | February 2026 | 134–147 135
+)%(
+ytivitceles
+tcudorP
+20
+CH CO CHOH 4 3
+18
+16
+14
+12
+10
+8
+6
+4
+2
+Catalysts
+CO2
+conversion
+(%)
+8
+7
+6
+5
+4
+3
+2
+1
+0
+Z S M-5 2 C u 2 C u1 Z n 2 C u2 Z n 2 C u 4 Z n 2 Z n C u + 2 Z n
+2
+)1–h
+1–
+g
+lomm(
+YTS
+tac
+lonahtem
+a
+b
+CHOH STY
+3
+Catalysts
+c
+100 20
+CO conversion CO selectivity
+2 90 18
+CH selectivity CHOH selectivity
+4 3
+80 16
+70 14
+60 12
+50 10
+40 8
+30 6
+20 4
+10 2
+0 0
+0 4 8 12 16 20 24 28 32 36 40
+Time on stream (h)
+dna
+noisrevnoc
+OC 2
+)%(
+ytivitceles
+HOHC/OC
+3
+CH4
+selectivity
+(%)
+Fig. 1 | Catalytic performance of the 2CuxZn catalysts in NTP-catalytic
+CO hydrogenation. a, CO conversion and product selectivity for control
+2 2
+systems (shaded in pink) and the 2CuxZn catalysts under NTP conditions.
+b, Methanol STY of the selected catalysts from a (average values were calculated
+from measurements performed in triplicate; the error bars represent the
+standard deviation). c, Longevity test of 2Cu2Zn in the NTP-catalytic CO
+2
+hydrogenation. Experimental conditions: NTP at 14 W; gas feed 25%CO/75%H,
+2 2
+total flow rate 40 ml min−1.
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+Table 1 | Catalyst performance and the nature of Cu active sites in the 2CuxZn catalysts
+Catalyst Methanol STY Cu/ZnO particle Cu dispersion (%)a Cu+–CO Peak (%) Percentage Cu(0) after
+(mmol g−1 h−1) size (nm) (%, Cu/ZnO interface) (300–310 °C, H-TPR) reduction (XANESb)
+2
+2Cu 1.41 4.7 ± 1.2 10.8 0 14.4 51 ± 2
+2Cu1Zn 2.98 3.3 ± 0.8 25.5 35.5 31.4 59 ± 2
+2Cu2Zn 5.11 3.2 ± 0.7 26.4 62.7 50.4 64 ± 2
+2Cu4Zn 3.22 3.0 ± 0.8 27.5 71.6 38.8 51 ± 2
+aDispersion of Cu calculated by N2O-chemsorption (Supplementary Fig. 16). bCalculated by linear combination fitting of the Cu K-edge XANES after in situ H2 reduction (400 °C, 30 min),
+remaining fraction mixture of Cu(I) and Cu(II).
+itself (that is, NTP only, without a catalyst) encouraged CO dissociation, dark-field–scanning transmission electron microscopy (HAADF–STEM)
+2
+resulting in a CO conversion of ~8.0% and forming CO together with a (Supplementary Fig. 10). Hence, the comparison demonstrates that
+2
+small amount of CH (<2%). When the bare ZSM-5 support was packed NTP catalysis is beneficial to promote CO conversion and metha-
+4 2
+in the discharge zone, a selectivity to methanol of ~5.3% was achieved, nol formation, as well as alleviating catalyst deactivation under
+possibly due to the reaction between the surface carbonates (via CO mild conditions compared with the thermal-catalytic counterparts
+2
+adsorption) and NTP activated hydrogen species in the gas discharge16. (Supplementary Table 5).
+The 2Zn catalyst was found to have a higher methanol selectivity of Further, temperature dependence of the NTP-catalytic system
+~10.3% than bare ZSM-5 support, suggesting that the oxygen vacancy was assessed as well using the 2Cu and 2Cu2Zn catalyst, as shown
+from ZnO might promote methanol formation by promoting CO acti- in Supplementary Fig. 11. For both catalysts, the CO conversion
+2 2
+vations to form intermediates (for example, formate)17–19, whereas the increased continuously by increasing the temperature of the plasma
+2Cu catalyst improved the CO conversion to ~12.2% and methanol reactor, showing the beneficial effect of increasing temperature
+2
+selectivity to ~12.9%. on improving CO activation under NTP conditions. However, the
+2
+In comparison, combining Cu and Zn resulted in a decrease in methanol selectivity decreased with an increase in temperature,
+CO selectivity and a concomitant increase in the methanol selectivity especially >80 °C, as shown in Supplementary Fig. 11. The measured
+(Fig. 1a,b and Supplementary Figs. 5–7) for Zn loadings up to 2 wt% decrease in methanol selectivity albeit high CO conversions might
+2
+(2Cu2Zn). This shows a strong positive correlation between the Zn load- be attributed to the possible methanol thermal decomposition and
+ing and methanol selectivity (Supplementary Fig. 5). Similar benefits thermodynamic limitation21,22.
+were found for the CO conversion and methanol STY with the 2Cu2Zn
+2
+catalyst having the best activity (methanol STY of ~5.1 mmol g−1 h−1) Role of Zn in modifying the reducibility of bimetallic
+and methanol selectivity (~37.4%) in the NTP catalysis operated at Cu/Zn catalysts
+14 W (Fig. 1a,b). The synergy observed between Cu and Zn was further CO hydrogenation to methanol is a structure-sensitive reaction using
+2
+evidenced by comparing with the control system of a physical mixture bimetallic Cu/Zn catalysts under conventional thermal conditions.
+of the 2Cu and 2Zn catalysts (that is, 2Cu + 2Zn), which produced nota- Therein, the nature of the active site is still under debate with two main
+bly less methanol (STY ~1.7 mmol g−1 h−1) than the 2Cu2Zn system with active structures proposed: Cu/Zn alloying13,14 and the interface sites
+identical metal content (Fig. 1a,b). Further increasing Zn loading to between metallic Cu and ZnO23. Relevant mechanistic origins of active
+4 wt% (that is, 2Cu4Zn) led to a lower CO conversion (~14.1%), methanol sites for methanol synthesis are limited for NTP-catalytic systems,
+2
+selectivity (~25.5%) and methanol STY (~3.2 mmol g−1 h−1) compared with especially for bimetallic catalysts. To investigate this, the as-prepared
+the 2Cu2Zn catalyst. It is worth noting that the catalytic activity and catalysts (after H treatment at 400 °C) were characterized to under-
+2
+selectivity trends observed between the catalysts were independent stand the role of Zn in the catalysts under investigation. HAADF–
+of the discharge power (11.5–16 W, Supplementary Fig. 6), suggest- STEM and energy-dispersive X-ray (EDX) spectroscopy (Fig. 2a,b and
+ing the necessity of designing the catalyst with intrinsic high activity Supplementary Figs. 12–15) show that Zn addition resulted in the for-
+under the NTP conditions. The best performing catalyst, 2Cu2Zn, also mation of smaller supported NPs, for example, 3–4 nm for 2CuxZn
+showed excellent stability under NTP conditions, maintaining CO versus 5–6 nm for 2Cu, which is also consistent with the increase in
+2
+conversions of ~14.5% and methanol selectivity slightly decreasing from the calculated Cu dispersion (by NO chemisorption) shown in Table 1
+2
+~35.7% to ~32.1% over 41 hours on stream (Fig. 1c), which is associated and Supplementary Fig. 16. For the monometallic 2Zn, the electron
+with the mild NTP condition reducing the production of coke and/or microscopy (Supplementary Fig. 17) shows the uniform distribution
+sintering of the catalyst (as indicated by temperature-programmed of small ZnO clusters on ZSM-5 (rather than large aggregates). After
+oxidation and thermogravimetric analysis of the spent catalyst in co-impregnation of the Cu and Zn, the EDX maps in Fig. 2a–b and
+Supplementary Fig. 8)20. Supplementary Figs. 13–15 show that species overlap (as indicated
+For comparison, the 2Cu, 2CuxZn and 2Zn catalysts were by the blue dashed rectangles in Fig. 2a,b), which suggest that Zn spe-
+assessed for CO hydrogenation under thermal conditions, as cies closely interact with the Cu and that NPs observed are bimetallic.
+2
+shown in Supplementary Fig. 9 and Supplementary Table 4. Low It should be noted that the supported Zn species cannot be reduced
+temperatures at 50 °C and 100 °C could not activate CO hydrogen- at 400 °C, as evidenced by the H temperature-programmed reduc-
+2 2
+ation thermally, thus no CO conversion and methanol formation tion (H-TPR) data in Fig. 2c, suggesting that the NPs observed contain
+2 2
+(Supplementary Table 4). At 300 °C, 2Cu and 2CuxZn showed similar interfacial Cu/ZnO sites in the 2CuxZn catalysts. Furthermore, after
+CO conversions of 3.2–4.0%, whereas 2Zn showed a notably low CO 42 hours on stream, these NPs, in 2Cu2Zn, did not substantially change
+2 2
+conversion of ~0.3% (Supplementary Fig. 9a). For 2Cu4Zn, its methanol in size with all found to be ~3.7 nm (Supplementary Fig. 18), demon-
+selectivity dropped to ~2.5%, showing that Zn addition did not promote strating that NTP activation can reduce metal sintering compared with
+methanol formation under thermal conditions. In addition, stability thermal processes24,25. The H-TPR shows that Zn addition affected the
+2
+test was performed using 2Cu2Zn at 300 °C, and catalyst deactiva- reducibility of Cu species. For example, the monometallic 2Cu (Fig. 2c)
+tion with CO conversion decreased from 3.4% to 1.2% in the initial presents two main peaks at ~300 °C and ~345 °C, corresponding to the
+2
+5 hours was found (Supplementary Fig. 9b), which is associated with reduction of small and large CuO NPs, respectively26. For bimetallic
+metal sintering as evidenced by the postreaction high-angle annular 2CuxZn catalysts, the addition of Zn (up to 2 wt% Zn) promotes the
+Nature Catalysis | Volume 9 | February 2026 | 134–147 136
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+345 300
+2Cu
+302
+332
+301
+335
+2Cu2Zn
+356
+2Cu4Zn
+2Zn
+200 300 400 500
+reducibility of catalysts, as evidenced by the increase in the peak inten- the as-synthesized 2Cu and 2CuxZn resembled CuO (Fig. 2d). Fitting
+sity at ~300 °C relative to that of the peak at the higher temperature the Cu K-edge extended X-ray absorption fine structure (EXAFS) data
+(Supplementary Table 6) and the latter reduction peak shifting from showed a first shell Cu–O component at 1.93 Å and a Cu–Cu component
+~345 °C to 332–335 °C. This can be ascribed to highly dispersed Cu and/ at 2.96 Å (Supplementary Fig. 19 and Supplementary Table 7), in good
+or Cu/ZnO interactions (where Zn acted as the electronic promoter)26. agreement with the structure of CuO27–29. After reduction, the X-ray
+These findings indicate that the addition of Zn to the catalyst promotes absorption near edge structure (XANES) spectra of all Cu-based cata-
+Cu dispersion, enhances the Cu reducibility and forms Cu/ZnO interfa- lysts shifted to lower energies, signifying a partial reduction of the Cu
+cial sites, which enhances the methanol formation (Table 1). However, (Fig. 2d). In line with the H-TPR data, the addition of Zn increased the
+2
+as noted with the activity data, there is an optimum loading of Zn. The Cu reducibility up to 2 wt% Zn (that is, 2Cu < 2Cu1Zn < 2Cu2Zn) with the
+H-TPR shows that at 4 wt% Zn, the Cu may result in more extensive decreasing effect for 2Cu4Zn (Table 1). From the linear combination
+2
+interactions between Cu and ZnO species together with the formation fitting (Supplementary Fig. 19), the largest fraction of Cu0 fraction was
+of aggregated low-activity ZnO NPs (Supplementary Fig. 15), leading to found in the 2Cu2Zn catalyst (Table 1), which also showed the high-
+a higher reduction temperature (shifted to 309 °C and 356 °C, Fig. 2c) est coordination number in the first shell when fitting the EXAFS to
+and diminished methanol yield (Fig. 1). metallic Cu; for example, the Cu–Cu coordination number was 3.59
+for 2Cu versus 5.08 for 2Cu2Zn (Supplementary Table 7). Moreover, as
+The active sites responsible for methanol synthesis in well as a Cu–Cu path at 2.54 Å due to metallic copper, all the H treated
+2
+NTP-catalytic CO hydrogenation samples require a Cu–O path to achieve a good fit, confirming some
+2
+The variation in the Cu and/or Zn environments in the 2Cu and 2CuxZn oxidic character remains. The distance of the Cu–O path (1.85 Å) is
+catalysts following thermal reduction by H was probed by XAS. Cu in closer to that found in CuO than in CuO, although the residual oxidized
+2 2
+Nature Catalysis | Volume 9 | February 2026 | 134–147 137
+).u.a(
+noitpmusnoc
+H 2
+c d e
+2Cu1Zn
+309
+8,960 8,980 9,000 9,020 9,040
+Temperature (°C)
+noitprosba
+dezilamroN
+Cu-XANES 2Cu 2,110
+2Cu
+2Cu1Zn
+2Cu2Zn
+2Cu4Zn 2Cu2Zn
+CuO Cu0
+2Cu4Zn
+2Zn
+2,160 2,130 2,100 2,070
+Energy (eV)
+).u.a(
+ecnabrosbA
+HAADF a CuZn Cu Zn
+5 nm 5 nm 5 nm 5 nm
+HAADF b CuZn Cu Zn
+5 nm 5 nm 5 nm 5 nm
+2,130
+2Cu1Zn
+Wavenumber (cm–1)
+Fig. 2 | Structural and spectroscopic characterization of 2CuxZn catalysts. 2CuxZn and 2Zn catalysts. d, XANES spectra of 2Cu, 2Cu1Zn, 2Cu2Zn and 2Cu4Zn
+a, HAADF–STEM micrographs and corresponding EDX elemental maps of the before (lighter colours: green, red, blue and purple, respectively) and after (the
+2Cu1Zn catalyst after H reduction at 400 °C. b, HAADF–STEM micrographs and corresponding darker colours) H treatment, compared with metallic Cu foil
+2 2
+corresponding EDX maps of the 2Cu2Zn catalyst after Hreduction at 400 °C (black) and Cu–O (orange). e, In situ CO-DRIFTS spectra of the H treated 2Cu,
+2 2
+(blue dashed rectangles highlight Cu/ZnO interactions). c, H-TPR of the 2Cu, 2CuxZn and 2Zn catalysts at room temperature.
+2
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+Cu components are likely to be a mixture of Cu+ and Cu2+. Please see with the activity data (Fig. 1). On ignition of the NTP, the Cu K-edge
+Supplementary Note 1 for further discussion on the difficulties of dif- XAS spectra for both the 2Cu and 2Cu2Zn catalysts show that
+ferentiating the two in partially reduced Cu samples. the Cu is more reduced compared with when the NTP was extin-
+In contrast with the Cu K-edge data, the Zn K-edge XANES for the guished. This state closely resembled metallic Cu, especially at
+2CuxZn and 2Zn catalysts showed little change on reduction with all sys- the higher applied voltages (Fig. 3 and Supplementary Figs. 31 and
+tems resembling Zn2+ (Supplementary Fig. 20). The observed Zn K-edge 32) with a decrease in the contribution from the Cu–O path in the
+data did not map precisely to either the ZnO or Zn(II) hydrate reference radial distribution function (Supplementary Tables 11 and 12). This
+materials, although shared some, albeit very muted, features with the is further evidenced by the EXAFS (Supplementary Figs. 31a, 32a
+ZnO. The lack of features is presumed to result from the absence of and 34) and XANES (Supplementary Figs. 31b and 32b) data. Compar-
+long-range ordering in the zinc oxide species, suggesting very small ing the 2Cu and 2Cu2Zn catalysts under NTP conditions, the EXAFS
+clusters of oxygen-coordinated zinc cations rather than a crystalline for the 2Cu2Zn at 11 kV could be fitted without a Cu–O path (Fig. 3b
+zinc oxide species. On increasing the Zn loading from 2% to 4%, Zn was and Supplementary Table 12) while some Cu oxide was always found
+found to more closely resemble the structure of ZnO from the Zn–Zn in 2Cu, further highlighting the improved reducibility of 2Cu2Zn
+and Zn–O coordination numbers, indicating some level of ZnO aggrega- over 2Cu. As found with the thermal reduction of the catalysts, the
+tion, in line with the HAADF–STEM. Indeed, only in the 4 wt% Zn catalyst Zn environment showed little change irrespective of the reaction con-
+were reflections of ZnO observed, highlighting the high dispersion ditions remaining as an oxygen-coordinated Zn2+ species (Fig. 3c,d,
+at lower concentrations with agglomeration occurring from 4 wt% Supplementary Figs. 33–36 and Supplementary Tables 13 and 14). The
+(Supplementary Figs. 1 and 2 and Supplementary Table 1). Fitting the above findings showed that (1) during the NTP catalysis the plasma
+EXAFS data (Supplementary Table 8) and the wavelet transformation reduces the Cu species further and sustains the predominantly
+EXAFS oscillations (Supplementary Figs. 21 and 22) confirmed the Zn reduced Cu state regardless of the presence of Zn, and (2) the NTP
+has only oxygen in the first shell, with no features consistent with a does not affect the Zn environment and it remains in the Zn2+ form
+close Cu–Zn or Zn–Zn interaction. Therefore, Cu/Zn alloy formation under all conditions.
+is thought to be unlikely after H treatment for any of the bimetallic During thermal catalysis, it has been observed that CO disso-
+2 2
+samples. This was further confirmed by in situ XPDF during thermal ciation and formed HO can oxidize or sinter the active sites causing
+2
+reduction (Supplementary Note 2). The contributions from Zn con- deactivation24,33,34; however, little deactivation was observed during
+taining species were fit using a hexagonal (wurtzite) ZnO phase for the NTP catalysis (Fig. 1c). To examine the role of CO dissociation
+2
+the 2Cu2Zn, 2Cu4Zn and 2Zn catalysts before and after H reduction under NTP conditions, transient XAS experiments, in which the gas
+2
+(Supplementary Table 9 and Supplementary Figs. 23–27). This phase feed was cycled between a CO/Ar feed (labelled as the CO cycle)
+2 2
+was identified by powder X-ray diffraction in 2Cu4Zn and is, there- and a CO/H/Ar feed (H:CO = 3; labelled as the H cycle), were per-
+2 2 2 2 2
+fore, an appropriate model. For lower-loaded samples, where XAFS formed. At 10 kV, on switching from the H cycle to the CO cycle,
+2 2
+indicates Zn is more cationic in nature, coordinated to oxygen but the Cu species in both 2Cu and 2Cu2Zn systems become oxidized
+without long-range ordering, this model can still be used to confirm (Supplementary Figs. 39a and 40a), due to the production of oxidiz-
+the presence of Zn–O atomic pairs. ing species (for example O* species and O) from NTP-induced CO
+2 2
+In situ DRIFTS of CO adsorption on the 2Cu, 2CuxZn and 2Zn dissociation11,35 (Supplementary Figs. 37 and 38). Switching back to
+catalysts following the 400 °C H treatment was conducted at 25 °C the H cycle reversed this change (Supplementary Figs. 39 and 40).
+2 2
+to examine the surface sites present. As shown in Fig. 2e, 2Zn did not Moreover, continuously alternating between the H and CO cycle
+2 2
+adsorb CO, while 2Cu exhibited a broad band at ~2,110 cm−1, corre- resulted in repeatable XAS data over seven cycles, demonstrating
+sponding to CO adsorption on Cu0 (refs. 30,31). Comparatively, the the resilience of both catalyst systems (Supplementary Figs. 39
+2CuxZn catalysts showed stronger IR bands following CO adsorption, and 40). For 2Cu, there was a subtle change after the first cycle, which is
+which were deconvoluted into two bands at 2,110 cm−1 and 2,130 cm−1 likely to be due to the initial system undergoing further reduction as a
+and assigned to linearly bound CO on Cu0 (Cu0–CO) and Cu+ (Cu+– result of the NTP (Supplementary Fig. 39). On changing to an oxidizing
+CO), respectively30. The higher wavenumber band at ~2,130 cm−1 environment (the CO cycle, cycle 3), the pre-edge of 2Cu shifts from
+2
+reflects the reduced back donation of electron density from metallic 8,978 eV to a higher energy level of 8,980 eV (Supplementary Fig. 39a),
+Cu to the antibonding 2π* orbital of CO, thus could be related to the indicating a small degree of oxidation. This is associated with a sharpen-
+Cu/ZnO interface, which is coordinatively or electronically unsatu- ing of the pre-edge feature at 8,981 eV, as seen in CuO, but to a lesser
+2
+rated due to the Cu–O–Zn interaction30,32. Supplementary Table 10 degree than found for the bulk material. In the reducing environment
+presents the percentage of Cu+–CO/(Cu0–CO + Cu+–CO), which is rep- (the H cycle, cycles 1–7), two features contributed to the white line at
+2
+resentative of the extent of the number of interfacial sites between Cu 8,993 eV and 9,003 eV, which are present to a lesser degree than found
+and ZnO, having the order: 2Cu4Zn (71.6%) > 2Cu2Zn (62.7%) > 2Cu1Zn for metallic Cu foil. However, in the CO cycle (cycles 1–7), these features
+2
+(35.5%) > 2Cu (0%). However, this order does not correlate with the are replaced by a single feature at 8,996 eV, again similar to the XANES
+activity data in Fig. 1 and methanol STY (Supplementary Fig. 28), of CuO. The same findings are also observed in the 2Cu2Zn system
+2
+indicating that both reduced and oxidized Cu (from the Cu/ZnO inter- (Supplementary Fig. 40). Therefore, NTP plays a role in sustaining and
+face) contribute to methanol formation and an appropriate balance regenerating the reduced state of Cu active sites for CO hydrogenation.
+2
+between the two types of active site is needed to maximize the overall A notable difference between the 2Cu and 2Cu2Zn systems was
+methanol formation. This balance is changed by the Zn loading and the relative rates of oxidation and reduction when exposed to the dif-
+is optimal at 2 wt% Zn. ferent gaseous environments under NTP conditions (Fig. 4). The XAS
+spectra were collected every 3 minutes and usually the three spectra
+Operando XAS study of the role of NTP and Cu/Zn synergy were averaged to create a single spectrum; however, examining each
+Under steady-state conditions (at 10 kV and 11 kV, corresponding individual spectrum introduces a temporal resolution to the analysis.
+to 3.0 W and 4.5 W, with the reaction feed of H/CO = 3 and Ar bal- Switching from the CO cycle to the H cycle, both the 2Cu and 2Cu2Zn
+2 2 2 2
+ance), a comparative operando XAS study of two selected cata- catalysts transform to a predominantly reduced Cu state within the
+lysts, 2Cu and 2Cu2Zn, was conducted (Supplementary Note 3). first 3 minutes, with little further variation over the subsequent 6 min-
+The mass spectrometry profiles (Supplementary Figs. 29 and 30) utes (Fig. 4a,b). In contrast, a difference in the time dependence of
+showed that the 2Cu2Zn was more active than 2Cu for methanol the XAS evolution was found on switching from H cycle to the CO
+2 2
+formation under the NTP-XAS conditions, which was consistent cycle, as shown in Fig. 4c,d. Following the switch, the 2Cu catalyst
+Nature Catalysis | Volume 9 | February 2026 | 134–147 138
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+1.6
+1.4
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+0 1 2 3 4 5 6
+started to be oxidized in the first 3 minutes and the spectra continued The mechanism for methanol synthesis under NTP conditions
+to change up to 6 minutes (Fig. 4c) when the oxidation was completed. Previously reported studies have proposed that methanol synthesis
+Conversely, for 2Cu2Zn, the initial predominantly reduced spectra from CO hydrogenation (under thermal activation) proceeds either
+2
+(H cycle 9 minutes; Fig. 4d) is similar to the first spectrum collected via CO produced from the reverse water–gas shift reaction (RWGS)
+2
+after 3 minutes under oxidizing CO conditions (CO cycle 3 minutes; followed by CO hydrogenation to methanol (the RWGS + CO-hydro
+2 2
+Fig. 4d), showing that 2Cu2Zn was oxidized more slowly than 2Cu. It pathway)38, or through direct CO hydrogenation to formate or
+2
+is only during the 6-minute scan (CO cycle 6 minutes; Fig. 4d) that the hydrocarboxyl intermediates, followed by further hydrogenation to
+2
+2Cu2Zn spectrum changes with no further change observed between methanol (the formate and hydrocarboxyl pathway, respectively)39,40.
+the 6-minute and 9-minute scans. The findings here show that the Herein, operando DRIFTS-MS experiments were conducted over 2Cu
+2Cu2Zn catalyst is more resistant to oxidation than the 2Cu catalyst. and 2Cu2Zn catalysts during NTP catalysis to elucidate the specific
+This may be correlated with the higher stability found for the bime- pathway(s) and the influence of the Cu/ZnO interface for methanol
+tallic system. Mass spectrometry data collected during the cycling formation (Supplementary Note 4). The mass spectrometry profile
+showed stable methanol formation over the 2Cu2Zn catalyst whereas (Supplementary Figs. 42 and 43) shows that 2Cu and 2Cu2Zn were inac-
+a decrease was observed for the 2Cu catalyst (Supplementary Figs. 37 tive for CO hydrogenation without NTP. However, on plasma ignition,
+2
+and 38). This resistance to re-oxidation of the 2CuxZn catalysts may there was an immediate appearance of CO, methanol and CH signals in
+4
+be due to the oxygen vacancy on ZnO phase that probably adsorb the mass spectrometry profiles, together with a decrease in CO signal.
+2
+relevant oxidative species (such as O and O*) preferentially from The corresponding DRIFTS spectra (band assignment for relevant sur-
+2
+gas discharge36,37. The presence of oxygen vacancy (on ZnO) is evi- face species is listed in Supplementary Table 15) show that on exposure
+denced by electron paramagnetic resonance (EPR) characterization to the reaction gas mixture (2%CO/6%H/Ar), both 2Cu and 2CuZn
+2 2
+(Supplementary Fig. 41), showing a prominent signal at g = 2.004 show the formation of bidentate carbonate due to CO adsorption on
+2
+(attributed to the unpaired electrons deeply trapped in oxygen vacan- the catalyst surface before plasma ignition (Supplementary Fig. 44)
+cies). The operando XAS study under NTP catalysis provide direct evi- and were similar with the ZSM-5 support41 (Supplementary Figs. 44
+dence of the synergy between NTP and Cu or Zn species, explaining the and 45). On plasma ignition over the 2Cu catalyst (Supplementary Fig. 46),
+good performance of 2Cu2Zn in methanol synthesis via NTP-catalytic weakly adsorbed CO species on Cu0 sites were observed (small peaks
+CO hydrogenation. at 2,117 cm−1 and 1,860 cm−1)30. In addition, the band intensity of the
+2
+Nature Catalysis | Volume 9 | February 2026 | 134–147 139
+)3–Å(
+|)R(χ|
+1.6
+2Cu 2Cu no plasma
+Cu edge 2Cu 10 kV 1.4
+2Cu 11 kV
+Cu foil 1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+0 1 2 3 4 5 6
+Radial distance (Å)
+)3–Å(
+|)R(χ|
+)3–Å(
+|)R(χ|
+2Cu2Zn 2Cu2Zn no plasma
+2Cu2Zn 10 kV Cu edge
+2Cu2Zn 11 kV
+Cu foil
+Radial distance (Å)
+1.6
+1.4
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+0 1 2 3 4 5 6
+)3–Å(
+|)R(χ|
+a b
+c d 1.6
+2Cu2Zn 2Cu2Zn prereduced 2Zn 2Zn prereduced
+Zn edge 2Cu2Zn reduced 1.4 Zn edge 2Zn reduced
+2Cu2Zn no plasma 2Zn no plasma
+2Cu2Zn 10 kV 1.2 2Zn 10 kV
+2Cu2Zn 11 kV 2Zn 11 kV
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+0 1 2 3 4 5 6
+Radial distance (Å)
+Radial distance (Å)
+Fig. 3 | Influence of applied voltage on local Cu and Zn environments during of 2Cu2Zn. d, Zn K-edge FT-EXAFS of 2Zn recorded under steady-state NTP
+CO hydrogenation. Fourier-transformed (FT)-EXAFS (R-space) spectra at the conditions. Experimental conditions: NTP at 10 kV and 11 kV (corresponding to
+2
+Cu and Zn K-edges recorded under steady-state NTP conditions. a, Cu K-edge 3.0 W and 4.4 W); gas feed 20%CO/60%H/Ar; total flow rate 20 ml min−1. |χ(R)| is
+2 2
+FT-EXAFS of 2Cu. b, Cu K-edge FT-EXAFS of 2Cu2Zn. c, Zn K-edge FT-EXAFS the magnitude of the Fourier transform.
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+8,970 8,980 8,990 9,000 9,010 9,020
+formate species (HCOO*) at 1,587 cm−1 and 1,405–1,440 cm−1 (refs. 42,43) support surface, for example, with methanol formation remaining con-
+gradually increased with reaction time (Supplementary Fig. 46b). Fur- stant, confirming that both species contribute to methanol formation
+ther, the evolution of surface species as a function of time showed that (Supplementary Fig. 48). When the NTP was extinguished (Fig. 5c,d),
+the formation rate of formate species is similar with the rate of metha- the band intensity of the CO species diminished quickly and the formate
+nol formation (Supplementary Fig. 47), confirming that formate species species decreased within 5 minutes of the change. In contrast, the band
+is the active intermediates. Once the plasma was extinguished, the for- at 1,691 cm−1 grew due to CO re-adsorption. Similarly, the transient
+2
+mate species disappeared within 5 minutes (Supplementary Fig. 46d). cycling experiments in which the feed was switched between H/CO/Ar
+2 2
+Hence, for the monometallic 2Cu catalyst, the formate pathway (on and H/Ar (Supplementary Fig. 49) showed the same dynamic of formyl
+2
+metallic Cu0 sites) is probably dominant for methanol synthesis under species and CO species, confirming the CO-hydro pathway (likely to be
+NTP conditions. associated with the Cu/ZnO sites) for the NTP catalysis over 2Cu2Zn
+Conversely, on plasma ignition (Fig. 5a,b), clear bands associ- (Fig. 6). In this case, the formate species showed a slower increase and/
+ated with CO adsorption on the 2Cu2Zn catalyst at 2,127 cm−1, 1,946– or decrease rate than the formyl species. Although the rates of change
+1,988 cm−1 and 1,856 cm−1 were observed (Fig. 5b), which may suggest are different, both species still changed with the cycling, which is con-
+that the interfacial Cu/ZnO sites can stabilize CO* intermediates38. As sistent with the proposed two routes to form methanol via the formyl
+also found over the 2Cu catalyst, formate species at 1,410−1,440 cm−1 and formate species44,45. Accordingly, the operando data above show
+and 1,576–1,603 cm−1 were observed over 2Cu2Zn (Fig. 5b). Along with that Zn incorporation encouraged additional pathways for methanol
+CO species, the bands at ~1,691 cm−1 on 2Cu2Zn decreased rapidly within formation under the NTP conditions compared with the cases using
+1 min of the plasma being ignited due to the reaction of bidentate 2Cu, explaining the improved selectivity and/or yield to methanol
+carbonates with active H species. Bands in this region then increased (Fig. 1a,b). The Cu/ZnO interface stabilized the adsorbed CO and its
+gradually with time, which is consistent with the formation of for- subsequent hydrogenation to methanol (via formyl intermediates,
+myl species (HCO*) formed via the hydrogenation of the strongly CO-hydro pathway) in addition to the formate pathway observed on
+adsorbed CO species on the Cu/ZnO sites. The time evolution of the the metallic Cu sites over the 2Cu catalyst (Fig. 6).
+surface species as a function of time over 2Cu2Zn showed that the According to the literature, strategies to improve thermal-catalytic
+increased rates of formyl and formate species were similar to that of performance typically involves enhancing water tolerance and CO
+2
+the methanol formation rate over the first 15 minutes. Thereafter, both adsorption by introducing basic sites and/or oxygen vacancies46,47,
+species continued to increase, probably due to the accumulation on the promoting H activation and spillover through incorporation of noble
+2
+Nature Catalysis | Volume 9 | February 2026 | 134–147 140
+)E(µ
+dezilamroN
+3rd CO cycle 9 min 2Cu2Zn reduction
+2
+3rd H cycle 3 min Cu XANES
+2
+3rd H cycle 6 min
+2
+3rd H cycle 9 min
+2
+8,985 8,990 8,995 9,000 9,005
+Energy (eV)
+)E(µ
+dezilamroN
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0 Energy (eV)
+8,970 8,980 8,990 9,000 9,010 9,020
+)E(µ
+dezilamroN
+3rd CO cycle 9 min 2Cu reduction
+2
+3rd H cycle 3 min Cu XANES
+2
+3rd H cycle 6 min
+2
+3rd H cycle 9 min
+2
+8,985 8,990 8,995 9,000 9,005
+Energy (eV)
+)E(µ
+dezilamroN
+Energy (eV)
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+8,970 8,980 8,990 9,000 9,010 9,020
+)E(µ
+dezilamroN
+2nd H cycle 9 min 2Cu oxidation
+2
+3rd CO cycle 3 min Cu XANES
+2
+3rd CO cycle 6 min
+2
+3rd CO cycle 9 min
+2
+8,985 8,990 8,995 9,000 9,005
+Energy (eV)
+)E(µ
+dezilamroN
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+Energy (eV) 0
+8,970 8,980 8,990 9,000 9,010 9,020
+)E(µ
+dezilamroN
+2nd H cycle 9 min 2Cu2Zn oxidation
+2
+3rd CO cycle 3 min Cu XANES
+2
+3rd CO cycle 6 min
+2
+3rd CO cycle 9 min
+2
+8,985 8,990 8,995 9,000 9,005
+Energy (eV)
+)E(µ
+dezilamroN
+a b
+c d
+Energy (eV)
+Fig. 4 | Time-resolved XANES spectra of 2Cu and 2Cu2Zn catalysts under (CO/Ar, CO cycle) at 10 kV NTP. Insets show the magnified region of the dashed
+2 2
+NTP conditions. a,b, 2Cu (a) and 2Cu2Zn (b) during the transition from a CO rectangles. Experimental conditions: NTP at 10 kV, 3.0 W; gas feed: 20%CO/Ar
+2 2
+atmosphere (CO/Ar, CO cycle) to the reaction condition (CO/H/Ar, H cycle) or 20%CO/60%H/Ar; total flow rate 20 ml min−1. μ(E) is the linear X-ray
+2 2 2 2 2 2 2
+at 10 kV NTP. c,d, 2Cu (c) and 2Cu2Zn (d) during the reverse transition from absorption coefficient.
+the reaction conditions (CO/H/Ar, H cycle) back to a CO atmosphere
+2 2 2 2
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+0.4
+1,691 1,203
+1,620
+15
+0.3
+10
+7
+0.2 5
+3
+2
+0.1
+1 1,270
+30 s
+0
+2,200 2,000 1,800 1,600 1,400 1,200 1,000
+metal promoters48, and increasing Cu dispersion or forming bimetal- excited CO) in methanol formation, which enables new reaction path-
+2
+lic interfaces or alloys that act as active sites49,50. For NTP catalysis, ways beyond those in thermal catalysis, and by operating at milder
+some design principles overlap (for example, strong CO adsorption conditions, which mitigates deactivation pathways such as Cu sintering
+2
+and high dispersion of active metals remain advantageous51), but the or oxidation. In addition, electric field effects and surface charging can
+key difference is that reactive species are not generated solely on the modulate CO adsorption by shifting antibonding orbitals towards the
+2
+heated catalyst surface. Instead, the plasma produces short-lived valence band, thereby stabilizing intermediates and lowering activa-
+intermediates in the gas phase (such as vibrationally excited CO, CO, tion barriers53. These features help explain why catalysts that are inef-
+2
+H and O) either through direct dissociation or secondary reactions fective under thermal conditions can exhibit superior performance in
+of excited species. These plasma-generated intermediates can par- plasma (Supplementary Fig. 9). Nonetheless, plasma-induced species
+ticipate directly in surface reactions via different pathways with lower are intrinsically short-lived (nanoseconds for electronically excited
+energy barriers (for example, Eley–Rideal pathways8). In particular, molecules and microseconds for radicals15) making their use highly
+plasma-produced CO and H atoms can adsorb on Cu-based catalysts, dependent on rapid transport to the catalyst surface before quench-
+enabling alternative CO-hydro pathways for methanol synthesis, as ing or gas-phase recombination15,54. This highlights the importance
+demonstrated in this work. of catalyst architecture: while zeolite-encapsulated Cu/ZnO cata-
+x
+NTP catalysis also benefits from the interplay between plasma lysts exhibit high methanol productivity under thermal conditions55,
+discharges and porous materials. Monte Carlo simulations show they perform poorly in plasma due to restricted access of reactive
+that micro-discharges near porous catalyst surfaces locally intensify plasma-induced species56,57. Moreover, plasma discharges cannot form
+the electric field, thereby increasing the density of plasma-induced in pores smaller than the Debye length (>2 μm)52, underscoring the need
+species52. This synergy contributes to higher activity and selec- for hierarchical mesopores or macropores to facilitate plasma–catalyst
+tivity by strengthening local electric fields within the packed synergy. Hence, whereas effective thermal catalysts are optimized
+ZSM-5-supported Cu catalyst to generate reactive species; by incorpo- for stable active sites, strong CO adsorption and efficient H activa-
+2 2
+rating plasma-produced gas-phase intermediates (CO, H, vibrationally tion, effective NTP catalysts must also possess hierarchical porosity
+Nature Catalysis | Volume 9 | February 2026 | 134–147 141
+ecnabrosbA
+3,699
+0.2 20 min
+15 min
+10 min
+7 min
+0.1 5 min
+3 min
+1 min
+0
+3,800 3,600 3,400 3,200 3,000 2,800
+Time NTP off 1,324
+2,127
+1,576
+1,856
+1,946
+Wavenumber (cm–1)
+ecnabrosbA
+0.4
+NTP on Time 1,320 1,27 1 1 ,203
+3,600–3,628 1,691 1,576 1,441 1,153
+2,127
+1,410
+0.3 1,988 1,856
+20
+15
+0.2 10
+7
+5
+0.1 3
+1
+0 min
+1,325
+0
+2,200 2,000 1,800 1,600 1,400 1,200 1,000
+Wavenumber (cm–1)
+ecnabrosbA
+NTP on Time
+1,946
+1,752 1,603
+1,622
+0
+Wavenumber (cm–1)
+3,600–3,628
+0.2
+15 min
+10 min
+7 min
+5 min
+0.1
+3 min
+2 min
+1 min
+30 s
+0 3,729
+3,800 3,600 3,400 3,200 3,000 2,800
+ecnabrosbA
+a b
+c d
+3,699 NTP off Time
+Wavenumber (cm–1)
+Fig. 5 | Temporal dynamics of operando DRIFTS analysis for NTP-catalytic CO 2,700 and 3,800 cm−1 (c) and between 1,000 and 2,250 cm−1 (d) after NTP is
+2
+hydrogenation over the 2Cu2Zn catalyst. a,b, Temporal evolution of DRIFTS switched off (experimental conditions: 2% CO + 6% H in Ar balance; plasma
+2 2
+spectra between 2,700 and 3,800 cm−1 (a) and between 1,000 and 2,250 cm−1 (b) applied at: 5.0 kV, 27.0 kHz).
+under NTP-on conditions. c,d, Temporal evolution of DRIFTS spectra between
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+O O C O ZnO H H C H u H H O O C O H2 O H C O Zn H O H C H u H H O O C H H2 H O C H Z O nO H H C H u H H H O O C H H H2 H O C H Z H nO H Cu H H H O C H H
+Na+ZSM-5 Na+ZSM-5 Na+ZSM-5 Na+ZSM-5
+H2
+Formate pathway
+Vibrational CO2
+Pla O s = m C H a = 2 O adsorption O O C O H C H u H H O O C O H C H H H H H H C H
+H H H
+H
+ZnO Na+ZSM-5 O ZnO Cu O H
+OH Cu O
+Na+ZSM-5
+ZnO
+Na+ZSM-5
+Methanol
+Plasma
+O=C=O
+CO-Hydro pathway
+H2 CO(g) H
+O H
+H H C
+C H H H H C O H H H H C O H H H H O H H H
+OH ZnO Cu O H2 OH ZnO Cu O H2 OH ZnO Cu O H2 OH ZnO Cu O
+Na+ZSM-5 Na+ZSM-5 Na+ZSM-5 Na+ZSM-5
+Fig. 6 | Proposed reaction mechanism for methanol synthesis over the 2Cu2Zn NTP activation. The mechanism involves two cooperative routes: the formate
+catalyst under NTP conditions. Schematic illustration of the dual-pathway pathway on metallic Cu sites (black arrows) and the CO hydrogenation pathway
+mechanism for CO hydrogenation to methanol over the 2Cu2Zn catalyst under on interfacial Cu/ZnO sites (purple arrows).
+2
+to facilitate plasma–catalyst synergy and species transport, present independent of Zn presence, highlighting the advantage of NTP over
+highly accessible and dispersed surface-active sites (for example, single conventional thermal activation. This underscores the use of advanced
+atoms or nanoclusters) to maximize use of short-lived species, and in situ and operando techniques in identifying active sites, reaction
+exploit plasma-induced electronic effects that promote CO adsorp- pathways, and the interplay between plasma and catalyst. A key mecha-
+2
+tion and activation. nistic insight is that the active Cu state must be balanced between par-
+tially oxidized and reduced states, while the bimetallic catalyst retains
+Discussion oxidized Zn. No evidence of Cu/Zn alloy formation was observed when
+This study presents the rational design of an NTP catalyst for methanol using ZSM-5 as the carrier under NTP activation. Crucially, NTP enables
+synthesis based on the classic bimetallic Cu/Zn system and ZSM-5 zeo- low-temperature, low-pressure methanol production, in contrast to
+lite. Compared with conventional CZA catalysts (~70 wt% Cu and 20 wt% the elevated conditions required for thermal catalysis. These mild
+Zn), the low metal loadings used here result in a high metal surface area conditions, coupled with plasma-induced activation, sustain catalyst
+and uniform dispersion of active sites, enabling direct elucidation of the activity over time by preventing Cu oxidation and facilitating desorp-
+synergy between plasma and metal active sites via in situ and operando tion of reaction intermediates, thereby maintaining the catalytic cycle.
+techniques. The importance of Cu/ZnO interactions is evidenced both Overall, our findings reveal the mechanistic origins of the performance
+by catalytic performance and detailed characterization. The introduc- differences between monometallic Cu and bimetallic Cu/Zn catalysts
+tion of Zn improves Cu dispersion and reducibility, forms interfacial in the NTP-catalytic CO hydrogenation. The unique role of plasma in
+2
+Cu/ZnO active sites, and limits Cu re-oxidation, collectively enhancing sustaining catalytic activity was revealed, providing a framework for
+stability and increasing surface CO coverage, which is a key factor in rational design and optimization of NTP catalysts, which benefit the
+methanol formation. Beyond the conventional surface formate path- promising route towards electrified chemical processes for sustainable
+way on metallic Cu, Cu/ZnO interfaces enable an additional CO-hydro fuels and chemicals production.
+pathway, accounting for the observed high methanol selectivity and
+yield in the bimetallic system. NTP provides alternative pathways for Methods
+initial CO formation compared with thermal activation. Under NTP, Chemicals
+CO can be generated through gas-phase CO dissociation, bypassing Chemicals used here tetrapropylammonium hydroxide (TPAOH,
+2
+the high-temperature requirement for CO formation via RWGS on 40 wt% in HO, Merck), colloidal silica (LUDOX AS-40, 40 wt% suspen-
+2
+the catalyst surface. Previous density functional theory studies have sion in HO, aluminium hydroxide (Al(OH), 95 + %, Wako), sodium
+2 3
+proposed that plasma-induced CO species can promote methanol hydroxide (50 wt% in HO, Wako), copper(II) acetate monohydrate
+2
+formation either through the reaction of surface-adsorbed CO with (>99.0%, Wako), zinc acetate dihydrate (99.9%, Wako) and commer-
+plasma-generated H radicals to form formyl species (HCO*) via Lang- cial CuO/ZnO/AlO catalyst (Alfa Aesar, catalogue no. 45776, lot
+2 3
+muir–Hinshelwood and/or Eley–Rideal mechanisms, or through the no. I06Z036).
+interaction of vibrationally activated CO with gas-phase H radicals to
+2
+form HCOO* without energy barriers8,58. Our operando DRIFTS observa- Synthesis of ZSM-5 zeolite
+tions confirm these mechanisms, as vibrationally activated CO, surface Zeolite ZSM-5 was prepared using a method reported elsewhere with a
+2
+CO, formate and formyl species were observed on 2Cu2Zn surface as molar ratio of 25 NaO:AlO:300 SiO:20 TPAOH:2,300 HO59. Typically,
+2 2 3 2 2
+active intermediates under NTP conditions. Al(OH) (0.055 g) was added to a mixture of 3.406 g of TPAOH (40 wt%)
+3
+NTP also plays a critical role in maintaining the reduced state and 1.336 g of NaOH (50 wt% in water) followed by stirring for 5 min.
+of Cu for CO hydrogenation, as revealed by operando XAS. The pre- Then 15.0 g of colloidal silica was slowly added to the mixture, and the
+2
+dominantly reduced Cu phase is rapidly regenerated within ~3 minutes, final mixture was stirred for 2 h at room temperature. The mixture was
+Nature Catalysis | Volume 9 | February 2026 | 134–147 142
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+then transferred to a Teflon-lined stainless-steel autoclaves and heated The EPR data were collected with a Bruker EMX Plus Spectrometer
+at 150 °C at its autogenous pressure under static conditions for 5 h. operating at 9.4 GHz. Field corrections were applied using Bruker
+The solid was then recovered by centrifugation, washed extensively Strong pitch (g = 2.0028) as a reference sample. Simulations used
+with distilled water and dried at 80 °C overnight. The as-made materi- EasySpyn v.6.0 software within MATLAB.
+als were then calcined at 550 °C for 5 h in air to obtain the calcined
+ZSM-5 zeolites. In situ CO-DRIFTS
+CO-DRIFTS was conducted to study the chemical state of Cu species and
+Supported Cu, Zn and Cu–Zn catalysts on ZSM-5 zeolites the interactions between Cu and Zn. The catalysts were first undergoing
+The supported Cu, Zn and Cu/Zn catalysts (with the theoretical load- a pretreatment in 20% H/Ar at 400 °C for 1 h. The H treated catalyst
+2 2
+ing of 2.0 wt% (Cu) and 1.0–4.0 wt% (Zn)) on the ZSM-5 zeolites above was then cooled to room temperature in an Ar atmosphere and purged
+were prepared by impregnation. Typically, 1.0 g of calcined ZSM-5 using Ar for 30 min to clean the catalyst surface. The feed gas of 5% CO/
+was suspended in an aqueous solution of copper acetate monohy- Ar (50 ml min−1) was subsequently introduced to the system for 20 min
+drate (0.062 g) and/or zinc acetate dihydrate (the concentration of the at room temperature to saturate the catalyst surface by CO adsorption,
+precursor solution depended on the metal loading). The suspension where then the feed gas was switched to Ar (20 ml min−1) for spectrum
+was stirred at 300 rpm for 1 h at room temperature and dried at 80 °C collection. The IR spectra were collected on a Bruker Vertex 70v Fourier
+overnight. The obtained solid was calcined in a muffle furnace at 550 °C transform IR spectrometer and the OPUS software every 30 s (resolu-
+for 5 h. The resulting samples are denoted as 2Cu, 2Zn and 2CuxZn, tion of 4 cm−1), and each spectrum was the average of 32 scans.
+respectively, where x refers to the theoretical Zn loading.
+NTP catalysis
+Characterization NTP catalysis was conducted at atmospheric pressure and room temper-
+The crystalline properties of the materials were characterized by pow- ature using a bespoke DBD (6 mm outer diameter × 4 mm inner diam-
+der X-ray diffraction using a PANalytical X’Pert Pro diffractometer with eter) flow reactor (Supplementary Fig. 3). The DBD reactor consisted of
+a nickel absorber (0.02 mm, K = 1.3923 Å) and Cu K radiation at 40 kV, a pair of coaxial quartz cylinders (inner (6 mm outer diameter × 4 mm
+ß α1
+40 mA with a scanning rate of 2° min−1 and a step size of 0.03° s−1. The inner diameter)) and outer quartz tubes (17 mm outer diameter × 15 mm
+morphology of the materials was investigated using a TESCAN Mira 3 inner diameter) in which a tungsten rod (0.75 mm outer diameter) was
+high-resolution field scanning electron microscope at an accelerating placed in the centre of inner quartz tube as the high-voltage electrode,
+voltage of 20.0 kV. HAADF–STEM and elemental mapping (EDX) were with aluminium foil wrapped around inner quartz tube serving as the
+carried out using an FEI Talos F200A equipped with a X-FEG electron ground electrode. The circulating transformer oil was pumped into
+source, operated at 200 kV. EDX was collected using the FEI Super-X the jacket between the inner and outer cylinder to remove the heat
+Quad silicon drift detector with a total collection angle of ≈0.9 sr. produced by plasma and maintain the bulk DBD reactor temperature at
+The dwell time is 12.5 μs and the beam current is 230 pA. The beam ~15–20 °C. The cooled reactor system provided a mechanism to remove
+convergence angle is 10.5 mrad and the inner collection angle range the heat generated. The discharge length and gap of the DBD reactor
+is 40 mrad. The sample was dispersed in the ethanol solution and were 50 mm and 1.6 mm, respectively. The electrical parameters of NTP
+dropped on the Au grid. The high visibility low background double-tilt were monitored using a digital oscilloscope (Tektronix, MDO3022)
+holder with alumina spacer and molybdenum clip was used to collect via a high-voltage probe (Tektronix, P6015). The discharge power was
+data. The average particle size and standard deviation was calculated calculated by using a typical Q-U Lissajous method (Supplementary
+by counting 450–500 NPs from HAADF–STEM images. Note 5 and Supplementary Fig. 50). Typically, ~310 mg catalysts (pel-
+N physisorption analysis was conducted at −196 °C using a letized with particle size of 355–500 μm) were treated at 400 °C for
+2
+Micromeritics 3Flex Surface Characterization Analyser. Before the 1 h under 20% H/Ar (50 ml min−1). After reduction, the catalysts were
+2
+measurements, the samples (~100 mg) were degassed at 250 °C under quickly loaded in the discharge zone between two quartz wool plugs
+vacuum overnight. The Brunauer–Emmett–Teller method was used to to minimize the re-oxidation by air exposure. Before reaction, the
+determine the specific surface area, and the specific total pore volume catalyst underwent a reductive pretreated in situ by plasma at specific
+and micropore volume were obtained from the N adsorption branches input energy of 13.8 J ml−1 for 20 min using 50% H–Ar as the discharge
+2 2
+of isotherms using the Barret–Joyner–Halenda method60. gas (50 ml min−1) to minimize the re-oxidation. In CO hydrogenation,
+2
+The actual metal loading amounts were determined using induc- the gas mixture of H and CO (molar ratio of 3:1) was fed into the DBD
+2 2
+tively coupled plasma optical emission spectrometry (PQ 9000 Elite plasma reactor with the total flow rate of 40 ml min−1. The power was
+system). Before analysis, the sample (~20 mg) was dissolved in con- varied from 11.5 W to 16 W, corresponding to specific input energy of
+centrated sulfuric acid (5 ml) and concentrated nitric acid (5 ml) by 17.25 J ml−1 to 24.00 J ml−1 using a constant frequency of 22.5 kHz. The
+microwave digestion (ETHOS UP microwave digester). outlet gas composition and methanol was analysed by a two-channel
+H-TPR was carried out using Quantachrome ChemBet Pulsar online gas chromatography (PerkinElmer, Clarus 590 model) equipped
+2
+equipped with a thermal conductivity detector. Typically, ~30 mg of the with HayeSep DB column, a thermal conductivity detector and a flame
+sample was loaded in a quartz tube reactor and then pretreated with Ar ionization detector. A propylene–Ar gas with constant concentration
+at 200 °C for 1 h to remove the adsorbed water. After cooling to room (5,000 ppm) and flow rate of 20 ml min−1 was introduced into the gas
+temperature, a gaseous mixture of 5% H in Ar was introduced into the chromatographer and used as the external standard for calculations.
+2
+reactor (at 50 ml min−1) and the system temperature was increased to The reaction temperature in the plasma discharge area was obtained
+800 °C at 10 °C min−1. by measuring the temperature of circulating oil temperature in this
+The dispersion of Cu was determined by NO pulse chemisorp- area (that is ~15 °C (inlet) to 20 °C (outlet)). For each measurement,
+2
+tion using Hiden HPR-20 mass spectrometer. Typically, 70 mg of the three samples of products were taken and analysed under steady-state
+catalyst underwent a reductive treatment at 400 °C for 1 h under 20% conditions. Average values of conversion and product selectivity were
+H/Ar. The H treated catalyst was then cooled to 200 °C and purge calculated from such triplicate measurements and error bars represent
+2 2
+with Ar for 30 min to remove the H from catalyst. The NO pulse was the standard deviation. The methanol was calculated according to the
+2 2
+performed with 0.05% NO/Ar at 200 °C until completely oxidization peak area from online gas chromatography by using the methanol
+2
+of the surface Cu atoms. The metal dispersion estimation was based vapour–Ar (10,000 ppm) standard gas as calibration. Control experi-
+on the assumption of a hemispherical geometry, assuming a NO/Cu ments, involving the NTP-only system with no catalyst present (that is,
+2
+surface stoichiometry of 2.0. gas-phase reactions only) and NTP-assisted CO hydrogenation over the
+2
+Nature Catalysis | Volume 9 | February 2026 | 134–147 143
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+bare zeolite supports, were performed under the same conditions. For the selected catalysts were collected. The prereduction spectra were
+the commercial CZA catalyst, 500 mg of catalyst was treated at 250 °C collected at 30 °C, under a flow of 50 ml min−1 Ar and 2 ml min−1 Kr
+under 20% H/Ar (50 ml min−1) for 1 h before being assessed under the to record their initial state. The system was then heated from 30 °C
+2
+NTP conditions. to 400 °C linearly over 40 min and held at 400 °C for 30 min under
+The CO conversion, gas product selectivity (of CO and CH) and reduction conditions with 4 ml min−1 H, 14 ml min−1 Ar and 2 ml min−1
+2 4 2
+methanol were calculated using the following equations. Kr. After that, the systems were cooled down to 30 °C, and the gases
+were switched back to 50 ml min−1 Ar and 2 ml min−1 Kr to collect the
+CO2,in/nstandard−CO2,out/nstandard postreduction spectra.
+XCO2 =
+CO2,in/nstandard
+×100% (1)
+For operando NTP-catalytic CO
+2
+hydrogenation experiments
+under steady-state conditions, the reaction mixture (of 4 ml min−1
+SCO=
+CO2,in/nst
+C
+an
+O
+da
+o
+r
+u
+d
+t/
+−
+ns
+C
+ta
+O
+nd
+2
+a
+,o
+rd
+ut/nstandard
+×100% (2) C
+in
+O
+to
+2 ,
+t
+1
+h
+2
+e
+m
+sy
+l
+s
+m
+te
+i
+m
+n−
+w
+1 H
+it
+2
+h
+,
+t
+2
+h
+m
+e N
+l m
+TP
+in
+o
+−
+f
+1
+f
+A
+fo
+r
+r
+a
+1
+n
+0
+d
+m
+2
+i
+m
+n.
+l
+S
+m
+ub
+in
+se
+−1
+q
+K
+u
+r
+e
+)
+n
+w
+tl
+a
+y
+s
+, t
+in
+he
+tr
+N
+o
+T
+d
+P
+u
+w
+ce
+a
+d
+s
+ignited and held at 10 kV for 30–60 min, allowing the spectra at 10 kV
+SCH4 =
+CO2,in/ns
+C
+ta
+H
+nd
+4
+a
+,
+r
+o
+d
+ut
+−
+/n
+C
+st
+O
+an
+2
+d
+,o
+a
+u
+rd
+t/nstandard
+×100% (3) t
+fo
+o
+r
+b
+a
+e
+f
+c
+u
+o
+r
+l
+t
+l
+h
+e
+e
+c
+r
+t e
+3
+d
+0
+.
+–
+T
+6
+h
+0
+e
+m
+NT
+in
+P
+, a
+v
+l
+o
+lo
+lt
+w
+ag
+in
+e
+g
+w
+t
+a
+h
+s
+e
+t
+s
+h
+p
+e
+e
+n
+c
+i
+t
+n
+ra
+c r
+a
+e
+t
+a
+1
+s
+1
+e
+k
+d
+V
+t
+t
+o
+o
+1
+b
+1
+e
+k V
+co
+a
+l
+n
+le
+d
+c
+h
+te
+e
+d
+ld
+.
+For operando NTP-catalytic CO hydrogenation experiments
+SCH3OH=
+CO2,in/n
+C
+s
+H
+tan
+3
+d
+O
+ar
+H
+d
+o
+−
+ut/
+C
+n
+O
+st
+2
+a
+,
+n
+o
+d
+u
+a
+t
+r
+/
+d
+nstandard
+×100% (4) u
+b
+n
+et
+d
+w
+e
+e
+r
+e
+t
+n
+ra
+t
+n
+h
+s
+e
+ie
+r
+n
+e
+t
+a c
+c
+t
+y
+i
+c
+o
+l
+n
+in
+c
+g
+o
+c
+n
+o
+d
+n
+it
+d
+i
+i
+o
+t
+n
+io
+o
+n
+f
+s
+H
+, t 2 h
++
+e
+C
+fe
+O
+ed
+( t
+g
+h
+a
+a
+s
+t
+e
+i
+s
+s ,
+w
+4
+e
+m
+re
+l
+a
+m
+lt
+i
+e
+n
+r
+−
+n
+1
+a
+C
+t
+O
+ed
+,
+2 2 2
+where X is the CO conversion, S is the product selectivity and n is the 12 ml min−1 H, 2 ml min−1 Ar and 2 ml min−1 Kr) and the oxidizing CO
+2 2 2
+molar of external standard. In addition, the liquid products were col- condition (that is, 4 ml min−1 CO, 14 ml min−1 Ar and 2 ml min−1 Kr). The
+2
+lected and analysed by gas chromatography–mass spectrometer (Agi- gas was alternated every 10 min, allowing 3 scans to be collected and 7
+lent GC 7890B, DB-WAX column) to confirm that methanol is the major cycles of switches under each condition were collected.
+product with an insignificant presence of ethanol (Supplementary Fig. 7 Data were analysed using the Strawberry Demeter packages
+and Supplementary Table 3), and temperature-programmed oxidation Athena, Artemis and Atoms28. For Cu, the amplitude factor (S 2) was
+0
+and thermogravimetric analysis on spent 2Cu and 2Cu2Zn catalysts determined as 0.82 from fitting the Cu foil reference. Cu spectra were
+were conducted to investigate the coke formation and carbon balance then fitted using a Hanning window function in a 3.0 to 11.0 k-range
+(Supplementary Fig. 8). and a 1.0 to 3.0 R-range, fitting simultaneously to k1, k2 and k3 weight-
+For comparison, all the catalysts were evaluated under the ings. For Zn, the amplitude factor (S 2) was determined as 0.95 from
+0
+thermal-catalytic CO hydrogenation in a flow reactor by using similar fitting the Zn Foil reference. Zn spectra were then fit using a Hanning
+2
+feed conditions at 2.0 MPa. Roughly 300 mg catalysts were treated at window function in a 3.0 to 11.0 k-range and a 1.0 to 3.0 R-range, fitting
+400 °C for 1 h under 20% H/Ar (50 ml min−1). Subsequently, the reac- simultaneously to k1, k2 and k3 weightings.
+2
+tor was pressurized to 2.0 MPa under mixture gases of H–CO. The
+2 2
+catalytic performances were evaluated at 50 °C, 100 °C, 200 °C and In situ XPDF during thermal reduction
+300 °C. The stability of the catalysts was assessed at 300 °C with 42 h. The X-ray total scattering data were collected on the I15-1 beamline at
+For temperature-dependent NTP catalysis, the transformer oil Diamond Light Source, through a standard access proposal (CY33381)
+was kept at various temperatures of 10 °C, 50 °C, 80 °C and 125 °C and using a wavelength of λ = 0.161669 Å. Samples were loaded into a 3 mm
+combined with NTP discharge at 14 W with a constant frequency of quartz capillary reactor between two quartz wool plugs with 20% H/
+2
+22.5 kHz. Other conditions, such as catalyst mass, reduction process He (at a total flow rate of 10 ml min−1) flowing through the system. A
+and feed gas were the same with the above NTP catalysis. For each hot air blower was used for the variable temperature experiments.
+measurement, three samples of products were taken and analysed Data were collected from 50 °C to 400 °C in 50 °C increments with a
+under steady-state conditions. program-controlled heating rate of 10 °C min−1, where the system was
+then kept at 400 °C for 1 h to continuously collect the data every 10 min.
+XANES Each data collection was 10 min in length.
+Cu and Zn K-edge XANES measurements were collected on the B18 The atomic PDF was generated by a Fourier transform of the X-ray
+beamline at Diamond Light Source, through a standard access proposal diffraction data using PDFGetX3 software61, which includes various cor-
+(nos. SP29271-7 and SP36241-1). Data were collected in fluorescence rective measures such as finite Q range and atomic scattering factors.
+mode using a quick-scanning EXAFS setup, with an energy resolution The Q range extended from 0 Å−1 to 20.7 Å−1, with a Qmaxinst value of
+of 0.27 eV, with fast scanning Si(111) crystal monochromator and a Pt 21.8 Å−1 used to calculate PDFs up to an r value of 50 Å. Real-space refine-
+mirror. Each scan took approximately 3 min. Unless stated otherwise, ments were performed using TOPAS v.662, with user-written macros
+each dataset shown is merged from three scans. A home-designed implementing PDF real-space refinement on TOPAS63. Initially, peak
+DBD quartz capillary reactor was used for the experiments, in which broadening and dampening from instrument factors were refined
+a tungsten wire is placed in the centre of a quartz tube (3 mm outer using the Si standard, which were then fixed for sample PDF refine-
+diameter) as the high-voltage electrode and an aluminium foil wrapped ments. Data were collected for the empty capillary, then scaled and
+around the quartz tube served as the ground electrode. About 40 mg subtracted from the sample data. The ZSM-5 phase was fit for the ZSM-5
+of catalyst (particle size of 125–355 μm) was packed inside the quartz only support sample, and then the parameters were fixed and applied
+reactor between two quartz wool plugs. The temperature of reactor to the other samples to reduce the number of parameters and prevent
+was kept at ~15 °C. This configuration only allows for measurements correlation between refined parameters. The weight percentages,
+in fluorescence mode. Mass flow controllers were used to ensure the lattice parameters and atomic displacement parameters (B ) for the
+eq
+accurate delivery of gases into the DBD reactor. The reactor was heated different Cu and Zn phases were then refined for each sample before
+with an air blower for the catalyst reduction process with a K-type ther- and after reduction treatments.
+mocouple placed with the reactor to measure the actual temperature. A
+mass spectrometer connected to the system outlet was used to record Operando DRIFTS-MS
+the gas components from the NTP catalysis. The home-made IR cell for the DRIFTS under NTP conditions has been
+To investigate the variation in Cu and Zn chemical properties described in detail elsewhere64. Before the DRIFTS experiments, the
+of the catalysts before the after thermal reduction, XAS spectra of catalyst of ~35 mg was treated at 400 °C for 1 h with 20% H/Ar flowing.
+2
+Nature Catalysis | Volume 9 | February 2026 | 134–147 144
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+The catalyst was then loaded into the IR cell quickly to reduce exposure 16. Chen, Q. et al. Plasma-catalytic CO hydrogenation to methanol
+2
+to air and was pretreated in a 20% H/Ar flow under the plasma (at 5.0 kV over CuO–MgO/beta catalyst with high selectivity. Appl. Catal. B
+2
+and 27.0 kHz) for 20 min. For the steady-state experiments, the gas 342, 123422 (2024).
+mixture (of 2 vol.% CO and 6 vol.% H with Ar balance) was introduced 17. Zhang, F. et al. Revealing the dynamics of oxygen vacancy in
+2 2
+into the IR cell to initiate the reaction. An Ar balance in the DRIFTS ZnO /Cu during robust methanol synthesis from CO. ACS Catal.
+1–x 2
+experiments was used to avoid the signal saturation of IR spectra and 14, 7136–7148 (2024).
+mass spectrometry signal. During the experiments, a constant peak 18. Chen, H. et al. CO hydrogenation to methanol over Cu/ZnO/ZrO
+2 2
+voltage of 5.0 kV and pulse frequency of 27.0 kHz were used to avoid catalysts: effects of ZnO morphology and oxygen vacancy. Fuel
+arcing between the electrodes. IR spectra were recorded every 30 s. 314, 123035 (2022).
+For the transient experiments, with NTP on (at 5.0 kV and 27.0 kHz), 19. Liu, Y. et al. Hydrogenation of CO to CHOH on the Cu–ZnO–SrTiO
+2 3 3
+the feed gas was switched between 2% CO/6% H/Ar and 6% H/Ar. The catalysts: the electronic metal–support interaction induces oxygen
+2 2 2
+gas was alternated every 3 min and 3 cycles of switches under each vacancy generation. ACS Catal. 14, 12610–12622 (2024).
+condition were collected. IR spectra were recorded every 10 s. The 20. Xu, S. et al. CO poisoning of Ru catalysts in CO hydrogenation
+2
+corresponding reactants and products were recorded using an online under thermal and plasma conditions: a combined kinetic and
+mass spectrometer (Hiden HPR-20) connected to the DRIFTS cell outlet. diffuse reflectance infrared Fourier transform spectroscopy–mass
+spectrometry study. ACS Catal. 10, 12828–12840 (2020).
+Data availability 21. Joshi, N. & Loganathan, S. Methanol synthesis from CO using Ni
+2
+The data supporting the results of this study are available within the and Cu supported Fe catalytic system: understanding the role of
+article and Supplementary Information and via figshare at https:// nonthermal plasma surface discharge. Plasma Processes Polym.
+doi.org/10.48420/27161757.v2 (ref. 65). Data are available from the 18, 2000104 (2021).
+corresponding authors upon request. Source data are provided with 22. Xi, J., Wang, Z. & Lu, G. Improvement of Cu/Zn-based catalysts by
+this paper. nickel additive in methanol decomposition. Appl. Catal. A 225,
+77–86 (2002).
+References 23. Divins, N. J. et al. Operando high-pressure investigation of
+1. Snoeckx, R. & Bogaerts, A. Plasma technology—a novel solution size-controlled CuZn catalysts for the methanol synthesis
+for CO conversion?. Chem. Soc. Rev. 46, 5805–5863 (2017). reaction. Nat. Commun. 12, 1435 (2021).
+2
+2. Trelles, J. P. Solar-plasma reactors for CO conversion. J. Phys. D 24. Liang, B. et al. Investigation on deactivation of Cu/ZnO/AlO
+2 2 3
+55, 103001 (2021). catalyst for CO hydrogenation to methanol. Ind. Eng. Chem. Res.
+2
+3. Bogaerts, A. & Neyts, E. C. Plasma technology: an emerging 58, 9030–9037 (2019).
+technology for energy storage. ACS Energy Lett. 3, 1013–1027 (2018). 25. Natesakhawat, S. et al. Adsorption and deactivation
+4. Xu, S., Chen, H. & Fan, X. Rational design of catalysts for characteristics of Cu/ZnO-based catalysts for methanol synthesis
+non-thermal plasma (NTP) catalysis: a reflective review. from carbon dioxide. Top. Catal. 56, 1752–1763 (2013).
+Catal. Today 419, 114144 (2023). 26. Gómez, D., Collins, S., Concepción, P., Jiménez, R. & Karelovic, A.
+5. George, A. et al. A review of non-thermal plasma technology: Elucidating the promotional effect of ultra-low Zn content on Cu
+a novel solution for CO conversion and utilization. Renew. for CO hydrogenation to methanol. J. Catal. 427, 115119 (2023).
+2 2
+Sustain. Energy Rev. 135, 109702 (2021). 27. Vaseem, M. et al. Flower-shaped CuO nanostructures: structural,
+6. Wang, L., Yi, Y., Guo, H. & Tu, X. Atmospheric pressure and room photocatalytic and XANES studies. Catal. Commun. 10, 11–16
+temperature synthesis of methanol through plasma-catalytic (2008).
+hydrogenation of CO. ACS Catal. 8, 90–100 (2017). 28. Sharma, A. et al. XANES, EXAFS and photocatalytic investigations
+2
+7. Zhang, X. et al. Boosting methanol production via plasma on copper oxide nanoparticles and nanocomposites. RSC Adv. 5,
+catalytic CO hydrogenation over a MnO/ZrO catalyst. 21762–21771 (2015).
+2 x 2
+Catal. Sci. Technol. 13, 2529–2539 (2023). 29. Khemthong, P., Photai, P. & Grisdanurak, N. Structural properties
+8. Cui, Z. et al. Plasma-catalytic methanol synthesis from CO of CuO/TiO nanorod in relation to their catalytic activity for
+2 2
+hydrogenation over a supported Cu cluster catalyst: insights into simultaneous hydrogen production under solar light. Int. J.
+the reaction mechanism. ACS Catal. 12, 1326–1337 (2022). Hydrogen Energy 38, 15992–16001 (2013).
+9. Wang, Y. et al. Engineering Ni-Co bimetallic interfaces for ambient 30. Schumann, J., Kröhnert, J., Frei, E., Schlögl, R. & Trunschke, A.
+plasma-catalytic CO hydrogenation to methanol. Chem 10, IR-spectroscopic study on the interface of Cu-based methanol
+2
+2590–2606 (2024). synthesis catalysts: evidence for the formation of a ZnO overlayer.
+10. Xu, S., Chen, H., Hardacre, C. & Fan, X. Non-thermal plasma Top. Catal. 60, 1735–1743 (2017).
+catalysis for CO conversion and catalyst design for the process. 31. Pritchard, J., Catterick, T. & Gupta, R. Infrared spectroscopy of
+2
+J. Phys. D 54, 233001 (2021). chemisorbed carbon monoxide on copper. Surf. Sci. 53, 1–20
+11. Xu, S. et al. Mechanistic study of non-thermal plasma assisted (1975).
+CO hydrogenation over Ru supported on MgAl layered double 32. Loveless, B. T., Buda, C., Neurock, M. & Iglesia, E. CO
+2
+hydroxide. Appl. Catal. B 268, 118752 (2020). chemisorption and dissociation at high coverages during CO
+12. Gibson, E. K. et al. Probing the role of a non-thermal plasma (NTP) hydrogenation on Ru catalysts. J. Am. Chem. Soc. 135, 6107–6121
+in the hybrid NTP catalytic oxidation of methane. Angew. Chem. (2013).
+Int. Ed. Engl. 56, 9351–9355 (2017). 33. Sun, J. T., Metcalfe, I. S. & Sahibzada, M. Deactivation of Cu/ZnO/
+13. Zabilskiy, M. et al. The unique interplay between copper and zinc AlO methanol synthesis catalyst by sintering. Ind. Eng. Chem.
+2 3
+during catalytic carbon dioxide hydrogenation to methanol. Nat. Res. 38, 3868–3872 (1999).
+Commun. 11, 2409 (2020). 34. Swallow, J. E. N. et al. Revealing the role of CO during CO
+2
+14. Beck, A. et al. Following the structure of copper–zinc–alumina hydrogenation on Cu surfaces with in situ soft X-ray spectroscopy.
+across the pressure gap in carbon dioxide hydrogenation. Nat. J. Am. Chem. Soc. 145, 6730–6740 (2023).
+Catal. 4, 488–497 (2021). 35. Yap, D., Tatibouët, J.-M. & Batiot-Dupeyrat, C. Carbon dioxide
+15. Whitehead, J. C. Plasma-catalysis: is it just a question of scale? dissociation to carbon monoxide by non-thermal plasma. J. CO2
+Front. Chem. Sci. Eng. 13, 264–273 (2019). Util. 12, 54–61 (2015).
+Nature Catalysis | Volume 9 | February 2026 | 134–147 145
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+36. Wu, X., Selloni, A., Lazzeri, M. & Nayak, S. K. Oxygen vacancy 58. Kim, D. Y. et al. Cooperative catalysis of vibrationally excited
+mediated adsorption and reactions of molecular oxygen on the CO and alloy catalyst breaks the thermodynamic equilibrium
+2
+TiO (110) surface. Phys. Rev. B 68, 241402 (2003). limitation. J. Am. Chem. Soc. 144, 14140–14149 (2022).
+2
+37. Hinuma, Y. et al. Density functional theory calculations of oxygen 59. Deguchi, M. et al. Temperature-controlled, two-stage synthesis
+vacancy formation and subsequent molecular adsorption on of ZSM-5 zeolite nanoparticles with Al atoms tetrahedrally
+oxide surfaces. J. Phys. Chem. C 122, 29435–29444 (2018). coordinated in the framework. Microporous Mesoporous Mater.
+38. Kattel, S., Ramírez, P. J., Chen, J. G., Rodriguez, J. A. & Liu, P. Active 270, 200–203 (2018).
+sites for CO hydrogenation to methanol on Cu/ZnO catalysts. 60. Bae, Y.-S., Yazaydın, A. O. Z. R. & Snurr, R. Q. Evaluation of the BET
+2
+Science 355, 1296–1299 (2017). method for determining surface areas of MOFs and zeolites that
+39. Grabow, L. C. & Mavrikakis, M. Mechanism of methanol synthesis contain ultra-micropores. Langmuir 26, 5475–5483 (2010).
+on Cu through CO and CO hydrogenation. ACS Catal. 1, 365–384 61. Juhás, P., Davis, T., Farrow, C. L. & Billinge, S. J. PDFgetX3:
+2
+(2011). a rapid and highly automatable program for processing powder
+40. Zhao, Y.-F. et al. Insight into methanol synthesis from CO diffraction data into total scattering pair distribution functions.
+2
+hydrogenation on Cu(111): complex reaction network and the J. Appl. Crystallogr. 46, 560–566 (2013).
+effects of HO. J. Catal. 281, 199–211 (2011). 62. Coelho, A. A. TOPAS and TOPAS-Academic: an optimization
+2
+41. Fukuda, Y. & Tanabe, K. Infrared study of carbon dioxide adsorbed program integrating computer algebra and crystallographic
+on magnesium and calcium oxides. Bull. Chem. Soc. Jpn 46, objects written in C++. J. Appl. Crystallogr. 51, 210–218 (2018).
+1616–1619 (1973). 63. Dinnebier, R. E., Leineweber, A. & Evans, J. S. Rietveld Refinement:
+42. Clarke, D. B. & Bell, A. T. An infrared study of methanol synthesis Practical Powder Diffraction Pattern Analysis Using TOPAS (Walter
+from CO on clean and potassium-promoted Cu/SiO. J. Catal. de Gruyter GmbH & Co KG, 2018).
+2 2
+154, 314–328 (1995). 64. Stere, C. et al. A design of a fixed bed plasma DRIFTS cell for
+43. Di Cosimo, J., Dıez, V., Xu, M., Iglesia, E. & Apesteguıa, C. Structure studying the NTP-assisted heterogeneously catalysed reactions.
+and surface and catalytic properties of Mg-Al basic oxides. Catal. Sci. Technol. 10, 1458–1466 (2020).
+J. Catal. 178, 499–510 (1998). 65. Xu, S. Unveiling active sites and cooperative role of nonthermal
+44. Wu, C. et al. Inverse ZrO/Cu as a highly efficient methanol synthesis plasmas and copper–zinc catalysts in the hydrogenation
+2
+catalyst from CO hydrogenation. Nat. Commun. 11, 5767 (2020). of CO to methanol-publication data. figshare https://doi.org/
+2 2
+45. Fehr, S. M., Nguyen, K. & Krossing, I. Realistic operando-DRIFTS 10.48420/27161757 (2025).
+studies on Cu/ZnO catalysts for CO hydrogenation to
+2
+methanol-direct observation of mono-ionized defect sites and Acknowledgements
+implications for reaction intermediates. Chem. Cat. Chem. 14, This project was funded by the European Union’s Horizon 2020
+e202101500 (2022). research and innovation programme under grant agreement no.
+46. Araújo, T. P., Mitchell, S. & Pérez-Ramírez, J. Design principles 101022507 (LAURELIN) and by the Japan Science and Technology
+of catalytic materials for CO hydrogenation to methanol. Adv. Agency under the SICORP programme (grant no. JPMJSC2101).
+2
+Mater. 36, 2409322 (2024). This work was also funded and supported by the Engineering and
+47. Zhong, J. et al. State of the art and perspectives in heterogeneous Physical Sciences Research Council (EPSRC) via the Prosperity
+catalysis of CO hydrogenation to methanol. Chem. Soc. Rev. 49, Partnership EP/V056565/1 with bp and Johnson Matthey plc in
+2
+1385–1413 (2020). collaboration with Cardiff University and the University of Manchester.
+48. Lee, K., Yan, H., Sun, Q., Zhang, Z. & Yan, N. Mechanism-guided H.C. and X.F. thank the National Natural Science Foundation of
+catalyst design for CO hydrogenation to formate and methanol. China (grant nos. W2431016, 22278204), International Science and
+2
+Acc. Mater. Res. 4, 746–757 (2023). Technology Cooperation Project of Innovative Supporting Plan
+49. Arena, F. et al. Basic evidences for methanol-synthesis catalyst from Jiangsu Provincial Department of Science and Technology
+design. Catal. Today 143, 80–85 (2009). (grant no. BZ2022040), Wenzhou Basic Research Program (grant
+50. Bowker, M. Methanol synthesis from CO hydrogenation. nos. G20240011, ZG2024051) and Innovation Fund (grant no.
+2
+Chem. Cat. Chem. 11, 4238–4246 (2019). XMGL-KJZX-202204) from the Institute of Wenzhou, Zhejiang
+51. Chen, H. et al. Coupling non-thermal plasma with Ni catalysts University, for supporting the collaboration. We acknowledge the staff
+supported on BETA zeolite for catalytic CO methanation. of D. Gianolio, L. Keenan at beamline B18 and D. Irving at beamline
+2
+Catal. Sci. Technol. 9, 4135–4145 (2019). I15-1 at Diamond for experimental assistance. A.I. was funded through
+52. Zhang, Y., Wang, H.-y., Zhang, Y.-r. & Bogaerts, A. Formation of a Facility studentship from the Diamond Light Source, ISIS Neutron
+microdischarges inside a mesoporous catalyst in dielectric barrier and Muon Source and the University of Manchester. This work was
+discharge plasmas. Plasma Sources Sci. Technol. 26, 054002 (2017). carried out with the support of Diamond Light Source, instrument I15-1
+53. Jafarzadeh, A., Bal, K. M., Bogaerts, A. & Neyts, E. C. CO Activation on (proposal CY33381) for XPDF and B18 (proposal SP32971, SP36241-1)
+2
+TiO-supported Cu and Ni nanoclusters: effect of plasma-induced for XAS. TEM access at the University of Manchester was supported
+2 5 5
+surface charging. J. Phys. Chem. C 123, 6516–6525 (2019). by EPSRC grant no. EP/S021531/1 and by the Henry Royce Institute for
+54. Whitehead, J. C. Plasma–catalysis: the known knowns, the known Advanced Materials, funded through EPSRC grant nos. EP/R00661X/1,
+unknowns and the unknown unknowns. J. Phys. D 49, 243001 EP/S019367/1, EP/P025021/1 and EP/P025498/1. EPR measurements
+(2016). were supported by the National EPR Facility at Manchester, EPSRC
+55. Cui, W. G., Li, Y. T., Yu, L., Zhang, H. & Hu, T. L. Zeolite-encapsulated grant no. EP/W014521/1.
+ultrasmall Cu/ZnO nanoparticles for the hydrogenation of CO to
+x 2
+methanol. ACS Appl. Mater. Interfaces 13, 18693–18703 (2021). Author contributions
+56. Xu, S. et al. Product selectivity controlled by the nano-environment S.X. contributed to project conceptualization, designed the
+of Ru/ZSM-5 catalysts in nonthermal plasma catalytic CO experiments, collected and analysed the data, and drafted and
+2
+hydrogenation. Appl. Catal. B 348, 123826 (2024). revised the paper. M.E.P. and L.C.-W. performed XAS data collection,
+57. Chen, H. et al. Effect of metal dispersion and support structure analysis and paper drafting and revision. R.S. and T.W. contributed
+of Ni/silicalite-1 catalysts on non-thermal plasma (NTP) activated to catalyst preparation and paper review. B.Q., X.L., M.L. and
+CO hydrogenation. Appl. Catal. B 272, 119013 (2020). S.J.H. undertook the STEM characterization and EDX mapping.
+2
+Nature Catalysis | Volume 9 | February 2026 | 134–147 146
+---PAGE BREAK---
+Article https://doi.org/10.1038/s41929-025-01477-5
+C.S. contributed to the development of the plasma setups and Peer review information Nature Catalysis thanks the anonymous
+XAS experiment design and data collection. Q.L. contributed to reviewers for their contribution to the peer review of this work.
+equipment development. M.A.M., A.I. and M.B. contributed to XAS
+data collection. D.F. performed XPDF data analysis and contributed Reprints and permissions information is available at
+to article drafting. F.T. collected and analysed EPR data. D.Z., S.Z. and www.nature.com/reprints.
+H.C. collected the thermal activity data. S.D. and X.W. contributed to
+data analysis. S.C. collected X-ray photoelectron spectroscopy data. Publisher’s note Springer Nature remains neutral with regard to
+L.L. and P.C. contributed to XPDF data collection. O.L. undertook jurisdictional claims in published maps and institutional affiliations.
+gas chromatography–mass spectrometer analysis. Y.J. collected
+Brunauer–Emmett–Teller data. M.H. contributed to thermogravimetric Open Access This article is licensed under a Creative Commons
+analysis testing. X.F., A.M.B. and C.H. supervised the project, Attribution 4.0 International License, which permits use, sharing,
+contributed to project conceptualization and contributed to article adaptation, distribution and reproduction in any medium or format,
+drafting and revision. as long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons licence, and indicate
+Competing interests if changes were made. The images or other third party material in this
+A.M.B. is a shareholder in both Finden Ltd and Methanox Ltd. article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not
+Additional information included in the article’s Creative Commons licence and your intended
+Supplementary information The online version use is not permitted by statutory regulation or exceeds the permitted
+contains supplementary material available at use, you will need to obtain permission directly from the copyright
+https://doi.org/10.1038/s41929-025-01477-5. holder. To view a copy of this licence, visit http://creativecommons.
+org/licenses/by/4.0/.
+Correspondence and requests for materials should be addressed to
+Shanshan Xu, Xiaolei Fan, Andrew M. Beale or Christopher Hardacre. © The Author(s) 2026
+Shanshan Xu 1,2 , Matthew E. Potter 3,4, Raquel Simancas 5, Lucy Costley-Wood4,6, Boya Qiu1, Xuzhao Liu 2,
+Cristina Stere 1, M. Asunción Molina 4,6, Danial Farooq4,6, Floriana Tuna 7, Dingyue Zhang8, Shuanglin Zhang8,
+Huanhao Chen8,9, Shengzhe Ding1, Xinrui Wang1, Sarayute Chansai 1, Matthew Lindley 2, Sarah J. Haigh 2,
+Armando Ibraliu1, Lan Lan1, Piu Chawdhury1, Mariyam Bi1, Otis Leahair 1, Yilai Jiao10, Min Hu 1, Qiang Liu 11,
+Toru Wakihara5, Xiaolei Fan 1,9 , Andrew M. Beale 4,6 & Christopher Hardacre 1
+1Department of Chemical Engineering, The University of Manchester, Manchester, UK. 2Department of Materials, The University of Manchester,
+Manchester, UK. 3Institute of Sustainability and Climate Change, Department of Chemistry, University of Bath, Bath, UK. 4Research Complex at Harwell,
+Harwell, Didcot, UK. 5Institute of Engineering Innovation, The University of Tokyo, Bunkyo-ku, Tokyo, Japan. 6Department of Chemistry, University College
+London, London, UK. 7Departmentof Chemistry and Photon Science Institute, The University of Manchester, Manchester, UK. 8State Key Laboratory of
+Materials-Oriented Chemical Engineering, College of Chemical Engineering, Nanjing Tech University, Nanjing, China. 9Wenzhou Key Laboratory of
+Novel Optoelectronic and Nano Materials, Institute of Wenzhou, Zhejiang University, Wenzhou, China. 10Shenyang National Laboratory for Materials
+Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, China. 11Department of Electrical and Electronic Engineering,
+The University of Manchester, Manchester, UK. e-mail: shanshan.xu@manchester.ac.uk; xiaolei.fan@manchester.ac.uk; andrew.beale@ucl.ac.uk;
+c.hardacre@manchester.ac.uk
+Nature Catalysis | Volume 9 | February 2026 | 134–147 147
+---PAGE BREAK---

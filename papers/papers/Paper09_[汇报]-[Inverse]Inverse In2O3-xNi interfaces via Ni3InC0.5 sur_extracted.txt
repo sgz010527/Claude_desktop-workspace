@@ -1,0 +1,1584 @@
+Source: [汇报]-[Inverse]Inverse In2O3-xNi interfaces via Ni3InC0.5 surface reconstruction for efficient CO2 hydrogenationtomethanol
+Total pages: 14
+================================================================================
+
+--- Page 1 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+Inverse In O /Ni interfaces via Ni InC
+x
+2 3- 3 0.5
+fi
+surface reconstruction for ef cient CO
+2
+hydrogenation to methanol
+Received:15February2025 JiyiChen 1,2,3,8,TiantianXiao1,3,8,BingqingYao 4,8,MaoshuaiLi1,3 ,
+HengZhang1,MingwuTan5,ShiboXi5,ShixiongTang1,WenyanJia1,2,3,QiYang1,
+Accepted:27October2025
+ZiwenHao1,2,3,ZhenmeiZhang1,2,3,KangHuiLim 2,XiaoyuHan1,XiaohuiZi1,
+YueWang 1,JingLv1,QianHe 4,YongWang 1 ,SibudjingKawi 2 &
+XinbinMa 1,6,7
+Checkforupdates
+Catalystsurfacereconstructionunderreactionconditionsisubiquitousand
+crucialforcreatingunusualactivesites,therebyenhancingcatalyticperfor-
+mance.Here,wereportthesurfacereconstructionofsupportedNi InC
+3 0.5
+nanoparticles,leadingtotheformationofdefectiveIn
+2
+O 3-xoverlayersand
+inverseIn
+2
+O 3-x/Niinterfaces,drivenbyCO
+2
+-inducedselectivesurfaceoxida-
+tionduringCO
+2
+hydrogenation.ThesynergybetweenIn
+2
+O 3-xoverlayersand
+inverseIn
+2
+O 3-x/NiinterfacesfacilitatesCO
+2
+adsorptionandactivation,aswell
+asthefollowinghydrogenationofHCOO*andCH O*intermediates,enabling
+x
+efficientmethanolsynthesisfromCO .Accordingly,theoptimizedLDH-
+2
+NiInCAlcatalystachievesanimpressiveCO conversionof19%with65%
+2
+methanolselectivityand508.4mgg(cid:1)1h (cid:1)1methanolspace-timeyieldat260°C,
+cat
+5MPa,and12000mLg(cid:1)1h (cid:1)1,outperformingcommercialCu/ZnO/Al O cata-
+cat 2 3
+lysts.Thisworkshowcaseshowstructuralevolutionandsurfacereconstruc-
+tionenhancecatalyticperformance,providingnewinsightsintothedynamic
+structure-activityrelationship.
+Surfacereconstruction of catalysts,triggered by structuralevolu- improvestability8,10.Despitetherecognizedimportanceofcatalyst
+tionduringpretreatmentsorreactions,cangiverisetonewsurface structural evolution and surface reconstruction, their precise
+structures distinct from their original state1. This phenomenon is characterizationremainschallengingduetothedemandsofhigh-
+prevalent in redox reactions—such as CO hydrogenation2–5, CO resolution and in-situ techniques11,12. These constraints hinder
+2
+oxidation6, Fischer-Tropsch synthesis7, and methane dry accurateunderstandingsofthestructure-performancerelationship
+reforming8,9, where the dynamic redox environment facilitates andtheunderlyingmechanismsdrivingcatalyticbehavior,thereby
+thesetransformations.Diversestructuralchangescanenhanceor limitingtheeffectiveutilizationofsurfacereconstructionincata-
+modify catalytic activity and selectivity2–6, and in some cases lystdesign.
+1KeyLaboratoryforGreenChemicalTechnologyofMinistryofEducation,CollaborativeInnovationCenterofChemicalScienceandEngineering,Schoolof
+ChemicalEngineeringandTechnology,TianjinUniversity,Tianjin,China.2DepartmentofChemicalandBiomolecularEngineering,CollegeofDesignand
+Engineering,NationalUniversityofSingapore,Singapore,Singapore.3JointSchoolofNationalUniversityofSingaporeandTianjinUniversity,International
+CampusofTianjinUniversity,Fuzhou,China.4DepartmentofMaterialsScienceandEngineering,CollegeofDesignandEngineering,NationalUniversityof
+Singapore,Singapore,Singapore.5InstituteofSustainabilityforChemicals,EnergyandEnvironment,AgencyforScience,TechnologyandResearch
+(A*STAR),Singapore,Singapore.6HaiheLaboratoryofSustainableChemicalTransformations,Tianjin,China.7SchoolofChemicalEngineeringandTech-
+nology,XinjiangUniversity,Urumqi,China.8Theseauthorscontributedequally:JiyiChen,TiantianXiao,BingqingYao. e-mail:maoshuaili@tju.edu.cn;
+yong.wang@tju.edu.cn;chekawis@nus.edu.sg;xbma@tju.edu.cn
+NatureCommunications|( 2025)1 6:10935 1
+;,:)(0987654321 ;,:)(0987654321
+
+--- Page 2 ---
+Inthepastdecade,CO hydrogenationtomethanolhasgarnered catalysts often exhibit high initial performance, this over-reduction
+2
+significantattentionasapromisingandsustainablerouteforchemical impairstheCO activationabilityofIn O andultimatelyundermines
+2 2 3
+andfuelproduction,supportingtheglobalpursuitofnet-zeroindus- catalyst stability26,27. So far, achieving stable metal/In O interfaces,
+2 3
+trialemissions13.Traditionally,Cu/ZnO/Al O (CZA)catalysthasbeen suchasNi/In O ,remainsakeybutchallengingissueinpractice.
+2 3 2 3
+thebenchmarkcatalystforindustrialmethanolsynthesisfromCOor Inthiscontext,wereportthesurfacereconstructionofsupported
+CO , leveraging the interplay between Cu and ZnO to enhance Ni InC NPsduringCO hydrogenationthatcaninducestabledefec-
+2 3 0.5 2
+methanol selectivity through the formation of ZnOx species on Zn- tive In 2 O 3-x overlayers on the carbide phase. This unique structure
+decorated Cu or Cu-Zn alloy nanoparticles (NPs) under CO /H introduces additionalactive sites for CO adsorption, stabilizes for-
+2 2 2
+atmospheres14,15.However,thestructuralsensitivitytoreactionatmo- mate intermediates, and establishes robust inverse In
+2
+O 3-x/Ni inter-
+spheresleadstoongoingcatalystevolution,includingsinteringand faces featured with highly active asymmetric Ni-In sites, enabling
+valencechange ofCu species with ZnO agglomeration, whichcom- accelerated hydrogenation of formate intermediates and methanol
+promisesitslong-termstability16.Thistrade-offhasdriventhesearch production.Onthisbasis,analumina-supportedNiIncarbidecatalyst
+for alternative catalysts for CO -to-methanol conversion. Recently, derivedfromlayereddoublehydroxide(LDH-NiInCAl)wasdeveloped,
+2
+theoreticalstudieshavedemonstratedthatInO isexcellentforCO achievinganimpressiveCO conversionof19%,methanolselectivityof
+2 3 2 2
+activation and stabilization of key intermediates in methanol 65%, and a methanol space-time yield of 508.4mgg(cid:1)1h (cid:1)1 at 260°C,
+synthesis17,18,exhibitingevenhighermethanolselectivityandactivity 5MPa, and 12000mLg(cid:1)1h (cid:1)1. This performance su c r a p t asses that of
+cat
+than conventional Cu-based catalysts19. This insight has spurred commercial Cu/ZnO/Al O catalysts, ranks among the best state-of-
+2 3
+growing interest in the development of more efficient In O -based the-art catalysts reported, and demonstrates strong potential for
+2 3
+catalystsforCO -to-methanolconversion.Asaresult,significantpro- industrialmethanolsynthesisfromCO .
+2 2
+gresshasbeenmadeinthedesignofadvancedIn O -basedcatalytic
+2 3
+systems, including In O -supported metal catalysts20,21 and zirconia- Results
+2 3
+supportedIn 2 O 3 catalysts22,23.Typically,introducingmetalpromoters, SynthesisofsupportedNi 3 InC 0.5 catalysts
+suchasPdorNicompensatesfortheinherentlyweakH activation Figure1aandSupplementaryFig.1illustratesthesyntheticapproach
+2
+abilityofIn O ,significantlyboostingmethanolproductionrates20,21. employed to produce supported Ni InC catalysts for efficient
+2 3 3 0.5
+Meanwhile,theformationofIn-basedintermetalliccompounds(IMCs) and stable CO hydrogenation to methanol, detailing the crystal
+2
+mayprovidemoreactivesitesforintermediatestabilization24,25.How- structuralevolutionfromNi IntoNi InC .Inbrief,duringthermal
+3 3 0.5
+ever,theultra-highH activationcapabilityofthesemetalscaninad- treatmentundera25vol%CO /H gasflowat600°C,asdetermined
+2 2 2
+vertentlyleadtoover-reductionoftheIn O support.Althoughsuch by H temperature-programmed reduction (H -TPR) profiles
+2 3 2 2
+a
+650 ˚C
+Carbon dissolution
+In
+Ni
+C
+Carbides
+IMCs Support
+MeOH
+Cubic(111)
+260 ˚C
+CO 2 CO CO 2
+CO 2θ (degree)
+c d
+stage 3
+(111)
+CO/CO2/H2 CO/CO2/H2 CO/CO2/H2
+Ni3InC0.5
+carbide
+stage 2 carbide
+carbide
+(111)
+Ni3InCx
+stage 1
+Ni3In
+(102) (110)
+grain boundary Ni3In Ni3In
+Ni3In Ni4In 5 nm 5 nm 5 nm
+Temp
+ramp
+15
+(cid:113)C
+min-1
+Article https://doi.org/10.1038/s41467-025-65929-z
+b
+(111)
+(111) (111)
+Fig.1|SynthesisofsupportedNi3InC0.5catalysts.aSchematicillustrationofthe process.Numbersinparenthesesindicatetherepresentativecrystallineplanesof
+structureandphasetransformationofNiInC catalysts.Themolecularmodels thespecificspecies.dIn-situHRTEMimagesofasupportedNiInNP.Whitedotted
+3 0.5 3
+representH,CO,andHO,respectively.b,cIn-situXRDpatterns(b)andcontour lines:grainboundarybetweenNiInC andNiIn.Yellowarrows:directionofthe
+2 2 3 0.5 3
+maps(c)ofthesupportedNiInprecursorunder25vol%CO2/H2duringtheheating grainboundarymoving.Atmosphere:CO/CO2/H2=10:22.5:67.5,400°C,1bar.
+NatureCommunications|( 2025)1 6:10935 2
+
+--- Page 3 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+(Supplementary Fig. 2), the supported oxide precursor NiInZrO, In O withanexposed(400)facet(latticespacingof2.53Å)(Fig.2b
+2 3
+comprisingNiO,InO ,andanoxidesupport(monocliniczirconiaasa andSupplementaryFig.12).
+2 3
+paradigm),isinitiallyreducedbyH togeneratesupportedNi InIMC Notably,thisselectivesurfaceoxidationoccursexclusivelyonthe
+2 3
+NPs.Thesesupported IMC NPs then facilitate the reverse water-gas Ni InC phase,asnochanges,neithercarburizationnorsurfaceoxi-
+3 0.5
+shift (RWGS) reaction, producing CO as the carburizing agent28. dation,wereobservedovertheNiInphaseduringthein-situSTEM
+3
+AdsorbedCOsubsequentlyreactswithNi InNPs,asdescribedbyEq. experiment under the CO /H atmosphere without CO co-feeding
+3 2 2
+(1), wherein carbon atoms diffuse into the Ni In lattice and occupy (Fig.2candSupplementaryFig.13).
+3
+octahedralintersticesofNi10,leadingtolatticeexpansionandphase More solid evidence of surface reconstruction was obtained
+transformationtoNi InC . throughmultiplein-situspectroscopiccharacterizations,asdetailedin
+3 0.5
+SupplementaryTable3andtheMethodssection.Forin-situRaman
+2Ni 3 InðsÞ+COðgÞ+H 2 ðgÞ!2Ni 3 InC 0:5 ðsÞ+H 2 OðgÞ ð1Þ spectroscopy, an unsupported Ni 3 InC 0.5 (NiInC) samplewas carbur-
+izedusingpureCOinadvancetoremovetheair-passivatedoxidelayer
+and avoid interference from the Raman peaks of the ZrO support
+2
+Inadditiontothezirconia-supportedNi InandNi InC catalysts, (SupplementaryFig.14).Uponintroducing25vol%CO /H gasintothe
+3 3 0.5 2 2
+namedNiInZrandNiInCZr,wealsodesignedsupportedNi Zn,Ni Ga, in-situcell,twonewbandsat106and305cm−1appearedandgradually
+3 3
+and their corresponding carbide catalysts as reference samples for intensified,correspondingtoIn-Ovibrationandδbendingvibration
+explorative and extended studies. X-ray diffraction (XRD) analysis (E ) modes in the [InO ] octahedral units of c-In O , respectively
+1g 6 2 3
+identifiedthesupportedspeciesinthetwoNiIncatalystsashexagonal (Fig. 2d)31–33. Importantly, no peaks assigned to NiO species were
+Ni In (D0 -type IMCs) and cubic Ni InC (derived from L1 -type detected34,reinforcingtheselectivefeatureofsurfaceoxidation.
+3 19 3 0.5 2
+IMCs) (Supplementary Fig. 3)29,30. X-ray fluorescence spectroscopy In-situXPSalsosubstantiatedthesefindings(Fig.2eandSupple-
+(XRF)confirmedthatthenominalNicontent(33wt.%)andNi/Instoi- mentaryTable4).IntheNi2pspectra,peaksatbindingenergy(BE)of
+chiometricratio(R =3.0)inNiInCZrareaccuratelyachieved(Sup- 852.4,855.6,and861.4eVcorrespondtoNi0,Ni2+,shake-uppeaksin
+Ni/In
+plementaryTable1).Texturalpropertymeasurementsrevealedthat theNi2p region9,10,35.FollowingsequentialtreatmentswithH and
+3/2 2
+both catalysts exhibitsimilar surface areas and pore volumes (Sup- 25vol%CO /H ,NispeciestransitionedfromNiO(Ni2+)toNi In(Ni0)
+2 2 3
+plementary Table 2). High-resolution transmission electron micro- andfurthertotheNi InC phase(Ni0).Thesetransformationswere
+3 0.5
+scopy(HRTEM)imagesshowedthatbothcatalystspossessclassical alsoobservedbytheC1sspectra,wheretheappearanceofaNi-Cpeak
+supported-catalystarchitectures,withIMC/carbideNPsapproximately at 283.2eV followed the vanishing ofthe C-O peakat286.0eV, the
+11nm in size randomly distributed across the monoclinic ZrO (m- declineandlaterintensificationoftheC=Opeakat289.0eVcorre-
+2
+ZrO )supportsurface(SupplementaryFigs.4–6). spondingtothesurfacecarbonategroups28,36,37.IntheIn3dspectra,
+2
+Thecarbideformationmechanismwaselucidatedbymonitoring peaks with BEof 444.5eV and 452.1eVcorrespond to the oxidative
+thecarburizationatbothmacroandmicroscales.Specifically,in-situ state(In3+)ofIn3d and3d ,respectively,whilepeaksforIn0species
+5/2 3/2
+XRD and in-situ thermogravimetric analysis (TGA) identified three arelocatedat443.3and450.9eV28,38.ThepresenceofIn3+peaksinthe
+distincttransformationstagesfortheNiInZrOprecursorduringcar- reduced sample maystem from small amounts of unreduced In O
+2 3
+burization (Fig. 1b,c and Supplementary Figs. 7,8): (i) formation of stronglyinteractingwiththesupportatalowreductiontemperature
+IMCs (Ni
+3
+In and Ni
+4
+In), (ii) conversion of IMCs to carbide (Ni
+3
+InCx, of400°C,orfromintercalatedIn
+2
+O
+3
+specieslocatedbetweentheNiIn
+wherex<0.5),and(iii)furthercarburizationtoNi InC ,supporting IMCandtheZrO support39,40.Moreimportantly,theincreasedpeak
+3 0.5 2
+the process of alloying, CO production, then carburization. In-situ areaforIn3+aftercarburization,alongwithariseintheO1speakarea
+HRTEM studies provided nanoscale insights into the evolution at 531.2eV, indicates In oxidation and a concentration increase in
+mechanism,visualizingthegradualtransformationofNPsfromNi In oxygenvacancy9,38,suggestingtheformationofasub-stoichiometric,
+3
+to Ni
+3
+InC
+0.5
+during the RWGS reaction (Fig. 1d and Supplementary defectiveIn
+2
+O 3-xoverlayercontainingabundantoxygenvacancies.The
+Movie1).ThemovementofthegrainboundarybetweenNi InC and samevariationtrendintheproportionofsurfaceIn3+specieswasalso
+3 0.5
+Ni In phases demonstrates the phase transformation, progressing observed from the unsupported NiO/In O (NiInO), NiInZrO, and
+3 2 3
+fromonesideofNPstotheotherundertheCO/CO /H atmosphere. NiInCZrsamplesafterexposuretoCO /H (1:3)atmosphere,following
+2 2 2 2
+Insights from theoretical calculations suggest that the underlying sequentialH and CO/H (1:2) treatments during in-situ XPS experi-
+2 2
+mechanismmightbeeasierCformationfromCOonthecarbidesur- ments(Fig.2fandSupplementary15).
+face(SupplementaryFig.9). Moreover,thecontentofIn O specieswasfoundtobetunableby
+2 3
+adjustingtheCO concentrationwithintheCO/CO /H feedgasduring
+2 2 2
+In 2 O 3-x overlayersonNi 3 InC 0.5 NPsviasurfacereconstruction thesynthesisofNiInCZrcatalysts.Asrevealedbythequasi-in-situXPS
+Accompanyingthephasetransformation,ananoscaleoverlayerwith In 3d spectra,the proportion ofsurfaceIn3+ species increased with
+lowcrystallinitywasobservedcoveringthesurfaceofNi InC (Sup- risingCO concentration,withtheNiInCZrsamplesynthesizedunder
+3 0.5 2
+plementaryFig.10),asfurtherverifiedbythequasi-in-situaberration- CO /H (1:2)exhibitingthehighestamount(Fig.2gandSupplemen-
+2 2
+corrected high-angle annular dark-field scanning transmission elec- tary 16). These findings were further supported by H -TPR coupled
+2
+tron microscopy (AC-HAADF-STEM) analysis of the NiInCZr catalyst with MS analysis, wherein the NiInCZr-CO /H sample showed the
+2 2
+transferredundervacuumconditionsaftercarburization(Fig.2a).The most prominent H O signal peak at ~500°C, corresponding to the
+2
+composition and origin of this overlayer were further explored by reduction of surface In O species (Fig. 2h and Supplementary 17).
+2 3
+comparingtheX-rayphotoelectronspectroscopy(XPS)spectraofthe Collectively,theseresultsstronglysuggestthatCO mightactasthe
+2
+air-passivatedandre-activatedNiIncarbidecatalyst,transferredinertly drivingforceforselectivesurfaceoxidationofNi InC ,leadingtothe
+3 0.5
+byaspecialistsampleholder.Followingreactivationofthepassivated formationofIn
+2
+O 3-xoverlayers.
+sampleundera25vol%CO /H flowat400°Cand1bar,thepeaksof
+2 2
+oxidative Ni disappeared, while those of indium oxides partially CO 2 -inducedinexsolutionandinverseIn 2 O 3-x /Niinterfaces
+remained(SupplementaryFig.11).Therefore,overlayersonNi InC Given the critical role of CO in selective surface oxidation, two
+3 0.5 2
+NPs are composed of In O derived from surface reconstruction, oxidationexperimentswereconductedonNiInZrandNiInCZrcat-
+2 3
+specificallytheselectiveoxidationoftheNi InC phaseduringthe alysts,eachexposedtooneoftheoxidativecomponentsinvolved
+3 0.5
+RWGSreaction.AC-HAADF-STEMimageofthefreshNiInCZrsample in the RWGS reaction, CO and H O, respectively, without H co-
+2 2 2
+furtheridentifiedtheoverlayers,approximately1nmthick,ascubic feeding.
+NatureCommunications|( 2025)1 6:10935 3
+
+--- Page 4 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+Fig.2|In-situcharacterizationsontheformationofIn
+2
+O 3-xoverlayers.aQuasi- H
+2
+then25vol%CO
+2
+/H
+2
+at400°C,1bar.BE:bindingenergy.f,gProportionof
+in-situAC-HAADF-STEMimageoftheNiInCZrcatalysttransferredusingglove surfaceIn3+speciescalculatedfromXPSIn3dspectra:NiInO,NiInZrO,andNiInCZr
+boxesandMel-BuildDoubletiltAtmosDefendholder.bEnlargedAC-HAADF-STEM samplesubjectedtoasequentialin-situXPSexperiment(f)andNiInCZrcatalysts
+imageofthefreshNiInCZrcatalyst.cIn-situAC-HAADF-STEMimageofasupported synthesizedunderdifferentCO/CO2/H2atmosphere(g).hH2OsignalsfromH2-TPR
+NiInNPafteroneandahalfhoursofreaction.dIn-situRamanspectraofthe coupledwithMScorrespondingtoNiInCZrcatalystssynthesizedunderthesame
+3
+unsupportedNi3InC0.5sampleunder25vol%CO2/H2atmosphere,400°C,1bar. conditions.CO/CO2/H2gasused:CO/H2(1:2),CO/CO2/H2(3:3:14),andCO2/H2(1:3).
+eIn-situNi3d,In3d,O1s,andC1sXPSspectraoftheNiInZrOprecursortreatedby
+UponCO oxidation,theNiInZrcatalystdevelopedasignificant Onthecontrary,H Oexhibitsastrongeroxidationability,simul-
+2 2
+amountofcrystallinec-In O speciesassembledonthesurfaceofthe taneouslyoxidizingbothsurfaceNiandIntegratingthesefindingswith
+2 3
+NiIn IMC NPs, with no detectable NiO phase (Supplementary the Ni-In binaryphasediagram41,we proposethat In atoms exsolve
+Figs.18aand19a,b).Asexpected,Ni2pspectrashowednosignificant fromthesurfaceofNiInspecies(IMCandcarbide),leavingbehindaNi-
+changes,whereasmetallicInwasfullyoxidizedtoIn3+(Supplementary richlayerbetweentheNiIncoreandtheIn
+2
+O 3-xshell,therebyforming
+Fig.19c).Incontrast,theNiInCZrcatalystexhibitedgreaterstructural aninverseIn
+2
+O 3-x/Niinterface.IntheNiInIMCandcarbidecatalysts
+stability under identical conditions. However, XPS still detected a (SupplementaryFig.20).
+moderateincreaseinsurfaceIn3+content.Tosumup,CO canpre- TofurthervalidatetheformationoftheinverseIn O /Nistruc-
+2 2 3
+ferentiallyoxidizeInwhenInalloyswithNitoformNi InandNi InC , ture, quasi-in-situ and in-situ X-ray absorption spectroscopy (XAS)
+3 3 0.5
+consistentwiththermodynamicanalysisofCO oxidationforNiandIn wereperformedontheNiIn-basedcatalysts.AsshowninFig.3a,band
+2
+(SupplementaryFig.18b). SupplementaryTable5,X-rayabsorptionnearedgestructure(XANES),
+NatureCommunications|( 2025)1 6:10935 4
+
+--- Page 5 ---
+0 1 2 3 4 5 6
+R-spaceextendedX-rayabsorptionfinestructure(EXAFS)spectra,and boththeNi-richlayerandIn O overlayercontent,reaffirmingthatCO
+2 3 2
+correspondingfirst-shellcoordinationfittingrevealthatNiinallNiIn promotesselectivesurfaceoxidationandfacilitatesinverseInO /Ni
+2 3
+carbidesamplesremainsinametallicstate,coordinatedbyNi-C,Ni-Ni, interfaceformation.
+andNi-Inpaths.ComparedwithNifoil,thepositiveshiftinabsorption PhasediagramoftheNiIn-basedsystem,calculatedasafunction
+edge and the enhanced white line intensity indicate an electron- ofchemicalpotentialsofcarbon(μ )andoxygen(μ ),provideaddi-
+C O
+deficient character of Ni atoms in both fresh and spent NiInCZr tionaltheoreticalsupportfortheformationofthisinversestructure
+samples42,43,consistentwithXPSanalysis(SupplementaryFig.11). (Fig. 3e). Under the CO /CO/H atmosphere, bulk carburization is
+2 2
+In-situ XAS measurements under sequential gas treatment (H , thermodynamically favored over surface oxidation on Ni In, as the
+2 3
+CO /H , CO/H , and again CO /H) provided direct insight into In reducingpowerofH outweighstheoxidizingeffectofCO .According
+2 2 2 2 2 2 2
+exsolution and Ni-rich layer formation (Fig. 3c and Supplementary toEq.(2),CO selectivelyoxidizesthesurfaceoftheNi InC phase
+2 3 0.5
+Fig.21).AftercarburizationinCO /H andCO/H ,subsequentCO /H uponitsformation.Ultimately,undertheequilibriumconditions,the
+2 2 2 2 2
+treatmentinducedsurfaceoxidation.Theobservedpeaksharpening phasesettlesintheNiandIn O domainonthephasediagram,con-
+2 3
+duringtheseprocessesindicatesenhancedshort-rangeorderofthe sistentwiththeinverseIn
+2
+O 3-x/Niinterfacestructure
+NiInC carbide compared to the NiIn alloy, reflecting higher crystal-
+linity. Moreover, the increasing intensity of the Ni-Ni path, accom- 2Ni 3 InC 0:5 ðsÞ+4CO 2 ðgÞ!6NiðsÞ+In 2 O 3 ðsÞ+5COðgÞ ð2Þ
+paniedbyadecreasingNi-Inpath,supportstheformationofanIn O
+2 3
+overlayerviaInatomsexsolutionfromtheNi InC surface,leavinga Taken together, the CO oxidation behaviors of NiInZr and
+3 0.5 2
+Ni-richlayerunderneathandyieldinganinverseIn
+2
+O 3-x/Niinterface. NiInCZr elucidate the mechanism of selective oxidation on the
+FurtherevidencewasprovidedbyEXAFSspectraandcoordina- Ni InC surface:duringtheRWGSreaction,CO initiatesthereverse
+3 0.5 2
+tionnumber(CN)fittingofNiInCZrcatalystssynthesizedundervar- Boudouardreaction(Eq.(2)),releasingoxygenatomstothesurface
+iousCO/CO /H atmospheres(SupplementaryFigs.22,23andTable5). andpromotingselectiveoxidationofIn.WithcontinuedInexsolution,
+2 2
+Compared to the benchmark unsupported NiInC sample, catalysts theremainingNiatomsformaNi-richlayerbetweentheNi InC core
+3 0.5
+preparedwithhigherCO 2 contentexhibitedahigherCNratio(R CN )of and the In 2 O 3-x overlayer, thus creating an inverse In 2 O 3-x/Ni inter-
+Ni-NipathtoNi-Inpath(Fig.3d).Thistrendindicatesanincreasein face(Fig.3f).
+)4-Å(
+|)R(χ|
+0 1 2 3 4 5 6
+Radial distance (Å)
+)4-Å(
+|)R(χ|
+1.5
+Ni foil
+NiInZr
+1.2 NiInCZr
+Spent NiInCZr
+0.9
+0.6
+0.3
+0.0
+8300 8350 8400 8450
+Radial distance (Å)
+)E(μχ
+dezilamroN
+Ni foil
+NiInZr
+NiInCZr
+Spent NiInCZr
+Energy (eV)
+−3
+−6
+−9
+−12
+−15
+−20 −16 −12 −8 −4
+)Ve(
+μ C
+Ni InC Ni + In O
+3 0.5 2 3
+Ni In
+3
+μ (eV)
+O
+O
+nI
++
+OiN
+3
+2
+Article https://doi.org/10.1038/s41467-025-65929-z
+a b c
+Ni-Ni CO/H-2
+Ni-In 2 2
+Ni-C
+CO/H
+2
+CO/H-1
+2 2
+d e f
+RReeccoonnssttrruucctteedd
+CO + H
+2 2 IInnOO oovveerrllaayyeerr
+22 33--xx
+CO
+2
+O or HO NNii--rriicchhllaayyeerr 2 2
+NNiiIInnCC
+33 00..55
+CO 2 CCOO 22
+Ni In CO 2 + H 2
+3
+CCOO
+1.5 1.6 1.7 1.8
+IInn eexxssoolluuttiioonn CN Ratio (Ni-Ni/Ni-In)
+Equilibrium conditions Bulk carburization
+Selective oxidation Non-selective oxidation
+Fig.3|InverseIn
+2
+O 3-x/NiinterfacesfromCO
+2
+-inducedselectivesurfaceoxi- toNi-InpathoverdifferentNi
+3
+InC
+0.5
+-basedcatalyst.NiInC:unsupportedNi
+3
+InC
+0.5
+;
+dation.a,bInvestigationofthecoordinationofNiInCZrandreferencedsamples:Ni Spent:spentNiInCZr;CO/H,CO/CO/H,CO/H representtheNiInCZrsample
+2 2 2 2 2
+K-edgeXANES(a)andEXAFSspectra(b).Allsamplesweretransferredthrougha synthesizedusingcorrespondinggas.eComputedphasediagramofNi3In,
+gloveboxandsealedwithtapebeforetest.cIn-situFouriertransformedk3- Ni3InC0.5,Ni+In2O3,andNiO+In2O3witheachsolidlineindicatingphaseequili-
+weightedNi-EXAFSspectraoftheNiInZrOprecursorwithatmospherechanging briumbetweentwospecies.fSchematicillustrationoftheinverseIn
+2
+O 3-x/Ni
+fromCO/H toCO/H toCO/H.Conditions:400°C,1bar.dCNratioofNi-Nipath interfacestructure.
+2 2 2 2 2
+NatureCommunications|( 2025)1 6:10935 5
+
+--- Page 6 ---
+Catalyticperformanceandstructure-activityrelationship TheNiInCZrcatalystexhibitedgoodactivityforCO hydrogena-
+2
+ToassesstherolesofIn
+2
+O 3-xoverlayersandinverseIn
+2
+O 3-x/Niinter- tiontomethanol,surpassingtheselectivitylimitationsoftraditional
+facesonCO hydrogenationtomethanol,supportedNi InC andthe Ni-basedcatalyststhatfavorCH 44,45andCO2,46production(Fig.4a,b
+2 3 0.5 4
+otherreferencedcatalystswereevaluatedunderreactionconditionsof andSupplementaryFigs.24–26).Specifically,NiInCZrreachedaCO
+2
+4MPa, H /CO /N =72:24:4, and a weight hourly space velocity conversion(X )ofca.9%at300°C,whileitsmethanolselectivity
+(WHSV)of
+2
+12,0
+2
+00
+2
+mLg(cid:1)1h (cid:1)1,unlessotherwisespecified. (S )showe
+C
+d
+O2
+aninversetrendasthetemperatureincreased.Both
+cat MeOH
+200 300 400 500 600 700
+).u.a(
+slangis
+SM
+200
+NiInCZr
+150 NiInZr
+100
+50
+0
+0 5 10 160 180 200 220 240
+Spent NiInCZr
+Spent NiInZr-10h
+Temperature (°C)
+)1-h
+1-g
+gm(
+YTS
+tac
+HOeM
+c 3
+NiIn
+3
+NiInC
+3 0.5
+2
+In situ carburization
+& surface oxidation
+1
+0
+TOS (h)
+I
+/
+I
+OrZ
+edibrac
+ro
+CMI
+2
+d
+TOS-2h
+Initial state TOS-10h
+f
+CH4
+CO
+MeOH
+a b
+MeOH
+-4
+CO
+-5
+-6
+-7
+1.7 1.8 1.9 2.0 2.1 2.2
+)1-h
+1-
+g
+lom(
+r
+nI
+tac
+i
+i
+Article https://doi.org/10.1038/s41467-025-65929-z
+e
+i =
+1/T (K-1) * 1000
+Fig.4|CatalyticperformanceofCO hydrogenationoverthesupported analysis.The(201)ofNiInand(111)ofNiInC chosenastherepresentativeplanes
+2 3 3 0.5
+NiInC catalyst.a–cCatalyticperformance:CO conversion(a),selectivity(b), werenormalizedby( (cid:1) 111)ofm-ZrO.TOS:time-on-stream.eHOsignalsfromH-
+3 0.5 2 2 2 2
+stabilityat280°C(c).Insetsin(c)istheillustrationofin-situcarburizationand TPRcoupledwithMScorrespondingtospentNiInCZrandNiInZr-10hsamples.
+surfaceoxidationovertheNi3InIMCphaseduringthereaction.dRelativecontent fArrheniusplotsoftheNi3InC0.5catalyst.InZrO:ZrO2supportedIn2O3catalyst.
+oftwoactivephasesintheNiInZrcatalystatdifferentTOSdeterminedbyXRD Standardevaluationconditions:4MPa,CO/H =1:3,WHSVof12,000mLg(cid:1)1h(cid:1)1.
+2 2 cat
+NatureCommunications|( 2025)1 6:10935 6
+
+--- Page 7 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+parameters were consistently higher across all temperatures than FromCO -TPDprofiles,NiInCZrdisplayedmoremediumandstrong
+2
+those of NiInZr. Consequently, the methanol space-time yield basicsitesforCO adsorptionthanNiInZrandthem-ZrO support51.
+2 2
+(STY
+MeOH
+) exhibited a volcano-shaped profile, peaking at DuetothepresenceofIn
+2
+O 3-xoverlayer,itcanprovideextraactive
+193.6mgg(cid:1)1h (cid:1)1 at280°Cwith7%ofX and70%ofS .Evenin sites for CO activation on Ni InC NPs22,38,47, accounting for the
+the absen ca c t e of support effects, uns C u O p 2 ported NiInC Me m OH aintained enhanced X 2 over the NiInC 3 Zr c 0 a .5 talyst. Therefore, even without
+CO2
+methanolselectivityabove80%(SupplementaryFig.27). support,Ni InC remainsmoreeffectiveforCO hydrogenationto
+3 0.5 2
+Duringthelong-termstabilitytest,theNiInCZrcatalystexhibited methanol than the NiInZr catalyst (Supplementary Fig. 27). On the
+arapidincreaseinperformanceinitiallyandremainedstablewithin other hand, H -TPD analysis indicates poorer H activation over
+2 2
+250hintermsofX ,S ,andSTY ,surpassingmostofthe Ni InC thanNi InIMC.BothCO andH -TPDresultsareconsistent
+CO2 MeOH MeOH 3 0.5 3 2 2
+In O -basedcatalysts,aswellasthecommercialCu-basedcatalystfor withthelowH andhighCO coverageinferredfromthekineticstu-
+2 3 2 2
+CO
+2
+-to-methanol(Fig.4c,SupplementaryFig.28andTable6)16,47,48.As dies,owingtothepresenceofthedefectiveIn
+2
+O 3-xoverlayers.
+anticipated,thespentNiInCZrcatalystmaintainedastablebulkcrystal TofurtherenhancethecatalyticperformanceofNi InC -based
+3 0.5
+structure,withnoobservablenewpeaksemergingorpeakshiftingin catalystsforCO tomethanol,weoptimizedtheoxidesupportand
+2
+the XRD pattern (Supplementary Fig. 29). Besides, the AC-HAADF- identifiedAl O asthemosteffectiveoption(SupplementaryFig.40
+2 3
+STEMimagedisplayedthewell-preservedIn
+2
+O 3-xoverlayerstructure andTable7).Giventhatlayereddoublehydroxides(LDHs)areexcel-
+after the long-term reaction (Supplementary Fig. 30). From XPS lentprecursorsforachievinghighdispersionofactivespeciesonAl O
+2 3
+spectra,Niremainedinthemetallicstate,whilethecontentofoxida- support52,53, we subsequently developed an LDH-derived Al O -sup-
+2 3
+tive In increased slightly (Supplementary Fig. 31). These results portedNiIncarbidecatalyst(LDH-NiInCAl).Thiscatalystachievedan
+d
+th
+e
+e
+m
+N
+on
+i
+s
+I
+t
+n
+r
+C
+ateth
+p
+e
+ha
+h
+s
+i
+e
+g
+,
+h
+a
+s
+d
+ta
+d
+b
+re
+il
+s
+it
+s
+y
+in
+o
+g
+ft
+t
+h
+h
+e
+e
+i
+i
+n
+n
+v
+h
+e
+e
+r
+r
+s
+e
+e
+n
+I
+t
+n 2
+s
+O
+h
+3
+o
+-x
+r
+/
+t
+N
+co
+i
+m
+st
+i
+r
+n
+u
+g
+c
+s
+tu
+o
+re
+f
+s
+t
+o
+h
+n
+e 2
+X
+6
+C
+0
+O2
+°C
+of
+,5
+19
+M
+%
+P
+a
+a
+n
+,a
+d
+n
+S
+d
+M
+1
+e
+2
+O
+,
+H
+00
+o
+0
+f6
+m
+5
+L
+%
+g
+,
+(cid:1)
+w
+1
+i
+h
+th
+(cid:1)1
+a
+,s
+S
+u
+T
+r
+Y
+p
+M
+a
+e
+s
+O
+s
+H
+in
+o
+g
+f
+th
+50
+e
+8
+c
+.
+o
+4
+m
+m
+m
+g
+e
+g
+r
+(cid:1) c
+c
+a 1
+i
+t
+a
+h
+l
+(cid:1)
+C
+1
+Z
+a
+A
+t
+3 0.5 cat
+metal-promotedIn O catalysts20,21,47,48. catalysts and ranking among the state-of-the-art catalysts reported,
+2 3
+AsfortheNiInZrcatalyst,itsSTY ,aswellasX andS , including noble metal-based catalysts, showing great promising for
+MeOH CO2 MeOH
+startedwithultra-lowvaluesandcontinuedtoincreasewithin10hon industrialapplication(SupplementaryFig.41andTable8).
+stream, hinting at its persistent structural evolution to form active
+species (Fig. 4c and Supplementary Fig. 28). According to its XRD Reactionmechanismsandactivesites
+patternsatadifferenttimeonstream(TOS),aphasetransformation Fundamentalknowledgeoftheunderlyingreactionmechanismsand
+fromNi IntoNi InC wasfoundovertime(Fig.4dandSupplemen- activesitesoftheNi InC phasewasinvestigatedbyin-situtransient
+3 3 0.5 3 0.5
+tary Fig. 32), which was also observed with the unsupported Ni In Fouriertransforminfraredspectroscopy(FTIR)performedat280°C,
+3
+catalyst during the long-term stability test (Supplementary Fig. 33). 2MPa,fortheNiInCZrcatalyst.Detailedvibrationbandassignments
+Furthermore,theHRTEMimageoftheNiInZrTOS-2hsampleexhibited forsurfacespeciesarelistedinSupplementaryTable9.
+ahalf-transformedstateofasupportedNi InNPafter2hofthereac- During CO adsorption, monodentate carbonate (m-CO *, 1398
+3 2 3
+tion (Supplementary Fig. 32b), characterized by a distinct grain and1495cm−1)54–56dominatedat0.1MPa,withsomeionicbicarbonate
+boundarybetweentheNi In(102)andNi InC (200)planes.Analysis species(i-HCO *,at1420cm−1)57formingaswell(Fig.5a).SinceZrO
+3 3 0.5 3 2
+oftheH -TPRcoupled withMSrevealsthattheNiInZr−10hsample andIn O speciesaretheonlytwocandidatesforCO adsorptionon
+2 2 3 2
+exhibitsonlyaminorH Osignalpeakat~500°C,correspondingtothe NiInCZrcatalyst,thedistinctCO adsorptionprofileofm-ZrO (b-CO *)
+2 2 2 3
+reductionofIn
+2
+O
+3
+species(Fig.4e).Thislowsignalintensity,indicative demonstratethattheIn
+2
+O 3-xoverlayerservesastheprimarysitesfor
+of limited In O content and IMC-like surface, correlates with the CO activation(SupplementaryFig.42).Thisconclusionisconsistent
+2 3 2
+incomplete carburization and further highlights the critical roles of with both the kinetic and chemisorption results. At 2MPa, m-CO *
+3
+In
+2
+O 3-xoverlayersandinverseIn
+2
+O 3-x/NiinterfacesinCO
+2
+hydrogena- intensified, and small amounts of formate species (HCOO*, ca.
+tiontomethanol,aswellasthesequenceorderofthebulkcarbur- 1585cm−1)formedviahydrogenationofcarbonatebysurfacehydrides
+ization and surface oxidation. The catalytic performance at the (Ni-H or In-H). The observed bands at 2150–1850cm−1 and
+beginning two hours of catalyst evaluation tests over the NiInCZr 1100–1000cm−1,e.g.,thesignalsat2077,2055,1080,and1050cm−1,
+catalysts synthesized under various CO/CO /H-containing atmo- areassignedtogas-phaseCO ,ratherthanadsorbedCO*speciesfrom
+2 2 2
+spheresagainapprovethisconclusion(SupplementaryFig.34). CO dissociation58,59.
+2
+Kinetic studies give a deeper understanding of the structure- Upon switching to H , m-CO * bands gradually faded, accom-
+2 3
+activityrelationship.Externaldiffusioneffectwaseliminatedbyvary- panied by the emergence of bidentate formate (bi-HCOO*, located
+ingtheWHSVapplied(SupplementaryFig.35).Theextractedapparent between1600-1300cm−1),linearlybondedcarbonyl(CO*onexposed
+activationenergy(E )valuesshowthatNiInCZrhasthelowestE Nisites,at2022cm−1)60,andmethoxy(H CO*,at1146and1075cm−1)
+a,app a,app 3
+for methanol formation (51.6kJmol−1) and the highest for CO species,alongwithadeclineinthegaseousCO signals.Similartothe
+2
+(73.8kJmol-1), correlating with the highest S and lowest S behavioroftheZnZrO catalyst57,NiInCZrexhibitedbi-HCOO*adsor-
+MeOH CO x
+(Fig.4fandSupplementaryFig.36).Reactionorders(n
+i
+)withrespect bedonadjacentInandNisitesattheinverseIn
+2
+O 3-x/Niinterfaces(bi-
+toCO andH ,whichreflectssurfacereactantcoverage22,49,indicate HCOO-Ni-In,at1595,1347,and1318cm−1),whilebandsat1578,1382,
+2 2
+that NiInCZr has a superior CO adsorption/activation ability and 1371cm−1 correspond to bi-HCOO* adsorbed on neighboring In
+2
+(n
+CO2
+=0.14), despite its comparatively low H coverage (n
+H2
+=1.39) sitesontheIn
+2
+O 3-xoverlayers(bi-HCOO-In-In)55,56,61–64.Identicalin-situ
+(Supplementary Fig. 37).Besides, the H reaction order for NiInCZr FTIRspectraof the unsupported NiInC catalystfurther support the
+2
+showed an unusual trend: the methanol formation rate (r ) presence of these two active site configurations (Supplemen-
+MeOH
+i p p n o a c r s r t i e i t a i a v l s e p ed r n e H a s 2 s s . u t H h r o e e w H le e 2 d v /C e to r O , 2 a b r e s a y h t o a io n rp d (R d a H n e 2 c = R C li O H n 2 2 e = ) C r i O n a 2 is r o e f d 3 f . r 5 o , , r m fu es r 3 u th t l o t e i r n 3 i g . n 5, i c n d re i a s a p n s l e e a s g y i a i n n ti g H ve a 2 t c a o r n y s F T u i m o g. a p 4 s t 3 s io e ). n ss w th as ei t r r r a e c l k e e v d an u c n e d t e o r m H et fl h o a w no a l f s te yn r t s h a e tu si r s a , t f i o n r g m t a h t e e N sp iIn ec C i Z es r
+MeOH 2
+n , contrary to conventional CO hydrogenation behavior22,49,50. catalystsurfacewithintermediatesinthe25vol%CO /H atmosphere.
+H2 2 2 2
+ConsideringthesurfacestructureoftheNi InC NPs,wesurmisethat DuringCO hydrogenation,theconsumptionofm-CO *andformation
+3 0.5 2 3
+theabnormalupheavalinH reactionordershouldbeattributedtothe ofbi-HCOO*,H CO*,andCO*wereobserveduntilthesystemreacheda
+2 3
+degradationofIn
+2
+O 3-xoverlayersunderelevatedH
+2
+partialpressures47. steadystate(SupplementaryFig.44a,b).Whenthemixedgas(25vol%
+Similar conclusions could be drawn from the temperature- CO /H ) was replaced with H , formate species, and gaseous CO
+2 2 2 2
+programmeddesorption(TPD)tests(SupplementaryFigs.38and39). declined, while CO* remained stable, indicating that methanol
+NatureCommunications|( 2025)1 6:10935 7
+
+--- Page 8 ---
+1.1
+bi-HCOO-In-In
+bi-HCOO-Ni-In
+1.0
+0.9
+0.8
+0.7
+0.6
+0 50 100 150 200
+synthesisfollowstheformatepathway(SupplementaryFig.44cand oxidized Ni 3 InC 0.5 phase:In-In sites on In 2 O 3-x overlayers and asym-
+Fig.5b).Notably,theconsumptionratesofthetwoformatespecies metric Ni-In sites at the inverse In
+2
+O 3-x/Ni interfaces, respectively
+differ significantly. According to normalized intensity over time, bi- (SupplementaryFig.46).
+HCOO-In-Inat1578cm−1peakedandthendeclined,whilebi-HCOO-Ni- ForCO activation,theadsorptionmechanismvariedamongthe
+2
+Inat1348cm−1continuedtodecreasethroughouttheprocess(Fig.5c). models.OntheIn O andInO /Nimodels,CO adsorbsviaitsCatom
+2 3 2 3 2
+Thisresultshowsthatthehydrogenationrateofbi-HCOO*attheNi-In bindingtothelatticeoxygenontheInO surface,whileoneofitsO
+2 3
+sitesismuchfasterthanatIn-Insites.TheasymmetricNi-Insitesatthe atoms interacts with the In atom (m(cid:1)CO* configuration, Supple-
+3
+inverseIn
+2
+O 3-x/Niinterfacesaremoreactiveformethanolformationin mentaryFig.47).Incontrast,physicaladsorptionoccurredontheNi
+3
+In
+theNiInCZrcatalyst.Asimilartrendcouldalsobeobservedfromthe andNi InC models.Thecalculatedadsorptionenergieswerehigher
+3 0.5
+in-situFTIRspectraatdifferentreactiontemperatures,whereelevated onInO -relatedstructures,particularlyc-In O (−0.90eV),alignwith
+2 3 2 3
+temperaturesledtoavisiblyfasterdecreaseinbi-HCOO-Ni-Inintensity CO -TPDandkineticsstudies,validatingtheenhancedCO activation
+2 2
+thanthatofthebi-HCOO-In-In(SupplementaryFig.45). abilityoftheselectivelyoxidizedNi
+3
+InC
+0.5
+phase.BothIn
+2
+O 3-xover-
+In conclusion, two types of active sites contribute to the high layersandinverseIn
+2
+O 3-x/Niinterfacescontributekeyactivesitesfor
+methanolselectivityoftheNiInCZrcatalyst:(1)theIn
+2
+O 3-xoverlayers, CO
+2
+activation.
+which facilitate CO activation and perform the hydrogenation ForH activation,heterolyticdissociationoccurredontheIn O
+2 2 2 3
+resembling conventional In O -based catalysts; and (2) the inverse modelwithanactivationenergy(E)of0.39eV,forminghydroxyl(O-
+2 3 a
+In
+2
+O 3-x/Niinterfaces,whereNipromotesthehydrogenationofformate H)andhydridicH(In-H)species(SupplementaryFig.48)17.Incontrast,
+speciesincooperationwithadjacentIn(asymmetricNi-Insite). homolyticH dissociationontheNi(111)surfacewasnearlybarrierless
+2
+(E =0.01eV)65.TheseresultssuggestthattheexposedNisitesatthe
+a
+Theoreticaldescriptionsofreactionmechanisms inverse In
+2
+O 3-x/Ni interfaces, in addition to the conventional active
+Todeepentheunderstandingofthestructure-dependentactivityof sitesonIn
+2
+O 3-xoverlayers,offerastrongerH
+2
+activationcapability.
+the Ni InC phase for CO hydrogenation to methanol, density Theformatemechanismformethanolsynthesiswasfurtherana-
+3 0.5 2
+functionaltheory(DFT)calculationswereconducted.Surfacemodels lyzed to compare the activities of In-In and Ni-In sites (Fig. 6 and
+ofNi In(111),Ni InC (111),cubicIn O withanexposed(100)plane, SupplementaryTable10–12).Theinitialstepinvolvesthehydrogena-
+3 3 0.5 2 3
+andIn O clustersonNi(111)(In O /Ni)wereconstructedtosimulate tionofm(cid:1)CO* tobi-HCOO*.Ontheoxideoverlayer,proton-likeH
+2 3 2 3 3
+the Ni In IMC, Ni InC , and the two active sites of the selectively fromIn O drivesthishydrogenationwithanE of1.50eV,whileatthe
+3 3 0.5 2 3 a
+).u.a(ytisnetnidezilamroN
+a b
+c
+1578ν (O-C-O)
+as
+1348δ(C-H)
+2200 2000 1600 1400 1200 1000
+Reaction time(min)
+).u.a(ecnabrosbA
+CO adsorption
+0.05 2 &hydrogenation
+bi-HCOO*
+CO*
+60min
+50min
+40min
+30min
+25min
+21min
+18min
+16min
+14min
+13min
+2 MPa
+0.1MPa m-CO3*
+1
+2
+0
+0
+m
+m
+i
+i
+n
+n
+3 min
+2 min
+1 min
+Wavenumber (cm-1)
+noitprosda
+OC 2
+6411* 5701*
+noitanegordyh2H
+Article https://doi.org/10.1038/s41467-025-65929-z
+bi-HCOO*
+H3CO*
+H2flushing
+H3CO*
+Fig.5|IdentifyingactivesitesandreactionmechanismsofNi3InC0.5carbide process.Reactionconditions:2MPa,280°C,30mLmin-1ofreactantgas
+catalyst.a,bHigh-pressurein-situFTIRspectra:CO2adsorptionandsubsequentH2 (H2:CO2=3:1).Intensitynormalizationwascalculatedbasedonthehighestintensity
+hydrogenation(a),H flushingpost-CO hydrogenation(b).cCorrespondingnor- valueofthespecificspecies.Assignmentsofballmodels:blue(Ni),pink(In),gray
+2 2
+malizedIRintensitiesofvariousspeciesversusreactiontimeduringtheH2 flushing (C),red(O),andwhite(H).
+NatureCommunications|( 2025)1 6:10935 8
+
+--- Page 9 ---
+3
+2
+1
+0
+-1
+-2
+-3
+interface,homolyticHfromNifacilitatesthereactionwithalowerE of carbide and surface reconstruction mechanisms that underpin the
+a
+1.14eV.ThereducedE attheNi-Insitesisattributedtothedifferent catalytic activity of the Ni InC phase. The formation of defective
+a 3 0.5
+coordinationstructure,wheretwooxygenofbi-HCOO*speciesbond In
+2
+O 3-xoverlayersandstableinverseIn
+2
+O 3-x/Niinterfacesunderreac-
+toNiandInatoms,respectively,incontrasttobondingtwoadjacentIn tionconditions,inducedbyCO -selectivesurfaceoxidation,emerged
+2
+atoms atthe In-Insites.Calculations on Ni-doped In O , and InO / asapivotalstructuralfeature,enhancingCO adsorptionandstabi-
+2 3 2 3 2
+Ni
+3
+InC
+0.5
+further validate the rationality of the constructed In
+2
+O
+3
+lizingformateintermediates.TheseIn
+2
+O 3-xoverlayers,inconjunction
+overlayerandinverseInO /Nimodels(SupplementaryFigs.49–52). withinterfacialasymmetricNi-Insites,acceleratethehydrogenationof
+2 3
+ForCOformationviatheCOOH*pathway,theE issubstantiallyhigher formatespeciesandefficientlydrivemethanolproductionthroughthe
+a
+than the formate pathwayonboth models(1.55 and 1.92eV for the formate pathway. The distinctive interdependence between surface
+In O andIn O /Nimodels,respectively). structureandreactionenvironmentendowstheNi InC phasewith
+2 3 2 3 3 0.5
+Acrosstheelementarysteps,thehydrogenationofbi-HCOO*to exceptional stability, maintaining its structure and catalytic activity
+H COO*shouldbemorekineticrelevant(Fig.6).Interestingly,theE overalong-term(250h)testwithoutanydecay.Invirtueofthestrong
+2 a
+for H COO* formation is significantly lower on the InO /Ni model CO activationabilityofsurface-oxidizedNi InC ,theLDH-NiInCAl
+2 2 3 2 3 0.5
+(1.07eV) thanon In O (2.26eV),corroborating the observed accel- catalyst achieves an impressive 19% CO conversion, 65% methanol
+2 3 2
+erationofbi-HCOO*hydrogenationattheasymmetricNi-Insitesinin- selectivity, and 508.4mgg(cid:1)1h (cid:1)1 STY at 260°C, 5MPa, and
+cat MeOH
+situ FTIR analysis. In addition, the energy barriers of subsequent 12,000mLg(cid:1)1h (cid:1)1,outperformingthecommercialCu/ZnO/Al O cat-
+cat 2 3
+hydrogenationofCHxOspeciesarealsolowerattheNi-Insites. alystandrankingamongthereportedstate-of-the-artcatalysts.This
+Further insights into the accelerated hydrogenation rates at work not only deepens the fundamental understanding of surface
+asymmetricNi-Insitesweregainedfromelectronicstructureanalysis, reconstructionandactivesitegenerationinCO hydrogenationbut
+2
+includingelectrondensitydifferenceandelectronlocalizedfunction alsohighlightstheimmensepotentialofNiIncarbide-basedcatalysts
+(ELF)calculations(SupplementaryFig.53).Theanalysisrevealselec- as a robust platform for developing high-performance catalysts for
+tronaccumulationaroundtheOatomofbi-HCOO*species,accom- industrialmethanolsynthesis.
+paniedbyelectrondepletionaroundtheCandInatoms.Importantly,
+theelectrondensitybetweentheOand CatomsattheNi-Insiteis Methods
+significantlyreducedcomparedtotheIn-InsiteonInO .Thisweaker Catalystsynthesis
+2 3
+covalentbondingattheinverseIn
+2
+O 3-x/Niinterfacefacilitatesfaster Theprecursorswerepreparedusingamodifiedammoniacarbonate
+hydrogenationofbi-HCOO*species,consistentwiththeexperimen- co-precipitation (ACP) method66. Before synthesis, the crystalline
+tallyobservedenhancedcatalyticactivity. water content of all metal nitrate hydrate materials was precisely
+calibratedusingTGAtoaccuratelycontrolthemolarratioofNitoa
+Discussion second metal (R ) at 3:1 required for the stoichiometry. Unless
+Ni/M2
+Insummary,wepresentedahighlyefficientsupportedNi InC phase otherwisespecified,thedefaultNiloadingamountforcarbidecata-
+3 0.5
+for CO hydrogenation to methanol, providing a comprehensive lysts was 33wt.%. In a typical process, a specific amount of
+2
+investigationintoitsactivesites,structure-activityrelationships,and Ni(NO ) ·xH O and In(NO ) ·xH O, with a molar ratio 3:1, were dis-
+32 2 33 2
+underlying reaction mechanisms. Through multiple in-situ micro- solvedin50mLofdeionizedwaterinaround-bottomflask.Next,0.5g
+scopicandspectroscopiccharacterizations,combinedwithDFTcal- ofcommercialm-ZrO powderwasdispersedintothesolutionwith
+2
+culations, we elucidated the phase transformation of NiIn alloy to 15minofstirring,followedby15minofultrasonication.Subsequently,
+)Ve(
+ygrene
+eerf
+sbbiG
+CH OH formation at Ni-In sites
+3
+CH OH formation at In-In sites
+3
+CO *
+2 HCOO* 5 H 2 CO* OH* H 2 O* H O (g) +O* 2 CO (g) 2
+HCOO*+H*
+CO 2 *+H* OH*+H* H 2 CO*
++H*
+H3CO*
+H3CO*+H* CH3OH
+(g)
+H COO*
+2
+6
+7 1 2 4 3 8 O*+H*
+9
+10
+11
+CH3OH*
+Article https://doi.org/10.1038/s41467-025-65929-z
+1 2 3 4 5 12
+6 7 8 9 10 11 12
+Fig.6|DFTstudiesofthereactionmechanismsattheinterfacialasymmetric thereverseIn2O3-x/Niinterfacesandthereactionintermediates.Thelabel(g)means
+Ni-InsitesoftheNiInCZrcatalyst.Free-energydiagramofCO2hydrogenationto gasphase.Colorschemeforball-and-stickmodels:blue-Ni,brown-In,gray-C,red-O,
+methanolfollowingformatepathwaysatNi-InandIn-Insites.Theinsetsrepresent andwhite-H.
+NatureCommunications|( 2025)1 6:10935 9
+
+--- Page 10 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+15mL of (NH ) CO aqueous solution was added dropwise at 72°C electronmicroscopy(AC-HAADF-STEM)imageswereacquiredonJEM-
+42 3
+undervigorousstirring.Aftercontinuousstirringfor2handagingfor ARM200Fmicroscopeequippedwithadual-energydispersiveX-ray
+another2hunderreflux,theresiduewascooledtoroomtemperature, (EDX)spectroscopysystem.
+filtered,washedwithDIwater(threetimes,300mLeach),anddriedat Quasi-in-situ/in-situ AC-HAADF-STEM and in-situ HRTEM
+70°C overnight. The dried cake was then ground and calcined at experiments were conducted on JEOL ARM200F and JEM-F200
+350°C for 2h in a muffle furnace to obtain the powder oxide pre- microscopes,respectively,bothequipped withaProtochipsAtmo-
+cursor.ForthesynthesisofNiInZrIMCcatalyst,theobtainedprecursor sphere210gascellsystem.Forin-situexperiments,theNiInZrcata-
+waspackedintoacontinuous-flowglassreactorwithaninnerdiameter lyst powder was dispersed in ethanol and drop-casted onto the
+of7mmandreducedat600°Cfor3hunderaflowof30mLmin−1of Protochips (Protochips Inc.) micro-electromechanical systems
+H (ramprate,5°Cmin−1).ThesynthesisprocessfortheNiInCZrcar- (MEMS)E-chips,whichweresubsequentlyassembled intoa closed
+2
+bidesampleissimilar,exceptthataflowof30mLmin−1ofmixedgas cell within a Protochips holder. The catalyst was firstly reduced in
+(25vol%CO /H)wasused.Aftercoolingtoroomtemperature,both pure hydrogen (H ) with a flow rate of 0.1sccm (~ 0.02m/s) at
+2 2 2
+sampleswereflushedwithArfor30minbeforebeingremovedfrom 760Torrand600°C(ramprateof1°C/s)for60minandthencooled
+theglasstube.DetailsofthepreparationforotherIMCandcarbide to400°C.Then,thesamplewasexposedtoCO/CO /H (10:22.5:67.5)
+2 2
+samplesareprovidedintheSupplementaryMethods.TheNiloading orCO /H (25:75)at400°Ctoobservestructureevolution.Forquasi-
+2 2
+amountandthemolarquantityofammoniacarbonatearecalculated in-situ tests, check valves at both ends of the glass reactor were
+usingthefollowingequations: closedaftersynthesis.Then,the freshNiInCZr catalystwere trans-
+ferredthroughagloveboxandMel-BuildDoubletiltAtmosDefend
+m
+Niloadingamount=
+m ZrO2 +
+N
+m
+i
+carbide
+×100% ð3Þ H
+H
+o
+A
+l
+D
+d
+D
+er
+F
+,
+-
+w
+ST
+h
+E
+ic
+M
+h
+i
+w
+m
+a
+a
+s
+g
+t
+e
+he
+ta
+n
+k
+l
+i
+o
+n
+a
+g
+d
+.
+edintoaJEOLARM200Fmicroscopefor
+In-situ Raman spectra were obtained using a HORIBA LabRAM
+nðammoniacarbonateÞ=n +n ×1:5 ð4Þ OdysseyDeepUltravioletLaserConfocalRamanSpectrometerwitha
+Ni In 532nmlaserexcitation.TheunsupportedNi InC powderwasfilled
+3 0.5
+Wheremrepresentsthemassandnisthemolarquantity. intothein-situcellandrampedupto400°CwithpureCOfor1hto
+avoidinterferencefromthecharacteristicpeaksofzirconiasupport
+Catalystcharacterizations and passivated oxide overlayer. Afterwards, the samplewastreated
+TGAformetalnitratehydratesampleswasconductedusingathermal with25vol%CO /H for2h.
+2 2
+analyzer(Q50,TAInstruments)fromroomtemperatureto800°Cata The surface chemical states of representative catalysts were
+ramp rate of 10°C min−1 in air. For in-situ carburization TGA, oxide determinedbyXPSusingaThermoFisherK-Alphaspectrometer(Al
+precursors or Ni-based IMC catalysts were tested by changing the Kαradiationsource,E=1486.6eV).Forquasi-in-situtests,checkvalves
+atmosphereinthethermalanalyzerto25vol%CO /H .Thesamples atbothendsoftheglassreactorwereclosedafterreductionorcar-
+2 2
+wereheatedto600°Cataramprateof5°Cmin−1,heldfor30min,and burization.Then,thecatalystsweretransferredthroughagloveboxto
+thenallowedtocool. thespecialistvacuumsampleholderoftheK-Alphafacilityfromthe
+XRDpatternswerecollectedusingaRigakuMiniFlex600X-ray glassreactor.
+diffractometerwithaCuKαradiationsource(λ=1.5418Å).Thefresh In-situXPSexperimentswerecarriedoutusingaThermoFisher
+orspentcatalystpowderwasscannedinthe2θrangeof10–80°ata ESCALAB250Xispectrometer(AlKα).OxidePrecursorswereloaded
+rateof8°min−1withastepsizeof0.02°. andtransferredintothevacuumchamber.Afterrecordingtheinitial
+In-situXRDwasperformedontheRigakuSmartLab(8KW)high- states,H was introducedintothe system toreduce the samplesat
+2
+resolution diffractometer to study the reduction and carburization 400°C for 2h, followed by cooling to room temperature and
+behavior of the oxide precursors under a mixed gas atmosphere vacuumingthesystemfordataacquisition.Subsequently,thefeedwas
+(25vol%CO /H ).Toobservestructuralevolutionduringheating,the switchedtomixedgas(25vol%CO /H )tocarburizethereducedIMCs
+2 2 2 2
+zirconia-supported NiIn precursor was scanned in the 2θ range of at400°Cfor2hbeforefinalscanning.Allspectrawerecalibratedto
+15–60°attemperatureintervalsof20°C,witharateof15°min−1and theadventitiouscarbonC1speakat284.8eVandfurtheranalyzed
+defaultstepsizeunder20mLmin−1ofmixedgasflowuntilreaching usingtheAvantagesoftware.
+600°C. For structural evolution during the isothermal process, the AlthoughXASbytransmissionmodeshowsmorebulkinforma-
+precursorwasheatedto400°Cunder20mLmin−1ofArflow,which tionofthesamples,byin-situexperimentandsuitablesamplecom-
+wasthenswitchedto20mLmin−1ofmixedgas,anddatawererecor- parison,itcanstillbeusedtoprobethechangesonthesurface.In-situ
+ded using the same program for the following 1h. The zirconia- XAS measurements on Ni K-edge were conducted in transmission
+supportedNiZnandNiGaprecursorsweretestedusingasimilarpro- mode using wafer-like samples (I.D. 10mm pellets)in a customized
+cessbutwiththe2θrangeadjustedto30–75°. reaction cell at the X-ray absorption fine structure for catalysis
+The metal loading amount was calculated based on the X-ray (XAFCA)beamlineoftheSingaporeSynchrotronLightSource(SSLS).
+fluorescencespectroscopy(XRF)resultsfromoxideprecursorsusinga Specifically, the NiInZrO precursor sample was sequentially treated
+RigakuSupermini200spectrometer.Thespecificsurfacearea(S ) withH ,25vol%CO /H,CO/H,andthenagain25vol.%CO /H ata
+BET 2 2 2 2 2 2
+andporevolumeweredeterminedusingtheBrunauer-Emmett-Teller constant temperature of 400°C, with each gas atmosphere main-
+(BET) method and Barrett-Joyner-Halenda (BJH) desorption branch, tainedfor1h.NiK-edgeXASspectrawerecollectedthroughoutthe
+respectively,onaMicromeriticsASAP2460systembyN adsorption- process.Quasi-in-situXASontheNiK-edgewasmeasuredunderthe
+2
+desorptionat77K.Priortothetests,freshcatalystsweredegassedat transmissionmodeatSynchrotronLightResearchInstitute(Beamline
+300°Cfor12h28. 1.1W Multiple X-ray Techniques) in Thailand. Like quasi-in-situ XPS
+Thenanomorphologyandlatticestructurewereobservedusing tests, the activated catalysts were transferred into a glove box to
+transmissionelectronmicroscopy(TEM)withJEM-2100andJEM-F200 minimize oxidation. An appropriate amount of sample was spread
+instruments. Energy-dispersive X-ray spectroscopy (EDS) elemental evenlyinaplasticframeandsealedwithKaptontape44.TheXASdata
+mapping and high-angle annular dark-field scanning transmission wereprocessedusingDemetersoftwarepackages67.
+electronmicroscopy(HAADF-STEM)imageswerealsoobtainedusing Temperature-programmedexperimentswereperformedusinga
+the corresponding accessories from the TEM facilities. Aberration- MicromeriticsAutoChemⅡ2920TPR/TPDinstrumentequippedwitha
+corrected high-angle annular dark-field scanning transmission HidenQIC-20massspectrometer(MS).H -temperatureprogrammed
+2
+NatureCommunications|( 2025)1 6:10935 10
+
+--- Page 11 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+reduction(H-TPR)wasusedtoanalyzethereducibilityoftheoxide Catalystevaluation
+2
+precursors.Approximately100mgoftheprecursorwaspretreatedin CO hydrogenation was conducted in a fixed-bed continuous-flow
+2
+an Ar flow (30mLmin−1) at 200°C for 1h, then cooled to 60°C to stainless steelreactor.Beforethe evaluation,the prepared catalysts
+removethemoistureandothercontaminants.Thesamplewasthen were pressed, crushed, and sieved into 40–60 mesh granules to
+reduced under a flow of 10vol% H /Ar (30mLmin−1) and heated to minimizetheimpactofinternaldiffusion.Approximately0.1gofthe
+2
+800°Cwitharamprateof10°Cmin−1.Acoolingtrapwasinstalled sievedcatalystgranuleswasloadedintoareactortubewithanexternal
+betweenthesampleandthethermalconductivitydetector(TCD)to diameterof3/8inchandathicknessof1mm.Toremovethepassi-
+removethewaterformedduringthereduction. vatedlayeronthenanoparticlesurface,Ni-basedIMCcatalystswere
+The same instrument was used for TPD of H , CO , and CO. activated using 30mLmin−1 of H at 400°C for 1h under ambient
+2 2 2
+Approximately100mgofthesamplewastreatedat400°Cfor1hby pressure.FortheNi-basedcarbidecatalysts,30mLmin−1ofmixedgas
+30mLmin−1ofpre-treatmentgas(H forIMCcatalystsormixedgasfor (H /CO =3/1)wasusedforpretreatmentinstead.Forgeneralcatalyst
+2 2 2
+carbide catalysts), followed by flushing with He (30mLmin−1) for evaluation, after cooling to the target reaction temperature, the
+30min to clean its surface. After cooling to 60°C, the sample was reactorwaspressurizedto4MPawithmixedgas(H:CO :N =72/24/4,
+2 2 2
+exposedtoH flow(30mLmin−1)for30minforsaturateadsorptionof withN asaninternalstandard).Topreventcondensationofthepro-
+2 2
+H ,thenpurgedwithcarriergas,Ar(30mLmin−1),for30min.Oncethe ducts,H OandCH OH,thegaslinebetweenthereactorandtheonline
+2 2 3
+TCDsignalbaselinestabilized,thesamplewasheatedto800°Cata gas chromatography (GC, Shimadzu GC-2014C) was maintained at
+rateof10°Cmin−1,recordingtheTPDprofilefromTCD.FortheTPDof 150°C. The gas products were directly analyzed by the online GC,
+CO andCO,thesamplewastreatedsimilarly,exceptthatCO orCO equipped with two loops: one connected to two packed columns,
+2 2
+replacedH tosaturatethesurface,andcarriergaswaschangedtoHe porapak N (1m×3mm) and TDX-01 (3m×3mm), with a TCD, and
+2
+(30mLmin−1).TheMSsignalsofH ,H O,CO,andCO (m/z= 2,18,28, the second connected to a capillary column, SH-Q-BOND
+2 2 2
+and44,respectively)wererecordedsimultaneouslyasthesamplewas (30m×0.32mm),withaflameionizationdetector(FID).Thecalcula-
+heatedtorecordtheTPDprofile. tionsofcatalyticactivity,includingCO conversion(X ),methanol
+H -TPR coupled with MS was employed to analyze the surface selectivity (S ), and methanol spa 2 ce-time yield ( C S O T2Y ), are
+2 MeOH MeOH
+In O species on both fresh and spent catalysts. After synthesis or detailedintheSupplementaryInformation,alongwiththeprocedure
+2 3
+catalyticevaluation,approximately0.1gofthesamplewascooledto forthereactionkineticsstudy.
+60°CunderanArflow,withthereactoreffluentconnectedtoaShi-
+madzuGCMS-QP2020NXinstrument.Subsequently,thesamplewas Computationaldetails
+subjectedtoreductionundera10vol%H /Ar(30mLmin−1)whilebeing Spin-polarizedDFTcalculationswereperformedusingtheViennaAb
+2
+heatedto700°Cataramprateof10°Cmin−1.Theactualtemperature initioSimulationPackage(VASP,version5.4.1),withthegeneralized
+ofthefixedbedwasmonitoredusingathermocouple. gradient approximation (GGA) of Perdew-Burke-Ernzerhof (PBE) to
+The adsorption, formation, and consumption of the inter- describeelectronexchangeandcorrelation68,69.Thecut-offenergyof
+mediates during the reaction were monitored by in-situ Fourier theplane-wavebasissetwassetto400eV70.Theconvergencetoler-
+transforminfraredspectroscopy(in-situFTIR)intransmissionmode ancesfortheenergyoptimizationcriterionweresetto10-5eV,andthe
+using a Thermo Fisher NicoletiS50spectrometer equippedwitha atomic forces in the optimized structures were smaller than
+Specachigh-temperaturehigh-pressure (HTHP)cellandanMCT/A 0.03eVÅ−1.
+detector. Each spectrum was recorded at 4cm−1 resolutions with Wechosethec-In O (100)surfaceterminationasitisthemost
+2 3
+32scans.ToreducethestronginfraredlightadsorptionbyNi-base stablesurfaceunderCO hydrogenationreactionconditions71.Mean-
+2
+IMCandcarbidecatalysts,5mgofthesamplewasdilutedwith30mg while,accordingtoourAC-STEMobservation,theexposedfacetofthe
+CaF ,ground,andpressedintoa12mmdiameterwafer.Thewafer surfacec-In O layeronNi InC NPsis(100)plane.A3×3-unitcellwas
+2 2 3 3 0.5
+wasactivatedwith30mLmin−1of25vol%CO /H at400°Cfor1h, usedtoconstructac-In O (100)slabmodelconsistingof24Inatoms
+2 2 2 3
+purgedwithAr(30mLmin−1)for30mintoremovetheadsorbates, and32OatomsdistributedinthreeIn-O-Inlayers.Theatomsinthe
+andthencooledtothetargettemperatureforbackgroundspectra bottom layer were frozen, while the top two In-O-In layers were
+collection.FortheCO adsorptionandhydrogenationprocess,the relaxed.TheBrillouinzonewassampledusinga3×3×1k-pointgrid
+2
+sample was exposed to CO (30mLmin−1) at 280°C and ambient basedontheMonkhorst-Packmethod.Consideringthesurfaceoxi-
+2
+pressureuntilthespectrastabilized.Thesystemwasthenpressur- dationmechanismofNi InC underreactionconditionsandthecore-
+3 0.5
+ized to 2MPa with CO , followed by switching the feed to H to shellstructureoftheNi InC -InO ,whenmetallicInatomsareoxi-
+2 2 3 0.5 2 3
+monitorchangesintheadsorbedCO speciesfor60min.FortheCO dized,NiatomsareleftandfixedbetweenthebulkNi InC andsur-
+2 2 3 0.5
+hydrogenationprocess,30mLmin−1ofmixedgas(H :CO =3/1)was faceInO layer.Thus,themodelofNi(111)-supportedIn O clusters
+2 2 2 3 2 3
+usedtoactivatethecatalyst.Aftercoolingto280°CunderArflow, wasconstructedtorepresenttheinterfacestructure.Thebottomtwo
+the activated sample was exposed to a mixed gas (H : CO =3/1, layersofNiatomswerefrozen,whileonelayerofNiandsupported
+2 2
+30mLmin−1) at ambient pressure until the spectra stabilized, then (InO ) clusterswereallowedtoperturb.A1×1×1k-pointgridgen-
+2 32
+pressurizedto2MPa. eratedwiththeMonkhorst-Packschemewasfoundtogiveconverged
+The influence of temperature on intermediates was studied by results.MoredetailedtheoreticalcalculationswereprovidedinSup-
+monitoringthereactionatdifferenttemperatures(220/260/280,and plementaryInformation.
+300°C).Aftermixedgasactivation,thecellwascooledto100°C,and
+themixedgas(H :CO =3/1)wasintroducedat30mLmin−1topres- Dataavailability
+2 2
+surizeto0.3MPa.Afterequilibrium,thesamplewasheatedto140°C, Alldataneededtodrawtheconclusionsofthisstudyarepresentedin
+180°C,220°C,260°C,280°C,and300°Catarateof10°Cmin−1,with thepaperand/ortheSupplementaryInformationfile.Sourcedatais
+steadyspectracollectedateachtemperature. providedwiththispaper.Alldataareavailablefromthecorresponding
+Tostudytheconsumptionspeedofintermediatesduringhydro- authoruponrequest.Sourcedataareprovidedwiththispaper.
+genation, after saturating the sample’s surface at280°C and 2MPa
+under mixed gas flow (H : CO =3/1, 30mLmin−1), the sample was References
+2 2
+purgedby30mLmin−1ofH for150min.FTIRspectrawerecollected 1. Tao,F.&Salmeron,M.Surfacerestructuringandpredictivedesign
+2
+every10sduringallprocesses. ofheterogeneouscatalysts.Science386,eadq0102(2024).
+NatureCommunications|( 2025)1 6:10935 11
+
+--- Page 12 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+2. Zhang,X.etal.Reversiblelossofcore–shellstructureforNi–Au 23. Yang,C.etal.Strongelectronicoxide–supportinteractionover
+bimetallicnanoparticlesduringCO hydrogenation.Nat.Catal.3, In O /ZrO forhighlyselectiveCO hydrogenationtomethanol.J.
+2 2 3 2 2
+411–417(2020). Am.Chem.Soc.142,19523–19531(2020).
+3. Dong,Z.etal.RevealingsynergeticstructuralactivationofaCuAu 24. Alamer,A.M.etal.Designofdilutepalladium–indiumalloycata-
+surfaceduringwater–gasshiftreaction.Proc.Natl.Acad.Sci.USA lystsfortheselectivehydrogenationofCO tomethanol.ACSCatal.
+2
+119,e2120088119(2022). 13,9987–9996(2023).
+4. Liu,X.etal.Atomicallythickoxideovercoatingstimulates 25. Li,M.M.etal.MethanolsynthesisatawiderangeofH/CO ratios
+2 2
+low-temperaturereactivemetal–supportinteractionsfor overaRh-Inbimetalliccatalyst.Angew.Chem.Int.Ed.59,
+enhancedcatalysis.J.Am.Chem.Soc.145,6702–6709 16039–16046(2020).
+(2023). 26. Shen,C.etal.HighlyactiveIr/InO catalystsforselectivehydro-
+2 3
+5. Wang,J.etal.Confinement-inducedindiumoxidenanolayers genationofCO tomethanol:experimentalandtheoreticalstudies.
+2
+formedonoxidesupportforenhancedCO hydrogenationreac- ACSCatal.11,4036–4046(2021).
+2
+tion.J.Am.Chem.Soc.146,5523–5531(2024). 27. Sun,Q.etal.Breakingtheconversion-selectivitytrade-offin
+6. Wu,C.H.etal.Bimetallicsynergyincobalt–palladiumnanocata- methanolsynthesisfromCO usingdualintimateoxide/metal
+2
+lystsforCOoxidation.Nat.Catal.2,78–85(2018). interfaces.J.Am.Chem.Soc.146,28885–28894(2024).
+7. Ding,X.,Zhu,M.,Sun,B.,Yang,Z.&Han,Y.-F.Anoverviewon 28. Meng,C.,etal.Oxygen-deficientmetaloxidessupportednano-
+dynamicphasetransformationandsurfacereconstructionofiron intermetallicInNi C towardefficientCO hydrogenationto
+3 0.5 2
+catalystsforcatalytichydrogenationofCO forhydrocarbons.ACS methanol.Sci.Adv.7,eabi6012(2021).
+x
+Catal.14,6137–6168(2024). 29. Belova,I.V.&Murch,G.E.Percolationandtheanti-structuralbridge
+8. Cai,L.etal.FormationofaporouscrystallineMg Al O overlayer mechanismfordiffusioninorderedalloysoftheL1 type.Inter-
+1-x 2 y 2
+onmetalcatalystsviacontrolledsolid-statereactionsforhigh- metallics6,403–411(1998).
+temperaturestablecatalysis.Angew.Chem.Int.Ed.63, 30. Semenova,O.,Krachler,R.&Ipser,H.Estimationofpointdefect
+e202404398(2024). formationenergiesintheD0 -typeintermetalliccompoundTi Al.
+19 3
+9. Sandoval-Diaz,L.etal.Metastablenickel–oxygenspeciesmodulate SolidStateSci.4,1113–1117(2002).
+rateoscillationsduringdryreformingofmethane.Nat.Catal.7, 31. Aparna,C.,Shetty,P.K.,Mahesha,M.G.,Yashodhara,I.&Kar-
+161–171(2024). unakara,N.Sensitivityestimationofindiumoxidethinfilmfor
+10. Kim,K.Y.etal.Layereddoublehydroxide-derivedintermetallic gammasensing.J.Mater.Sci.58,11374–11391(2023).
+Ni GaC catalystsfordryreformingofmethane.ACSCatal.11, 32. Wiranwetchayan,O.etal.EffectofnanoporousIn O filmfabri-
+3 0.25 2 3
+11091–11102(2021). catedonTiO -InO photoanodeforphotovoltaicperformanceviaa
+2 2 3
+11. Zhao,H.etal.Atomic-scalestructuredynamicsofnanocrystals sparkingmethod.J.SolidStateElectrochem.22,2531–2543(2018).
+revealedbyinsituandenvironmentaltransmissionelectron 33. Gan,J.etal.Oxygenvacanciespromotingphotoelectrochemical
+microscopy.Adv.Mater.35,2206911(2023). performanceofInO nanocubes.Sci.Rep.3,1–7(2013).
+2 3
+12. Chen,L.etal.Advancesininsitu/operandotechniquesforcatalysis 34. Mironova-Ulmane,N.etal.Ramanscatteringinnanosizednickel
+research:enhancinginsightsanddiscoveries.Surf.Sci.Technol.2, oxideNiO.J.Phys.Conf.Ser.93,012039(2007).
+9(2024). 35. Cheng,M.,Fan,H.,Song,Y.,Cui,Y.&Wang,R.Interconnected
+13. Zhong,J.etal.Stateoftheartandperspectivesinheterogeneous hierarchicalNiCoO microspheresashigh-performanceelectrode
+2 4
+catalysisofCO hydrogenationtomethanol.Chem.Soc.Rev.49, materialsforsupercapacitors.DaltonTrans.46,9201–9209(2017).
+2
+1385–1413(2020). 36. Zhu,J.,etal.Dynamicstructuralevolutionofironcatalystsinvolving
+14. Zabilskiy,M.etal.Theuniqueinterplaybetweencopperandzinc competitiveoxidationandcarburizationduringCO hydrogenation.
+2
+duringcatalyticcarbondioxidehydrogenationtomethanol.Nat. Sci.Adv.8,eabm3629(2022).
+Commun.11,2409(2020). 37. Ding,Y.etal.Revealingtheeffectofmetal-supportinteractionsat
+15. Amann,P.etal.ThestateofzincinmethanolsynthesisoveraZn/ theNi/In O (111)interfaceontheselectiveCO hydrogenation.
+2 3 2
+ZnO/Cu(211)modelcatalyst.Science376,603–608(2022). Appl.Catal.BEnviron.343,123508(2024).
+16. Liang,B.etal.InvestigationondeactivationofCu/ZnO/AlO cat- 38. Chen,T.etal.UnravelinghighlytunableselectivityinCO hydro-
+2 3 2
+alystforCO hydrogenationtomethanol.Ind.Eng.Chem.Res.58, genationoverbimetallicIn-Zroxidecatalysts.ACSCatal.9,
+2
+9030–9037(2019). 8785–8797(2019).
+17. Ye,J.,Liu,C.&Ge,Q.DFTstudyofCO adsorptionandhydro- 39. Xu,M.etal.Renaissanceofstrongmetal–supportinteractions.J.
+2
+genationontheInO surface.J.Phys.Chem.C.116, Am.Chem.Soc.146,2290–2307(2024).
+2 3
+7817–7825(2012). 40. Leybo,D.etal.Metal–supportinteractionsinmetaloxide-
+18. Ye,J.,Liu,C.,Mei,D.&Ge,Q.Activeoxygenvacancysitefor supportedatomic,cluster,andnanoparticlecatalysis.Chem.Soc.
+methanolsynthesisfromCO hydrogenationonInO (110):aDFT Rev.53,10450–10490(2024).
+2 2 3
+study.ACSCatal.3,1296–1306(2013). 41. Durussel,P.H.,Burri,G.&Feschotte,P.ThebinarysystemNi-In.J.
+19. Rui,N.etal.CO hydrogenationtomethanoloverPd/InO :effects Alloy.Compd.257,253–258(1997).
+2 2 3
+ofPdandoxygenvacancy.Appl.Catal.BEnviron.218, 42. Ge,X.etal.Enhancedacetylenesemi-hydrogenationonasubsur-
+488–497(2017). facecarbontailoredNi–Gaintermetalliccatalyst.J.Mater.Chem.A
+20. Frei,M.S.etal.Nanostructureofnickel-promotedindiumoxide 10,19722–19731(2022).
+catalystsdrivesselectivityinCO hydrogenation.Nat.Commun.12, 43. Ge,X.etal.MechanismdrivendesignoftrimerNiSb sitedeliver-
+2 1 2
+1960(2021). ingsuperiorhydrogenationselectivitytoethylene.Nat.Commun.
+21. Frei,M.S.,etal.Atomic-scaleengineeringofindiumoxidepro- 13,5534(2022).
+motionbypalladiumformethanolproductionviaCO hydrogena- 44. Hongmanorom,P.,Ashok,J.,Chirawatkul,P.&Kawi,S.Interfacial
+2
+tion.Nat.Commun.10,3377(2019). synergisticcatalysisoverNinanoparticlesencapsulatedinmeso-
+22. Frei,M.S.etal.Roleofzirconiainindiumoxide-catalyzedCO porousceriaforCO methanation.Appl.Catal.BEnviron.297,
+2 2
+hydrogenationtomethanol.ACSCatal.10,1133–1145(2020). 120454(2021).
+NatureCommunications|( 2025)1 6:10935 12
+
+--- Page 13 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+45. Saeidi,S.etal.RecentadvancesinCO hydrogenationtovalue- 65. Lozano-Reis,P.,Prats,H.,Gamallo,P.,Illas,F.&Sayós,R.Multiscale
+2
+addedproducts—Currentchallengesandfuturedirections.Prog. studyofthemechanismofcatalyticCO hydrogenation:Roleofthe
+2
+EnergyCombust.Sci.85,100905(2021). Ni(111)facets.ACSCatal.10,8077–8089(2020).
+46. Lin,S.etal.Ni–ZndualsitesswitchtheCO hydrogenationselec- 66. Wei,Y.etal.CatalyticrolesofIn O inZrO -basedbinaryoxides
+2 2 3 2
+tivityviatuningofthed-bandcenter.ACSCatal.12,3346–3356 forCO hydrogenationtomethanol.Mol.Catal.525,112354
+2
+(2022). (2022).
+47. Tsoukalou,A.etal.Structuralevolutionanddynamicsofan 67. Ravel,B.&Newville,M.ATHENA,ARTEMIS,HEPHAESTUS:data
+In O catalystforCO hydrogenationtomethanol:anoperando analysisforX-rayabsorptionspectroscopyusingIFEFFIT.J.Syn-
+2 3 2
+XAS-XRDandinsituTEMstudy.J.Am.Chem.Soc.141, chrotronRadiat.12,537–541(2005).
+13497–13505(2019). 68. Perdew,J.P.,Burke,K.&Wang,Y.Generalizedgradientapprox-
+48. Cai,Y.etal.Antiover-reductionofNi/In O nanocatalystsbyatomic imationfortheexchange-correlationholeofamany-electronsys-
+2 3
+layerdepositionofAlO filmsfordurableCO hydrogenationto tem.Phys.Rev.B54,16533–16539(1996).
+2 3 2
+methanol.ACSCatal.14,8463–8479(2024). 69. Kresse,G.&Furthmüller,J.Efficientiterativeschemesforabinitio
+49. He,Y.etal.Significantrolesofsurfacehydridesinenhancingthe total-energycalculationsusingaplane-wavebasisset.Phys.Rev.B
+performanceofCu/BaTiO H catalystforCO hydrogenationto 54,11169–11186(1996).
+2.8 0.2 2
+methanol.Angew.Chem.Int.Ed.63,e202313389(2024). 70. Hu,J.etal.Sulfurvacancy-richMoS asacatalystforthe
+2
+50. Rothenberg,G.Catalysis:ConceptsandGreenApplications.(Wiley- hydrogenationofCO tomethanol.Nat.Catal.4,242–250
+2
+VCH,2008). (2021).
+51. Wang,Y.etal.Unravelingtheroleofbasicsitesinthehydrogena- 71. Zhang,M.,Wang,W.&Chen,Y.InsightofDFTandabinitioatomistic
+tionofCO toformicacidoverNi-basedcatalysts.J.Catal.430, thermodynamicsonthesurfacestabilityandmorphologyofInO .
+2 2 3
+115357(2024). Appl.Surf.Sci.434,1344–1352(2018).
+52. Zhang,H.,Mao,D.,Zhang,J.&Wu,D.Regulatingthecrystal
+structureoflayereddoublehydroxide-derivedCo-Incatalystsfor Acknowledgements
+highlyselectiveCO hydrogenationtomethanol.Chem.Eng.J. ThisworkwascompletedatKeyLaboratoryforGreenChemicalTech-
+2
+452,139144(2023). nologyofMinistryofEducation,CollaborativeInnovationCenterof
+53. Dewangan,N.etal.Recentprogressonlayereddoublehydroxide ChemicalScienceandEngineering,SchoolofChemicalengineering
+(LDH)derivedmetal-basedcatalystsforCO conversiontovaluable andtechnology,TianjinUniversity,andDepartmentofChemicaland
+2
+chemicals.Catal.Today356,490–513(2020). BiomolecularEngineering,CollegeofDesignandEngineering,National
+54. Huang,Z.etal.CO hydrogenationovermesoporousNi-Pt/SiO UniversityofSingapore,incollaborationwithDepartmentofMaterials
+2 2
+nanorodcatalysts:DeterminingCH /COselectivitybysurfaceratio ScienceandEngineering,CollegeofDesignandEngineering,National
+4
+ofNi/Pt.Chem.Eng.Sci.247,117106(2022). UniversityofSingapore,SingaporeSynchrotronLightSource,and
+55. Fehr,S.M.,Nguyen,K.&Krossing,I.Realisticoperando-DRIFTS InstituteofSustainabilityforChemicals,EnergyandEnvironment,
+studiesonCu/ZnOcatalystsforCO hydrogenationto AgencyforScience,TechnologyandResearch,Singapore.Thisproject
+2
+methanol–directobservationofmono-ionizeddefectsitesand wassupportedbytheNationalNaturalScienceFoundationofChina
+implicationsforreactionintermediates.ChemCatChem14, (22178265,22378310,22438010),NationalKeyResearchandDevelop-
+e202101500(2022). mentProgramofChina(2024YFB4105303)andtheNationalResearch
+56. Tsoukalou,A.etal.SurfaceintermediatesinIn-basedZrO -sup- Foundation,Singapore,andA*STARunderitsLow-CarbonEnergy
+2
+portedcatalystsforhydrogenationofCO tomethanol.J.Phys. Research(LCER)FundingInitiative(FI)Project(U2102d2011,WBS:A-
+2
+Chem.C.126,1793–1799(2022). 8000278-00-00,andLCERFI01-0033|U2102d2006).WealsothankDr.
+57. Feng,Z.etal.AsymmetricsitesontheZnZrO catalystforpro- TongtongGao,Dr.HuiFang,Dr.DonghuiWang,andDr.NanaTianfrom
+x
+motingformateformationandtransformationinCO hydrogena- AnalyticalTestCenterofTianjinUniversityforassistanceinin-situXRD,
+2
+tion.J.Am.Chem.Soc.145,12663–12672(2023). XPS,Raman,andFTIRtests.
+58. Fehr,S.M.&Krossing,I.Spectroscopicsignaturesofpressurized
+carbondioxideindiffusereflectanceinfraredspectroscopyof
+heterogeneouscatalysts.ChemCatChem12,2622–2629(2020). Authorcontributions
+59. Jin,S.etal.Atom-by-atomdesignofCu/ZrO clustersonMgOfor J.C.,M.L.,S.K.,andX.M.conceivedtheproject.Yo.W.,M.L.,S.K.,and
+x
+CO hydrogenationusingliquid-phaseatomiclayerdeposition.Nat. X.M.supervisedtheprojectandrevisedthemanuscript.J.C.conducted
+2
+Catal.7,1199–1212(2024). mostexperiments,analyzeddata,anddraftedtheinitialmanuscript.T.X.
+60. Wang,Q.etal.Effectofinterstitialcarbonatomsincore-shell performedthetheoreticalcalculations,preparedtheDFTdraft,and
+Ni ZnC /Al O catalystforhigh-performancedryreformingof revisedthemanuscript.B.Y.andQ.H.carriedoutin-situAC-HAADF-
+3 0.7 2 3
+methane.Appl.Catal.BEnviron.317,121806(2022). STEMtests.H.Z.participatedincatalystsynthesis,evaluations,andin-
+61. RegaladoVera,C.Y.etal.Mechanisticunderstandingofsupport situFTIRtests.M.T.assistedinanalyzingthecharacterizationsandpro-
+effectontheactivityandselectivityofindiumoxidecatalystsfor videdsuggestionsforfurtherstudies.S.X.carriedoutin-situXAS
+CO hydrogenation.Chem.Eng.J.426,131767(2021). experimentsandassistedwithXASdataanalysis.S.T.andW.J.per-
+2
+62. Liu,L.,Mezari,B.,Kosinov,N.&Hensen,E.J.M.Alpromotionof formedin-situRamantests.Q.Y.conductedsomeoftheTEMmea-
+In O forCO hydrogenationtomethanol.ACSCatal.13, surements.Z.H.andZ.Z.assistedwithin-situTEM.K.H.L.,Yu.W.,andJ.L.
+2 3 2
+15730–15745(2023). helpedtorevisethemanuscript.X.H.andX.Z.helpedtoconductand
+63. Wu,C.etal.InverseZrO/Cuasahighlyefficientmethanolsynth- analyzechemisorptionexperiments.Allauthorsdiscussedtheresults
+2
+esiscatalystfromCO hydrogenation.Nat.Commun.11, andcommentedonthemanuscript.
+2
+5767(2020).
+64. Yang,M.,etal.Unlockingadual-channelpathwayinCO hydro-
+2
+genationtomethanoloversingle-sitezirconiumonamorphous Competinginterests
+silica.Angew.Chem.Int.Ed.63,e202312292(2024). Theauthorsdeclarenocompetinginterests.
+NatureCommunications|( 2025)1 6:10935 13
+
+--- Page 14 ---
+Article https://doi.org/10.1038/s41467-025-65929-z
+Additionalinformation OpenAccessThisarticleislicensedunderaCreativeCommons
+SupplementaryinformationTheonlineversioncontains Attribution-NonCommercial-NoDerivatives4.0InternationalLicense,
+supplementarymaterialavailableat whichpermitsanynon-commercialuse,sharing,distributionand
+https://doi.org/10.1038/s41467-025-65929-z. reproductioninanymediumorformat,aslongasyougiveappropriate
+credittotheoriginalauthor(s)andthesource,providealinktothe
+Correspondenceandrequestsformaterialsshouldbeaddressedto CreativeCommonslicence,andindicateifyoumodifiedthelicensed
+MaoshuaiLi,YongWang,SibudjingKawiorXinbinMa. material.Youdonothavepermissionunderthislicencetoshareadapted
+materialderivedfromthisarticleorpartsofit.Theimagesorotherthird
+PeerreviewinformationNatureCommunicationsthankstheanon- partymaterialinthisarticleareincludedinthearticle’sCreative
+ymousreviewersfortheircontributiontothepeerreviewofthiswork.A Commonslicence,unlessindicatedotherwiseinacreditlinetothe
+peerreviewfileisavailable. material.Ifmaterialisnotincludedinthearticle’sCreativeCommons
+licenceandyourintendeduseisnotpermittedbystatutoryregulationor
+Reprintsandpermissionsinformationisavailableat exceedsthepermitteduse,youwillneedtoobtainpermissiondirectly
+http://www.nature.com/reprints fromthecopyrightholder.Toviewacopyofthislicence,visithttp://
+creativecommons.org/licenses/by-nc-nd/4.0/.
+Publisher’snoteSpringerNatureremainsneutralwithregardtojur-
+isdictionalclaimsinpublishedmapsandinstitutionalaffiliations. ©TheAuthor(s)2025
+NatureCommunications|( 2025)1 6:10935 14

@@ -1,0 +1,881 @@
+{
+  "status": "ok",
+  "script": "extract_evidence.py",
+  "paper_id": "doi:10.1016/j.cej.2025.170583",
+  "title": "The pivotal role of oxygen vacancies in oxide nanoparticles for high-performance CO2-to-methanol over inverse ZrZnOx/Cu catalysts",
+  "evidence_pack": {
+    "paper_id": "doi:10.1016/j.cej.2025.170583",
+    "problem_evidence": [
+      {
+        "claim": "widespread adoption of inverse catalysts is limited by the reliance on high-vacuum systems, specialized instrumentation, or the use of organometallic precursors, which pose challenges in terms of cost- effectiveness and scalability [19].",
+        "evidence": "widespread adoption of inverse catalysts is limited by the reliance on high-vacuum systems, specialized instrumentation, or the use of organometallic precursors, which pose challenges in terms of cost- effectiveness and scalability [19].",
+        "source_section": "introduction",
+        "page_hint": ""
+      },
+      {
+        "claim": "However, at higher conversions, their methanol selectivity declines due to the weakened interaction between Cu and ZrO2 [35].",
+        "evidence": "However, at higher conversions, their methanol selectivity declines due to the weakened interaction between Cu and ZrO2 [35].",
+        "source_section": "introduction",
+        "page_hint": ""
+      }
+    ],
+    "task_evidence": [
+      {
+        "claim": "By tuning the Cu:Zr molar ratio, the catalytic performance of Cu-ZrO2 catalysts was systematically evaluated.",
+        "evidence": "By tuning the Cu:Zr molar ratio, the catalytic performance of Cu-ZrO2 catalysts was systematically evaluated.",
+        "source_section": "task",
+        "page_hint": ""
+      },
+      {
+        "claim": "The reactants and products flowing out in the reactors were analyzed by an online gas chromatographer (GC-8860, Agilent) equipped with a TCD and a flame ionization detector (FID).",
+        "evidence": "The reactants and products flowing out in the reactors were analyzed by an online gas chromatographer (GC-8860, Agilent) equipped with a TCD and a flame ionization detector (FID).",
+        "source_section": "task",
+        "page_hint": ""
+      },
+      {
+        "claim": "Effects of precipitant on the structure and performance of ZrZnOx/Cu inverse catalysts As shown in Scheme 1, a series of inverse ZrZnOx/Cu catalysts were synthesized using co-precipitation (CP) and sequential precipitation (SP) methods, with H2C2O4 (OA), (NH4)2CO3 (NC), and Na2CO3 (SC) employed as precipitating agents, according to an orthogonal experi­ mental design (Table S1), and their catalytic performance was system­ atically evaluated.",
+        "evidence": "Effects of precipitant on the structure and performance of ZrZnOx/Cu inverse catalysts As shown in Scheme 1, a series of inverse ZrZnOx/Cu catalysts were synthesized using co-precipitation (CP) and sequential precipitation (SP) methods, with H2C2O4 (OA), (NH4)2CO3 (NC), and Na2CO3 (SC) employed as precipitating agents, according to an orthogonal experi­ mental design (Table S1), and their catalytic performance was system­ atically evaluated.",
+        "source_section": "task",
+        "page_hint": ""
+      },
+      {
+        "claim": "The catalytic performance of these samples and Cu-OA (NC, SC) in CO2 hydrogenation was evaluated under reaction condition of 3.0 MPa and a WHSV of 48,000 mL/g/h.",
+        "evidence": "The catalytic performance of these samples and Cu-OA (NC, SC) in CO2 hydrogenation was evaluated under reaction condition of 3.0 MPa and a WHSV of 48,000 mL/g/h.",
+        "source_section": "task",
+        "page_hint": ""
+      },
+      {
+        "claim": "In case, no diffraction peaks corresponding to ZrO2, ZnO and ZrZnOx were detected, indicating that these oxide phases were either highly dispersed or amorphous.",
+        "evidence": "In case, no diffraction peaks corresponding to ZrO2, ZnO and ZrZnOx were detected, indicating that these oxide phases were either highly dispersed or amorphous.",
+        "source_section": "task",
+        "page_hint": ""
+      }
+    ],
+    "data_evidence": [
+      {
+        "claim": "After a 2-h of reaction, the resultant precipitate was collected by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h.",
+        "evidence": "After a 2-h of reaction, the resultant precipitate was collected by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h.",
+        "source_section": "data",
+        "page_hint": ""
+      },
+      {
+        "claim": "The patterns were collected with a 2θ range from 10◦to 80◦ at a step of 0.0167◦.",
+        "evidence": "The patterns were collected with a 2θ range from 10◦to 80◦ at a step of 0.0167◦.",
+        "source_section": "data",
+        "page_hint": ""
+      },
+      {
+        "claim": "XPS spectra were collected for Zr 3d, Zn 2p, Cu 2p, Cu LMM Auger, O 1s, and C 1s regions, with charge compensation applied as needed.",
+        "evidence": "XPS spectra were collected for Zr 3d, Zn 2p, Cu 2p, Cu LMM Auger, O 1s, and C 1s regions, with charge compensation applied as needed.",
+        "source_section": "data",
+        "page_hint": ""
+      },
+      {
+        "claim": "Three consecutive sets of chromatographic data were collected under the same reaction condition to confirm reproducibility.",
+        "evidence": "Three consecutive sets of chromatographic data were collected under the same reaction condition to confirm reproducibility.",
+        "source_section": "data",
+        "page_hint": ""
+      },
+      {
+        "claim": "Calcined ZrZnOx/CuO (A) and reduced ZrZnOx/Cu (B) inverse catalysts prepared by co- or sequential precipitation with oxalic acid (OA), ammonium carbonate (NC), sodium carbonate (SC) as participants.",
+        "evidence": "Calcined ZrZnOx/CuO (A) and reduced ZrZnOx/Cu (B) inverse catalysts prepared by co- or sequential precipitation with oxalic acid (OA), ammonium carbonate (NC), sodium carbonate (SC) as participants.",
+        "source_section": "data",
+        "page_hint": ""
+      }
+    ],
+    "method_evidence": [
+      {
+        "claim": "Co-precipitation method The ZrZnOx/Cu-M inverse catalysts (M = H2C2O4, (NH4)2CO3 and Na2CO3) with molar ratio of Zr:Zn:Cu = 9:4:87 were synthesized by co- precipitation method (CP).",
+        "evidence": "Co-precipitation method The ZrZnOx/Cu-M inverse catalysts (M = H2C2O4, (NH4)2CO3 and Na2CO3) with molar ratio of Zr:Zn:Cu = 9:4:87 were synthesized by co- precipitation method (CP).",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "ZrZnOx/Cu-NC, ZrZnOx/Cu-SC, CuO-OA, CuO-NC and CuO-SC were synthesized by the same method.",
+        "evidence": "ZrZnOx/Cu-NC, ZrZnOx/Cu-SC, CuO-OA, CuO-NC and CuO-SC were synthesized by the same method.",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "Sequential precipitation method ZrZnOx-A/Cu-B (A, B = H2C2O4, (NH4)2CO3, Na2CO3) catalysts were synthesized using a sequential precipitation method.",
+        "evidence": "Sequential precipitation method ZrZnOx-A/Cu-B (A, B = H2C2O4, (NH4)2CO3, Na2CO3) catalysts were synthesized using a sequential precipitation method.",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "Specific surface area was determined by the Brunauer-Emmett-Teller (BET) method.",
+        "evidence": "Specific surface area was determined by the Brunauer-Emmett-Teller (BET) method.",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "The size of Cu particle (dCu) was measured using N2O decomposition method.",
+        "evidence": "The size of Cu particle (dCu) was measured using N2O decomposition method.",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "Effects of precipitant on the structure and performance of ZrZnOx/Cu inverse catalysts As shown in Scheme 1, a series of inverse ZrZnOx/Cu catalysts were synthesized using co-precipitation (CP) and sequential precipitation (SP) methods, with H2C2O4 (OA), (NH4)2CO3 (NC), and Na2CO3 (SC) employed as precipitating agents, according to an orthogonal experi­ mental design (Table S1), and their catalytic performance was system­ atically evaluated.",
+        "evidence": "Effects of precipitant on the structure and performance of ZrZnOx/Cu inverse catalysts As shown in Scheme 1, a series of inverse ZrZnOx/Cu catalysts were synthesized using co-precipitation (CP) and sequential precipitation (SP) methods, with H2C2O4 (OA), (NH4)2CO3 (NC), and Na2CO3 (SC) employed as precipitating agents, according to an orthogonal experi­ mental design (Table S1), and their catalytic performance was system­ atically evaluated.",
+        "source_section": "method",
+        "page_hint": ""
+      }
+    ],
+    "mechanism_evidence": [
+      {
+        "claim": "Co-precipitation method The ZrZnOx/Cu-M inverse catalysts (M = H2C2O4, (NH4)2CO3 and Na2CO3) with molar ratio of Zr:Zn:Cu = 9:4:87 were synthesized by co- precipitation method (CP).",
+        "evidence": "Co-precipitation method The ZrZnOx/Cu-M inverse catalysts (M = H2C2O4, (NH4)2CO3 and Na2CO3) with molar ratio of Zr:Zn:Cu = 9:4:87 were synthesized by co- precipitation method (CP).",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "ZrZnOx/Cu-NC, ZrZnOx/Cu-SC, CuO-OA, CuO-NC and CuO-SC were synthesized by the same method.",
+        "evidence": "ZrZnOx/Cu-NC, ZrZnOx/Cu-SC, CuO-OA, CuO-NC and CuO-SC were synthesized by the same method.",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "Sequential precipitation method ZrZnOx-A/Cu-B (A, B = H2C2O4, (NH4)2CO3, Na2CO3) catalysts were synthesized using a sequential precipitation method.",
+        "evidence": "Sequential precipitation method ZrZnOx-A/Cu-B (A, B = H2C2O4, (NH4)2CO3, Na2CO3) catalysts were synthesized using a sequential precipitation method.",
+        "source_section": "method",
+        "page_hint": ""
+      },
+      {
+        "claim": "Specific surface area was determined by the Brunauer-Emmett-Teller (BET) method.",
+        "evidence": "Specific surface area was determined by the Brunauer-Emmett-Teller (BET) method.",
+        "source_section": "method",
+        "page_hint": ""
+      }
+    ],
+    "results_evidence": [
+      {
+        "claim": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipitants on ZrZnOx nanoparticles and on Cu support were distinguished through sequential precipitation combined with orthogonal experiments.",
+        "evidence": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipitants on ZrZnOx nanoparticles and on Cu support were distinguished through sequential precipitation combined with orthogonal experiments.",
+        "source_section": "experiment",
+        "page_hint": ""
+      },
+      {
+        "claim": "Performance evaluation confirmed that inverse catalysts exhibited significantly higher methanol productivity when the ZrZnOx was prepared by oxalic acid. Electron microscopic and spectroscopic analyses demonstrated that H2C2O4 facilitated the for­ mation of uniform, well-integrated Zr–Zn oxide phases on Cu support.",
+        "evidence": "Performance evaluation confirmed that inverse catalysts exhibited significantly higher methanol productivity when the ZrZnOx was prepared by oxalic acid. Electron microscopic and spectroscopic analyses demonstrated that H2C2O4 facilitated the for­ mation of uniform, well-integrated Zr–Zn oxide phases on Cu support.",
+        "source_section": "experiment",
+        "page_hint": ""
+      },
+      {
+        "claim": "Quantitative analysis of EPR and CO2-TPD results confirms a linear correlation between oxygen vacancy concentration and methanol pro­ ductivity, revealing the surface oxygen vacancies associated with weak and moderate basic activity serves as the active sites for CO2 adsorption and activation. Overall, this work not only clarifies the critical role of oxalic acid in the synthesis of inverse catalyst, but also highlights the strategy of increasing the oxygen vacancy concentration in supported nano oxides as a dev...",
+        "evidence": "Quantitative analysis of EPR and CO2-TPD results confirms a linear correlation between oxygen vacancy concentration and methanol pro­ ductivity, revealing the surface oxygen vacancies associated with weak and moderate basic activity serves as the active sites for CO2 adsorption and activation. Overall, this work not only clarifies the critical role of oxalic acid in the synthesis of inverse catalyst, but also highlights the strategy of increasing the oxygen vacancy concentration in supported nano oxides as a dev...",
+        "source_section": "experiment",
+        "page_hint": ""
+      },
+      {
+        "claim": "CRediT authorship contribution statement Yangzhi Xu: Writing – original draft, Data curation, Conceptuali­ zation. Zhixue Hou: Validation, Data curation.",
+        "evidence": "CRediT authorship contribution statement Yangzhi Xu: Writing – original draft, Data curation, Conceptuali­ zation. Zhixue Hou: Validation, Data curation.",
+        "source_section": "experiment",
+        "page_hint": ""
+      }
+    ],
+    "ablation_evidence": [],
+    "limitations_evidence": [
+      {
+        "claim": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipitants on ZrZnOx nanoparticles and on Cu support were distinguished through sequential precipitation combined with orthogonal experiments.",
+        "evidence": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipitants on ZrZnOx nanoparticles and on Cu support were distinguished through sequential precipitation combined with orthogonal experiments.",
+        "source_section": "conclusion",
+        "page_hint": ""
+      },
+      {
+        "claim": "Performance evaluation confirmed that inverse catalysts exhibited significantly higher methanol productivity when the ZrZnOx was prepared by oxalic acid. Electron microscopic and spectroscopic analyses demonstrated that H2C2O4 facilitated the for­ mation of uniform, well-integrated Zr–Zn oxide phases on Cu support.",
+        "evidence": "Performance evaluation confirmed that inverse catalysts exhibited significantly higher methanol productivity when the ZrZnOx was prepared by oxalic acid. Electron microscopic and spectroscopic analyses demonstrated that H2C2O4 facilitated the for­ mation of uniform, well-integrated Zr–Zn oxide phases on Cu support.",
+        "source_section": "conclusion",
+        "page_hint": ""
+      },
+      {
+        "claim": "Quantitative analysis of EPR and CO2-TPD results confirms a linear correlation between oxygen vacancy concentration and methanol pro­ ductivity, revealing the surface oxygen vacancies associated with weak and moderate basic activity serves as the active sites for CO2 adsorption and activation. Overall, this work not only clarifies the critical role of oxalic acid in the synthesis of inverse catalyst, but also highlights the strategy of increasing the oxygen vacancy concentration in supported nano oxides as a dev...",
+        "evidence": "Quantitative analysis of EPR and CO2-TPD results confirms a linear correlation between oxygen vacancy concentration and methanol pro­ ductivity, revealing the surface oxygen vacancies associated with weak and moderate basic activity serves as the active sites for CO2 adsorption and activation. Overall, this work not only clarifies the critical role of oxalic acid in the synthesis of inverse catalyst, but also highlights the strategy of increasing the oxygen vacancy concentration in supported nano oxides as a dev...",
+        "source_section": "conclusion",
+        "page_hint": ""
+      }
+    ],
+    "equation_candidates": [
+      {
+        "equation": "O(1-x)",
+        "source_section": "method",
+        "kind_hint": "complexity"
+      },
+      {
+        "equation": "Daverage = ∑ N 1 Dθ N (2) D is the particle size, K is the shape factor (0",
+        "source_section": "method",
+        "kind_hint": "equation"
+      },
+      {
+        "equation": "The conversion, selectivity, and space-time yield (STY) were defined in the following equation: X(CO2)% = F*Cin(CO2) −F* AN2 in AN2 outCout(CO2) F*Cin(CO2) (6) S(CH3OH)% = n(CH3OH) ∑n(products) (7) S(CO)% = n(CO) ∑n(products) (8) STY(CH3OH) gCH3OH⋅kg−1 cat⋅h−1) = nin(CO2)⋅X(CO2)⋅S(CH3OH)⋅32⋅60 22.4⋅mcat (9) Carbon balance% = ∑n(products) nin(CO2) −nout(CO2) (10) Fin represents the flow rate of the raw gas, A represents the peak area of the corresponding compound obtained from gas chromatography analysis, and C represents the concentration of the corresponding compound.",
+        "source_section": "method",
+        "kind_hint": "formula_context"
+      }
+    ],
+    "reference_candidates": [],
+    "figure_captions": [
+      {
+        "id": "Scheme 1",
+        "caption": "Schematic illustration for the synthesis of ZrZnOx/Cu inverse catalyst. (A) Co-precipitation method and (B) sequential precipitation method. The pre­"
+      },
+      {
+        "id": "Fig 1",
+        "caption": "Catalytic performance of ZrZnOx/Cu inverse catalysts prepared by co- or sequential precipitation using different precipitants. (A–C) CO2 conversion (A),"
+      },
+      {
+        "id": "Fig 2",
+        "caption": "The XRD profiles of inverse catalysts. Calcined ZrZnOx/CuO (A) and reduced ZrZnOx/Cu (B) inverse catalysts prepared by co- or sequential precipitation with"
+      },
+      {
+        "id": "Fig 3",
+        "caption": "STEM images and corresponding EDS elemental mappings of inverse catalysts. ZrZnOx/Cu-OA (A), ZrZnOx/Cu-NC (B), ZrZnOx-OA/Cu-NC (C) and ZrZnOx-"
+      },
+      {
+        "id": "Fig 4",
+        "caption": "The XPS profiles of inverse catalysts. (A) Zr 3d region of the ZrZnOx/CuO-OA, ZrO2-ZnO/CuO-NC, ZrZnOx-OA/CuO-NC and ZrO2-ZnO-NC/CuO-OA; (B) Zr 3d"
+      },
+      {
+        "id": "Fig 5",
+        "caption": "The relationship of structure and performance of inverse catalysts. (A) EPR spectra of ZrZnOx/Cu inverse catalysts; (B) the correlation between STYmethanol"
+      },
+      {
+        "id": "Fig 6",
+        "caption": "Apparent activation energy (Ea) determined by Arrhenius plots. (A) methanol-based Ea, and (b) CO-based Ea of ZrZnOx/Cu-OA, ZrZnOx-OA/Cu-NC, ZrO2-ZnO-"
+      }
+    ],
+    "table_captions": [
+      {
+        "id": "Table 1",
+        "caption": "Orthogonal experimental table for STYmethanol (gCH3OH/kgcat/h) of ZrZnOx/Cu"
+      },
+      {
+        "id": "Table 2",
+        "caption": "Physical properties of ZrZnOx/Cu catalyst prepared using co- or sequential precipitation by different precipitants."
+      }
+    ],
+    "sections": [
+      {
+        "name": "preamble",
+        "length": 2187,
+        "preview": "The pivotal role of oxygen vacancies in oxide nanoparticles for high-performance CO2-to-methanol over inverse ZrZnOx/Cu catalysts Yangzhi Xu a, Zhixue Hou a, Shitao Peng a, Shufang Zhao a,b, Xiangxiang Chen a, Chengwei Wang a, Siyu Yao c, L"
+      },
+      {
+        "name": "introduction",
+        "length": 5579,
+        "preview": "The catalytic conversion of H2 produced by renewable energy and CO2 into green methanol (CH3OH) represents a highly promising route for sustainable energy storage and transportation [1–4], which not only provides an alternative to fossil fe"
+      },
+      {
+        "name": "method",
+        "length": 28372,
+        "preview": "The Cu(NO3)2⋅3H2O (99 wt% purity), Zr(NO3)4⋅5H2O (99 wt% pu­ rity), Zn(NO3)2⋅6H2O (99 wt% purity) were purchased from Sinopharm Chemical Reagent Co., Ltd. The sodium carbonate (99 wt% purity) and ammonium carbonate (99 wt% purity) were obta"
+      },
+      {
+        "name": "conclusion",
+        "length": 2006,
+        "preview": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipit"
+      }
+    ],
+    "section_texts": {
+      "preamble": "The pivotal role of oxygen vacancies in oxide nanoparticles for high-performance CO2-to-methanol over inverse ZrZnOx/Cu catalysts Yangzhi Xu a, Zhixue Hou a, Shitao Peng a, Shufang Zhao a,b, Xiangxiang Chen a, Chengwei Wang a, Siyu Yao c, Lili Lin a,b,* a State Key Laboratory of Green Chemical Synthesis and Conversion, Zhejiang Key Laboratory of Surface and Interface Science and Engineering for Catalysts, College of Chemical Engineering, Zhejiang University of Technology, Hangzhou, Zhejiang, 310014, China b Zhejiang Carbon Neutral Innovation Institute & Zhejiang International Cooperation Base for Science and Technology on Carbon Emission Reduction and Monitoring, Zhejiang University of Technology, Hangzhou, 310014, China c Key Laboratory of Biomass Chemical Engineering of Ministry of Education, College of Chemical and Biological Engineering, Zhejiang University, Hangzhou, 310027, China A R T I C L E I N F O Keywords: CO2 hydrogenation Methanol synthesis Cu-based inverse catalyst Oxide nanoparticles Oxygen vacancies Precipitant effect A B S T R A C T Cu-supported nano-sized oxides inverse catalysts hold promise for low-temperature methanol synthesis via CO2 hydrogenation, but their performance is highly dependent on the synthesis process. For ZrZnOx/Cu inverse catalysts, this work demonstrates that methanol synthesis activity depends linearly on the oxygen vacancy (Ov) concentration within the ZrZnOx nanoparticles, but is independent with the Cu support. Through orthogonal experiments, it is found that the density of Ov is highly sensitive to precipitants, and the space-time yield of methanol can exceed 900gCH3OH/kgcat/h as long as the ZrZnOx nano-oxides were precipitated by H2C2O4, which are 1.6 to 2.1 times greater than those of catalysts prepared using other precipitants. Comprehensive charac­ terization reveals that H2C2O4 promotes the formation of uniformly dispersed ZrZnOx nanoparticles with abundant oxygen vacancies (Ov). These findings demonstrate the critical role of Ov-rich oxide nanoparticles in constructing high-performance inverse catalysts and offers valuable insights into the development of efficient and stable CO2-to-methanol systems.",
+      "introduction": "The catalytic conversion of H2 produced by renewable energy and CO2 into green methanol (CH3OH) represents a highly promising route for sustainable energy storage and transportation [1–4], which not only provides an alternative to fossil feedstocks but also enables large-scale utilization of CO2, a major greenhouse gas [5–8]. The synthesis of CH3OH from CO2 (CO2 + 3H2 → CH3OH + H2O, ΔH298K = −49.5 kJ•mol−1) is a mildly exothermic reaction, which thermodynamically favors operation at lower temperatures [9–12]. In addition, low- temperature conditions inhibit byproduct CO formation and enhance long-term catalyst stability [13–16]. Among emerging catalyst configurations, Cu-supported nano-sized oxides (oxide/Cu), often referred as inverse catalysts, have demon­ strated outstanding performance in low-temperature CO2 hydrogena­ tion [17–21]. In contrast to conventional Cu/oxide catalysts, oxide/Cu inverse catalysts, featuring discrete oxide nanoparticles dispersed on metallic Cu surfaces, exhibit superior activity in facilitating surface oxygenate conversion with lower kinetic barriers [18,21]. Studies using model inverse catalysts with single-crystal surfaces synthesized under ultrahigh vacuum (UHV) conditions have confirmed the superior reac­ tivity of these oxide–metal interfaces, particularly for CO2 hydrogena­ tion [22–24]. Comparative evaluations have shown that the methanol formation rate over Cu-supported nano-oxides (such as ZnO [21,24] and CeO2 [23]) is 1.5 times that of conventional oxide-supported Cu cata­ lysts [23]. To translate insights from model systems into practical ap­ plications, several synthesis strategies have been developed to construct well-defined oxide/Cu inverse catalysts with narrow particle size dis­ tributions and uniform oxide–metal interfaces. These methods include strong metal-support interaction (SMSI) [21,25–27], atomic layer deposition (ALD) [28–30], core-shell architectures [31], and controlled surface reactions (CSRs) [32,33]. Despite their advantages, the * Corresponding author at: State Key Laboratory of Green Chemical Synthesis and Conversion, Zhejiang Key Laboratory of Surface and Interface Science and Engineering for Catalysts, College of Chemical Engineering, Zhejiang University of Technology, Hangzhou, Zhejiang, 310014, China. E-mail address: linll@zjut.edu.cn (L. Lin). Contents lists available at ScienceDirect Chemical Engineering Journal journal homepage: www.elsevier.com/locate/cej https://doi.org/10.1016/j.cej.2025.170583 Received 26 July 2025; Received in revised form 28 October 2025; Accepted 5 November 2025 Chemical Engineering Journal 525 (2025) 170583 Available online 18 November 2025 1385-8947/© 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies. widespread adoption of inverse catalysts is limited by the reliance on high-vacuum systems, specialized instrumentation, or the use of organometallic precursors, which pose challenges in terms of cost- effectiveness and scalability [19]. To enable practical applications of inverse catalysts, it is essential to develop cost-effective and scalable synthesis methods. Recent advances in flame spray pyrolysis (FSP), and co-precipitation (CP) techniques offer promising alternatives [34–36]. Among these catalysts, Cu/ZrO2 inverse catalysts prepared via FSP exhibit high methanol yields at low CO2 conversions. However, at higher conversions, their methanol selectivity declines due to the weakened interaction between Cu and ZrO2 [35]. In contrast, the CP method has been widely adopted for synthesizing inverse catalysts under ambient conditions [17,18]. By tuning the Cu:Zr molar ratio, the catalytic performance of Cu-ZrO2 catalysts was systematically evaluated. Methanol space-time yield (STYₘₑₜₕₐₙₒₗ) displayed a volcano-type trend with Cu content, where the optimal inverse configuration achieved approximately double the STY of its conventional counterpart [18,37]. ZnO incorporation further boosted the catalytic activity of ZrOx/Cu by a factor of 1.9 [17]. Nevertheless, the synthesis parameters critical for developing high-performance in­ verse catalysts have not been fully explored and understood, which hinders a comprehensive understanding of how to synthesize reliably and optimize these advanced materials. Herein, the effects of synthesis parameters—including co- precipitation and sequential precipitation—as well as the selection of precipitants (H2C2O4, (NH4)2CO3 and Na2CO3), on the performance of ZrZnOx/Cu inverse catalysts were investigated by orthogonal experi­ ments. It was found that the space-time yield of methanol of inverse catalyst can exceed 900gCH3OH/kgcat/h as long as the ZrZnOx nano- oxides were precipitated by H2C2O4, which are 1.6 to 2.1 times greater than those of catalysts prepared using other precipitants. The synthetic approaches of Cu support show neglectable influence to the catalytic performance of ZrZnOx/Cu inverse catalyst. Comprehensive characterization revealed that the structural properties of ZrZnOx nanoparticles, particularly mixed-oxide homogeneity and oxygen va­ cancy (Ov) concentration, were profoundly sensitive to the precipitant. EPR spectroscopy confirmed that ZrZnOx synthesized using H2C2O4 possessed much higher Ov concentration. Critically, Ov concentration exhibited a linear correlation with CH3OH yield, establishing Ov con­ centration as the key factor governing the activity of inverse catalysts for CO2 hydrogenation to methanol. 2. Result and discussion 2.1. Catalyst preparation",
+      "method": "The Cu(NO3)2⋅3H2O (99 wt% purity), Zr(NO3)4⋅5H2O (99 wt% pu­ rity), Zn(NO3)2⋅6H2O (99 wt% purity) were purchased from Sinopharm Chemical Reagent Co., Ltd. The sodium carbonate (99 wt% purity) and ammonium carbonate (99 wt% purity) were obtained from Aladdin Co., Ltd. The oxalic acid, (99 wt% purity) was purchased from Macklin Co., Ltd. For clarity, the following abbreviations are used throughout the manuscript: OA = H2C2O4, NC = (NH4)2CO3, and SC = Na2CO3. 2.1.2. Co-precipitation method The ZrZnOx/Cu-M inverse catalysts (M = H2C2O4, (NH4)2CO3 and Na2CO3) with molar ratio of Zr:Zn:Cu = 9:4:87 were synthesized by co- precipitation method (CP). When water is used as the solvent, oxalate ions readily form soluble complexes with zirconium in the support, resulting in zirconium leaching and structural degradation of the cata­ lyst. In contrast, using ethanol as the solvent for oxalic acid precipitation effectively prevents this issue and promotes slow, uniform precipitation of the active species, thereby enhancing catalytic performance. The preparation procedure for the ZrZnOx/Cu-OA catalyst as an example is described as follows: 0.02 mol of Cu(NO3)2⋅3H2O, 0.002 mol of Zr (NO3)4⋅5H2O and 0.001 mol of Zn(NO3)2⋅6H2O were dissolved in 100 mL ethanol. The 100 mL of 0.5 M oxalic acid in ethanol solution was added dropwise to the mixed solution at a rate of 1 mL/min under vigorous stirring at room temperature. After a 2 h of reaction, the resulting precipitate was separated by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h. The obtained powder was calcined at 400 ◦C for 3 h in air. ZrZnOx/Cu-NC, ZrZnOx/Cu-SC, CuO-OA, CuO-NC and CuO-SC were synthesized by the same method. It is worth noting that when NC, and SC are used as precipitating agents, distilled water was used as the sol­ vent, and the co-precipitation reaction was carried out in a 70 ◦C water bath. The remaining steps are consistent with the ZrZnOx/Cu-OA inverse catalyst. 2.1.3. Sequential precipitation method ZrZnOx-A/Cu-B (A, B = H2C2O4, (NH4)2CO3, Na2CO3) catalysts were synthesized using a sequential precipitation method. Take the prepara­ tion of ZrZnOx-NC/Cu-OA catalyst as an example. First, 0.02 mol of Cu (NO3)2⋅3H2O was dissolved in 100 mL of ethanol. Then, 80 mL of 0.5 M oxalic acid in ethanol solution was added dropwise to the solution under vigorous stirring at room temperature. After a 2-h of reaction, the resultant precipitate was collected by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h. Then, the obtained CuC2O4 powder was uniformly dispersed in 100 mL of deionized water containing 0.002 mol of Zr(NO3)4⋅5H2O and 0.001 mol of Zn (NO3)2⋅6H2O. Then, 20 mL of (NH4)2CO3 aqueous solution (0.5 M) was added dropwise to the above suspension under continuous stirring in a water bath maintained at 70 ◦C. After a 2-h of reaction, the resultant solid was separated by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h. The obtained powder was calcined in the furnace at 400 ◦C for 3 h. The ZrZnOx-SC/Cu-OA, ZrZnOx-OA/Cu-NC, ZrZnOx-OA/Cu-SC were also synthesized by the same procedures, respectively. 2.2. Catalyst characterization X-ray diffraction (XRD) patterns were recorded with a Rigaku SmartLab X’Pert PRO powder diffractometer using Cu Kα radiation (λ = 0.1541 nm). The working voltage was 40 kV and the working current was 40 mA. The patterns were collected with a 2θ range from 10◦to 80◦ at a step of 0.0167◦. The crystallite size of Cu and CuO is determined by Debye-Scherrer’s formula (Eq. (1)). The grain size reported in the manuscript was the average of the particle sizes calculated by different crystal planes (Eq. (2)). Dθ = βcosθ (1) Daverage = (2) D is the particle size, K is the shape factor (0.89), λ is the X-Ray wavelength (0.15406 nm), β is the full width at half maximum. θ is the Bragg’s diffraction angle obtained from 2θ value corresponds to the peak in the XRD pattern. The N2 physisorption measurements were conducted using a BSD- PS2-1535 instrument. Prior to analysis, samples were degassed under vacuum at 120 ◦C for 12 h. Specific surface area was determined by the Brunauer-Emmett-Teller (BET) method. CO2 temperature programmed desorption (CO2-TPD) was conducted on a Bel mass spectrometer. The samples were reduced in 5 % H2/Ar at 300 ◦C for 2 h (5 ◦C/min), cooled to 50 ◦C and purged with Ar for 30 min. CO2 adsorption was carried out in 10 % CO2/He for 60 min, fol­ lowed by Ar purging for 40 min to remove physisorbed CO2. Subse­ quently, CO2 desorption was performed at a heating rate of 10 ◦C/min, Y. Xu et al. Chemical Engineering Journal 525 (2025) 170583 with desorbed CO2 monitored by the mass spectrometer. X-ray photoelectron spectroscopy (XPS) measurements were per­ formed using an Omicron XPS system equipped with a monochromatic Al Kα X-ray source (hv = 1486.6 eV) operated at 15 kV and 300 W. XPS spectra were collected for Zr 3d, Zn 2p, Cu 2p, Cu LMM Auger, O 1s, and C 1s regions, with charge compensation applied as needed. All spectra were calibrated to the Zn 2p3/2 peak at 1022.0 eV. Scanning transmission electron microscopy (STEM) analysis was conducted on a Tecnai G2 F30 S-Twin operated at 300 kV. The samples sparsely dispersed in ethanol were dropped on nickel grids coated with amorphous carbon membranes and dried for STEM observations. The STEM-EDS elemental mapping was carried out using a scanning point of 150 × 150, and an acceleration voltage of 300 kV was applied. The Electron Paramagnetic Resonance (EPR) experiments were car­ ried out on Bruker EMX plus EPR Spectrometer under liquid nitrogen temperature 100 K, microwave frequency 9.39 GHz, and microwave power 2.00 mW. The catalysts employed in EPR, STEM, and XPS tests were initially reduced using a 5 % H2/N2 gas mixture at 300 ◦C for 2 h, followed by cooling to ambient temperature. In order to mitigate the risk of spon­ taneous combustion arising from the pyrophoric nature of the reduced metallic species upon air exposure, the catalysts were subjected to a passivation treatment by flowing 0.5 % O2/N2 gas flow for 5 h. This controlled procedure facilitates the formation of a thin oxide layer on the catalyst surface while preserving the reduced state of the bulk ma­ terial, thereby ensuring safe handling and enabling subsequent struc­ tural and chemical characterization. The size of Cu particle (dCu) was measured using N2O decomposition method. The catalyst (50 mg) was first reduced with 5 % H2/Ar (30 mL/ min) at 300 ◦C for 1 h followed by purging with Ar (30 mL/min) for 30 min and cooling to 60 ◦C. Then, a flow of 10 % N2O/He (30 mL/min) gas was fed into the reactor for 1 h. TPR measurement was subsequently performed under a 10 % H2/Ar flow (30 mL/min) to 300 ◦C with a ramp rate of 10 ◦C/min. The copper surface area was calculated on base of Eq. (1) by assuming that the copper crystallites are spherical. The amount of hydrogen consumption in first TPR was denoted as X and the second TPR was denoted as Y. DCu = 2Y (3) The size of Cu particle (dCu) can be expressed as a function: dCu = 1.07/D (nm) (4) Oxygen pulse titration (O2-PT). For the O2 pulse experiments are pretreated at 300 ◦C for 3 h under 5 %H2/He flow (30 mL/min), purged 10 min with He and heated to 350 ◦C. Then the 1 % O2/He pulse ex­ periments are repeated until the TCD peak intensity is equal, when calculating the oxygen vacancies, the O2 consumed by an equal amount of Cu in the ZrZnOx/Cu inverse catalyst needs to be subtracted. Ovacancy = SF⋅ V(O2 cat) −V O2 Cu ) ] 22400mL/mol⋅mcat (mol) (5) where SF represents the stoichiometry factor, V(O2) is the consumption volume of O2 (mL), and mcat is the mass of the catalyst (g). 2.3. Catalytic performance evaluation The performance evaluation for CO2 hydrogenation to methanol was performed in a high-pressure fixed-bed reactor (Purchased from Quzhou Vodo Instrument Co., LTD, VDRT-200 SMT). A total of 50 mg of catalyst was diluted with 200 mg of quartz sand and then packed into the stainless-steel tubular reactor. Prior to the catalytic measurements, the catalyst was reduced in a stream of 5 % H2/N2 at 300 ◦C for 2 h under atmospheric pressure. Then, the temperature was cooled to 200 ◦C, and the reductive gas was replaced by the reaction gas of 24 %CO2/72 %H2/ 4 %N2. The N2 was taken as internal standard. The reaction was con­ ducted under a pressure of 3.0 MPa. The catalytic activity test was taken at 180, 200, 220 and 240 ◦C. The reactants and products flowing out in the reactors were analyzed by an online gas chromatographer (GC-8860, Agilent) equipped with a TCD and a flame ionization detector (FID). After switching from the reduction gas to the reaction gas mixture (24 % CO2 / 72 % H2 / 4 % N2) at reaction temperature, the system was reacted for 2 h to ensure that the reaction reached a steady state, then started data collection. Three consecutive sets of chromatographic data were collected under the same reaction condition to confirm reproducibility. The CO2 conversion and CH3OH selectivity were obtained from the GC data. The conversion, selectivity, and space-time yield (STY) were defined in the following equation: X(CO2)% = F*Cin(CO2) −F* AN2 in AN2 outCout(CO2) F*Cin(CO2) (6) S(CH3OH)% = n(CH3OH) ∑n(products) (7) S(CO)% = n(CO) ∑n(products) (8) STY(CH3OH) gCH3OH⋅kg−1 cat⋅h−1) = nin(CO2)⋅X(CO2)⋅S(CH3OH)⋅32⋅60 22.4⋅mcat (9) Carbon balance% = ∑n(products) nin(CO2) −nout(CO2) (10) Fin represents the flow rate of the raw gas, A represents the peak area of the corresponding compound obtained from gas chromatography analysis, and C represents the concentration of the corresponding compound. The carbon balances in the experiments are between 95 % to 101 %. 3. Result and discussion 3.1. Effects of precipitant on the structure and performance of ZrZnOx/Cu inverse catalysts As shown in Scheme 1, a series of inverse ZrZnOx/Cu catalysts were synthesized using co-precipitation (CP) and sequential precipitation (SP) methods, with H2C2O4 (OA), (NH4)2CO3 (NC), and Na2CO3 (SC) employed as precipitating agents, according to an orthogonal experi­ mental design (Table S1), and their catalytic performance was system­ atically evaluated. The carbon balance during the performance tests ranged from 95 % to 101 %, ensuring the reliability of the experimental data. The catalytic performance of these samples and Cu-OA (NC, SC) in CO2 hydrogenation was evaluated under reaction condition of 3.0 MPa and a WHSV of 48,000 mL/g/h. The methanol production activities of Cu-OA (NC, SC) were nearly zero (2.8, 5.5, 6.1 gCH3OH/kgcat/h) (Fig. S1). The CP-prepared (co-precipitation) ZrZnOx/Cu-OA catalyst exhibited the highest CO2 conversion and methanol space-time yield (STYmethanol) within the temperature range of 200–240 ◦C. Specifically, CO2 conver­ sion of 4.8 %, 8.2 % and 13 % were achieved, with corresponding STYmethanol value of 687, 989 and 1134 gCH3OH/kgcat/h, respectively. Meanwhile, among the sequential-prepared catalysts, ZrZnOx-OA/Cu- NC and ZrZnOx-OA/Cu-SC achieved the highest performance, reaching STYmethanol of 937 and 914 gCH3OH/kgcat/h at 220 ◦C (Fig. 1A–C). Notably, the catalytic activity and STYmethanol of these two SP-prepared catalysts were comparable to those of the CP-prepared ZrZnOx/Cu-OA catalyst across the entire temperature range (Fig. 1D–E, Tables 1 and S2). Specifically, using the co-precipitation method at 220 ◦C, the STYmethanol of ZrZnOx/Cu-OA reached 989 gCH3OH/kgcat/h, which was 1.6 times and 2.1 times higher than those of ZrZnOx/Cu-NC and ZrZnOx/ Cu-SC, respectively. Furthermore, the catalytic activities of ZrZnOx-OA/ Y. Xu et al. Chemical Engineering Journal 525 (2025) 170583 Cu-NC and ZrZnOx-OA/Cu-SC were more than twice as high as those of other catalysts synthesized via sequential precipitation method. By comparing the catalytic performance of ZrZnOx/Cu inverse catalysts synthesized via co-precipitation and sequential precipitation methods, it was observed that both preparation routes yielded catalysts with com­ parable activity (Fig. S2). For instance, at 220 ◦C and a WHSV of 48,000 mL/g/h, the space–time yields of methanol were 989 and 924 gCH3OH/ kgcat/h, respectively. Furthermore, we have compared the CO2 conver­ sion and STYmethanol of the ZrZnOx/Cu-OA catalyst at 220 ◦C with representative Cu-based methanol synthesis catalysts from published studies (Fig. S3 and Table S3). Under equivalent CO2 conversion levels of 4.5 %, 8.2 %, and 10.9 %, the STYmethanol of ZrZnOx/Cu-OA is 2–3 times higher than that of previously reported catalysts, demonstrating its superior catalytic performance at low temperature. To ensure a balanced comparison of methanol selectivity, a compa­ rable CO2 conversion (<4 %) across all catalysts was achieved by adjusting the weight hour space velocity (WHSV). Under these condi­ tions, all ZrZnOx/Cu inverse catalysts demonstrated high methanol selectivity of approximately 90 %. Notably, the STYmethanol of ZrZnOx- OA/Cu-B (B = NC or SC) were more than twice those of catalysts in which NC or SC was used to prepared the ZrZnOx phase (Figs. 1F–G, S4–5). These results collectively demonstrate that the catalytic performance of inverse ZrZnOx/Cu systems is highly sensitive to the structure of ZrZnOx component, which is strongly influenced by the choice of pre­ cipitant during synthesis. Regardless of whether co-precipitation or sequential precipitation was employed, the use of oxalic acid to syn­ thesizing the ZrZnOx phase significantly enhances the CO2 hydrogena­ tion performance toward methanol. In contrast, the selection of precipitant for CuO exhibits only a minor effect, suggesting that struc­ tural engineering of the ZrZnOx support is the key factor in improving both catalytic efficiency and product selectivity in inverse ZrZnOx/Cu catalysts. 3.2. Structural characterization of ZrZnOx/Cu catalysts To elucidate the influence of different precipitants on the structure of ZrZnOx/Cu inverse catalysts, both co-precipitated and sequentially precipitated samples were systematically characterized. ICP measure­ ments indicated that the copper oxide mass fraction was consistent across all catalysts prepared by different methods, ranging from 82 % to 83 % (Table S4). The BET surface areas of fresh and reduced catalysts are summarized in Table 2. Overall, the co-precipitated catalysts generally exhibited higher specific surface areas than those prepared by sequential precipitation. Among the CP-derived materials, ZrZnOx/CuO-NC dis­ played the largest surface area of 79.4 m2/g, followed by ZrZnOx/CuO- OA (68.5 m2/g) and ZrZnOx/CuO-SC (65.1 m2/g). Upon H2 reduction, a decrease in surface area was observed across all samples. Nevertheless, the reduced ZrZnOx/Cu-OA catalyst retained the highest value (29.0 m2/g), followed by ZrZnOx/Cu-SC (18.8 m2/g), while ZrZnOx/Cu-NC exhibited the lowest (11.5 m2/g). We have supplemented the pore size distribution data of the samples in the supporting information (Table S5). The experimental results show that the reduced ZrZnOx/Cu- OA maintains a relatively large pore volume (0.24 mL/g), while ZrZnOx/ Cu-NC and ZrZnOx/Cu-SC exhibit significantly smaller values of 0.04 mL/g and 0.10 mL/g, respectively. This explains why ZrZnOx/Cu-OA retains a higher specific surface area after reduction. A similar trend was observed in the sequentially precipitated catalysts, where ZrZnOx-OA/ Cu-NC and ZrZnOx-OA/Cu-SC, prepared using oxalic acid for the ZrZnOx phase, maintained relatively favorable textural properties, though generally lower than those of their CP counterparts. The XRD patterns of calcined ZrZnOx/CuO and reduced ZrZnOx/Cu inverse catalysts are presented in Fig. 2. In case, no diffraction peaks corresponding to ZrO2, ZnO and ZrZnOx were detected, indicating that these oxide phases were either highly dispersed or amorphous. For the calcined catalysts, characteristic peaks at 35.5o and 38.9o were observed, corresponding to the (−110) and (111) crystallographic planes of CuO, respectively (JCPDS PDF #80-1916). The crystallite sizes of CuO in the CP-derived catalysts, calculated by the Scherrer equation, ranged from 12 to 17 nm with minimal variation among the samples synthesized using NC, OA, and SC as precipitants. However, clear dif­ ferences in Cu particle sizes emerged after reduction. The Cu grain size of ZrZnOx/Cu-OA catalyst was 13.29 nm, significantly smaller than that of the other CP-derived catalysts (21 and 27 nm). Among the SP-derived catalysts, the Cu particle size of was approximately 27 nm for ZrZnOx- OA/Cu-NC, while that of ZrZnOx-OA/Cu-SC was 25 nm. Meanwhile, we characterized the dispersion of CuO by N2O pulse titration and then calculated the particle size of metallic Cu (Table S6). The Cu particle size results calculated from the dispersion degree are highly consistent with the particle size variation law obtained from XRD analysis, confirming the reliability of the calculation results. These results that co- precipitation facilitates more uniform incorporation of metal oxides, Scheme 1. Schematic illustration for the synthesis of ZrZnOx/Cu inverse catalyst. (A) Co-precipitation method and (B) sequential precipitation method. The pre­ cipitants are H2C2O4 (OA), (NH4)2CO3 (NC) and Na2CO3 (SC), respectively. Y. Xu et al. Chemical Engineering Journal 525 (2025) 170583 thereby suppressing Cu particle sintering during reduction. Notably, when oxalic acid is employed as the precipitant, the ZrZnOx-OA/Cu-NC and ZrZnOx-OA/Cu-SC inverse-phase catalysts prepared via sequential precipitation, along with the ZrZnOx/Cu-OA catalyst synthesized by co- precipitation, exhibit comparable catalytic activities despite differences in Cu particle size. This finding suggests that Cu particle size is not a decisive factor in determining catalytic performance, which aligns with conclusions reported in the existing literature [18]. Furthermore, scanning transmission electron microscopy (STEM) combined with EDS elemental mapping was employed to examine the microstructure and elemental distribution of the ZrZnOx/Cu-OA, ZrZnOx/Cu-NC, ZrZnOx-OA/Cu-NC and ZrZnOx-NC/Cu-OA inverse cat­ alysts (Fig. 3). In both ZrZnOx/Cu-OA and ZrZnOx-OA/Cu-NC, ZrZnOx component was precipitated using OA, Zr and Zn species were homo­ geneously distributed across the Cu substrate (Fig. 3A, C), indicating the formation of a well-integrated mixed oxide layer. By contrast, the Fig. 1. Catalytic performance of ZrZnOx/Cu inverse catalysts prepared by co- or sequential precipitation using different precipitants. (A–C) CO2 conversion (A), CH3OH selectivity (B) and STYmethanol (C) of ZrZnOx/Cu inverse catalysts; (D–E) CO2 conversion, product selectivity (D) and STYmethanol (E) of different ZrZnOx/Cu inverse catalysts at 220 ◦C and 48,000 mL/g/h; (F–G) comparison of CO2 conversion, CH3OH selectivity (F) and STYmethanol (G) of different ZrZnOx/Cu inverse catalysts when maintaining similar CO2 conversion at 200 ◦C and low conversion rates, the number on top of each column is the space velocity used. Reaction condition: 3.0 MPa and H2:CO2:N2 = 72:24:4. The yellow area represents the catalysts synthesized by the co-precipitation method, and the green area represents the catalysts synthesized by the sequential synthesis method. Table 1 Orthogonal experimental table for STYmethanol (gCH3OH/kgcat/h) of ZrZnOx/Cu inverse catalysts based on different precipitants at 220 ◦C. Precipitant for ZrZnOx Precipitant for Cu H2C2O4 (OA) (NH4)2CO3 (NC) Na2CO3 (SC) H2C2O4 (OA) 989.2 937.4 913.6 (NH4)2CO3 (NC) 494.3 620.7 486.0 Na2CO3 (SC) 416.9 437.8 464.7 Y. Xu et al. Chemical Engineering Journal 525 (2025) 170583 ZrZnOx/Cu-NC and ZrZnOx-NC/Cu-OA exhibited partial segregation of ZrO2 and ZnO, with discrete oxide domains instead of a continuous mixed oxide phase (Fig. 3B, D). Therefore, in the following text, we will denote ZrZnOx/Cu-NC (SC) and ZrZnOx-NC (SC)/Cu-OA as ZrO2-ZnO/ Cu-NC (SC) and ZrO2-ZnO-NC (SC)/Cu-OA, respectively. A similar trend was observed among the sequential precipitation catalysts, highlighting the crucial role of the precipitating agent in controlling the formation of the mixed oxide phase. XPS analysis was further performed on the calcined and passivated ZrZnOx/Cu inverse catalysts synthesized to elucidate their surface chemical states and elemental composition (Figs. 4 and S6–8). After calcination, the Cu in all samples existed in the form of Cu2+ (Fig. S6). The Cu 2p spectra of all samples consistently displayed characteristic satellite peaks in the range of 940–945 eV, indicating the presence of Cu2+ species due to the passivation (Figs. S7A and S8A) [38,39]. Com­ plementary Cu LMM Auger electron spectroscopy verified the coexis­ tence of Cu0 and Cu+ species (Figs. S7B and S8B), and Zn LMM spectra confirmed the sole presence of Zn2+ (Figs. S7C and S8C) [40]. We compared the spectra of XPS Zr 3d of the catalysts after calcination with those after reduction passivation. The results show that, after reduction, the Zr 3d binding energies shift to higher values, which can be attributed to the formation of ZrZnOx mixed oxides and the associated electron redistribution between Zr and Zn [17,41] (Fig. 4). In addition, compared with ZrZnOx/Cu-OA and ZrZnOx-OA/Cu-NC catalysts, the Zr 3d spectra displayed positive binding energy shift of 0.2 eV and 0.1 eV in ZrO2- ZnO/Cu-NC and ZrO2-ZnO-NC/Cu-OA catalysts, respectively (Figs. 4B and S8D), indicating the increase of oxygen vacancies in ZrZnOx nano­ particles precipitated by OA [42,43]. Moreover, variations in Cu 2p binding energies (decreased by 0.1–0.2 eV in OA-derived samples) suggest interfacial electron transfer from Cu to Zr, which further in­ creases the electron density of Zr. The studies confirmed the influence of precipitates on oxygen va­ cancies, which were closely correlated with the catalytic performance in methanol formation, thereby enabling a quantitative of the structure performance relationship in inverse catalysts. Electron paramagnetic resonance (EPR) spectroscopy was employed to investigate the defect states of ZrZnOx/Cu inverse catalysts [44–46]. A distinct EPR signal at g = 2.003, characteristic of unpaired electrons trapped at oxygen- deficient sites, was observed and served as a quantitative measure of surface oxygen vacancies [47–50]. As shown in Fig. 5A, the relative concentration of oxygen vacancies followed the order: ZrZnOx/Cu-OA > ZrZnOx-OA/Cu-NC > ZrO2-ZnO/Cu-NC > ZrO2-ZnO/Cu-SC > ZrO2- ZnO-NC/Cu-OA, with values of 9.26, 8.25, 6.70, 5.90 and 5.73 1018spin/g, respectively. More importantly, a strong positive linear correlation between the oxygen vacancies concentration and the STY­ methanol was observed (Figs. 5B and S9). In addition, oxygen pulse titration was performed to achieve a more quantitative assessment of vacancy concentrations (Fig. S10). The results consistently reveal a Table 2 Physical properties of ZrZnOx/Cu catalyst prepared using co- or sequential precipitation by different precipitants. Entry Catalysts Precipitanta Surface areab (m2/g) Surface areac (m2/g) dCuO (nm) dCu e (nm) ZrZnOx ZrZnOx/CuO-OA H2C2O4 68.5 29.0 14.06 13.29 ZrZnOx/CuO-NC (NH4)2CO3 79.4 11.5 14.76 27.45 ZrZnOx/CuO-SC Na2CO3 65.1 18.8 12.26 21.24 ZrZnOx-OA/CuO-NC (NH4)2CO3 H2C2O4 20.6 7.9 16.43 25.05 ZrZnOx-OA/CuO-SC Na2CO3 H2C2O4 40.0 31.7 15.0 24.9 ZrZnOx-NC/CuO-OA H2C2O4 (NH4)2CO3 34.9 23.7 14.8 23.7 ZrZnOx-SC/CuO-OA H2C2O4 Na2CO3 24.6 19.3 16.3 18.8 ZrZnOx-SC/CuO-NC (NH4)2CO3 Na2CO3 23.5 18.5 14.5 30.9 ZrZnOx-NC/CuO-SC Na2CO3 (NH4)2CO3 22.2 16.7 18.1 24.2 a. Precipitant: H2C2O4 (OA), (NH4)2CO3 (NC), Na2CO3 (SC). b. The surface area of ZrZnOx/CuO after calcination. c. The surface area of ZrZnOx/Cu after reduction and passivation. d, e. The particle size of CuO and Cu calculated from XRD. Fig. 2. The XRD profiles of inverse catalysts. Calcined ZrZnOx/CuO (A) and reduced ZrZnOx/Cu (B) inverse catalysts prepared by co- or sequential precipitation with oxalic acid (OA), ammonium carbonate (NC), sodium carbonate (SC) as participants. Y. Xu et al. Chemical Engineering Journal 525 (2025) 170583 strong linear correlation between the concentration of oxygen vacancies and the space-time yield of methanol in ZrZnOx/Cu inverse catalysts synthesized via different precipitation methods. This correlation was consistent across both co- precipitation and sequential precipitation methods, indicating that oxygen vacancies within the ZrZnOx nano­ particles act as the critical active sites for CO2 activation and methanol formation. Furthermore, the CO2 activation behavior of ZrZnOx/Cu catalysts and Cu-OA (NC, SC) was examined using CO2 temperature-programmed desorption (CO2-TPD) (Figs. 5C and S11). All catalysts exhibited CO2 desorption peaks between 50 and 400 ◦C, corresponding to weak and moderate basic sites. In addition, ZrO2-ZnO/Cu-NC, ZrZnOx-OA/Cu-NC and ZrO2-ZnO/Cu-SC exhibited high-temperature CO2 desorption peaks at 400–800 ◦C, indicative of strong basic sites. Quantitative analysis revealed that ZrZnOx/Cu-OA and ZrZnOx-OA/Cu-NC possessed the highest densities of weak/moderate CO2 adsorption sites, values of 0.033 mmol/gcat and 0.030 mmol/gcat, respectively. These values were substantially higher than those of ZrO2-ZnO/Cu-NC (0.025 mmol/gcat), ZrO2-ZnO/Cu-SC (0.019 mmol/gcat), and ZrO2-ZnO-NC/Cu-OA (0.019 mmol/gcat). Notably, strong linear correlations between the density of weak and medium CO2 adsorption sites and STYmethanol at the reaction temperature ranges of 200, 220 and 240 ◦C (Figs. 5D and S12A–B). In contrast, inclusion of the intensity of strong CO2 desorption peaks showed no correlation with the STYmethanol, suggesting that the strongly adsorbed CO2 may be spectator species (Figs. 5E and S12C–D). Simul­ taneously, a strong linear correlation was observed between the oxygen Fig. 3. STEM images and corresponding EDS elemental mappings of inverse catalysts. ZrZnOx/Cu-OA (A), ZrZnOx/Cu-NC (B), ZrZnOx-OA/Cu-NC (C) and ZrZnOx- NC/Cu-OA (D) catalysts. Fig. 4. The XPS profiles of inverse catalysts. (A) Zr 3d region of the ZrZnOx/CuO-OA, ZrO2-ZnO/CuO-NC, ZrZnOx-OA/CuO-NC and ZrO2-ZnO-NC/CuO-OA; (B) Zr 3d region of the ZrZnOx/Cu-OA, ZrO2-ZnO/Cu-NC, ZrZnOx-OA/Cu-NC and ZrO2-ZnO-NC/Cu-OA inverse catalyst. Y. Xu et al. Chemical Engineering Journal 525 (2025) 170583 vacancies concentration and the density of weak/medium CO2 adsorp­ tion sites (50–400 ◦C) (Figs. 5F and S13), indicating that oxygen va­ cancies are closely associated with these sites. In addition, the apparent activation energy (Ea) of the ZrZnOx/Cu- OA, ZrZnOx-OA/Cu-NC, and ZrO2-ZnO-NC/Cu-OA inverse catalysts were measured (Fig. 6). The catalyst synthesized via the co-precipitation or sequential precipitation, provided that OA was used as the precipitant for ZrZnOx exhibited similar Ea values for methanol formation (50–52 kJ/mol), which were slight lower than that of ZrO2-ZnO-NC/Cu-OA (56.1 kJ/mol) (Fig. 6A). Meanwhile, ZrO2-ZnO-NC/Cu-OA displayed the lowest Ea for CO production, associated with the reverse water-gas shift (RWGS) reaction (Fig. 6B). These findings suggest that the use of H2C2O4 as the precipitant in the preparation of ZrZnOx nanoparticles effectively lower the energy barrier for methanol formation while suppressing the competing RWGS pathway. Therefore, ZrZnOx/Cu inverse catalysts incorporating H2C2O4-derived oxides exhibit superior performance in CO2 hydrogenation to methanol. Fig. 5. The relationship of structure and performance of inverse catalysts. (A) EPR spectra of ZrZnOx/Cu inverse catalysts; (B) the correlation between STYmethanol and the amount of oxygen vacancy; (C) The CO2-TPD profiles of ZrZnOx/Cu inverse catalysts prepared by co- or sequential precipitation with oxalic acid (OA), ammonium carbonate (NC), sodium carbonate (SC) as participants; (D) the correlation of the STYmethanol (at 220 ◦C) and the amount of adsorbed CO2 at 50–400 ◦C; (E) the correlation of the STYmethanol (at 220 ◦C) and the amount of adsorbed CO2 at 50–800 ◦C; (F) the correlation of the amount of oxygen vacancy and the amount of adsorbed CO2 at 50–400 ◦C. Fig. 6. Apparent activation energy (Ea) determined by Arrhenius plots. (A) methanol-based Ea, and (b) CO-based Ea of ZrZnOx/Cu-OA, ZrZnOx-OA/Cu-NC, ZrO2-ZnO- NC/Cu-OA catalysts. Y. Xu et al. Chemical Engineering Journal 525 (2025) 170583",
+      "conclusion": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipitants on ZrZnOx nanoparticles and on Cu support were distinguished through sequential precipitation combined with orthogonal experiments. Performance evaluation confirmed that inverse catalysts exhibited significantly higher methanol productivity when the ZrZnOx was prepared by oxalic acid. Electron microscopic and spectroscopic analyses demonstrated that H2C2O4 facilitated the for­ mation of uniform, well-integrated Zr–Zn oxide phases on Cu support. Quantitative analysis of EPR and CO2-TPD results confirms a linear correlation between oxygen vacancy concentration and methanol pro­ ductivity, revealing the surface oxygen vacancies associated with weak and moderate basic activity serves as the active sites for CO2 adsorption and activation. Overall, this work not only clarifies the critical role of oxalic acid in the synthesis of inverse catalyst, but also highlights the strategy of increasing the oxygen vacancy concentration in supported nano oxides as a development of high-performance CO2-to-methanol inverse catalysts. CRediT authorship contribution statement Yangzhi Xu: Writing – original draft, Data curation, Conceptuali­ zation. Zhixue Hou: Validation, Data curation. Shitao Peng: Valida­ tion, Investigation. Shufang Zhao: Writing – review & editing, Supervision. Xiangxiang Chen: Validation, Data curation. Chengwei Wang: Writing – review & editing, Supervision, Data curation. Siyu Yao: Writing – review & editing, Supervision, Conceptualization. Lili Lin: Writing – review & editing, Supervision, Funding acquisition, Conceptualization. Declaration of competing interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper."
+    },
+    "candidate_chunks": {
+      "abstract": [],
+      "introduction": [
+        {
+          "text": "The catalytic conversion of H2 produced by renewable energy and CO2 into green methanol (CH3OH) represents a highly promising route for sustainable energy storage and transportation [1–4], which not only provides an alternative to fossil feedstocks but also enables large-scale utilization of CO2, a major greenhouse gas [5–8]. The synthesis of CH3OH from CO2 (CO2 + 3H2 → CH3OH + H2O, ΔH298K = −49.5 kJ•mol−1) is a mildly exothermic reaction, which thermodynamically favors operation at lower temperatures [9–12].",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "In addition, low- temperature conditions inhibit byproduct CO formation and enhance long-term catalyst stability [13–16]. Among emerging catalyst configurations, Cu-supported nano-sized oxides (oxide/Cu), often referred as inverse catalysts, have demon­ strated outstanding performance in low-temperature CO2 hydrogena­ tion [17–21].",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "In contrast to conventional Cu/oxide catalysts, oxide/Cu inverse catalysts, featuring discrete oxide nanoparticles dispersed on metallic Cu surfaces, exhibit superior activity in facilitating surface oxygenate conversion with lower kinetic barriers [18,21]. Studies using model inverse catalysts with single-crystal surfaces synthesized under ultrahigh vacuum (UHV) conditions have confirmed the superior reac­ tivity of these oxide–metal interfaces, particularly for CO2 hydrogena­ tion [22–24].",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "Comparative evaluations have shown that the methanol formation rate over Cu-supported nano-oxides (such as ZnO [21,24] and CeO2 [23]) is 1.5 times that of conventional oxide-supported Cu cata­ lysts [23]. To translate insights from model systems into practical ap­ plications, several synthesis strategies have been developed to construct well-defined oxide/Cu inverse catalysts with narrow particle size dis­ tributions and uniform oxide–metal interfaces.",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "These methods include strong metal-support interaction (SMSI) [21,25–27], atomic layer deposition (ALD) [28–30], core-shell architectures [31], and controlled surface reactions (CSRs) [32,33]. Despite their advantages, the * Corresponding author at: State Key Laboratory of Green Chemical Synthesis and Conversion, Zhejiang Key Laboratory of Surface and Interface Science and Engineering for Catalysts, College of Chemical Engineering, Zhejiang University of Technology, Hangzhou, Zhejiang, 310014, China.",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "E-mail address: linll@zjut.edu.cn (L. Lin).",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "Contents lists available at ScienceDirect Chemical Engineering Journal journal homepage: www.elsevier.com/locate/cej https://doi.org/10.1016/j.cej.2025.170583 Received 26 July 2025; Received in revised form 28 October 2025; Accepted 5 November 2025 Chemical Engineering Journal 525 (2025) 170583 Available online 18 November 2025 1385-8947/© 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "widespread adoption of inverse catalysts is limited by the reliance on high-vacuum systems, specialized instrumentation, or the use of organometallic precursors, which pose challenges in terms of cost- effectiveness and scalability [19]. To enable practical applications of inverse catalysts, it is essential to develop cost-effective and scalable synthesis methods.",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "Recent advances in flame spray pyrolysis (FSP), and co-precipitation (CP) techniques offer promising alternatives [34–36]. Among these catalysts, Cu/ZrO2 inverse catalysts prepared via FSP exhibit high methanol yields at low CO2 conversions.",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "However, at higher conversions, their methanol selectivity declines due to the weakened interaction between Cu and ZrO2 [35]. In contrast, the CP method has been widely adopted for synthesizing inverse catalysts under ambient conditions [17,18].",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "By tuning the Cu:Zr molar ratio, the catalytic performance of Cu-ZrO2 catalysts was systematically evaluated. Methanol space-time yield (STYₘₑₜₕₐₙₒₗ) displayed a volcano-type trend with Cu content, where the optimal inverse configuration achieved approximately double the STY of its conventional counterpart [18,37].",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        },
+        {
+          "text": "ZnO incorporation further boosted the catalytic activity of ZrOx/Cu by a factor of 1.9 [17]. Nevertheless, the synthesis parameters critical for developing high-performance in­ verse catalysts have not been fully explored and understood, which hinders a comprehensive understanding of how to synthesize reliably and optimize these advanced materials.",
+          "source_section": "introduction",
+          "page_hint": "",
+          "kind_hint": "problem",
+          "actual_source_section": "introduction"
+        }
+      ],
+      "method": [
+        {
+          "text": "The Cu(NO3)2⋅3H2O (99 wt% purity), Zr(NO3)4⋅5H2O (99 wt% pu­ rity), Zn(NO3)2⋅6H2O (99 wt% purity) were purchased from Sinopharm Chemical Reagent Co., Ltd. The sodium carbonate (99 wt% purity) and ammonium carbonate (99 wt% purity) were obtained from Aladdin Co., Ltd.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "The oxalic acid, (99 wt% purity) was purchased from Macklin Co., Ltd. For clarity, the following abbreviations are used throughout the manuscript: OA = H2C2O4, NC = (NH4)2CO3, and SC = Na2CO3.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "2.1.2. Co-precipitation method The ZrZnOx/Cu-M inverse catalysts (M = H2C2O4, (NH4)2CO3 and Na2CO3) with molar ratio of Zr:Zn:Cu = 9:4:87 were synthesized by co- precipitation method (CP).",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "When water is used as the solvent, oxalate ions readily form soluble complexes with zirconium in the support, resulting in zirconium leaching and structural degradation of the cata­ lyst. In contrast, using ethanol as the solvent for oxalic acid precipitation effectively prevents this issue and promotes slow, uniform precipitation of the active species, thereby enhancing catalytic performance.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "The preparation procedure for the ZrZnOx/Cu-OA catalyst as an example is described as follows: 0.02 mol of Cu(NO3)2⋅3H2O, 0.002 mol of Zr (NO3)4⋅5H2O and 0.001 mol of Zn(NO3)2⋅6H2O were dissolved in 100 mL ethanol. The 100 mL of 0.5 M oxalic acid in ethanol solution was added dropwise to the mixed solution at a rate of 1 mL/min under vigorous stirring at room temperature.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "After a 2 h of reaction, the resulting precipitate was separated by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h. The obtained powder was calcined at 400 ◦C for 3 h in air.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "ZrZnOx/Cu-NC, ZrZnOx/Cu-SC, CuO-OA, CuO-NC and CuO-SC were synthesized by the same method. It is worth noting that when NC, and SC are used as precipitating agents, distilled water was used as the sol­ vent, and the co-precipitation reaction was carried out in a 70 ◦C water bath.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "The remaining steps are consistent with the ZrZnOx/Cu-OA inverse catalyst. 2.1.3.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "Sequential precipitation method ZrZnOx-A/Cu-B (A, B = H2C2O4, (NH4)2CO3, Na2CO3) catalysts were synthesized using a sequential precipitation method. Take the prepara­ tion of ZrZnOx-NC/Cu-OA catalyst as an example.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "First, 0.02 mol of Cu (NO3)2⋅3H2O was dissolved in 100 mL of ethanol. Then, 80 mL of 0.5 M oxalic acid in ethanol solution was added dropwise to the solution under vigorous stirring at room temperature.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "After a 2-h of reaction, the resultant precipitate was collected by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h. Then, the obtained CuC2O4 powder was uniformly dispersed in 100 mL of deionized water containing 0.002 mol of Zr(NO3)4⋅5H2O and 0.001 mol of Zn (NO3)2⋅6H2O.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        },
+        {
+          "text": "Then, 20 mL of (NH4)2CO3 aqueous solution (0.5 M) was added dropwise to the above suspension under continuous stirring in a water bath maintained at 70 ◦C. After a 2-h of reaction, the resultant solid was separated by centrifugation, followed by washing with ethanol and drying at 60 ◦C for 12 h.",
+          "source_section": "method",
+          "page_hint": "",
+          "kind_hint": "method",
+          "actual_source_section": "method"
+        }
+      ],
+      "experiment": [
+        {
+          "text": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipitants on ZrZnOx nanoparticles and on Cu support were distinguished through sequential precipitation combined with orthogonal experiments.",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Performance evaluation confirmed that inverse catalysts exhibited significantly higher methanol productivity when the ZrZnOx was prepared by oxalic acid. Electron microscopic and spectroscopic analyses demonstrated that H2C2O4 facilitated the for­ mation of uniform, well-integrated Zr–Zn oxide phases on Cu support.",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Quantitative analysis of EPR and CO2-TPD results confirms a linear correlation between oxygen vacancy concentration and methanol pro­ ductivity, revealing the surface oxygen vacancies associated with weak and moderate basic activity serves as the active sites for CO2 adsorption and activation. Overall, this work not only clarifies the critical role of oxalic acid in the synthesis of inverse catalyst, but also highlights the strategy of increasing the oxygen vacancy concentration in supported nano oxides as a dev...",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "CRediT authorship contribution statement Yangzhi Xu: Writing – original draft, Data curation, Conceptuali­ zation. Zhixue Hou: Validation, Data curation.",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Shitao Peng: Valida­ tion, Investigation. Shufang Zhao: Writing – review & editing, Supervision.",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Xiangxiang Chen: Validation, Data curation. Chengwei Wang: Writing – review & editing, Supervision, Data curation.",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Siyu Yao: Writing – review & editing, Supervision, Conceptualization. Lili Lin: Writing – review & editing, Supervision, Funding acquisition, Conceptualization.",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Declaration of competing interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+          "source_section": "experiment",
+          "page_hint": "",
+          "kind_hint": "results",
+          "actual_source_section": "conclusion"
+        }
+      ],
+      "conclusion": [
+        {
+          "text": "This work systematically investigated the effect of different pre­ cipitants on the structure and performance of ZrZnOx/Cu inverse cata­ lysts for low-temperature CO2 hydrogenation to methanol. Importantly, the effects of different precipitants on ZrZnOx nanoparticles and on Cu support were distinguished through sequential precipitation combined with orthogonal experiments.",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Performance evaluation confirmed that inverse catalysts exhibited significantly higher methanol productivity when the ZrZnOx was prepared by oxalic acid. Electron microscopic and spectroscopic analyses demonstrated that H2C2O4 facilitated the for­ mation of uniform, well-integrated Zr–Zn oxide phases on Cu support.",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Quantitative analysis of EPR and CO2-TPD results confirms a linear correlation between oxygen vacancy concentration and methanol pro­ ductivity, revealing the surface oxygen vacancies associated with weak and moderate basic activity serves as the active sites for CO2 adsorption and activation. Overall, this work not only clarifies the critical role of oxalic acid in the synthesis of inverse catalyst, but also highlights the strategy of increasing the oxygen vacancy concentration in supported nano oxides as a dev...",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "CRediT authorship contribution statement Yangzhi Xu: Writing – original draft, Data curation, Conceptuali­ zation. Zhixue Hou: Validation, Data curation.",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Shitao Peng: Valida­ tion, Investigation. Shufang Zhao: Writing – review & editing, Supervision.",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Xiangxiang Chen: Validation, Data curation. Chengwei Wang: Writing – review & editing, Supervision, Data curation.",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Siyu Yao: Writing – review & editing, Supervision, Conceptualization. Lili Lin: Writing – review & editing, Supervision, Funding acquisition, Conceptualization.",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        },
+        {
+          "text": "Declaration of competing interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+          "source_section": "conclusion",
+          "page_hint": "",
+          "kind_hint": "limitations",
+          "actual_source_section": "conclusion"
+        }
+      ],
+      "data": [
+        {
+          "text": "The catalytic conversion of H2 produced by renewable energy and CO2 into green methanol (CH3OH) represents a highly promising route for sustainable energy storage and transportation [1–4], which not only provides an alternative to fossil feedstocks but also enables large-scale utilization of CO2, a major greenhouse gas [5–8]. The synthesis of CH3OH from CO2 (CO2 + 3H2 → CH3OH + H2O, ΔH298K = −49.5 kJ•mol−1) is a mildly exothermic reaction, which thermodynamically favors operation at lower temperatures [9–12].",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "In addition, low- temperature conditions inhibit byproduct CO formation and enhance long-term catalyst stability [13–16]. Among emerging catalyst configurations, Cu-supported nano-sized oxides (oxide/Cu), often referred as inverse catalysts, have demon­ strated outstanding performance in low-temperature CO2 hydrogena­ tion [17–21].",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "In contrast to conventional Cu/oxide catalysts, oxide/Cu inverse catalysts, featuring discrete oxide nanoparticles dispersed on metallic Cu surfaces, exhibit superior activity in facilitating surface oxygenate conversion with lower kinetic barriers [18,21]. Studies using model inverse catalysts with single-crystal surfaces synthesized under ultrahigh vacuum (UHV) conditions have confirmed the superior reac­ tivity of these oxide–metal interfaces, particularly for CO2 hydrogena­ tion [22–24].",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "Comparative evaluations have shown that the methanol formation rate over Cu-supported nano-oxides (such as ZnO [21,24] and CeO2 [23]) is 1.5 times that of conventional oxide-supported Cu cata­ lysts [23]. To translate insights from model systems into practical ap­ plications, several synthesis strategies have been developed to construct well-defined oxide/Cu inverse catalysts with narrow particle size dis­ tributions and uniform oxide–metal interfaces.",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "These methods include strong metal-support interaction (SMSI) [21,25–27], atomic layer deposition (ALD) [28–30], core-shell architectures [31], and controlled surface reactions (CSRs) [32,33]. Despite their advantages, the * Corresponding author at: State Key Laboratory of Green Chemical Synthesis and Conversion, Zhejiang Key Laboratory of Surface and Interface Science and Engineering for Catalysts, College of Chemical Engineering, Zhejiang University of Technology, Hangzhou, Zhejiang, 310014, China.",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "E-mail address: linll@zjut.edu.cn (L. Lin).",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "Contents lists available at ScienceDirect Chemical Engineering Journal journal homepage: www.elsevier.com/locate/cej https://doi.org/10.1016/j.cej.2025.170583 Received 26 July 2025; Received in revised form 28 October 2025; Accepted 5 November 2025 Chemical Engineering Journal 525 (2025) 170583 Available online 18 November 2025 1385-8947/© 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "widespread adoption of inverse catalysts is limited by the reliance on high-vacuum systems, specialized instrumentation, or the use of organometallic precursors, which pose challenges in terms of cost- effectiveness and scalability [19]. To enable practical applications of inverse catalysts, it is essential to develop cost-effective and scalable synthesis methods.",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "Recent advances in flame spray pyrolysis (FSP), and co-precipitation (CP) techniques offer promising alternatives [34–36]. Among these catalysts, Cu/ZrO2 inverse catalysts prepared via FSP exhibit high methanol yields at low CO2 conversions.",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "However, at higher conversions, their methanol selectivity declines due to the weakened interaction between Cu and ZrO2 [35]. In contrast, the CP method has been widely adopted for synthesizing inverse catalysts under ambient conditions [17,18].",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "By tuning the Cu:Zr molar ratio, the catalytic performance of Cu-ZrO2 catalysts was systematically evaluated. Methanol space-time yield (STYₘₑₜₕₐₙₒₗ) displayed a volcano-type trend with Cu content, where the optimal inverse configuration achieved approximately double the STY of its conventional counterpart [18,37].",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "ZnO incorporation further boosted the catalytic activity of ZrOx/Cu by a factor of 1.9 [17]. Nevertheless, the synthesis parameters critical for developing high-performance in­ verse catalysts have not been fully explored and understood, which hinders a comprehensive understanding of how to synthesize reliably and optimize these advanced materials.",
+          "source_section": "data",
+          "page_hint": "",
+          "kind_hint": "data",
+          "actual_source_section": "mixed"
+        }
+      ],
+      "general": [
+        {
+          "text": "The catalytic conversion of H2 produced by renewable energy and CO2 into green methanol (CH3OH) represents a highly promising route for sustainable energy storage and transportation [1–4], which not only provides an alternative to fossil feedstocks but also enables large-scale utilization of CO2, a major greenhouse gas [5–8]. The synthesis of CH3OH from CO2 (CO2 + 3H2 → CH3OH + H2O, ΔH298K = −49.5 kJ•mol−1) is a mildly exothermic reaction, which thermodynamically favors operation at lower temperatures [9–12].",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "In addition, low- temperature conditions inhibit byproduct CO formation and enhance long-term catalyst stability [13–16]. Among emerging catalyst configurations, Cu-supported nano-sized oxides (oxide/Cu), often referred as inverse catalysts, have demon­ strated outstanding performance in low-temperature CO2 hydrogena­ tion [17–21].",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "In contrast to conventional Cu/oxide catalysts, oxide/Cu inverse catalysts, featuring discrete oxide nanoparticles dispersed on metallic Cu surfaces, exhibit superior activity in facilitating surface oxygenate conversion with lower kinetic barriers [18,21]. Studies using model inverse catalysts with single-crystal surfaces synthesized under ultrahigh vacuum (UHV) conditions have confirmed the superior reac­ tivity of these oxide–metal interfaces, particularly for CO2 hydrogena­ tion [22–24].",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "Comparative evaluations have shown that the methanol formation rate over Cu-supported nano-oxides (such as ZnO [21,24] and CeO2 [23]) is 1.5 times that of conventional oxide-supported Cu cata­ lysts [23]. To translate insights from model systems into practical ap­ plications, several synthesis strategies have been developed to construct well-defined oxide/Cu inverse catalysts with narrow particle size dis­ tributions and uniform oxide–metal interfaces.",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "These methods include strong metal-support interaction (SMSI) [21,25–27], atomic layer deposition (ALD) [28–30], core-shell architectures [31], and controlled surface reactions (CSRs) [32,33]. Despite their advantages, the * Corresponding author at: State Key Laboratory of Green Chemical Synthesis and Conversion, Zhejiang Key Laboratory of Surface and Interface Science and Engineering for Catalysts, College of Chemical Engineering, Zhejiang University of Technology, Hangzhou, Zhejiang, 310014, China.",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "E-mail address: linll@zjut.edu.cn (L. Lin).",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "Contents lists available at ScienceDirect Chemical Engineering Journal journal homepage: www.elsevier.com/locate/cej https://doi.org/10.1016/j.cej.2025.170583 Received 26 July 2025; Received in revised form 28 October 2025; Accepted 5 November 2025 Chemical Engineering Journal 525 (2025) 170583 Available online 18 November 2025 1385-8947/© 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "widespread adoption of inverse catalysts is limited by the reliance on high-vacuum systems, specialized instrumentation, or the use of organometallic precursors, which pose challenges in terms of cost- effectiveness and scalability [19]. To enable practical applications of inverse catalysts, it is essential to develop cost-effective and scalable synthesis methods.",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "Recent advances in flame spray pyrolysis (FSP), and co-precipitation (CP) techniques offer promising alternatives [34–36]. Among these catalysts, Cu/ZrO2 inverse catalysts prepared via FSP exhibit high methanol yields at low CO2 conversions.",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "However, at higher conversions, their methanol selectivity declines due to the weakened interaction between Cu and ZrO2 [35]. In contrast, the CP method has been widely adopted for synthesizing inverse catalysts under ambient conditions [17,18].",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "By tuning the Cu:Zr molar ratio, the catalytic performance of Cu-ZrO2 catalysts was systematically evaluated. Methanol space-time yield (STYₘₑₜₕₐₙₒₗ) displayed a volcano-type trend with Cu content, where the optimal inverse configuration achieved approximately double the STY of its conventional counterpart [18,37].",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        },
+        {
+          "text": "ZnO incorporation further boosted the catalytic activity of ZrOx/Cu by a factor of 1.9 [17]. Nevertheless, the synthesis parameters critical for developing high-performance in­ verse catalysts have not been fully explored and understood, which hinders a comprehensive understanding of how to synthesize reliably and optimize these advanced materials.",
+          "source_section": "general",
+          "page_hint": "",
+          "kind_hint": "general",
+          "actual_source_section": "mixed"
+        }
+      ]
+    },
+    "language_hint": "en",
+    "section_sources": {
+      "abstract": "abstract",
+      "introduction": "introduction",
+      "method": "method",
+      "experiment": "conclusion",
+      "conclusion": "conclusion",
+      "data": "mixed"
+    },
+    "section_extraction_coverage": {
+      "coverage_status": "partial",
+      "recognized_sections": [
+        "preamble",
+        "introduction",
+        "method",
+        "conclusion"
+      ],
+      "core_sections_found": [
+        "introduction",
+        "method"
+      ],
+      "missing_core_sections": [
+        "experiment"
+      ],
+      "section_text_chars": {
+        "preamble": 2187,
+        "introduction": 5579,
+        "method": 28372,
+        "conclusion": 2006
+      },
+      "fallback_sections": []
+    },
+    "pdf_coverage": {
+      "total_pages": 10,
+      "text_max_pages": 32,
+      "text_pages_scanned": 10,
+      "truncated_due_to_page_limit": false,
+      "appendix_detected": false,
+      "appendix_start_page": null,
+      "references_start_page": null,
+      "section_stop_reason": "acknowledgments",
+      "section_stop_page": 9
+    },
+    "appendix_index": {
+      "appendix_detected": false,
+      "start_page": null,
+      "sections": [],
+      "figure_captions": [],
+      "table_captions": []
+    },
+    "appendix_evidence": {
+      "ablation": [],
+      "implementation_details": [],
+      "dataset_details": [],
+      "extra_results": [],
+      "qualitative_examples": []
+    },
+    "quotes": [],
+    "extraction_failures": [],
+    "evidence_quality": "medium"
+  },
+  "summary": {
+    "paper_type": "AI_method",
+    "paper_type_rationale": "The paper is best treated as a method-focused technical paper.",
+    "datasets": [
+      "Calcined ZrZnOx",
+      "CuO",
+      "ZrZnOx",
+      "EPR",
+      "STYmethanol",
+      "The CO2-TPD",
+      "CO2"
+    ],
+    "metrics": [],
+    "mechanism_signals": [
+      "Co-precipitation method The ZrZnOx/Cu-M inverse catalysts (M = H2C2O4, (NH4)2CO3 and Na2CO3) with molar ratio of Zr:Zn:Cu = 9:4:87 were synthesized by co- precipitation method (CP).",
+      "ZrZnOx/Cu-NC, ZrZnOx/Cu-SC, CuO-OA, CuO-NC and CuO-SC were synthesized by the same method.",
+      "Sequential precipitation method ZrZnOx-A/Cu-B (A, B = H2C2O4, (NH4)2CO3, Na2CO3) catalysts were synthesized using a sequential precipitation method.",
+      "Specific surface area was determined by the Brunauer-Emmett-Teller (BET) method."
+    ],
+    "ablation_signals": [],
+    "equation_candidates": [
+      {
+        "equation": "O(1-x)",
+        "source_section": "method",
+        "kind_hint": "complexity"
+      },
+      {
+        "equation": "Daverage = ∑ N 1 Dθ N (2) D is the particle size, K is the shape factor (0",
+        "source_section": "method",
+        "kind_hint": "equation"
+      },
+      {
+        "equation": "The conversion, selectivity, and space-time yield (STY) were defined in the following equation: X(CO2)% = F*Cin(CO2) −F* AN2 in AN2 outCout(CO2) F*Cin(CO2) (6) S(CH3OH)% = n(CH3OH) ∑n(products) (7) S(CO)% = n(CO) ∑n(products) (8) STY(CH3OH) gCH3OH⋅kg−1 cat⋅h−1) = nin(CO2)⋅X(CO2)⋅S(CH3OH)⋅32⋅60 22.4⋅mcat (9) Carbon balance% = ∑n(products) nin(CO2) −nout(CO2) (10) Fin represents the flow rate of the raw gas, A represents the peak area of the corresponding compound obtained from gas chromatography analysis, and C represents the concentration of the corresponding compound.",
+        "source_section": "method",
+        "kind_hint": "formula_context"
+      }
+    ],
+    "section_keys": [
+      "preamble",
+      "introduction",
+      "method",
+      "conclusion"
+    ],
+    "language_hint": "en",
+    "section_coverage_status": "partial",
+    "fallback_sections": [],
+    "pdf_coverage": {
+      "total_pages": 10,
+      "text_max_pages": 32,
+      "text_pages_scanned": 10,
+      "truncated_due_to_page_limit": false,
+      "appendix_detected": false,
+      "appendix_start_page": null,
+      "references_start_page": null,
+      "section_stop_reason": "acknowledgments",
+      "section_stop_page": 9
+    },
+    "appendix_evidence_counts": {
+      "ablation": 0,
+      "implementation_details": 0,
+      "dataset_details": 0,
+      "extra_results": 0,
+      "qualitative_examples": 0
+    },
+    "pdf_used": true,
+    "candidate_chunk_sections": [
+      "conclusion",
+      "data",
+      "experiment",
+      "general",
+      "introduction",
+      "method"
+    ]
+  }
+}

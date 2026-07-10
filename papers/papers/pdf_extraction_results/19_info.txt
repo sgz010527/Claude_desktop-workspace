@@ -1,0 +1,53 @@
+﻿SOURCE: Cu,M-ZnO (M ¼ Mg, Al, Cu) colloidal nanocatalysts for the solution hydrogenation of carbon dioxide to methanol.pdf
+TOTAL PAGES: 10
+CHARS: 50094
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+Journal of
+Materials Chemistry A
+PAPER
+¼
+Cu/M:ZnO (M Mg, Al, Cu) colloidal nanocatalysts
+for the solution hydrogenation of carbon dioxide to
+Citethis:J.Mater.Chem.A,2020,8,
+†
+methanol
+11282
+Alice H. M. Leung,a Andre´s Garc´ ıa-Trenco,a Andreas Phanopoulos, a
+Anna Regoutz, b Manfred E. Schuster,c Sebastian D. Pike, a Milo S. P. Shaffer*de
+and Charlotte K. Williams *a
+Doped-ZnO nanoparticles, capped with dioctylphosphinate ligands, are synthesised by the controlled
+hydrolysis of a mixture of organometallic precursors. Substitutional doping of the wurtzite ZnO
+nanoparticles with 5 mol% Mg(II), Al(III) and Cu(I) is achieved by the addition of sub-stoichiometric
+amountsoftheappropriatedopant[(n-butyl)(sec-butyl)magnesium,triethylaluminiumormesitylcopper]
+todiethylzincintheprecursormixture.Afterhydrolysis,theresultingcolloidalnanoparticles(sizesof2–3
+nm) are characterised by powder X-ray crystallography, transmission electron microscopy, inductively-
+coupledplasmaopticalemissionspectrometryandX-rayphotoelectronspectroscopy.Asolutionofthe
+doped-ZnOnanoparticlesandcolloidalCu(0)nanoparticles[M:ZnO:Cu¼1:1]areappliedascatalysts
+forthehydrogenationofCO tomethanolinaliquid-phasecontinuousflowstirredtankreactor[210(cid:2)C,
+2
+50bar,CO :H ¼1:3,150mLmin(cid:3)1,mesitylene,20h].Allthecatalystsystemsdisplayhigherratesof
+2 2
+methanol production and better stability than a benchmark heterogeneous catalyst, Cu–ZnO–Al O
+2 3
+[480 mmol mmol
+metal
+(cid:3)1 h(cid:3)1], with approximately twice the activity for the Al(III)-doped nanocatalyst.
+Despite outperforming the benchmark catalyst, Mg(II) doping is detrimental towards methanol
+Received13thJanuary2020
+production in comparison to undoped ZnO. X-Ray photoelectron spectroscopy and transmission
+Accepted15thMay2020
+electronmicroscopyanalysisofthemostactivepost-catalysissamplesimplicatethemigrationofAl(III)to
+DOI:10.1039/d0ta00509f
+the catalyst surface, and this surface enrichment is proposed to facilitate stabilisation of the catalytic
+rsc.li/materials-a ZnO/Cuinterfaces.
+Introduction have found use as solution-processible electronic inks, and as
+highsurfaceareacatalysts.8–10Relevanttothisworkareelegant
+The doping of semiconductors is critical for manipulating examples of property enhancement through heterovalent
+carrierdensityandband-gapin(opto)electronics,andincatal- substitutional doping of ZnO.3,11–14 Depending on the dopant
+ysis to control activity, selectivity and lifetime.1,2 Zinc oxide, either shallow energy level donor (n-type) or acceptor (p-type)
+awideband-gap(3.3eV),n-typesemiconductor,isanimportant states are incorporated, adjusting the properties.3 To synthe-
+material in both contexts, providing useful properties such as sise these materials, a judicious choice of reactants and
+transparencyandaccessible redoxchemistry,whileusingonly conditions must be employed to balance the reactivity of the
+abundant elements.3–7 Consequently, ZnO nanoparticles (NPs) hostanddopanti.e.topreventphaseseparation.

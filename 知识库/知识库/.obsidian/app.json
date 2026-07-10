@@ -1,0 +1,17 @@
+{
+  "promptDelete": false,
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "A-原始资料/附件",
+  "newFileLocation": "current",
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": true,
+  "showLineNumber": true,
+  "tabSize": 4,
+  "readableLineLength": true,
+  "strictLineBreaks": true,
+  "spellcheck": true,
+  "spellcheckLanguages": [
+    "en-US",
+    "zh-CN"
+  ]
+}

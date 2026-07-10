@@ -1,0 +1,1927 @@
+Source: [左恒飞]Recent progress in CO2 splitting processes with non-thermal plasma-assisted
+Total pages: 17
+================================================================================
+
+--- Page 1 ---
+Journal of Environmental Chemical Engineering 12 (2024) 114692
+Contents lists available at ScienceDirect
+Journal of Environmental Chemical Engineering
+journal homepage: www.elsevier.com/locate/jece
+Recent progress in CO splitting processes with non-thermal
+2
+plasma-assisted
+Baiqiang Zhanga,*, Hengfei Zuoa, Bo Wub, Kenji Kamiyac, Lu Maa, Nobusuke Kobayashid,
+Yanyang Mae, Tingxiang Jina, Yuhui Chena,*
+aHenan International Joint Laboratory of Energy Efficient Conversion and Utilization, School of Energy and Power Engineering, Zhengzhou University of Light Industry,
+PR China
+bEngineering Research Center of Advanced Functional Material Manufacturing of Ministry of Education, School of Ecology and Environment, Zhengzhou University, PR
+China
+cDepartment of Applied Physics and Chemical Engineering, Tokyo University of Agriculture and Technology, Japan
+dEnvironmental and Renewable Energy Systems, Gifu University, Japan
+eHenan Xutong Intelligence Technology Co.,Ltd., China
+A R T I C L E I N F O A B S T R A C T
+Keywords: The conversion of CO2 into CO is a crucial strategy to mitigate some of climate change’s adverse effects and
+CO2 Splitting produce syngas. The dielectric barrier discharge (DBD) plasma is a promising technique in CO2 decomposition.
+Non-thermal plasma-assisted However, challenges persist, such as low conversion rates and energy efficiency. This paper summarizes current
+Conversion rate
+Energy efficiency
+research advances in plasma-catalyzed CO2 decomposition reactions and the recent optimization of the DBD
+Mechanism
+plasma-catalytic system. The methods to improve the conversion rate and energy efficiency of the CO2
+decomposition reaction are analyzed from four aspects: reactor design, operation parameters, discharge gas
+composition, filling materials and catalysts. It highlights the primary methods for promoting the reaction per-
+formance in the plasma-catalyzed system. Finally, the mechanisms of plasma-catalyzed CO2 decomposition re-
+actions are discussed from the aspects of gas-phase reaction and surface reaction, and the strategies for improving
+plasma-catalyzed CO2 decomposition in the future are proposed.
+1. Introduction C2H4, CH3OH, etc.) [2–5], while CCS only reduces emissions. In addi-
+tion, through conversion, CO2 is permanently converted into a stable
+The greenhouse effect and extreme climate problems caused by product, reducing the need for long-term storage and the potential risk
+excessive carbon dioxide (CO2) emissions from fossil combustion pro- of leakage.
+cesses have become increasingly severe in recent years. According to the Of particular significance, CO generated from CO2 splitting (Eq. 1) is
+IPCC report (shown in Fig. 1(a)), greenhouse gas emissions resulting pivotal as a chemical feedstock for synthesizing fuels and chemicals
+from human activities have continued to increase recently. As the En- [8–10]. For instance, it is utilized in the hydro-formylation reaction of
+ergy Institute maintains, the CO2 equivalent emissions from energy, olefins reacting with CO and hydrogen to produce aldehydes and in the
+process emissions, methane, and flaring in China (Fig. 1(b)) have also hydrogenation of CO to generate methanol [11–13]. In converting CO2
+continuously increased. Addressing CO2 emissions and controlling to CO, in addition to direct decomposition, the Reverse Water Gas Shift
+climate change can help achieve the goal of carbon neutrality and peak (RWGS) reaction (Eq.2) is also involved, which has been widely studied
+carbon emissions. Carbon capture, utilization, and storage (CCUS) has and applied for its easy operation. However, this reaction has to be
+become a new hotspot in research and industry [1]. It should be noted combined with H2. On the one hand, methane and other organic com-
+that compared with carbon capture and storage (CCS) (such as physical pounds may be generated, affecting the selectivity of CO. On the other
+treatment), CO2 conversion and utilization (CCU) not only radically hand, due to the particularity of H2, it will undoubtedly increase the cost
+reduces the current environmental burden but also provides access to of the reaction, so the direct decomposition of CO2 has certain advan-
+hydrocarbon fuels and high value-added chemicals (such as CH4, CO, tages in terms of cost and safety. However, due to the particular C ––O
+* Corresponding authors.
+E-mail addresses: zbq415@gmail.com(B. Zhang), Chenyh@zzuli.edu.cn(Y. Chen).
+https://doi.org/10.1016/j.jece.2024.114692
+Received 29 July 2024; Received in revised form 2 November 2024; Accepted 4 November 2024
+Available online 8 November 2024
+2213-3437/© 2024 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+
+--- Page 2 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+structure of CO2, its thermodynamic properties are incredibly stable,
+necessitating a substantial energy input for its direct decomposition.
+Theoretically, CO2 can only break the chemical bonds at temperatures
+exceeding 1600K (with a C
+––O
+bond energy of 783kJ/mol) with
+thermal cracking [14]. Therefore, current research focuses on finding
+out how to acquire a high conversion rate at low temperatures.
+1
+CO2 →CO +
+2
+O2 (1)
+CO2 + H2 →H2O + CO (2)
+Thermal catalysis, photo-catalysis, and electro-catalysis [15–17]
+have been vigorously developed. However, in thermo-catalysis and
+electro-catalysis processes, higher temperatures or electric fields need to
+be externally supplied. It is often carried out through the combustion of
+fossil fuels and emits a large amount of CO2 into the atmosphere, so the
+net CO2 removal rate will be reduced [18]. However, compared to other
+energy sources, solar energy is renewable, clean, and non-polluting,
+resulting in the widely studied photo-catalysis process [19–23]. Never-
+theless, photo-catalysis still faces limitations regarding product selec- Fig. 2. A summary of all the data collected from the literature on CO2
+tivity and yield. The plasma catalytic process overcomes the decomposition in different plasma discharges without catalysts. Reprinted from
+disadvantages of reacting at high temperatures and being unable to ref. [33]with permission from the Royal Society of Chemistry, Copyright 2017.
+convert directionally, which gets industry attention.
+Plasma, regarded as the fourth state of matter, consists primarily of power CO2 conversion. It is better than the energy efficiency limits of
+free electrons and charged ions widespread in the universe. It provides thermodynamic equilibrium (40–50%) in traditional thermal processes
+numerous neutral species (molecules, free radicals, and excited species), [33,34]. In addition, it is observed in Fig. 2that MW plasma, GA plasma,
+positive and negative ions, photons, and high-energy electrons [24]. and RF plasma can reach this goal at present (red and blue dotted lines in
+Non-thermal plasma (NTP) differs from thermal plasma (TP) in that it Fig. 2). Although MW plasma and RF plasma have the potential to
+has high electron temperatures but low gas temperatures. This results in achieve 40% conversion (when the energy efficiency is 90%), MW and
+higher energy efficiency and selectivity, more straightforward equip- RF plasma devices generally require more complex and expensive
+ment, and better integration with renewable energy sources [25]. NTP high-frequency power supplies and oscillators [35], which limits their
+can break the chemical bonds of gas molecules at low temperatures and industrial applications. GA has also been widely studied in CO2 con-
+lower the catalytic reaction energy barrier [26]. Various discharge forms version owing to its high efficiency [36]. Still, it is relatively complex to
+of plasma are used to convert CO2, such as dielectric barrier discharge design the process due to the need to optimize the airflow path or use
+(DBD) [27], gliding arc discharge (GA) [28], radio-frequency discharge complex electrode structures to overcome the shortcomings of short gas
+(RF) [29], and microwave discharge (MW) [30], etc. The popularity of residence time. DBD plasma (black dashed line in Fig. 2) has become one
+DBD reactors stems from several advantages, including uniform and of the common discharge forms in CO2 splitting because of its simple
+stable discharge characteristics, extensive interaction potential with reactor structure and easy coupling with catalysts. However, the con-
+catalysts, and suitability for industrial applications [31,32]. version rate needs to be improved while using DBD plasma. The ad-
+Fig. 2shows the conversion, energy efficiency, and efficiency targets vantages and drawbacks of several typical plasma types in CO2
+for different types of plasma decomposition of CO2 without catalysts decomposition are shown in Table 1.
+[33]. Energy efficiency is defined by the proportion of the input energy For now, the decomposition of CO2 by DBD plasma is still the most
+used efficiently in the conversion process as a function of CO2 conver- probable discharge method to solve environmental and resource prob-
+sion. The efficiency target is set at 60% as this is determined to be the lems and it is easy to operate on an industrial scale [34]. However, DBD
+threshold at which plasma technologies should be considered competi- plasma for CO2 splitting has a lower conversion rate and energy effi-
+tive with other technologies that can use renewable energy sources to ciency. Plasma catalysis can be defined as any combined system of
+Fig. 1. (a). Emissions of Greenhouse gas have increased rapidly over recent decades [6]. (b). China’s Carbon dioxide equivalent emissions from energy, process
+emissions, methane and flaring in the past five years [7].
+2
+
+--- Page 3 ---
+Table 1 2. Brief Overview of CO2 splitting with plasma-assisted
+Comparison of advantages and disadvantages of typical plasmas for decom-
+posing CO2. As widely acknowledged, the intense thermal stability of CO2 ne-
+Discharge Advantages Drawbacks Ref. cessitates the absorption of a significant amount of heat during its
+mode decomposition. Fig. 3 presents the CO2 conversion efficiency and
+GA Adaptable operating Complex geometry, short [37–39] product distribution in thermal CO2 decomposition reactions at atmo-
+environment, vibration gas residence time, spheric pressure. The dissociation degree increases with the tempera-
+excitation of CO2 energy complicated to combine ture, and the conversion of CO2 can reach 75% at the equilibrium
+saving. with catalyst, fragile temperature of 3400K. Notably, negligible C formation occurs in the
+electrodes.
+temperature range of 0–4000K, signifying 100% selectivity for CO
+RF It requires only a tiny Complex equipment, high [40,41]
+amount of electricity to energy consumption, not during thermal decomposition. A further increased temperature pro-
+generate ionized gas, easy to bind with catalysts. motes the pyrolysis of CO. CO2 decomposition can be obtained by
+making it energy efficient. electronic and vibrational excitation and pyrolysis at atmospheric
+DBD Normal temperature and Energy efficiency below [42–44]
+pressure, through MW and GA plasma (gas temperatures reached 3500K
+pressure operation, 20%, low conversion rate.
+uniform and stable and 6000K).
+discharge, easy to However, an inverse reaction inevitably can occur in a high-
+combine with catalysts. temperature reactor. It is necessary to use quenching techniques,
+MW Vibrational dissociation High energy consumption, [45–48] which are defined as a sufficiently quick drop in the (local) gas tem-
+for high conversion and complex equipment, and
+perature [46], to lessen reverse reactions, such as CO reacting with O or
+energy efficiency. quenching required.
+O2 to CO2 (Eq. 3and Eq. 4), and to enhance conversion. For instance, E.
+GA: Gliding Arc Plasma, RF: Radio Frequency Plasma, DBD: Dielectric Blocking
+R. Mercera et al. [46] adopted a post-quenching using a
+Discharge Plasma, MW: Microwave Plasma
+convergent-divergent nozzle into a MW plasma to facilitate efficient gas
+cooling. Likewise, A. Hecimovic et al. [52] adopted a reverse vortex
+plasma and catalyst that simultaneously owns high activity, selectivity,
+configuration and a cooled discharge channel into a 2.45GHzMW
+and energy efficiency [49,50]. Therefore, DBD plasma-coupled catalytic
+plasma torch to improve CO2 conversion under atmospheric pressure
+systems have been developed to improve their conversion. It also en-
+conditions. This setup facilitated swift gas quenching through efficient
+ables the modulation of particle behavior at the micro- and nano-spatial
+convective cooling of the effluent, resulting in higher conversion rates
+and temporal scales [51].
+than reactors lacking quenching configurations. In addition, certain
+Here, we are focused on the structural form of DBD plasma and
+plasma types, like the glow discharge [53]plasma and RF plasma, often
+compared it with other plasma for CO2 decomposition in terms of the
+require low-pressure or high-frequency operating conditions.
+conversion rate, energy-efficiency method, and activation mode.
+Further, strategies to improve the conversion rate and energy efficiency O2 + 2CO→2CO2 (3)
+are explored in terms of reactor design, operation parameters, gas
+composition, filling material and catalysts, etc. Moreover, the mecha-
+CO + O→CO2 (4)
+nism of CO2 decomposition is analyzed in accordance with gas-phase Nevertheless, quenching measures are unnecessary in a DBD plasma,
+and surface reactions, and the challenges and prospects of plasma- and the operation is simple and has low environmental requirements.
+catalyst synergistic decomposition of CO2 are proposed. Consequently, DBD is regarded as one of the most promising plasma
+types for industrial applications. The DBD plasma is generated with a
+high-voltage discharge between two electrodes separated by an
+1.0
+0.8
+0.6
+0.4
+0.2
+0.0
+500 1000 1500 2000 2500 3000 3500 4000 4500 5000
+）lomk（noitisopmoC
+100%
+80%
+CO
+2
+CO
+60%
+O
+2
+O
+C 40%
+20%
+0%
+Temperature（K）
+)%(noitisrevnoC
+OC
+2
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+Fig. 3. Equilibrium composition (left, kmol) of CO2 pyrolysis and CO2 conversion (%, right) calculated by thermodynamics under conditions of normal pressure and
+1 kmol initial CO2 amount.
+3
+
+--- Page 4 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+insulating dielectric barrier. When the strength of the electric field be- apply a voltage and generate an electric field to excite the gas in the
+tween the dielectric gaps reaches the breakdown threshold, leading to dielectric to form a plasma. Excellent electrical conductivity is usually
+the ionization of gas and the formation of numerous micro-discharge required to ensure that current can pass through it efficiently. In recent
+channels. In the presence of the electric field, charged particles are years, to improve the conversion and energy efficiency of CO2, there
+driven to deposit on the surface of the dielectric material. When the have been significant innovations in plasma generation, reactor struc-
+electric field changes polarity, the charged particles deposited on the ture, and other aspects. Today’s most common DBD reactors include
+surface of the dielectric can be released into the dielectric gap, forming a cylindrical and flat plate (flat-to-flat) reactors. Douat [64]built a DBD
+series of new discharge channels [54]. The most typical DBD reactor reactor with a pin-to-pin structure and obtained a maximum energy
+comprises two electrodes and a dielectric material, with the electrodes efficiency of 25%. A comparison of the conversion rates of the
+located on either side of the dielectric material. DBD plasma is pin-to-pin DBD with the conventional flat-to-flat DBD configuration
+commonly used in pollution control, surface modification, ozone gen- showed that both reactor geometries obey the same power-law rela-
+eration, fuel, chemical synthesis, etc. [11,55–63]. tionship, which implies that the geometry of the reactor is not the most
+While emphasizing the numerous advantages of DBD plasma, re- critical parameter for the decomposition of CO2 in DBD plasma.
+searchers have also noted that the main disadvantage of DBD plasma In 2018, Niu et al. [65,66] proposed a multi-electrode cylindrical
+compared to other plasmas is its low energy efficiency. Therefore, to DBD plasma reactor for the first time, and it was found that the
+improve the energy efficiency of DBD plasma, many scholars have car- segmented electrode reactor could reduce the peak of the discharge
+ried out relevant research, which will be presented in the following current, increase the number of micro-discharges, and enhance the edge
+sections. effect. Compared with the conventional reactor, it positively contributed
+to CO2 decomposition. Wang et al. [67,68] delved into the impact of
+3. Status and optimization methods of plasma CO2 splitting electrode spacing and electrode width of the segmented electrode
+process reactor on the decomposition process of CO2 (Fig. 4). Their findings
+expressed that shorter electrode widths substantially increased energy
+In plasma-catalyzed processes, conversion, energy efficiency, selec- density and effective discharge length. The highest CO2 conversion
+tivity of the resulting products, and carbon balance are the main pa- (16.9%) and energy efficiency (3.6%) were achieved at 18kV and
+rameters for evaluating the performance. However, for the CO2 1.0mm barrier thickness. Furthermore, the long adjacent electrode
+decomposition reaction, energy efficiency is essential for upgrading the spacings led to high CO2 conversion rates and improved energy effi-
+process and the overall cost of industrial operations, which depends on ciency. This phenomenon was ascribed to the greater plasma density
+the source of energy and the conversion rate of the reaction. For resulting from extended electrode spacings, which, in turn, strengthened
+instance, utilizing conventional fossil fuels for plasma generation to edge effects. The heightened edge effects enhanced corona discharge,
+convert CO2 results in a net CO2 reduction that is diminished due to elevated energy density, and fostered micro-discharge events. These
+concurrent CO2 emissions, decreasing energy efficiency. This issue is factors were considered the primary contributors to the enhancement of
+mitigated when renewable energy sources like solar and wind are the CO2 decomposition process.
+employed, as they are not involved in additional CO2 production, thus
+maintaining higher energy efficiency in the CO2 decomposition process. 3.1.1.2. Electrode cooling. The presence of electrode cooling improves
+Therefore, this review focuses on the conversion and energy efficiency of the ability of DBDs to transfer charge in the discharge gap. It promotes
+DBD plasma-catalyzed CO2 decomposition. CO2 conversion is calculated the generation of chemically reactive species, resulting in a more ho-
+according to Eq. 5, and energy efficiency is calculated according to Eq. 6. mogeneous and stable discharge-discharge behavior that significantly
+improves the performance of DBD reactors. The use of water-cooled
+Х CO2 (%)= Con C v O er 2 t i e n d pu C t O ( 2 mm (m ol m m o i l n m (cid:0)1 i ) n (cid:0)1) (5) r [ e 1 a 2 c ] to m rs e n h t a io s n b e e d e n th e a x t p w lo h r e e n d c in ir c s u ev la e t r i a n l g r w ec a e t n e t r s w tu a d s ie u s t i [ li 6 z 9 e ] d [ t 7 o 0 c ] o . o W l a t n h g e
+low-pressure electrodes, the extra heat generated during plasma
+η(%)=
+CO2flowrate(mol/s) ⋅ Х
+co2
+(%)⋅ΔH (kJ/mol)
+(6) discharge was carried away, which makes some heat-absorbing reverse
+Dischargepower(kW)
+reactions in the reversible reactions suppressed to some extent. A cool-
+Here, ΔH represents the reaction enthalpy (283kJmol (cid:0) 1) of pure CO2 i
+T
+n
+h
+g
+e s
+li
+e
+q u
+ex
+id
+p e
+in
+ri
+s
+m
+id
+e
+e
+n
+t
+t
+h
+s
+e
+d e
+e
+m
+lec
+o
+t
+n
+r
+s
+o
+t
+d
+ra
+e
+t
+s
+e
+w
+d
+a
+t
+s
+h a
+a
+t
+d o
+re
+p
+a
+te
+ct
+d
+o
+(
+r
+a
+s
+s
+w
+in
+it
+d
+h
+i c
+c
+a
+o
+t
+o
+e
+l
+d
+in
+i
+g
+n
+c
+F
+o
+ig
+n
+.
+fi
+5
+g
+(
+u
+a
+r
+)
+a
+)
+-
+.
+decomposition.
+Researchers have conducted extensive studies on the plasma
+tions could attain elevated energy efficiency and CO2 conversion rates at
+higher specific energy input (SEI) [71]. Khunda et al. [72]also found
+d
+ra
+e
+m
+co
+e
+m
+te
+p
+rs
+o
+,
+s i
+g
+t
+a
+io
+s
+n
+c o
+o
+m
+f C
+po
+O
+s
+2
+i
+,
+t i
+m
+on
+a
+,
+i n
+c
+l
+a
+y
+t a
+in
+ly s
+r
+t
+e
+s
+a
+,
+c
+e
+t
+t
+io
+c.
+n
+, t
+s
+o
+y s
+e
+t
+x
+e
+p
+m
+lo
+d
+re
+e s
+h
+ig
+o
+n
+w
+, o
+to
+p e
+s
+r
+t
+a
+re
+ti
+n
+o
+g
+n
+t h
+p
+e
+a
+n
+- that the CO2 decomposition rate increased and then decreased in a flat
+plate reactor (Fig. 5(b)) when the electrode temperature was reduced
+t
+e
+h
+ffi
+e
+c
+p
+i
+l
+e
+a
+n
+s
+c
+m
+y
+a
+. T
+d
+h
+is
+i
+c
+s
+h
+s
+a
+e
+r
+c
+g
+t
+e
+io
+a
+n
+n d
+a l
+i
+s
+m
+o
+p
+p
+r
+o
+o
+i
+v
+n
+e
+t e
+th
+d
+e
+o
+c
+u
+o
+t
+n
+t
+v
+h
+e
+e
+r s
+s
+i
+y
+o
+n
+n
+e
+r
+r
+a
+g
+t
+i
+e
+s t
+o
+i
+f
+c
+C
+e
+O
+ff
+2
+e c
+a
+t
+n d
+b e
+e
+t
+n
+w
+e
+e
+r
+e
+g
+n
+y from 298 to 263K, with the maximum rate at 273K. CO2 conversion
+plasma and catalyst.
+rate equal to 8.6% while Pin was 15W at room temperature and
+increased to 9.7% at 273K. It was further explained that the energy
+efficiency and CO2 conversion rate could be increased at high SEI. It is
+3.1. Reactor design also explained that the operation at low temperature within the plasma
+region affected the electric field distribution, enhancing the vibrational
+The structural design of the DBD plasma reactor has a significant dissociation of CO2 molecules and reducing the rate of the elementary
+impact on the CO2 decomposition aspects, and the CO2 decomposition reaction steps.
+performance is optimized by optimizing the reactor design and oper- Chen et al. [73]also found that the CO2 conversion of a DBD plasma
+ating parameters, such as electrode arrangement, cooling, contact be- reactor with NaCl solution as the external electrode could reach 15.1%.
+tween the discharge point zone and the catalysts. However, the reactor required an additional power-cycling device,
+which increased the complexity and energy consumption of the whole
+3.1.1. Electrode configurations system. Most notably, Lisi et al. [74]developed a novel DBD system with
+water-cooled electrodes for integrating catalysts and membranes. The
+3.1.1.1. Electrode arrangement. Various DBD electrode configurations application of both water-cooled electrodes and membrane technology
+are utilized in the plasma catalytic system, including parallel plate and in this system inhibits the extent of the inverse reaction. The energy
+coaxial cylindrical structures. Electrode materials are primarily used to
+4
+
+--- Page 5 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+Fig. 4. Segmented Electrode Reactor. Reprinted from ref. [67]with permission from the Plasma Chemistry and Plasma Processing, Copyright 2020.
+Fig. 5. Water-cooled cylindrical reactors and water-cooled flat reactors.
+(a) Reprinted from ref. [71]with permission from the Plasma Research Express, Copyright 2021. (b) Reprinted from ref. [72]with permission from the Reaction
+Chemistry & Engineering, Copyright 2023.
+efficiency for splitting CO2 reached over 30% under low-power condi- strong conductivity. The specific reaction data are set out in Table 2.
+tions, and the conversion rates could go as high as 60% with higher
+power inputs. However, the use of membrane integration technology 3.1.1.4. Electrode material. Researchers have conducted different
+will undoubtedly also significantly increase the design cost of the studies on electrode materials especially in the cylindrical plasma
+system. reactor. Wu et al. [78]used aluminum, copper, and stainless steel as the
+inner and outer electrode materials. Results indicated that the CO2
+3.1.1.3. Electrode morphology. The electrode morphology can also conversion rate and energy efficiency are closely linked to the electrical
+affect the CO2 conversion efficiency, such as multi-electrodes and spiral and thermal conductivity of the materials. The dielectric materials with
+electrodes enhance edge effects, positively affecting the reaction. For
+instance, Mei et al. [75]observed that employing a stainless steel spiral
+inner electrode within a DBD system intensified the local electric field Table 2
+near the sharp edges of the electrode. Additionally, when the aluminum Comparison of CO2 conversion rate and energy efficiency under different elec-
+trode configurations.
+foil was used as an outer electrode, as opposed to mesh electrodes, it
+enlarged the effectiveness of the discharge area. These are the primary Inner electrode Outer electrode CO2 conversion Energy Ref.
+reasons for the enhancement of the decomposition process of CO2. Lu rate efficiency
+et al. [76]also investigated the effects of copper (Cu) powder, iron (Fe) Stainless steel Aluminum foil 27.2% 10.4% [75]
+powder, and carbon (C) powder as the inner electrodes on CO2 con- spiral type
+Stainless steel rod Stainless steel 3.9% 3.5% [77]
+version and energy efficiency. The results showed that using dense
+mesh
+conductive powder as the inner electrode could enhance the discharge
+Dense copper Stainless steel 9.2% 5.0% [76]
+strength, which results in increasing energy efficiency, CO2 conversion, powder pipe
+and CO yield. The copper powder as the inner electrode increased the Stainless steel rod Aluminum foil 10.9% _ [78]
+CO yield by 138.46% compared to the dense carbon powder electrode Stainless steel rod Stainless steel 9.36% _ [78]
+mesh
+and 50.33% compared to the thick iron powder electrode due to its
+Stainless steel rod Copper foil 13.41% _ [78]
+5
+
+--- Page 6 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+high electrical conductivity can release more energetic electrons, pro- material thickness are more influential in determining CO2 conversion
+ducing more active substances and a higher CO2 conversion rate. In within DBD reactors. It’s worth noting that Ozkan et al. [62]found that
+addition, weak thermal conductivity is also conducive to improving the thicker dielectrics resulted in higher micro-discharge densities and
+conversion rate as an internal electrode. When the three materials are consistently uniform spatial distribution throughout the discharge re-
+used as inner electrodes, the aluminum electrode has better thermal and gion, leading to high conversion and energy efficiency. On the contrary,
+electrical conductivity, exhibiting higher CO2 conversion rates and en- Wang et al. [67]suggested that thinner dielectric layers correlated with
+ergy efficiency. lower gas breakdown voltage, implying that more electrical energy was
+However, the outer electrode materials with strong thermal and utilized for gas excitation. As a result, more energetic electrons are
+electrical conductivity will perform better. The outer electrode is wholly generated, and more collisions between the electrons and CO2 molecules
+exposed to the air, so the heat accumulated in the reactor can be released take place, which favors the decomposition of CO2. Thus, the impact of
+from the outer electrode faster than from the inner electrode due to the dielectric layer thickness warrants further exploration in future
+complete exposure to the air by the outer electrode. Therefore, as the research.
+outer electrodes, copper foil outperformed aluminum foil and stainless-
+steel mesh. In addition, Wang et al. [79]analyzed reactors with different 3.1.3. Reactor configuration
+electrode configurations and further illustrated that a high relative
+dielectric constant reactor and a reasonable combination of electrodes 3.1.3.1. Discharge gap. The design of the reactor (discharge gap and
+and copper mesh can reduce the applied voltage required for discharge. discharge length, etc.) greatly affects the conversion and energy effi-
+The discharge efficiency of CO2 was improved effectively by increasing ciency. The impact of the discharge gap on CO2 conversion efficiency is
+the reactor capacitance, which was caused by the enhanced charge mainly reflected in two aspects: the residence time of reactants and
+transfer capability of the DBD reactor. The characteristics of the elec- power density. On the one hand, increasing the discharge gap will
+trode materials are also crucial factors affecting the plasma discharge significantly improve the residence time of CO2 molecules. It means that
+characteristics, and the most common discharges are filamentary and CO2 molecules have more opportunities to react with energy electrons
+surface discharges. The decomposition of CO2 is improved because an and reactive species (such as O atoms), thereby improving conversion
+increase in the surface discharges results in a more homogeneous and efficiency. On the other hand, an increase in the discharge gap will also
+stable electric field, leading to high electron energies near the contact reduce power density (defined as discharge power/discharge volume),
+point of the filler particles. as an increase in discharge volume leads to a decrease in energy distri-
+To sum up, the inner electrode with high electrical conductivity and bution per unit volume. It may have a negative effect on the conversion
+weak thermal conductivity helps to improve the conversion rate. Highly of CO2. Some researchers showed that an increase in residence time
+conductive outer electrodes with strong thermal conductivity, such as dramatically impacts CO2 conversion. When the discharge power was
+copper foil, can enhance the electric field, thus promoting gas-phase CO2 20W, and the discharge gap increased from 150mm to 180mm, the
+decomposition. conversion rate of CO2 rose from 17.3% to 18.3% [83].
+However, Mei et al.’s [75]study suggested the opposite conclusion,
+3.1.2. Dielectric that increasing the discharge gap would decrease the conversion rate of
+CO2 while maintaining the same SEI. For example, when the discharge
+3.1.2.1. Dielectric materials. Dielectric materials are widely used in the gap increases from 2.5mm to 3.5mm, the conversion rate of CO2 de-
+preparation of reactors. Common materials employed for the dielectric creases from 22.1% to 16.8%. Meanwhile, energy efficiency has also
+layer include quartz, glass, ceramic materials, and polymers [62]. reduced by 25%. For more significant gaps, it is most likely to form a
+Dielectric materials usually have high dielectric constants and low "partial discharge" rather than a "full-bridge discharge" because the
+conductivity. Low conductivity materials are mainly used to form a surface discharge does not entirely cover the discharge volume. Simi-
+dielectric layer in a DBD plasma to isolate the electrodes and limit the larly, Uytdenhouwen et al. [84] analyzed the effect of gap size on
+current, thus enabling dielectric blocking discharges and improving the equilibrium states in an empty DBD reactor, and the results showed that
+discharge’s stability and uniformity. There is extensive literature on the reducing the gap size had a generally positive impact and could signif-
+effect of dielectric materials on conversion and energy efficiency [44, icantly increase the equilibrium conversion. The equilibrium conversion
+80–82]. These studies have shown that Al2O3 and quartz perform better rates decreased from 53.6% (gap size of 455µm) to 23% (gap size of
+than mullite and heat-resistant glass when used as dielectric materials. 4705µm) with the gap size enhanced. The influence of the discharge gap
+However, Wang [79] and Liu et al. [54] used Al2O3 and ZrO2 as di- cannot be generalized, and the competitive effects of residence time and
+electrics for comparison with conventional quartz materials and showed discharge power must be considered.
+that ZrO2 had the highest CO2 conversion, followed by Al2O3 and quartz
+at the same input power. Combined with the measured electrical char- 3.1.3.2. Discharge length. Zhou [85]and Mei [75]mentioned that the
+acterization and spectroscopic measurements, it is shown that ZrO2 has effect of discharge length on CO2 conversion rate can be ascribed to two
+the most vital ability to transfer charge due to its high relative dielectric competing effects similar to the effect of discharge gap. On the one hand,
+constant, further improving the discharge efficiency. In addition, the an increase in discharge length augments gas residence time elevating
+CO2 conversion rate of the single dielectric barrier layer reactor was the likelihood of CO2 molecules colliding with high-energy electrons and
+higher than that of the double dielectric barrier layer reactor. The in- active species and favorably affecting CO2 conversion. On the other
+fluence of dielectric materials on conversion rates and energy efficiency hand, increasing discharge length leads to diminished power density and
+depends on their thermal and electrical conductivity properties. heightened energy losses, exerting adverse effects. The residence time of
+CO2 has played a dominant role, thus augmenting the CO2 conversion
+3.1.2.2. Dielectric thickness. Mei et al. [69] noted that increasing the rate. Nevertheless, the influence of discharge length in reactors of
+dielectric (quartz) thickness for a fixed SEI decreases the power density varying sizes may necessitate further investigation.
+at constant discharge power. This phenomenon stems from the fact that Most of the studies have concentrated on investigating the effects of
+while the dielectric layer thickness increased, the discharge volume individual operating parameters on the plasma process, with limited
+decreased, whereas the plasma gap remained constant. In addition, they attention paid to the impact of interactions between different parame-
+found that an increase in the thickness of the dielectric layer leads to a ters on the plasma CO2 conversion process [86]. Increasing the residence
+decrease in the amount of transferred charge. It underscores that time will increase both conversion and energy efficiency. However,
+decreased residence time and charge transfer due to increased dielectric through excessively narrowing the reactor’s discharge gap increases the
+6
+
+--- Page 7 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+residence time of CO2, it becomes unsuitable for industrial applications. Alterations in discharge voltage can modify the electric field within the
+Therefore, a comprehensive evaluation should be done in future devel- plasma reactor, subsequently affecting the abundance of high-energy
+opment to select the operating conditions that strike an equilibrium electrons and active radicals, which are key factors influencing
+between the conversion rate and energy efficiency. changes in CO2 conversion rates.
+3.1.4. Reactor disposition 3.2.2. Discharge voltage
+There are several ways of combining DBD plasma and catalyst. Therefore, some researchers explored the effect of discharge voltage
+Introducing a catalyst prior to plasma treatment pre-activates the re- on conversion and energy efficiency by directly changing the discharge
+actants and improves the efficiency of the subsequent plasma treatment. voltage. Niu et al. [90]investigated the effect of discharge voltage on
+This coupling improves CO2 conversion but has a limited effect on conversion and energy efficiency in a multi-electrode DBD plasma
+selectivity. The most typical combination is incorporating the catalyst reactor. They concluded that increasing the applied discharge voltage to
+into a plasma reactor (Fig. 6(a)), allowing direct contact between the augment plasma power or reducing gas flow proves advantageous for
+plasma and the catalysts. This arrangement enables the active species enhancing CO2 conversion rates. Conversely, lowering the applied
+generated by the discharge plasma to act directly on the surface of the discharge voltage improves energy efficiency. Along with the increasing
+catalysts. It prevents the short lifetimes (1–10ns) of vibrationally discharge voltage, the CO2 conversion steadily increases to ~8.8% at
+excited state particles from leading to energy loss in the relaxation 10.5kV and ~17% at 18.0kV when the discharge voltages range be-
+process. The combination of dielectric-blocked discharge plasma and tween 10.5 and 18.0kV. Wang et al. [68]also investigated the effect of
+NiCo-CuO catalyst promoted the decomposition of CO2, achieving an discharge voltage on conversion and energy efficiency with the addition
+optimal conversion rate of 30.5% and an optimal energy efficiency of of catalysts and arrived at conclusions consistent with those mentioned
+6.16% [87]. Owing to the limited thermostability of specific catalysts, earlier.
+placing the catalyst at the rear end of the plasma reactor (Fig. 6(b))
+prevents catalyst deactivation in some reactions, which is also 3.2.3. Power
+mentioned in Rosa’s article [88]. Only the end products and the Some of the studies directly adjusted the power of the plasma. Mei
+long-lived intermediate species generated in the plasma will interact et al. [75,83]also studied the influence of input power on conversion
+with the catalyst surface since it is positioned downstream of the rate and energy efficiency, and the results showed that the conversion
+discharge zone. This indicates that in the case of CO2 conversion, the rate of CO2 increased with the increase in input power while energy
+CO2 molecules generated in the plasma that are vibrationally excited efficiency decreased. It was also noted that the higher the power, the
+typically do not participate in the subsequent stages of reactions. more the equilibrium shifts forward at a higher rate [84]. Consistent
+Additionally, multiple reactors with different catalysts can be designed findings were also pointed out by Aerts [91]and Lu [76]. When keeping
+in series for processes requiring continuous operations and facilitating other parameters constant, elevating discharge power can boost CO2
+uninterrupted reactions. conversion rates due to the increased micro-discharges generated within
+the DBD reactor, resulting in more reaction channels. However, this
+improvement is at the expense of reduced energy efficiency.
+3.2. Operation parameters
+The conversion of CO2 and energy efficiency during plasma CO2 3.3. Discharge gas composition
+decomposition are affected by a series of operating parameters and
+plasma parameters. The effects of frequency, discharge voltage and To improve the DBD discharge characteristics and enhance the per-
+discharge power were investigated in the DBD reactor. formance of the CO2 splitting reaction, researchers have explored the
+introduction of gases like He, Ar, and N2 into the reaction system and
+3.2.1. Frequency have achieved some results in improving the conversion rate of CO2.
+It was noted that a slight increase in discharge frequency could
+marginally enhance CO2 conversion rates while simultaneously 3.3.1. Gas components
+reducing energy efficiency at a specific discharge power level. Mei et al. There are two ways that the addition of inert gas affects how CO2
+[83]developed a regression model to assess the effect of plasma treat- splits. On the one hand, adding gas with a lower breakdown voltage
+ment parameters on CO2 conversion. They concluded that the discharge helps to widen the decomposition’s reaction pathway. It has been re-
+frequency had a negligible impact on CO2 conversion and energy effi- ported that these inert molecules will first become the active compo-
+ciency. Ozkan et al. [89]pointed out that the discharge frequency has nents of the excited and ionized states at lower energy input. Then, it
+little effect on the average micro-discharge lifetime and the number of collides with the CO2 in the gas phase, which increases the reaction
+micro-discharges. Notably, frequency affects the air gap voltage. There pathway of the decomposition conversion of the CO2 and further im-
+is a direct relationship between air gap voltage and discharge voltage. proves the CO2 conversion and CO yield. The reactions that may occur
+Fig. 6. Schematic of the different plasma-catalysis configurations: (a) IPC (In-plasma catalysis); (b) PPC (Post-plasma catalysis). Reprinted from ref. [42]with
+permission from Elsevier, Copyright 2021.
+7
+
+--- Page 8 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+with their addition are presented in Eq. 7~9. In the reaction system with different morphologies, surface acid-base site regulation, and oxygen
+the addition of He, the charge exchange reaction also exists, but the vacancy construction.
+ionization energy of He (24.6eV) is higher than that of Ar (15.8eV). The
+ionized He component (He
++
+or
+He2+
+) generated in the reaction system is 3.4.1. Non-catalytic filling materials
+lower than that with the addition of Ar under the same voltage and gas Due to the significant role of non-catalytic filling materials in
+composition [92]. Therefore, the contribution to the CO2 decomposition enhancing surface discharge [102], extensive research has been con-
+reaction is lower than Ar’s. Taken together, the contributions of these ducted on various types and states. Zhu et al. [103] proposed two
+three gases to the CO2 decomposition reaction are, in descending order, distinct rod filler materials within a packed bed DBD (PB-DBD) reactor
+Ar＞He＞N2. to control the surface discharge behavior. They investigated the effect of
+( ∑+ ) the surface discharge of the dielectric materials on CO2 conversion and
+N2 A3
+u
++ CO2 →CO + O + N2 (7) energy efficiency. Ultimately, it found that filling an appropriate num-
+ber of dielectric rods enhanced the surface discharge, and the increase in
+Ar ++ CO2 →Ar + CO +
+2
+(8) the length of the surface discharge increased the charge of a single
+discharge. In turn, it can increase the intensity of a single surface
+e + CO +
+2
+→CO + O (9) discharge and improve the conversion rate of CO2 and energy efficiency.
+However, it is challenging to design the reactor with rod-shaped filling
+On the other hand, adding additional component gases will dilute the
+materials. Rao et al. [13]compared various non-catalytic filling mate-
+gas and change its dielectric constant. Ray et al. [93]demonstrated that
+rials for CO2 splitting, such as quartz wool, glass capillary, glass wool,
+Ar is the most effective diluent gas for enhancing CO2 conversion in
+and glass beads as fillers. Fig. 7reviewed the discharge effect on mul-
+plasma, outperforming N2 and He. It is attributed to Ar’s lower break-
+tiple materials. The results of CO2 conversion were ranked as follows:
+down voltage in mixtures with CO2, allowing more excellent energy quartz wool >glass capillary >glass wool >glass beads >DBD alone.
+transfer to CO₂ molecules during discharge. The CO2 conversion rate is
+This order is explained by the fact that the dielectric constant of quartz is
+significantly improved with increasing SEI and Ar molar ratio, reaching
+higher than that of glass. In addition, quartz wool is composed of fragile
+a maximum of 10.6% (CO2/Ar ratio of 1:2 and SEI of 4.8J/mL). It was
+and flexible quartz fibers with the appearance of cotton wool facilitating
+caused by reducing dielectric strength and more efficient
+electron-induced CO₂ excitation. The direct activation of dilute CO2
+c
+m
+o
+o
+n
+r
+v
+e
+e r
+d
+s
+i
+i
+s
+o
+c
+n
+h a
+r
+r
+a
+g
+te
+e
+.
+s
+N
+in
+o n
+t
+e
+h
+t
+e
+h e
+r
+l
+e
+e
+a
+s
+c
+s
+t
+,
+o
+b
+r
+o
+a
+th
+n d
+a d
+c
+d
+o
+i
+n
+n
+s
+g
+e q
+g
+u
+la
+e
+s
+n
+s
+t l
+b
+y
+e a
+e
+d
+n
+s
+h a
+[
+n
+7
+c
+1
+i
+]
+ng
+to
+t h
+D
+e
+B D
+C O
+in
+2
+from Ar in a PV-powered coaxial DBD reactor was also investigated by
+burst mode (rapid pulse power mode) and adding glass wool [104]to the
+Pou et al. [94]. They considered the effect of initial CO2 concentration
+reactor increased CO2 conversion, demonstrating the feasibility of filling
+and Ar concentration on CO2 decomposition with copper-based cata-
+non-catalytic materials.
+lysts. It displayed that the low CO2 concentration resulted in a high CO2
+In addition, the morphology and particle size of the filler materials
+conversion rate. The same conclusion was attained by Hadi et al. [95]in
+might account for different experimental outcomes. For instance, Zhou
+conjunction with their preparation of MgO/HKUST-1 catalysts and the
+et al. [85]investigated the effect of varying particle sizes of glass beads
+use of response surface methodology. Navascu´es et al. [96]conducted
+studies involving CO2 & O2 mixtures and CO2 & dry air mixtures to get a
+w
+n
+a
+d
+s
+Z
+h
+r
+ig
+O
+h
+2
+e
+p
+r
+e
+w
+ll
+i
+e
+t
+t
+h
+s .
+a
+T
+s
+h
+m
+e
+a
+r
+l
+e
+le
+su
+r
+l
+p
+ts
+a r
+r
+t
+e
+i
+v
+cl
+e
+e
+a l
+s
+e
+i
+d
+ze
+t h
+o
+a
+f
+t
+g
+t
+la
+h
+s
+e
+s
+C
+b
+O
+ea
+2
+d
+d
+s
+e
+a
+c
+n
+o
+d
+m p
+Z
+o
+rO
+si
+2
+t io
+p
+n
+el l
+r
+e
+a
+t
+t
+s
+e
+.
+closer to practical applications. It was noted that the reverse com-
+Moreover, the energy efficiency increased from 3.3% to 7% when the
+pounding process involving CO and O2 may reduce the overall decom-
+packed ZrO2 pellets were introduced into the DBD reactor. Meanwhile,
+position efficiency. This phenomenon aligns with the understanding that
+Wu et al. [78]found that the CO2 decomposition rate of MgTiO3 with
+CO2 decomposition is a reversible reaction. Notably, when utilizing a particle sizes of 0.38–0.83mm was better than that of 0.16–0.18mm.
+mixture gas of CO2 and 15% dry air (conversion rate equal to 9%), the
+Furthermore, Michielsen et al. [105]explored the impact of particle size
+energy efficiency has increased by more than 20% compared to pure
+and discovered that it was not solely particle size that mattered, but
+CO2. The role of a large amount of N2 in the air reinforcing the con-
+three factors: (1) the addition of filler affecting the mode of discharge;
+version was the main reason. While mixing with oxygen may be influ-
+(2) the negative contribution stemming from shorter residence times in
+enced by the reverse reaction and the conversion rate is reduced.
+the presence of filling material; and (3) the effect of the gaps between the
+particles, which are positively or negatively affected depending on the
+3.3.2. Gas temperature
+material inserted. These factors clarified the diverse behaviors regarding
+Paulussen et al. [97]investigated the conversion of CO2 at different
+conversion rate and energy efficiency based on bead size and material.
+inlet temperatures. It was reported that the CO2 conversion rate varied
+linearly with increasing inlet gas temperature, rising from 26% to
+3.4.2. Catalysts development
+28.5% when the gas temperature was heated from 30 to 170 ◦C. Pre-
+heating the inlet gas also resulted in a slight increase in CO production. It
+3.4.2.1. Morphology. Currently, the catalysts most used are still domi-
+may also be possible because the decomposition of CO2 is a
+nated by catalyst pellets, but most of them do not have a distinct
+heat-absorbing reaction, and the increase in inlet temperature enhances
+morphology. This section classifies the catalyst morphology into pellet
+the positive reaction rate.
+type, foam type, and other specific types.
+In conclusion, although the use of dilute gases such as Ar, N2, and He
+can increase the conversion of CO2, the absolute conversion of CO2 is ① Pellet type
+reduced due to the decrease in the concentration of CO2 in the feed gas
+mixture [98–101]. Additionally, including carrier gases in this process
+The most common catalyst products are generally catalyst powder,
+could entail additional costs accounting for gas recovery.
+containing various catalyst particles. Such catalyst preparation method
+is easy for industrial applications. However, the conversion rate of such
+3.4. Filling materials and catalysts catalysts is not more than 30% usually. For instance, Mahammadunnisa
+et al. [106]achieved high CO2 conversion (~ 26.3%) and energy effi-
+In the system of plasma catalytic decomposition of CO2, in addition ciency (~ 4.1%) using Ni/γ-Al2O3 catalyst in DBD reactor. In addition,
+to catalysts, non-catalytic filling materials have also received attention. Wu et al. [78]discussed the synergistic effect of plasma and perovskite
+Non-catalytic filling materials have been mainly studied in different on CO2 decomposition. The catalysts can also change the capacitance of
+morphologies and particle sizes. In the optimization research and the plasma reactor and adjust the discharge characteristics of the plasma
+development of catalysts, the main focus is on the construction of
+8
+
+--- Page 9 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+Fig. 7. Images of the CO2 DBD plasma (a) No packing, (b) Packed with glass beads, (c) Packed with glass capillary, (d) Packed with glass wool, and (e) Packed with
+quartz wool. Reprinted from ref. [13]with permission from Elsevier, Copyright 2023.
+reactor to promote the decomposition of CO2 and provide a good envi- ③ Other special type
+ronment for the low temperature activation of the catalysts. The
+perovskite catalyst with single crystal structure can modify the capaci- As catalysts are constantly being developed, catalysts with special-
+tance of the reactor, make the plasma discharge more uniform, and ized structures are emerging. It confirms that the core-shell spheres are a
+improve the CO2 conversion rate. In addition, it found that the weak and promising filler material for improving plasma performance when the
+medium strength bases on the catalyst had higher adsorption and acti- nature of the shells can be adequately controlled. For example,
+vation activity for CO2 than the strong strength bases. Navascu´es et al. Kaliyappan et al. [110] investigated the effect of synthesis-induced
+[96]attempted to achieve higher conversion and energy efficiency than morphological differences in TiO2 shells covered with SiO2 core-filling
+BaTiO3 in the experimental setup by using lead zirconate titanate (PZT) material on CO2 plasma conversion. The results demonstrate that the
+as a ferroelectric component in a parallel-plate PB-DBD reactor. Its core-shell SiO2 @TiO2 presented the highest CO2 conversion of 37.7%
+relatively high dielectric constant at low operating temperatures en- and the highest energy efficiency of 4.8%. Lu et al. [111]investigated
+hances the electric field in the void channels between the pellets. Here, the performance of γ-Al2O3 loaded potassium intercalated g-C3N4
+high-energy electrons triggered a cascade of intermediate reactions, (KuCN/ AO) catalysts in the DBD plasma system. Compared with the
+leading to an overall increase in reaction yield. pure γ-Al2O3 catalysts in the DBD/ system, the CO2 conversion, CO yield,
+and energy efficiency improved by 73.9%, 87.0% and 118.9% in the
+② Foam type KuCN/AO-assisted DBD plasma system. It was attributed to the rich
+surface structure of KuCN/AO, which promoted the decomposition of
+Sporous foam Ni and Cu mesh as the filler materials showed sub- CO2 on the catalysts’ surface. The insertion of K promoted the charge
+stantial improvement was reflected in both CO2 conversion rates and redistribution of g-C3N4 and adjusted its energy band structure, which
+energy efficiency. It should be noted that the porous foams Cu and Ni all contributed to the significant improvement of the energy efficiency of
+acted as carriers for energy conversion and electrodes distributed in the the DBD system.
+discharge gap. It also facilitated the equilibrium shift to the product side Recently, studies have also been conducted on coating catalysts
+to generate more CO by consuming part of the O2 and O radicals pro- directly onto reactor surfaces. Ding et al. [112]investigated the effect of
+duced by CO2 decomposition. In the same year, Li et al. [107]investi- using a frosted and coated ZrO2 media surface on the energy efficiency
+gated the CO2 conversion rate by filling the discharge gap of a DBD and conversion rates of CO2 in a DBD reactor (Fig. 8(a)). The findings
+reactor with foam Fe, foam Al, and foam Ti. The results showed the best revealed that coating the frosted media surface with ZrO2 increased the
+CO2 decomposition rate presented with the foam Ti. Density functional media capacitance, discharge channels, and average electron energy
+theory (DFT) was subsequently used to validate these experimental re- further to improve the conversion and energy efficiency of CO2
+sults. The adsorption of CO2 on the surface of foam Ti has been shown a decomposition compared to a conventional DBD reactor (e.g., quartz
+low activation energy barrier. It can adsorb CO2 at lower adsorption tubes). Xia et al. [113] also obtained the same conclusion by coating
+energy and weaken the bonding energy within the CO2 molecule after CeO2 on the frosted dielectric surface using the similar method. It has
+adsorption. Table 3 shows the CO2 decomposition effect of different the benefit of easy loading and removal of cerium oxide-coated quartz
+foam catalysts in a DBD plasma reactor. compared to the conventional fine particle-filled DBD reactor. It pre-
+sents a promising avenue for future applications of sandblasted coating
+reactors. It is worth noting that the electron energy distribution function
+(EEDF) calculated using Bolsig+software was mentioned as an intuitive
+Table 3 parameter for the average electron energy in the reactor [114]. It has
+Conversion and energy efficiency of foam-type catalysts. been brought up less frequently in previous studies, as shown in Fig. 8
+Catalyzer Conversion rate Energy efficiency Ref. (a), where the average electron energy is higher in the frosted-coated
+reactor. As seen in Fig. 8(b), significantly above 3.55eV, the discharge
+Foam Ni 48.6% 9.71% [108]
+Foam Cu 49.2% 10.18% [108] region with ZrO2 coated dielectric barrier produced more energetic
+Foam Fe 44.84% 6.86% [107] electrons, which indicates that the ZrO2 coated reactor is more favorable
+Foam Al 44.02% 6.19% [107] for the conversion of CO2, aligning with the findings of Ray [115]and
+Foam Ti 46.61% 8.85% [107]
+Zhang [116].
+Foam BaTiO3-coated 27.4% 5% [109]
+9
+
+--- Page 10 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+Fig. 8(. a) The calculated average electron energy as a function of the reduced electric field. (b) Computational EEDF of the three dielectric barriers. Reprinted from
+ref. [112]with permission from Elsevier, Copyright 2022.
+3.4.2.2. Chemical properties.
+① Acid-base modulated catalysts
+Various reports have shown that conversion and energy efficiency
+are influenced by the chemical activity of the catalyst (e.g., acid-base
+properties). Given that CO2 is an acidic gas, alkaline catalysts have an
+affinity for CO2 adsorption. It was illustrated with quartz, alumina, CaO,
+and MgO by Yu [117]and Duan et al. [118]. Ray et al. [115]recently
+found higher CO2 conversion rates obtained in CuO/Al2O3 and
+NiO/Al2O3 conditions compared to reactors without fillers. Their find-
+ings indicated that alkaline catalysts effectively catalyze plasma-assisted
+CO2 conversion. However, research has shown that weak alkaline sites
+on the catalyst surface are more effective for CO2 adsorption as they
+provide moderate adsorption energy, maintaining a balanced equilib-
+rium between adsorption and desorption processes, thus enhancing
+overall CO2 conversion. Golubev et al. [119] synthesized a series of
+catalysts containing MgO, CaO, and CeO2 using the initial impregnation
+method. They observed that catalysts with an increased concentration of
+Fig. 9. CeO2 loaded monometallic catalyst conversion. Reprinted from ref.
+weak alkaline sites, achieved by combining MgO and CeO2, exhibited
+[122]with permission from Chemical Communications, Copyright 2020.
+superior CO2 conversion rates compared to catalysts with a higher
+proportion of strong alkaline sites, such as CaO-CeO2. This phenomenon
+increased oxygen vacancies due to the strong interactions between Mo
+arises because a higher prevalence of weak alkaline sites on the catalyst
+and CeO2. In addition to CeO2, Niu et al. [123] also investigated the
+surface favors CO2 adsorption. Recently, Rao et al. [120]proposed that
+effect of oxygen vacancies on the adsorption activation of CO2 on the
+the adsorption of weakly acidic CO2 at the primary site is the point for
+surfaces of dissimilar phases of ZrO2 by DFT calculations. It was illus-
+the higher conversion rate of catalytic plasma reactors than plasma re-
+trated that oxygen vacancies significantly contributed to the adsorption
+actors alone.
+and activation of CO2. The conventional catalysts mentioned above
+mainly utilize the adsorption of oxygen vacancies in the catalyst to lower
+② Oxygen vacancy modulation catalyst
+the activation energy barrier and promote the conversion of CO2.
+Catalysts with high oxygen vacancy formation and migration ca- ③ Photocatalyst co-catalysis
+pacity can provide more oxygen vacancies, offering reactive active sites
+to promote the catalytic reduction or conversion reaction of CO2.
+Since the plasma reactor emits ultraviolet-visible radiation, con-
+Introducing appropriate doping on CeO2 provides an excellent oppor-
+ventional catalysts cannot use these emissions, but the ultraviolet-visible
+tunity to tune the nature of oxygen vacancies in CeO2 and provide a
+emission can serve as the driving force of the photocatalyst. Traditional
+potential route. Ashford et al. [121]prepared different CeO2-promoted
+photocatalysis requires an additional visible/ultraviolet light source
+iron oxide catalysts using the wet impregnation method. It was deter-
+through a UV lamp as a driving force acting on semiconductor materials
+mined that the best CO2 conversion (24.5%) and energy efficiency
+to produce electron-hole pairs and trigger oxidation and reduction re-
+(13.6%) could be achieved using γ-Al2O3 loaded 5Fe5Ce (5wt%
+actions. The oxygen vacancies mentioned in the previous section can
+Fe2O3 (cid:0) 5wt% CeO2), which is nearly twice as much as using 10Fe
+improve the carrier diffusion efficiency with induction of electron
+(13.3%). This is caused by the solid solution formed by the iron oxide
+enrichment, promoting the chemisorption activation of the reactant
+and CeO2 mixture, which increases oxygen vacancies. Wang et al. [122]
+molecules and the separation of electron-hole pairs under electric fields
+Prepared new catalysts by loading active metals such as Fe, Co, and Ni [124–126]. Therefore, the researchers propose that the performance of
+onto CeO2 using the impregnation method (as shown in Fig. 9), and
+CO2 conversion can be improved by appropriately integrating
+Mo-doped CeO2 presented the best activity. It was attributed to
+photocatalysts.
+10
+
+--- Page 11 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+Mei et al. [127] have investigated the synergistic effect of molecules, and its porous structure also enhances the strength of the
+plasma-coupled photocatalysts. They concluded that integrating the electric field. The selection of a suitable catalyst can also inhibit the
+plasma with the photocatalyst exhibited better results than photo- inverse reaction. On the other hand, the plasma can induce electron-hole
+catalyst alone and plasma catalysis alone. However, it was found that generation on the surface of the photocatalyst, and the generated high-
+the UV radiation produced by the DBD plasma was significantly weaker energy electrons and active radicals react with the active sites of the
+than that produced by the UV lamps, suggesting that it may play only a catalyst to accelerate the reaction rate of CO2 decomposition.
+minor role in the photocatalytic activation of CO2. Therefore, they The catalysts utilized for the NTP synthesis and the highest energy
+concluded that the plasma-generated energetic electrons are the primary efficiency or conversion rate attained are listed in Table 4. The most
+driving force for activating CO2-converted photocatalysts. Researchers promising way to significantly improve the effect of the reaction is un-
+have recently conducted extensive studies by coupling different photo- doubtedly the development of novel materials, new catalysts, and
+catalysts and plasma. Researchers have researched plasma decomposi- integration with other technologies. Therefore, to enhance the impact of
+tion of carbon dioxide using typical photocatalysts, such as g-C3N4 the reaction as much as possible, it is vital to understand the mechanism
+[128], TiO2, and halide chalcogenide, resulting in improved decompo- of the reaction. The following section provides a summary of the find-
+sition efficiency. ings of researchers in recent years in the study of the mechanism of the
+On this basis, the photocatalyst was modified and regulated. The CO2 reaction.
+conversion of the DBD plasma filled with CsPbBr3@TiO2 was 29.6%
+higher than that of the single plasma and the photocatalyst combined.
+Mei et al. [127]employed a DBD reactor with BaTiO3 and TiO2 photo-
+catalysts. The CO2 conversion and energy efficiency of the plasma re- Table 4
+action were significantly improved by a factor of 2.5 compared to the Various catalysts versus plasma-catalyzed CO2 splitting processes.
+plasma reaction without a catalyst. Debjyoti et al. [129] reported the Plasma Gas Catalyst Conversion Energy Ref.
+combination of ZnO and g-C3N4 catalysts to achieve a high conversion of type Atmosphere rate Efficiency
+CO2 in a DBD plasma reactor. The integration of ZnO on g-C3N4 further DBD CO2 -N2 – 4.5% 4.5% [77]
+prevented the electron-hole pair complexation, and high CO2 conversion DBD CO2 – 20% 10.4% [75]
+was obtained. Subsequently, the same conclusion was achieved in the RF CO2 – 20% 3% [132]
+experiments on a novel intercalated catalyst developed by Lu et al.
+MW CO2 – 57% 20% [52]
+GA CO2 – 10% 34% [39]
+[111]. Zhao et al. [130]revealed the synergistic effect of high-density DBD CO2 γ-Al2O3 20% 4.9% [117]
+monodisperse Bi/carbon dots (CDs) and ultrathin graphite-phase car- DBD CO2 MgO 24% 6.1% [133]
+bon nitride (g-C3N4) nanonets in plasma-assisted photocatalysis. It was DBD CO2 CaO 19% 4.8%% [133]
+noted that the in situ restricted growth of plasma Bi clusters favored the
+DBD CO2 ZrO2 2.9% 9.6% [134]
+DBD CO2 TiO2 12.72% 15.80% [135]
+generation of more hot carriers and improved the conductivity of DBD CO2 TiO2(3–4mm) 8.2% 15.54% [136]
+g-C3N4. Meanwhile, the built-in electric field driving force regulates the DBD CO2 +He CeO2 -cubes 16% 3.8% [137]
+directional injection of photogenerated holes from the plasma Bi clusters DBD CO2 +He CeO2 -rodes 16% 3.7% [137]
+and g-C3N4 photosensitive units into the neighboring CDs reservoirs. It DBD CO2 +He CeO2-hexagons 20% 3.1% [137]
+promotes the rapid separation and directional transfer in the CO2
+D
+D
+B
+B
+D
+D
+C
+C
+O
+O2
+2
+C
+C
+e
+e
+O
+O
+2
+2
+(
+c
+2
+oa
+m
+te
+m
+d
+)
+on
+1
+2
+0
+6
+.
+.
+6
+3
+%
+%
+2
+2
+7
+.1
+.6
+%
+% [
+[
+1
+1
+3
+1
+6
+3
+]
+]
+reduction reaction process. In summary, it signifies the achievement of a frosted quartz
+synergistic effect between plasma and photo-catalyst. It was also found DBD CO2 Mo/CeO2 23.2% 14.3% [122]
+that the photocatalyst not only improved the discharge characteristics of DBD CO2 ZrO2 coated on 10.7% 7.7% [112]
+frosted quartz
+the plasma. Meanwhile, the active photons, electrons, and vibrationally
+DBD CO2 BaTiO3 38% 17% [127]
+excited molecules in the plasma enhanced the photocatalytic activity of DBD CO2 -H2O- Ni/γ-Al2O3 36% 23% [106]
+the photocatalyst. Ar
+Finally, it is worth noticing an interaction between the plasma and DBD CO2 NiO/Al2O3 10.5% – [115]
+the photocatalyst and oxygen vacancies. For instance, Zhao et al. [131] DBD CO2 NiOx/γAl2O3 9% – [138]
+prepared hollow BiOBr microspheres, which established the best per- D D B B D D C C O O2 2 N N i i 3 / / S S iO i 2 + 1 2 8 3 . . 3 5% 2 2 . . 7 31% [ [ 1 1 3 4 9 0 ] ]
+formance in CO2 photoreduction. The electronic structure modulated by BaTiO3
+oxygen vacancies facilitates the transfer of photogenerated electrons DBD CO2 NiCo-CuO 30.5 6.2 [87]
+and holes. In particular, the enriched charge density of oxygen vacancies DBD CO2 -Ar 10Fe 13.3% – [121]
+on BiOBr promoted the adsorption activation of CO2, thus lowering the D
+D
+B
+B
+D
+D
+C
+C
+O
+O
+2
+2
+-
+-
+A
+A
+r
+r
+7
+5
+F
+F
+e
+e
+3
+5
+C
+C
+e
+e
+1
+2
+2
+4
+.
+.
+1
+5
+%
+%
+–
+13.6%
+[
+[
+1
+1
+2
+2
+1
+1
+]
+]
+overall activation energy barrier for CO2 photoreduction. The abundant
+DBD CO2 -Ar 3Fe7Ce 9.5% – [121]
+oxygen vacancies generated new energy levels, which hindered the DBD CO2 -Ar 10Ce 28.2% – [121]
+complexation of photogenerated electron-hole pairs and enlarged the DBD CO2 -Ar 5Fe5Ce(Fe) 10.1% 5.6% [121]
+light absorption range [124–126]. The amalgamation of these three DBD CO2 -Ar 5Fe5Ce(Ce) 13.3% 7.4% [121]
+factors may result in even more outstanding performance catalysts.
+DBD CO2 MgAl-LDH 20% 5.8% [133]
+DBD CO2 ZrO2 -CeO2 64% 2.4% [59]
+In summary, it is noteworthy that coupling photocatalysts with DBD DBD CO2 Ce-Al 15.8% 8.5% [119]
+plasma has significant beneficial effects on CO2 conversion and energy DBD CO2 Ce20-Al 16.6% 10.6% [119]
+efficiency. Nonetheless, supplementary investigations are warranted to DBD CO2 -Ar MgO/ 20.5% – [95]
+HKUST(cid:0) 1
+n
+ga
+is
+i
+m
+n
+s
+c o
+a
+m
+ss
+p
+o
+r
+c
+e
+ia
+h
+t
+e
+e
+n
+d
+s i
+w
+ve
+it h
+in
+v
+si
+a
+g
+r
+h
+io
+ts
+u s
+i n
+p
+to
+h o
+t
+t
+h
+o
+e
+c a
+d
+ta
+is
+l
+t
+y
+i
+s
+n
+t
+c
+s
+t
+. I
+C
+n
+O
+a
+2
+d
+c
+d
+o
+i
+n
+ti
+v
+o
+e
+n
+r
+,
+s i
+t
+o
+o
+n
+i m
+m
+p
+e
+r
+c
+o
+h
+v
+a
+e
+- DBD CO2 MgCe-Al 18.6% 13% [119]
+DBD CO2 CaCe-Al 13.2% 5.2% [119]
+the comprehensive performance of the catalysts, further improvement of DBD CO2 CuO/Al2O3 15.7% 1.6%- [115]
+the photocatalyst properties, such as spectral absorption capacity and DBD CO2 CuO/CeAl 13.5% - [115]
+electron-hole separation efficiency, are the main directions for the DBD CO2 g-C3N4 17% — [128]
+future development of photocatalytic CO2 conversion technology. To
+D
+D
+B
+B
+D
+D
+C
+C
+O
+O2
+2
+g
+K
+-
+u
+C
+C
+3
+N
+N
+/
+4
+A
+/
+O
+Bi/CDs
+1
+–
+9.3% 2
+–
+0.6% [
+[
+1
+1
+1
+3
+1
+0
+]
+]
+sum up, there is a synergistic effect between the plasma and the catalyst. DBD CO2 SiO2@TiO2 37.7% 4.8% [110]
+On the one hand, the high-energy electrons and vibrationally/electri- DBD CO2 CsPbBr3 @TiO2 21.7% 8.7% [141]
+cally excited CO2 in the plasma on the surface processes of the catalyst. MW CO2 NiO/ TiO2 42% 18% [142]
+The catalyst can provide active sites to promote the activation of CO2
+MW CO2 NiO/ TiO2 45% 56% [143]
+11
+
+--- Page 12 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+4. Mechanism of CO2 splitting with NTP plasma-assisted 4.1. Gas-phase reactions
+While emphasizing several advantages of DBD plasma, researchers In the process of CO2 decomposition in DBD plasma, electron exci-
+have also noticed that the main disadvantage of DBD plasma compared tation dissociation is considered the primary reaction of CO2 conversion.
+to other plasmas is its low energy efficiency. To investigate the reasons, In addition, electron dissociation attachment and electron impact ioni-
+the distribution of electron energy in different excitation channels dur- zation reactions are also set forth in the gas phase reaction. Without
+ing the CO2 decomposition process was analyzed (as indicated in filled catalysts, only gas phase reactions are found in the reactor. Ac-
+Fig. 10). Fig. 10highlights the significant impact of the reduced electric cording to Aerts et al. [148], the contributions of electron impact
+field on the electron energy distribution. CO2 undergoes excitation, excitation-dissociation, dissociative attachment, and ionization to the
+ionization, and dissociation in a plasma due to interactions with high- total conversion of CO2 were about 50%, 25%, and 25%, respectively.
+energy electrons. The distribution of energy among these processes The principal reactions of CO2 splitting within DBD are shown in
+varies. In collisional excitation, electrons transfer energy through col- Fig. 11. Although the definitive CO molecules produced in DBD are
+(cid:0)
+lisions with other electrons or atoms. This mechanism initiates with the relatively stable, they can recombine with O ions or O atoms to form
+electron-impact-induced excitation of the fundamental vibrational CO2 again for a sufficiently long residence time (thin black arrow line in
+states, subsequently accompanied by vibrational-vibrational (VV) in- Fig. 11). These inverse reactions explain why the CO2 conversion usually
+teractions. This process, known as ladder climbing or step-wise vibra- saturates within a reasonably long residence time (corresponding to low
+tional excitation, progressively fills the upper vibrational levels, gas flow rates). Conversely, O atoms are also rapidly recombined into O2
+ultimately resulting in the disintegration of the CO2 molecule. In or O3. As shown by the blue arrow lines in Fig. 11, there may be several
+contrast to direct electron excitation (>7eV), this method requires only reactions between O, O2, and O3 that also involve the O (cid:0) and O2 (cid:0) ions,
+a minimal energy of 5.5eV for chemical bond cleavage. Hence, vibra- which would affect the equilibrium between the formation of O2 and O3
+tional excitation is considered the most energy-efficient activation pro- as stabilization products.
+cess [33,144]. However, the interactions between electrons may lead to
+partial energy loss, diminishing the efficiency of the collisional excita- 4.2. Surface reactions
+tion of electrons. It was noted that vibrational excitation is considered
+the most energy-efficient CO2 decomposition pathway when ignoring The addition of catalysts significantly affects the conversion and
+vibrational ladder-climbing. In a non-thermal plasma with an average energy efficiency of the CO2 decomposition reaction. For most of the
+electron temperature of approximately 1–2eV or a reduced electric field catalysts, this effect is due primarily to the generation of oxygen va-
+of about 20–40Td (Townsend), nearly 97% of the total plasma energy cancies on the surface of the catalysts during the plasma-catalyzed
+can be transferred to vibrationally excited CO2 [145,146]. However, the process, which provides the adsorption conditions. As the lattice oxy-
+approximation of the electric field is usually very high (>100Td) for gen is removed from the crystal under plasma, catalysts may be reduced,
+DBD plasma, favoring the electron collisional dissociation of CO2 as seen in Fig. 12(a). This might be aided by the highly energetic elec-
+decomposition [147]. However, it also results in the low energy effi- trons produced in the plasma. The double bond is broken when electrons
+ciency of CO2 decomposition using DBD plasma. produced in the plasma collide with a CO2 molecule that has been
+During the decomposition of CO2 by the plasma-coupled catalyst, not adsorbed on the catalyst surface (Fig. 12(b)). The process of generating
+(cid:0) (cid:0)
+only the gas phase reaction (high energy electrons decompose unab- the transitory CO2 ion leads to the development of CO and O ions
+(cid:0)
+sorbed CO2 into CO and O radicals, etc. in the gas phase) occurs, but also [149]. In photocatalysts like cerium oxide and titanium oxide, CO2 is
+surface reactions such as adsorption and desorption take place on the easily produced. The oxygen ion subsequently loses an electron to pro-
+surface of the catalysts. Together, these two categories of reactions duce an oxygen atom, which fills the vacancy site on the catalyst surface,
+synergistically drive the conversion of CO2. and the CO molecule desorbs from the catalyst surface. The oxygen
+vacancy site can then be restored by an oxygen atom from the plasma
+recombination with the oxygen atom at the catalyst surface to create an
+O2 molecule that desorbs from the surface. Ray [115]and Ashford et al.
+[121]have also put forward a similar reaction mechanism.
+However, for the photocatalysts, the mechanisms involved also
+encompass electron-hole pairs. The photocatalysts absorb visible or ul-
+traviolet light and form activated electrons by excited leaps of electrons.
+These excited CO2 molecules subsequently engage with the active sites
+on the photocatalyst’s surface, instigating chemical reactions. Alterna-
+tively, electron-hole pairs for photocatalysis can be generated by
+impinging on the surface of the photocatalyst by excited electrons
+generated by plasma discharges. The excited electrons from the catalyst
+surface can be successfully trapped into oxygen vacancies, thus
+enhancing the photoexcitation process [150]. Therefore, when the
+plasma is coupled with the photocatalyst, the mechanism of CO2
+decomposition will be slightly different from that of conventional cat-
+alysts. The adsorbed CO2 and plasma-excited CO2 molecules can form
+adsorbed CO2ad. Electrons with high energy can dissociate the CO2
+molecules to form COad and Oad on the catalysts.
+Moreover, the CO and O radicals produced by plasma in the gas
+phase can also serve as adsorbed on the catalyst to form COad and Oad.
+The g-C3N4 catalyst is excited during the discharge process, and elec-
+trons and holes are generated simultaneously. The electrons and holes
+are effectively separated under the action of a high-voltage electric field.
+Fig. 10. The fraction of electron energy is transferred to different excitation
+channels and ionization and dissociation of CO2 as a function of the reduced Some of the energetic electrons can also be injected into the conduction
+electric field (E/N). Reprinted from ref. [144]with permission from the Royal band of g-C3N4 by hitting the surface of g-C3N4. The electrons and the
+Society of Chemistry, Copyright 2015. injected electrons participate in the CO2ad conversion process adsorbed
+12
+
+--- Page 13 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+Fig. 11. The primary reaction pathways for CO2 dissociation and subsequent reactions involving O, O2, and O3 within a dielectric barrier discharge (DBD) plasma are
+highlighted. The thick black arrows indicate the predominant reactions responsible for CO2 splitting, which are primarily driven by electron impact collisions. The
+thin black arrow lines point towards the opposite reactions, i.e. the recombination of CO with either O– or O, into CO2. The blue arrow lines indicate the conversions
+between O, O2, and O3. Reprinted from ref. [91]with permission from ChemSusChem, Copyright 2015.
+increase the specific surface area of the catalyst and the number of active
+sites. However, it is usually complex and high-cost to prepare catalysts
+with unusual structures. Future strategies may require the development
+of novel catalysts that can simultaneously transform polluting gases such
+as nitrogen oxides and sulfur oxides. Beyond that, the influence of the
+filler material (chemical and physical properties) should not be ignored.
+Moreover, high oxygen vacancy content and hole-electrons are essential
+for catalysts. Therefore, it is urgent to develop a catalyst with low
+preparation cost, large-scale preparation, high oxygen vacancy and
+active site content. Notably, due to the various catalysts or operating
+parameters leading to distinct mechanisms to enhance the conversion of
+CO2, the mechanism remains to be further determined.
+In addition, CO accumulation can occur in large DBD reactors,
+increasing the reverse reaction’s intensity. Therefore, recirculation de-
+vices may be in addition to passing the CO2 secondarily into the channel
+reactor for CO2 decomposition. Moreover, it is an effective strategy
+combining plasma technology with photocatalysis, electrocatalysis, and
+other technologies, especially with the maximum possible use of
+renewable energy for CO2 splitting or further preparation of long-chain
+hydrocarbons.
+Fig. 12. CO2 dissociation mechanism at oxygen vacancy sites via dissociative
+electron attachment on the catalyst surface. Reprinted from ref. [121] with
+Acknowledgement
+permission from Applied Catalysis B: Environmental, Copyright 2020.
+The financial supports in the authors’ laboratory were received from
+on the surface of the g-C3N4 catalyst. The specific mechanism is illus-
+the National Natural Science Foundation of China (No. 52307189,
+trated in Fig. 13.
+51906226), the Technology Foundation for Selected Returned Scholars
+of Henan Province and the Henan Province Natural Science Foundation
+5. Conclusions and outlook
+Henan Province (242300421231).
+Plasma catalysis is effective for CO2 conversion. By comparing a
+CRediT authorship contribution statement
+variety of plasmas, DBD plasma is an excellent choice in industrial ap-
+plications since it can be operated at standard temperature and pressure. Baiqiang Zhang: Writing – original draft, Visualization, Investiga-
+However, there is space for improvement in the conversion rate and tion, Funding acquisition, Conceptualization. Hengfei Zuo: Writing –
+energy efficiency. original draft, Investigation. Bo Wu: Writing – review & editing, Visu-
+Numerous factors affect the conversion of CO2, including reactor
+alization. Kenji Kamiya: Visualization, Validation. Lu Ma: Investiga-
+design, plasma controllable operating conditions, suitable catalysts and
+tion. Nobusuke Kobayashi: Visualization, Validation, Supervision.
+dielectric material, etc. Among them, the research and development and
+Yanyang Ma: Software. Tingxiang Jin: Validation. Yuhui Chen:
+optimization of catalysts have been focused in recent years. The new Writing – review & editing, Visualization.
+catalysts with unique structures (such as form, core-shell, and layered)
+13
+
+--- Page 14 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+Fig. 13. CO2 decomposition process in plasma/ g-C3N4 catalyst hybrid system. Reprinted from ref. [128]with permission from Journal of Physics D: Applied Physics,
+Copyright 2018.
+Declaration of Competing Interest [15] A. Pandiyan, V. Kyriakou, D. Neagu, S. Welzel, A. Goede, M.C.M. van de Sanden,
+M.N. Tsampas, CO2 conversion via coupled plasma-electrolysis process, J. Co2
+Util. 57 (2022), https://doi.org/10.1016/j.jcou.2022.101904.
+The authors declare that they have no known competing financial [16] N. Zou, J. Chen, T. Qiu, Y. Zheng, Direct hydrogenation of CO2 to ethanol at
+interests or personal relationships that could have appeared to influence ambient conditions using Cu(i)-MOF in a dielectric barrier discharge plasma
+the work reported in this paper. reactor, J. Mater. Chem. A 11 (20) (2023) 10766–10775, https://doi.org/
+10.1039/d3ta00314k.
+[17] D. Ray, P. Ye, J.C. Yu, C. Song, Recent progress in plasma-catalytic conversion of
+Data availability CO2 to chemicals and fuels, Catal. Today 423 (2022), https://doi.org/10.1016/j.
+cattod.2022.12.004.
+[18] D. Yang, G. Wang, X. Wang, Photo- and thermo-coupled electrocatalysis in carbon
+Data will be made available on request. dioxide and methane conversion, Sci. China Mater. 62 (10) (2019) 1369–1373,
+https://doi.org/10.1007/s40843-019-9455-3.
+References [19] S. Zeng, P. Kar, U.K. Thakur, K. Shankar, A review on photocatalytic CO2
+reduction using perovskite oxide nanomaterials, Nanotechnology 29 (5) (2018)
+052001, https://doi.org/10.1088/1361-6528/aa9fb1.
+[1] K. Jiang, P. Ashworth, S. Zhang, X. Liang, Y. Sun, D. Angus, China’s carbon
+[20] W.-C. Chung, Y.-E. Lee, M.-B. Chang, Syngas production via plasma
+capture, utilization and storage (CCUS) policy: a critical review, Renew. Sustain.
+photocatalytic reforming of methane with carbon dioxide, Int. J. Hydrog. Energy
+Energy Rev. 119 (2020), https://doi.org/10.1016/j.rser.2019.109601. 44 (35) (2019) 19153–19161, https://doi.org/10.1016/j.ijhydene.2018.01.156.
+[2] N. Ullah, M. Su, Y. Yang, Z. Li, Enhanced CO2 hydrogenation to light
+[21] X. Ma, D. Li, C. Liu, Z. Yang, J. Qi, L. Bai, F. You, F. Yuan, Plasma induced rich
+hydrocarbons on Ni-based catalyst by DBD plasma, Int. J. Hydrog. Energy 48 (57)
+oxygen vacancies fiber-like ZnO for efficient photocatalytic CO2 reduction,
+(2023) 21735–21751, https://doi.org/10.1016/j.ijhydene.2023.03.006. J. Photochem. Photobiol. A Chem. 434 (1) (2023) 3–14, https://doi.org/
+[3] Y.A. Lebedev, V.A. Shakhatov, Decomposition of CO2 in atmospheric-pressure
+10.1016/j.jphotochem.2022.114261.
+barrier discharge (Analytical Review), Plasma Phys. Rep. 48 (6) (2022) 693–710,
+[22] Z. Zou, Y. Zhou, C. Wu, Y. Xiong, W. Gao, Recent progress on photocatalytic CO2
+https://doi.org/10.1134/s1063780x22700209.
+reduction with ultrathin nanostructures, J. Inorg. Mater. 37 (1) (2022), https://
+[4] W. Jung, J. Lee, K.-S. Ha, Ethylene production processes in a carbon-neutral
+doi.org/10.15541/jim20210368.
+strategy, Energy Convers. Manag. 311 (2024), https://doi.org/10.1016/j.
+[23] Q. Wang, Z. Fang, W. Zhang, D. Zhang, High-efficiency g-C3N4 based
+enconman.2024.118462.
+photocatalysts for CO2 reduction: modification methods, Adv. Fiber Mater. 4 (3)
+[5] R.K. Masumbuko, N. Kobayashi, Y. Itaya, A. Suami, Enhanced methanol (2022) 342–360, https://doi.org/10.1007/s42765-021-00122-7.
+selectivity and synthesis in a non-catalytic dielectric barrier discharge (DBD)
+[24] N. MacDowell, N. Florin, A. Buchard, J. Hallett, A. Galindo, G. Jackson, C.
+plasma reactor, Chem. Eng. Sci. 287 (2024), https://doi.org/10.1016/j.
+S. Adjiman, C.K. Williams, N. Shah, P. Fennell, An overview of CO2 capture
+ces.2023.119698. technologies, Energy Environ. Sci. 3 (11) (2010) 1645–1669, https://doi.org/
+[6] IPCC, Summary for Policymakers (Core Writing Team), in: H. Lee, J. Romero
+10.1039/c004106h.
+(Eds.), Climate Change 2023: Synthesis Report. Contribution of Working Groups
+[25] G. Chen, R. Snyders, N. Britun, CO2 conversion using catalyst-free and catalyst-
+I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on
+assisted plasma-processes: recent progress and understanding, J. Co2 Util. 49
+Climate Change, IPCC, Geneva, Switzerland, 2023, pp. 1–34, https://doi.org/
+(2021), https://doi.org/10.1016/j.jcou.2021.101557.
+10.59327/IPCC/AR6-9789291691647.001 (Core Writing Team).
+[26] E.S. Rubin, H. Mantripragada, A. Marks, P. Versteeg, J. Kitchin, The outlook for
+[7] Satistical Review of World Energy. London, U. K.: The Energy Institute, 73rd ed.
+A tic c a ce l- s r s e e v d i : e w Ju 〉 l . . 27, 2024. [Online]. Available: 〈https://www.energyinst.org/statis i 6 m 30 p – ro 6 v 7 e 1 d , h ca tt r p b s o :/ n / c d a o p i. t o u r r g e / t 1 e 0 c . h 1 n 0 o 1 l 6 o / g j y .p , e P c r s o .2 g 0 . 1 E 2 n . e 0 r 3 g . . 0 C 0 o 3 m . bust. 38 (5) (2012)
+[27] W. Xiaoxi, Decomposition of carbon dioxide via dielectric barrier discharge
+[8] B. Ashford, X. Tu, Non-thermal plasma technology for the conversion of CO2, microplasma, CIESC J. 73 (3) (2022) 1343–1350, https://doi.org/10.11949/
+Curr. Opin. Green. Sust. 3 (2017) 45–49, https://doi.org/10.1016/j.
+0438-1157.20211344.
+cogsc.2016.12.001.
+[28] J.-L. Liu, X. Wang, X.-S. Li, B. Likozar, A.-M. Zhu, CO2 conversion, utilisation and
+[9] X. Tu, J.C. Whitehead, Plasma-catalytic dry reforming of methane in an
+valorisation in gliding arc plasma reactors, J. Phys. D Appl. Phys. 53 (25) (2020),
+atmospheric dielectric barrier discharge: understanding the synergistic effect at
+https://doi.org/10.1088/1361-6463/ab7c04.
+low temperature, Appl. Catal. B: Environ. 125 (2012) 439–448, https://doi.org/
+[29] Q. Huang, C. Fu, Z. Liang, F. Qi, C. Luo, B. Feng, C. Liang, M. Yang, X. Mao,
+10.1016/j.apcatb.2012.06.006.
+D. Wang, A.W. Kleyn, CO2 conversion synergistically driven by radiofrequency
+[10] X. Zhu, J.-H. Liu, X.-S. Li, J.-L. Liu, X. Qu, A.-M. Zhu, Enhanced effect of plasma
+inductively-coupled plasma and lead-free halide perovskite photocatalyst,
+on catalytic reduction of CO2 to CO with hydrogen over Au/CeO2 at low J. Phys. Chem. C. 127 (24) (2023) 11550–11558, https://doi.org/10.1021/acs.
+temperature, J. Energy Chem. 26 (3) (2017) 488–493, https://doi.org/10.1016/j.
+jpcc.3c02476.
+jechem.2016.11.023.
+[30] M.Y. Ong, S. Nomanbhay, F. Kusumo, P.L. Show, Application of microwave
+[11] M.D. Farahani, Y. Zeng, Y. Zheng, The application of nonthermal plasma in
+plasma technology to convert carbon dioxide (CO2) into high value products: a
+methanol synthesis via CO2 hydrogenation, Energy Sci. Eng. 10 (5) (2022)
+review, J. Clean. Prod. 336 (2022), https://doi.org/10.1016/j.
+1572–1583, https://doi.org/10.1002/ese3.1107.
+jclepro.2022.130447.
+[12] L. Wang, Y.H. Yi, H.C. Guo, X. Tu, Atmospheric pressure and room temperature
+[31] T. Wang, X.G. Meng, P. Li, S.X. Ouyang, K. Chang, G.G. Liu, Z.W. Mei, J.H. Ye,
+synthesis of methanol through plasma-catalytic hydrogenation of CO2, ACS Catal.
+Photoreduction of CO2 over the well-crystallized ordered mesoporous TiO2 with
+8 (1) (2018) 90–100, https://doi.org/10.1021/acscatal.7b02733. the confined space effect, Nano Energy 9 (2014) 50–60, https://doi.org/10.1016/
+[13] M. Umamaheswara Rao, K.V.S.S. Bhargavi, P. Chawdhury, D. Ray, S.R.K. Vanjari,
+j.nanoen.2014.06.027.
+C. Subrahmanyam, Non-thermal plasma assisted CO2 conversion to CO: influence
+[32] W. Wang, S.P. Wang, X.B. Ma, J.L. Gong, Recent advances in catalytic
+of non-catalytic glass packing materials, Chem. Eng. Sci. 267 (2023), https://doi. hydrogenation of carbon dioxide, Chem. Soc. Rev. 40 (7) (2011) 3703–3727,
+org/10.1016/j.ces.2022.118376.
+https://doi.org/10.1039/c1cs15008a.
+[14] J. Rogelj, M. den Elzen, N. Hohne, T. Fransen, H. Fekete, H. Winkler, R.
+[33] R. Snoeckx, A. Bogaerts, Plasma technology - a novel solution for CO2
+S. Chaeffer, F. Ha, K. Riahi, M. Meinshausen, Paris Agreement climate proposals conversion? Chem. Soc. Rev. 46 (19) (2017) 5805–5863, https://doi.org/
+need a boost to keep warming well below 2 degrees C, Nature 534 (7609) (2016)
+10.1039/c6cs00066e.
+631–639, https://doi.org/10.1038/nature18307.
+14
+
+--- Page 15 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+[34] Y.T. Shah, J. Verma, S.S. Katti, Plasma activated catalysis for carbon dioxide [58] X. Zhu, X. Hu, X. Wu, Y. Cai, H. Zhang, X. Tu, Ammonia synthesis over γ-Al2O3
+dissociation: a review, J. Indian Chem. Soc. 98 (10) (2021), https://doi.org/ pellets in a packed-bed dielectric barrier discharge reactor, J. Phys. D Appl. Phys.
+10.1016/j.jics.2021.100152. 53 (16) (2020), https://doi.org/10.1088/1361-6463/ab6cd1.
+[35] Q. Huang, D. Zhang, D. Wang, K. Liu, A.W. Kleyn, Carbon dioxide dissociation in [59] J. Li, S. Zhu, K. Lu, C. Ma, D. Yang, F. Yu, CO2 conversion in a coaxial dielectric
+non-thermal radiofrequency and microwave plasma, J. Phys. D Appl. Phys. 50 barrier discharge plasma reactor in the presence of mixed ZrO2-CeO2, J. Environ.
+(29) (2017), https://doi.org/10.1088/1361-6463/aa754e. Chem. Eng. 9 (1) (2021), https://doi.org/10.1016/j.jece.2020.104654.
+[36] H. Zhang, L. Li, R. Xu, J. Huang, N. Wang, X. Li, X. Tu, Plasma-enhanced catalytic [60] X. Zhu, S. Zhang, Y. Yang, C. Zheng, J. Zhou, X. Gao, X. Tu, Enhanced
+activation of CO2 in a modified gliding arc reactor, Waste Dispos. Sustain. Energy performance for plasma-catalytic oxidation of ethyl acetate over La1-xCexCoO3
+2 (2) (2020) 139–150, https://doi.org/10.1007/s42768-020-00034-z. +δ catalysts, Appl. Catal. B: Environ. 213 (2017) 97–105, https://doi.org/
+[37] V. Ivanov, T. Paunska, S. Lazarova, A. Bogaerts, S. Kolev, Gliding arc/glow 10.1016/j.apcatb.2017.04.066.
+discharge for CO2 conversion: comparing the performance of different discharge [61] C.E. Stere, J.A. Anderson, S. Chansai, J.J. Delgado, A. Goguet, W.G. Graham,
+configurations, J. Co2 Util. 67 (2023), https://doi.org/10.1016/j. C. Hardacre, S.F.R. Taylor, X. Tu, Z. Wang, H. Yang, Non-thermal plasma
+jcou.2022.102300. activation of gold-based catalysts for low-temperature water-gas shift catalysis,
+[38] W. Wang, D. Mei, X. Tu, A. Bogaerts, Gliding arc plasma for CO2 conversion: Angew. Chem. Int Ed. Engl. 56 (20) (2017) 5579–5583, https://doi.org/10.1002/
+better insights by a combined experimental and modelling approach, Chem. Eng. anie.201612370.
+J. 330 (2017) 11–25, https://doi.org/10.1016/j.cej.2017.07.133. [62] A. Ozkan, T. Dufour, A. Bogaerts, F. Reniers, How do the barrier thickness and
+[39] S.R. Sun, H.X. Wang, D.H. Mei, X. Tu, A. Bogaerts, CO2 conversion in a gliding arc dielectric material influence the filamentary mode and CO2 conversion in a
+plasma: performance improvement based on chemical reaction modeling, J. Co2 flowing DBD? Plasma Sources Sci. Technol. 25 (4) (2016) https://doi.org/
+Util. 17 (2017) 220–234, https://doi.org/10.1016/j.jcou.2016.12.009. 10.1088/0963-0252/25/4/045016.
+[40] R. Yang, D. Zhang, K. Zhu, H. Zhou, X. Ye, A. W. Kleyn, Y. Hu, Q. Huang, In situ [63] B. Ashford, C.-K. Poh, K. Ostrikov, L. Chen, X. Tu, Plasma-catalytic CO2
+study of the conversion reaction of CO2 and CO2-H2 mixtures in radio frequency hydrogenation to ethane in a dielectric barrier discharge reactor, J. Co2 Util. 57
+discharge plasma, Acta Phys. -Chim. Sin. 35 (3) (2019) 292–298, https://doi.org/ (2022), https://doi.org/10.1016/j.jcou.2022.101882.
+10.3866/pku.Whxb201803121. [64] C. Douat, S. Ponduri, T. Boumans, O. Guaitella, S. Welzel, E. Carbone, R. Engeln,
+[41] E. Devid, D. Zhang, D. Wang, M. Ronda-Lloret, Q. Huang, G. Rothenberg, N. The role of the number of filaments in the dissociation of CO2 in dielectric barrier
+R. Shiju, A.W. Kleyn, Dry reforming of methane under mild conditions using radio discharges, Plasma Sources Sci. Technol. 32 (5) (2023), https://doi.org/10.1088/
+frequency plasma, Energy Technol. Ger. 8 (5) (2020), https://doi.org/10.1002/ 1361-6595/acceca.
+ente.201900886. [65] G. Niu, Y. Li, J. Tang, X. Wang, Y. Duan, Optical and electrical analysis of multi-
+[42] A. George, B. Shen, M. Craven, Y. Wang, D. Kang, C. Wu, X. Tu, A review of non- electrode cylindrical dielectric barrier discharge (DBD) plasma reactor, Vacuum
+thermal plasma technology: a novel solution for CO2 conversion and utilization, 157 (2018) 465–474, https://doi.org/10.1016/j.vacuum.2018.09.025.
+Renew. Sustain. Energy Rev. 135 (2021), https://doi.org/10.1016/j. [66] G. Niu, G. Guo, J. Tang, Y. Li, X. Wang, Y. Duan, Design and electrical analysis of
+rser.2020.109702. multi-electrode cylindrical dielectric barrier discharge plasma reactor, IEEE T
+[43] J.L. Liu, Z.W. Xue, Z.Y. Zhang, B. Sun, A.M. Zhu, Mechanism study on gliding arc Plasma Sci. 47 (1) (2019) 419–426, https://doi.org/10.1109/tps.2018.2883944.
+(GA) plasma reforming: unraveling the decisive role of CH4/CO2 ratio in the dry [67] B. Wang, X. Wang, H. Su, Influence of electrode interval and barrier thickness in
+reforming reaction, Plasma Process Polym. 20 (4) (2023), https://doi.org/ the segmented electrode micro-plasma DBD reactor on CO2 decomposition,
+10.1002/ppap.202200175. Plasma Chem. Plasma Process. 40 (5) (2020) 1189–1206, https://doi.org/
+[44] A. Ozkan, A. Bogaerts, F. Reniers, Routes to increase the conversion and the 10.1007/s11090-020-10091-1.
+energy efficiency in the splitting of CO2 by a dielectric barrier discharge, J. Phys. [68] B. Wang, X. Wang, B. Zhang, Dielectric barrier micro-plasma reactor with
+D Appl. Phys. 50 (8) (2017), https://doi.org/10.1088/1361-6463/aa562c. segmented outer electrode for decomposition of pure CO2, Front. Chem. Sci. Eng.
+[45] G. Chen, N. Britun, T. Godfroid, V. Georgieva, R. Snyders, M.-P. Delplancke- 15 (3) (2020) 687–697, https://doi.org/10.1007/s11705-020-1974-1.
+Ogletree, An overview of CO2 conversion in a microwave discharge: the role of [69] G. Duan, Z. Fang, J. Fu, P. Yu, D. Mei, Influence of water cooling for outer
+plasma-catalysis, J. Phys. D Appl. Phys. 50 (8) (2017), https://doi.org/10.1088/ electrode on the discharge characteristics of an atmospheric coaxial DBD reactor,
+1361-6463/aa5616. IEEE T Plasma Sci. 49 (3) (2021) 1173–1180, https://doi.org/10.1109/
+[46] E.R. Mercer, S. Van Alphen, C.F.A.M. van Deursen, T.W.H. Righart, W.A. Bongers, tps.2021.3056431.
+R. Snyders, A. Bogaerts, M.C.M. van de Sanden, F.J.J. Peeters, Post-plasma [70] A. Zhou, D. Chen, B. Dai, C. Ma, P. Li, F. Yu, Direct decomposition of CO2 using
+quenching to improve conversion and energy efficiency in a CO2 microwave self-cooling dielectric barrier discharge plasma, Greenh. Gases Sci. Technol. 7 (4)
+plasma, Fuel 334 (2023), https://doi.org/10.1016/j.fuel.2022.126734. (2017) 721–730, https://doi.org/10.1002/ghg.1683.
+[47] V.M. Shibkov, A.F. Aleksandrov, Microwave Discharges: Fundamentals and [71] J. Santoso, M. Zhu, D. Zhang, Burst mode in a cooled packed-bed dielectric
+Applications, 8 (2007) 5105-5114. https://doi.org/10.2514/6.2007-427. barrier discharge reactor for CO2 splitting, Plasma Res. Express 3 (2) (2021),
+[48] D. Czylkowski, B. Hrycak, R. Miotk, M. Jasin´ski, M. Dors, J. Mizeraczyk, https://doi.org/10.1088/2516-1067/ac0095.
+Hydrogen production by conversion of ethanol using atmospheric pressure [72] D. Khunda, S. Li, N. Cherkasov, M.Z.M. Rishard, A.L. Chaffee, E.V. Rebrov, Effect
+microwave plasmas, Int. J. Hydrog. Energy 40 (40) (2015) 14039–14044, https:// of temperature on the CO2 splitting rate in a DBD microreactor, React. Chem.
+doi.org/10.1016/j.ijhydene.2015.06.101. Eng. (2023), https://doi.org/10.1039/d3re00113j.
+[49] K. Zhong, A. Zhou, G. Zhou, Q. Li, J. Yang, Z. Wang, X. Zhu, J. Qian, Y. Hua, H. Li, [73] P. Chen, J. Shen, T. Ran, T. Yang, Y. Yin, Investigation of operating parameters on
+H. Xu, Plasma-induced black bismuth tungstate as a photon harvester for CO2 splitting by dielectric barrier discharge plasma, Plasma Sci. Technol. 19 (12)
+photocatalytic carbon dioxide conversion, N. J. Chem. 45 (4) (2021) 1993–2000, (2017), https://doi.org/10.1088/2058-6272/aa8903.
+https://doi.org/10.1039/d0nj05082b. [74] N. Lisi, U. Pasqual Laverdura, R. Chierchia, I. Luisetto, S. Stendardo, A water
+[50] T. Li, Y. Gao, R. Zhou, T. Zhang, K. Ostrikov, Outlook for improving energy cooled, high power, dielectric barrier discharge reactor for CO2 plasma
+efficiency, conversion rates, and selectivity of plasma-assisted CO2 conversion, dissociation and valorization studies, Sci. Rep. 13 (1) (2023) 73–94, https://doi.
+Curr. Opin. Green. Sust. 47 (2024), https://doi.org/10.1016/j. org/10.1038/s41598-023-33241-9.
+cogsc.2024.100915. [75] D. Mei, X. Tu, Conversion of CO2 in a cylindrical dielectric barrier discharge
+[51] F. Sahena, I.S.M. Zaidul, S. Jinap, A.A. Karim, K.A. Abbas, N.A.N. Norulaini, A.K. reactor: Effects of plasma processing parameters and reactor design, J. Co2 Util.
+M. Omar, Application of supercritical CO2 in lipid extraction - a review, J. Food 19 (2017) 68–78, https://doi.org/10.1016/j.jcou.2017.02.015.
+Eng. 95 (2) (2009) 240–253, https://doi.org/10.1016/j.jfoodeng.2009.06.026. [76] N. Lu, C. Zhang, K. Shang, N. Jiang, J. Li, Y. Wu, Dielectric barrier discharge
+[52] A. Hecimovic, C.K. Kiefer, A. Meindl, R. Antunes, U. Fantz, Fast gas quenching of plasma assisted CO2 conversion: understanding the effects of reactor design and
+microwave plasma effluent for enhanced CO2 conversion, J. Co2 Util. 71 (2023), operating parameters, J. Phys. D Appl. Phys. 52 (22) (2019), https://doi.org/
+https://doi.org/10.1016/j.jcou.2023.102473. 10.1088/1361-6463/ab0ebb.
+[53] F.-W. Speckmann, D. Müller, J. Ko¨hler, K.P. Birke, Low pressure glow-discharge [77] R. Snoeckx, S. Heijkers, K. Van Wesenbeeck, S. Lenaerts, A. Bogaerts, CO2
+methanation with an ancillary oxygen ion conductor, J. Co2 Util. 19 (2017) conversion in a dielectric barrier discharge plasma: N2 in the mix as a helping
+130–136, https://doi.org/10.1016/j.jcou.2017.03.003. hand or problematic impurity? Energy Environ. Sci. 9 (3) (2016) 999–1011,
+[54] C.-Y. Liu, H.-X. Wang, C. Wang, X. Meng, H.-J. Huang, J.-W. Cao, S.-R. Sun, https://doi.org/10.1039/c5ee03304g.
+C. Yan, Experimental study of the effect of dielectric materials on the [78] P. Wu, X. Li, N. Ullah, Z. Li, Synergistic effect of catalyst and plasma on CO2
+decomposition of carbon dioxide in a dielectric barrier discharge, Plasma Sources decomposition in a dielectric barrier discharge plasma reactor, Mol. Catal. 499
+Sci. Technol. 32 (2) (2023), https://doi.org/10.1088/1361-6595/acb816. (2021), https://doi.org/10.1016/j.mcat.2020.111304.
+[55] X. Zhu, S. Liu, Y. Cai, X. Gao, J. Zhou, C. Zheng, X. Tu, Post-plasma catalytic [79] C. Wang, H.-X. Wang, C.-Y. Liu, X. Meng, G.-Y. Jin, H.-J. Huang, J.-W. Cao, S.-
+removal of methanol over Mn–Ce catalysts in an atmospheric dielectric barrier R. Sun, C. Yan, Conversion of carbon dioxide in atmospheric pressure dielectric
+discharge, Appl. Catal. B Environ. 183 (2016) 124–132, https://doi.org/10.1016/ barrier discharges with different electrode configurations, Phys. Scr. 98 (8)
+j.apcatb.2015.10.013. (2023), https://doi.org/10.1088/1402-4896/ace2fe.
+[56] Y. Wang, M. Craven, X. Yu, J. Ding, P. Bryant, J. Huang, X. Tu, Plasma-enhanced [80] R.R. Smith, D.R. Killelea, D.F. DelSesto, A.L. Utz, Preference for vibrational over
+catalytic synthesis of ammonia over a Ni/Al2O3 catalyst at near-room translational energy in a gas-surface reaction (https://doi.org/DOI), Science 304
+temperature: insights into the importance of the catalyst surface on the reaction (5673) (2004) 992–995, https://doi.org/10.1126/science.1096309.
+mechanism, ACS Catal. 9 (12) (2019) 10780–10793, https://doi.org/10.1021/ [81] R.X. Li, Q. Tang, S. Yin, T. Sato, Plasma catalysis for CO2 decomposition by using
+acscatal.9b02538. different dielectric materials, Fuel Process. Technol. 87 (7) (2006) 617–622,
+[57] S.Y. Liu, D.H. Mei, M.A. Nahil, S. Gadkari, S. Gu, P.T. Williams, X. Tu, Hybrid https://doi.org/10.1016/j.fuproc.2006.01.007.
+plasma-catalytic steam reforming of toluene as a biomass tar model compound [82] R. Li, Q. Tang, S. Yin, T. Sato, Investigation of dielectric barrier discharge
+over Ni/Al2O3 catalysts, Fuel Process. Technol. 166 (2017) 269–275, https://doi. dependence on permittivity of barrier materials, Appl. Phys. Lett. 90 (13) (2007),
+org/10.1016/j.fuproc.2017.06.001. https://doi.org/10.1063/1.2716848.
+15
+
+--- Page 16 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+[83] D. Mei, Y.-L. He, S. Liu, J. Yan, X. Tu, Optimization of CO2 conversion in a and DFT validations, Nanomaterials 9 (11) (2019), https://doi.org/10.3390/
+cylindrical dielectric barrier discharge reactor using design of experiments, nano9111595.
+Plasma Process Polym. 13 (5) (2016) 544–556, https://doi.org/10.1002/ [108] S. Zhu, A. Zhou, F. Yu, B. Dai, C. Ma, Enhanced CO2 decomposition via metallic
+ppap.201500159. foamed electrode packed in self-cooling DBD plasma device, Plasma Sci. Technol.
+[84] Y. Uytdenhouwen, K.M. Bal, I. Michielsen, E.C. Neyts, V. Meynen, P. Cool, 21 (8) (2019), https://doi.org/10.1088/2058-6272/ab15e5.
+A. Bogaerts, How process parameters and packing materials tune chemical [109] H. Taghvaei, E. Pirzadeh, M. Jahanbakhsh, O. Khalifeh, M.R. Rahimpour,
+equilibrium and kinetics in plasma-based CO2 conversion, Chem. Eng. J. 372 Polyurethane foam: A novel support for metal oxide packing used in the non-
+(2019) 1253–1264, https://doi.org/10.1016/j.cej.2019.05.008. thermal plasma decomposition of CO2, J. Co2 Util. 44 (2021), https://doi.org/
+[85] A. Zhou, D. Chen, C. Ma, F. Yu, B. Dai, DBD plasma-ZrO2 catalytic decomposition 10.1016/j.jcou.2020.101398.
+of CO2 at low temperatures, Catalysts 8 (7) (2018), https://doi.org/10.3390/ [110] P. Kaliyappan, A. Paulus, J. D’Haen, P. Samyn, Y. Uytdenhouwen,
+catal8070256. N. Hafezkhiabani, A. Bogaerts, V. Meynen, K. Elen, A. Hardy, M.K. Van Bael,
+[86] D.H. Mei, Y.L. He, S.Y. Liu, J. Yan, X. Tu, Optimization of CO2 conversion in a Probing the impact of material properties of core-shell SiO2@TiO2 spheres on the
+cylindrical dielectric barrier discharge reactor using design of experiments, plasma-catalytic CO2 dissociation using a packed bed DBD plasma reactor, J. Co2
+Plasma Process. Polym. 13 (5) (2016) 544–556, https://doi.org/10.1002/ Util. 46 (2021), https://doi.org/10.1016/j.jcou.2021.101468.
+ppap.201500159. [111] N. Lu, N. Liu, C. Zhang, Y. Su, K. Shang, N. Jiang, J. Li, Y. Wu, CO2 conversion
+[87] Y. Gao, R. Zhou, B. Chen, L. Xiao, X. Zhao, J. Sun, R. Zhou, J. Zhang, Z. Liu, promoted by potassium intercalated g-C3N4 catalyst in DBD plasma system,
+Plasma catalysis-driven decomposition of CO2: optimizing energy distribution Chem. Eng. J. 417 (2021), https://doi.org/10.1016/j.cej.2021.129283.
+with NiCo-CuO catalyst, ACS Sustain. Chem. Eng. 12 (29) (2024) 10993–11005, [112] W. Ding, M. Xia, C. Shen, Y. Wang, Z. Zhang, X. Tu, C.-j Liu, Enhanced CO2
+https://doi.org/10.1021/acssuschemeng.4c03555. conversion by frosted dielectric surface with ZrO2 coating in a dielectric barrier
+[88] V. Rosa, F. Cameli, G.D. Stefanidis, K.M. Van Geem, Integrating materials in non- discharge reactor, J. Co2 Util. 61 (2022), https://doi.org/10.1016/j.
+thermal plasma reactors: challenges and opportunities, Acc. Mater. Res. (2024), jcou.2022.102045.
+https://doi.org/10.1021/accountsmr.4c00041. [113] M. Xia, W. Ding, C. Shen, Z. Zhang, C.-j Liu, CeO2-enhanced CO2 decomposition
+[89] A. Ozkan, T. Dufour, T. Silva, N. Britun, R. Snyders, A. Bogaerts, F. Reniers, The via frosted dielectric barrier discharge plasma, Ind. Eng. Chem. Res. 61 (29)
+influence of power and frequency on the filamentary behavior of a flowing (2022) 10455–10460, https://doi.org/10.1021/acs.iecr.2c00201.
+DBD—application to the splitting of CO2, Plasma Sources Sci. Technol. 25 (2) [114] G.J.M. Hagelaar, L.C. Pitchford, Solving the Boltzmann equation to obtain
+(2016), https://doi.org/10.1088/0963-0252/25/2/025013. electron transport coefficients and rate coefficients for fluid models, Plasma
+[90] G. Niu, Y. Qin, W. Li, Y. Duan, Investigation of CO2 splitting process under Sources Sci. Technol. 14 (4) (2005) 722–733, https://doi.org/10.1088/0963-
+atmospheric pressure using multi-electrode cylindrical DBD plasma reactor, 0252/14/4/011.
+Plasma Chem. Plasma Process. 39 (4) (2019) 809–824, https://doi.org/10.1007/ [115] D. Ray, P. Chawdhury, K.V.S.S. Bhargavi, S. Thatikonda, N. Lingaiah,
+s11090-019-09955-y. C. Subrahmanyam, Ni and Cu oxide supported γ-Al2O3 packed DBD plasma
+[91] R. Aerts, W. Somers, A. Bogaerts, Carbon dioxide splitting in a dielectric barrier reactor for CO2 activation, J. Co2 Util. 44 (2021), https://doi.org/10.1016/j.
+discharge plasma: a combined experimental and computational study, jcou.2020.101400.
+Chemsuschem 8 (4) (2015) 702–716, https://doi.org/10.1002/cssc.201402818. [116] K. Zhang, A.P. Harvey, CO2 decomposition to CO in the presence of up to 50% O2
+[92] M. Ramakers, I. Michielsen, R. Aerts, V. Meynen, A. Bogaerts, Effect of argon or using a non-thermal plasma at atmospheric temperature and pressure, Chem. Eng.
+helium on the CO2 conversion in a dielectric barrier discharge, Plasma Process J. 405 (2021), https://doi.org/10.1016/j.cej.2020.126625.
+Polym. 12 (8) (2015) 755–763, https://doi.org/10.1002/ppap.201400213. [117] Q. Yu, M. Kong, T. Liu, J. Fei, X. Zheng, Characteristics of the decomposition of
+[93] D. Ray, R. Saha, S. Ch, DBD plasma assisted CO2 decomposition: influence of CO2 in a dielectric packed-bed plasma reactor, Plasma Chem. Plasma Process. 32
+diluent gases, Catalysts 7 (9) (2017), https://doi.org/10.3390/catal7090244. (1) (2011) 153–163, https://doi.org/10.1007/s11090-011-9335-y.
+[94] J.O. Pou, E. Estopan˜´an, J. Fernandez-Garcia, R. Gonzalez-Olmos, Sustainability [118] Z.H.Xiaofei Duan, Yanping Li, Baowei Wang, Effect of dielectric packing materials
+assessment of the utilization of CO2 in a dielectric barrier discharge reactor on the decomposition of carbon dioxide using DBD, AIChE J. (2014), https://doi.
+powered by photovoltaic energy, Processes 10 (9) (2022), https://doi.org/ org/10.1002/aic.14682.
+10.3390/pr10091851. [119] O. Golubev, A. Maximov, Hybrid plasma-catalytic CO2 dissociation over basic
+[95] H. Hatami, M. Khani, S.A. Razavi Rad, B. Shokri, CO2 conversion in a dielectric metal oxides combined with CeO2, Processes 11 (5) (2023), https://doi.org/
+barrier discharge plasma by argon dilution over MgO/HKUST-1 catalyst using 10.3390/pr11051553.
+response surface methodology, Heliyon 10 (4) (2024), https://doi.org/10.1016/j. [120] M. Umamaheswara Rao, K. Bhargavi, G. Madras, C. Subrahmanyam, Basic metal
+heliyon.2024.e26280. oxide integrated DBD packed bed reactor for the decomposition of CO2, Chem.
+[96] P. Navascu´es, J. Cotrino, A.R. Gonz´alez-Elipe, A. Go´mez-Ramírez, Plasma assisted Eng. J. 468 (2023), https://doi.org/10.1016/j.cej.2023.143671.
+CO2 dissociation in pure and gas mixture streams with a ferroelectric packed-bed [121] B. Ashford, Y. Wang, C.-K. Poh, L. Chen, X. Tu, Plasma-catalytic conversion of
+reactor in ambient conditions, Chem. Eng. J. 430 (2022), https://doi.org/ CO2 to CO over binary metal oxide catalysts at low temperatures, Appl. Catal. B
+10.1016/j.cej.2021.133066. Environ. 276 (2020), https://doi.org/10.1016/j.apcatb.2020.119110.
+[97] S. Paulussen, B. Verheyde, X. Tu, C. De Bie, T. Martens, D. Petrovic, A. Bogaerts, [122] L. Wang, X. Du, Y. Yi, H. Wang, M. Gul, Y. Zhu, X. Tu, Plasma-enhanced direct
+B. Sels, Conversion of carbon dioxide to value-added chemicals in atmospheric conversion of CO2 to CO over oxygen-deficient Mo-doped CeO2, Chem. Commun.
+pressure dielectric barrier discharges, Plasma Sources Sci. Technol. 19 (3) (2010), 56 (94) (2020) 14801–14804, https://doi.org/10.1039/d0cc06514e.
+https://doi.org/10.1088/0963-0252/19/3/034015. [123] J. Niu, C. Zhang, H. Liu, Y. Jin, R. Zhang, Enhanced performance of oxygen
+[98] R.J. Leiweke, B.N. Ganguly, Effects of pulsed-excitation applied voltage rise time vacancies on CO2 adsorption and activation over different phases of ZrO2, Front.
+on argon metastable production efficiency in a high pressure dielectric barrier Energy (2023), https://doi.org/10.1007/s11708-023-0867-7.
+discharge, Appl. Phys. Lett. 90 (24) (2007), https://doi.org/10.1063/1.2748324. [124] G. Zhuang, Y. Chen, Z. Zhuang, Y. Yu, J. Yu, Oxygen vacancies in metal oxides:
+[99] K.Y.M.S. Moss, R.W.K. Allen, F. Pontiga, An investigation of CO2 splitting using recent progress towards advanced catalyst design, Sci. China Mater. 63 (11)
+nanosecond pulsed corona discharge: effect of argon addition on CO2 conversion (2020) 2089–2118, https://doi.org/10.1007/s40843-020-1305-6.
+and energy efficiency, Plasma Sources Sci. T 26 (3) (2017), https://doi.org/ [125] W. Jiang, H. Loh, B.Q.L. Low, H. Zhu, J. Low, J.Z.X. Heng, K.Y. Tang, Z. Li, X.
+10.1088/1361-6595/aa5b1d. J. Loh, E. Ye, Y. Xiong, Role of oxygen vacancy in metal oxides for photocatalytic
+[100] X. Tu, H.J. Gallon, J.C. Whitehead, Dynamic behavior of an atmospheric argon CO2 reduction, Appl. Catal. B Environ. 321 (2023), https://doi.org/10.1016/j.
+gliding Arc plasma, IEEE T Plasma Sci. 39 (11) (2011) 2900–2901, https://doi. apcatb.2022.122079.
+org/10.1109/TPS.2011.2150247. [126] H. Lai, X. Zeng, T. Song, S. Yin, B. Long, A. Ali, G.J. Deng, Fast synthesis of porous
+[101] S.-Z. Li, J.-P. Lim, J.G. Kang, H.S. Uhm, Comparison of atmospheric-pressure iron doped CeO2 with oxygen vacancy for effective CO2 photoreduction,
+helium and argon plasmas generated by capacitively coupled radio-frequency J. Colloid Interface Sci. 608 (Pt 2) () (2022) 1792–1801, https://doi.org/
+discharge, Phys. Plasmas 13 (9) (2006), https://doi.org/10.1063/1.2355428. 10.1016/j.jcis.2021.10.064.
+[102] S. Gadkari, S. Gu, Influence of catalyst packing configuration on the discharge [127] D. Mei, X. Zhu, C. Wu, B. Ashford, P.T. Williams, X. Tu, Plasma-photocatalytic
+characteristics of dielectric barrier discharge reactors: a numerical investigation, conversion of CO2 at low temperatures: understanding the synergistic effect of
+Phys. Plasmas 25 (6) (2018), https://doi.org/10.1063/1.5030508. plasma-catalysis, Appl. Catal. B: Environ. 182 (2016) 525–532, https://doi.org/
+[103] M. Zhu, S. Hu, F. Wu, H. Ma, S. Xie, C. Zhang, CO2 dissociation in a packed bed 10.1016/j.apcatb.2015.09.052.
+DBD reactor: effect of streamer discharge, J. Phys. D Appl. Phys. 55 (22) (2022), [128] N. Lu, D. Sun, C. Zhang, N. Jiang, K. Shang, X. Bao, J. Li, Y. Wu, CO2 conversion
+https://doi.org/10.1088/1361-6463/ac55c1. in non-thermal plasma and plasma/g-C3N4 catalyst hybrid processes, J. Phys. D
+[104] Y. Uytdenhouwen, S. Van Alphen, I. Michielsen, V. Meynen, P. Cool, A. Bogaerts, Appl. Phys. 51 (9) (2018), https://doi.org/10.1088/1361-6463/aaa919.
+A packed-bed DBD micro plasma reactor for CO2 dissociation: does size matter? [129] D. Ray, P. Chawdhury, C. Subrahmanyam, A facile method to decompose CO2
+Chem. Eng. J. 348 (2018) 557–568, https://doi.org/10.1016/j.cej.2018.04.210. using a g-C3N4-assisted DBD plasma reactor, Environ. Res. 183 (2020) 109286,
+[105] I. Michielsen, Y. Uytdenhouwen, J. Pype, B. Michielsen, J. Mertens, F. Reniers, https://doi.org/10.1016/j.envres.2020.109286.
+V. Meynen, A. Bogaerts, CO2 dissociation in a packed bed DBD reactor: first steps [130] X. Zhao, J. Li, X. Kong, C. Li, B. Lin, F. Dong, G. Yang, G. Shao, C. Xue, Carbon
+towards a better understanding of plasma catalysis, Chem. Eng. J. 326 (2017) dots mediated in situ confined growth of Bi clusters on g-C3N4 nanomeshes for
+477–488, https://doi.org/10.1016/j.cej.2017.05.177. boosting plasma-assisted photoreduction of CO2, Small 18 (46) (2022) e2204154,
+[106] S. Mahammadunnisa, E.L. Reddy, D. Ray, C. Subrahmanyam, J.C. Whitehead, https://doi.org/10.1002/smll.202204154.
+CO2 reduction to syngas and carbon nanofibres by plasma-assisted in situ [131] J. Zhao, Z. Miao, Y. Zhang, G. Wen, L. Liu, X. Wang, X. Cao, B. Wang, Oxygen
+decomposition of water, Int J. Greenh. Gas. Control 16 (2013) 361–363, https:// vacancy-rich hierarchical BiOBr hollow microspheres with dramatic CO2
+doi.org/10.1016/j.ijggc.2013.04.008. photoreduction activity, J. Colloid Interface Sci. 593 (2021) 231–243, https://
+[107] J. Li, X. Zhai, C. Ma, S. Zhu, F. Yu, B. Dai, G. Ge, D. Yang, DBD plasma combined doi.org/10.1016/j.jcis.2021.02.117.
+with different foam metal electrodes for CO2 decomposition: experimental results
+16
+
+--- Page 17 ---
+B. Zhang et al. J o u r n a l o f E n v i r o n m e n t a l C h e m i c a l E n g i n e e r i n g 12 (2024) 114692
+[132] L.F. Spencer, A.D. Gallimore, Efficiency of CO2 dissociation in a radio-frequency by dielectric barrier discharge plasma and the CsPbBr3@TiO2 photocatalyst,
+discharge, Plasma Chem. Plasma Process. 31 (1) (2010) 79–89, https://doi.org/ J. Phys. Chem. Lett. 13 (10) (2022) 2418–2427, https://doi.org/10.1021/acs.
+10.1007/s11090-010-9273-0. jpclett.2c00253.
+[133] B. Wang, X. Li, X. Wang, B. Zhang, Effect of filling materials on CO2 conversion [142] G. Chen, V. Georgieva, T. Godfroid, R. Snyders, M.-P. Delplancke-Ogletree,
+with a dielectric barrier discharge reactor, J. Environ. Chem. Eng. 9 (6) (2021), Plasma assisted catalytic decomposition of CO2, Appl. Catal. B Environ. 190
+https://doi.org/10.1016/j.jece.2021.106370. (2016) 115–124, https://doi.org/10.1016/j.apcatb.2016.03.009.
+[134] K. VanLaer, A. Bogaerts, Improving the conversion and energy efficiency of [143] G. Chen, T. Godfroid, N. Britun, V. Georgieva, M.-P. Delplancke-Ogletree,
+carbon dioxide splitting in a zirconia-packed dielectric barrier discharge reactor, R. Snyders, Plasma-catalytic conversion of CO2 and CO2/H2O in a surface-wave
+Energy Technol. Ger. 3 (10) (2015) 1038–1044, https://doi.org/10.1002/ sustained microwave discharge, Appl. Catal. B Environ. 214 (2017) 114–125,
+ente.201500127. https://doi.org/10.1016/j.apcatb.2017.05.032.
+[135] A. Li, Y. Pei, X. Tao, Z. Wang, Effects of discharge parameters on carbon dioxide [144] A. Bogaerts, T. Koza´k, K. van Laer, R. Snoeckx, Plasma-based conversion of CO2:
+conversion in TiO2 packed dielectric barrier discharge at atmospheric pressure, current status and future challenges, Faraday Discuss. 183 (2015) 217–232,
+SN Appl. Sci. 1 (8) (2019), https://doi.org/10.1007/s42452-019-0847-z. https://doi.org/10.1039/c5fd00053j.
+[136] D. Ray, C. Subrahmanyam, CO2 decomposition in a packed DBD plasma reactor: [145] M. Bahri, F. Haghighat, Plasma-based indoor air cleaning technologies: the state
+influence of packing materials, RSC Adv. 6 (45) (2016) 39492–39499, https:// of the art-review, Clean. Soil Air Water 42 (12) (2014) 1667–1680, https://doi.
+doi.org/10.1039/c5ra27085e. org/10.1002/clen.201300296.
+[137] H. Ji, L. Lin, K. Chang, Plasma-assisted CO2 decomposition catalyzed by CeO2 of [146] Z. Bo, S. Yang, J. Kong, J. Zhu, Y. Wang, H. Yang, X. Li, J. Yan, K. Cen, X. Tu,
+various morphologies, J. Co2 Util. 68 (2023), https://doi.org/10.1016/j. Solar-Enhanced plasma-catalytic oxidation of toluene over a bifunctional
+jcou.2022.102351. graphene fin foam decorated with nanofin-like MnO2, ACS Catal. 10 (7) (2020)
+[138] M.U. Rao, D. Vidyasagar, C. Ghanty, M.Z. Iqbal, K. Bhargavi, P. Ghosal, 4420–4432, https://doi.org/10.1021/acscatal.9b04844.
+G. Madras, C. Subrahmanyam, Nonthermal plasma-assisted enhanced CO2 [147] R. Snoeckx, Y.X. Zeng, X. Tu, A. Bogaerts, Plasma-based dry reforming: improving
+conversion over NiOx/γ-Al2O3 catalyst, Ind. Eng. Chem. Res. 63 (21) (2024) the conversion and energy efficiency in a dielectric barrier discharge, RSC Adv. 5
+9336–9346, https://doi.org/10.1021/acs.iecr.4c00489. (38) (2015) 29799–29808, https://doi.org/10.1039/c5ra01100k.
+[139] J. Chi, X. Wu, J. Tao, X. Min, Z. Li, S. Zhao, DBD-coupled highly dispersed Ni/ [148] R. Aerts, T. Martens, A. Bogaerts, Influence of vibrational states on CO2 splitting
+SiO2 materials for CO2 reduction performance and mechanism study, J. Energy by dielectric barrier discharges, J. Phys. Chem. C 116 (44) (2012) 23257–23273,
+Inst. 113 (2024), https://doi.org/10.1016/j.joei.2024.101552. https://doi.org/10.1021/jp307525t.
+[140] K. Zhang, G. Zhang, X. Liu, A.N. Phan, K. Luo, A Study on CO2 decomposition to [149] A. Alvarez, M. Borges, J.J. Corral-Perez, J.G. Olcina, L. Hu, D. Cornu, R. Huang,
+CO and O2 by the combination of catalysis and dielectric-barrier discharges at D. Stoian, A. Urakawa, CO2 activation over catalytic surfaces, Chemphyschem 18
+low temperatures and ambient pressure, Ind. Eng. Chem. Res. 56 (12) (2017) (22) (2017) 3135–3141, https://doi.org/10.1002/cphc.201700782.
+3204–3216, https://doi.org/10.1021/acs.iecr.6b04570. [150] I. Nakamura, Role of oxygen vacancy in the plasma-treated TiO2 photocatalyst
+[141] Q. Huang, Z. Liang, F. Qi, N. Zhang, J. Yang, J. Liu, C. Tian, C. Fu, X. Tang, D. Wu, with visible light activity for NO removal, Mol. Catal. A Chem. 161 (2000)
+J. Wang, X. Wang, W. Chen, Carbon dioxide conversion synergistically activated 205–212.
+17

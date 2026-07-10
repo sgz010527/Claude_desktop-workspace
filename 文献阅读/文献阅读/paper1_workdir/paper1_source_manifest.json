@@ -1,0 +1,672 @@
+{
+  "status": "ok",
+  "script": "extract_source_text.py",
+  "schema_version": 1,
+  "paper_id": "doi:10.1016/j.apcatb.2023.123656",
+  "title": "Cu-supported nano-ZrZnOx as a highly active inverse catalyst for low temperature methanol synthesis from CO2 hydrogenation",
+  "source_kind": "pdf_text",
+  "raw_sections_path": "D:\\.cloude code\\文献阅读\\paper1_workdir\\paper1_raw_sections.jsonl",
+  "full_text_md_path": "D:\\.cloude code\\文献阅读\\paper1_workdir\\paper1_full_text.md",
+  "pdf": {
+    "path": "D:\\.cloude code\\文献阅读\\Cu-supported nano-ZrZnOx as a highly active inverse catalyst for low temperature methanol synthesis from CO2 hydrogenation.pdf",
+    "total_pages": 12,
+    "text_pages_extracted": 12,
+    "text_max_pages": null,
+    "text_truncated": false
+  },
+  "coverage": {
+    "total_pages": 12,
+    "text_max_pages": null,
+    "text_pages_extracted": 12,
+    "text_pages_scanned": 12,
+    "text_truncated": false,
+    "truncated_due_to_page_limit": false,
+    "appendix_detected": true,
+    "appendix_start_page": 11,
+    "references_start_page": null
+  },
+  "sections": [
+    {
+      "section_id": "sec:preamble",
+      "kind": "preamble",
+      "title": "preamble",
+      "page_start": 1,
+      "page_end": 1,
+      "char_count": 2599,
+      "text_hash_sha256": "946020e1b6f4abaa0ff27c22212ba365826aa98dfa242c61a1abf3c9fbf80d0f"
+    },
+    {
+      "section_id": "sec:introduction",
+      "kind": "introduction",
+      "title": "1. Introduction",
+      "page_start": 1,
+      "page_end": 2,
+      "char_count": 5798,
+      "text_hash_sha256": "f2627e7cb0538d08fa48eaeea7fe35299ad06a09c88fc56acab859f3701790a0"
+    },
+    {
+      "section_id": "sec:materials",
+      "kind": "method",
+      "title": "2.1.1. Materials",
+      "page_start": 2,
+      "page_end": 10,
+      "char_count": 31086,
+      "text_hash_sha256": "fc7e4febdd214f91cab60a5cd9a94a72ad5622db3c5c5e9e08206636b347b864"
+    },
+    {
+      "section_id": "sec:conclusions",
+      "kind": "conclusion",
+      "title": "4. Conclusions",
+      "page_start": 10,
+      "page_end": 10,
+      "char_count": 2329,
+      "text_hash_sha256": "c31901ac7c98f05be2904bd85edc06dd7f46409d38773f8999e75b707c2c9fd8"
+    },
+    {
+      "section_id": "sec:acknowledgements",
+      "kind": "acknowledgments",
+      "title": "Acknowledgements",
+      "page_start": 10,
+      "page_end": 11,
+      "char_count": 928,
+      "text_hash_sha256": "09ee1a1a06f78151d9f874705d4e1e7bd8536c489fc5922ab55acaef5812f0e4"
+    },
+    {
+      "section_id": "sec:appendix-a-supporting-information",
+      "kind": "appendix",
+      "title": "Appendix A. Supporting information",
+      "page_start": 11,
+      "page_end": 11,
+      "char_count": 119,
+      "text_hash_sha256": "e73d8353158045a11ff23df8086b5d1ce6e46e962f0b299b62024c0c48a2d678"
+    },
+    {
+      "section_id": "sec:references",
+      "kind": "references",
+      "title": "References",
+      "page_start": 11,
+      "page_end": 12,
+      "char_count": 13041,
+      "text_hash_sha256": "ca9cd04216a0f957536054c0360456130cb34347ac2794e786993cd386820478"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "char_count": 4652,
+      "section_ids": [
+        "sec:preamble",
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 2,
+      "char_count": 7832,
+      "section_ids": [
+        "sec:introduction",
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 3,
+      "char_count": 1586,
+      "section_ids": [
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 4,
+      "char_count": 7559,
+      "section_ids": [
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 5,
+      "char_count": 1607,
+      "section_ids": [
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 6,
+      "char_count": 4071,
+      "section_ids": [
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 7,
+      "char_count": 3173,
+      "section_ids": [
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 8,
+      "char_count": 4721,
+      "section_ids": [
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 9,
+      "char_count": 2352,
+      "section_ids": [
+        "sec:materials"
+      ]
+    },
+    {
+      "page": 10,
+      "char_count": 5226,
+      "section_ids": [
+        "sec:materials",
+        "sec:conclusions",
+        "sec:acknowledgements"
+      ]
+    },
+    {
+      "page": 11,
+      "char_count": 11263,
+      "section_ids": [
+        "sec:acknowledgements",
+        "sec:appendix-a-supporting-information",
+        "sec:references"
+      ]
+    },
+    {
+      "page": 12,
+      "char_count": 2011,
+      "section_ids": [
+        "sec:references"
+      ]
+    }
+  ],
+  "captions": {
+    "figures": [
+      {
+        "id": "Fig 1",
+        "caption": "Catalytic performance in the synthesis of methanol from CO2 hydrogenation over inverse catalysts. (a) Schematic illustration of the preparation of inverse",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "sec:materials"
+      },
+      {
+        "id": "Fig 2",
+        "caption": "The comparison of methanol production activity of ZrZnOx/Cu inverse catalyst with Cu-based reference catalysts. (a) comparison of CO2 hydrogenation",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "section_id": "sec:materials"
+      },
+      {
+        "id": "Fig 3",
+        "caption": "Electron microscopy characterization of spent ZrZnOx/Cu inverse catalyst. (a) STEM-HAADF imaging and corresponding EELS elemental mappings of Cu, Zr",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "section_id": "sec:materials"
+      },
+      {
+        "id": "Fig 4",
+        "caption": "The XPS profiles of (a) Zr 3d region, (b) the variation of binding energy of Zr 3d as a function of time on different streams during AP-XPS measurement and (c)",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:materials"
+      },
+      {
+        "id": "Fig 5",
+        "caption": "STY of methanol over varied Cu-based inverse catalysts in CO2 hydro­",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:materials"
+      },
+      {
+        "id": "Fig 6",
+        "caption": "Study of CO2 adsorption site and ability to activate CO2 of different catalysts. (a-b) The CO2-TPD profiles in varied Cu-base catalysts; (c) the amount of weak",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "section_id": "sec:materials"
+      },
+      {
+        "id": "Fig 7",
+        "caption": "Surface intermediates investigation by in situ DRIFTs characterization. (a-d) DRIFTs results of the ZrZnOx/Cu inverse catalyst and contrasted Cu/ZnO/ZrO2",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "section_id": "sec:materials"
+      },
+      {
+        "id": "Fig 8",
+        "caption": "Apparent activation energy measurements of ZrZnOx/Cu, Cu/ZnO/Al2O3, ZrO2/Cu, and ZnO/Cu catalysts. (a) methanol-based Ea; and (b) CO-based Ea.",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "section_id": "sec:materials"
+      }
+    ],
+    "tables": []
+  },
+  "math_index": [
+    {
+      "text": "The ZrMOx/Cu inverse catalysts (M=Zn, In, Ga, Ce, Mn, La, and",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "molCu%>50) were synthesized by two-step oxalate-mediated precipi­",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "The conventional Cu/ZnO/ZrO2 catalysts (molCu%≤50) were syn­",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "ratio=30:20:50) catalyst as an example. First, 0.012 mol Zr(NO3)2⋅5",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "molar ratio=87:4:9) were also synthesized by the same procedures.",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "X′Pert PRO powder diffractometer using Cu Kα radiation (λ = 0.1541",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "SCu =",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "where Nav = the Avogadro constant, MCu = relative atomic mass",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "Dθ =",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "Daverage =",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "catalysts; (b) CO2 conversion and (c) CH3OH selectivity of ZrMOx/Cu inverse catalysts (M=Zn, In, Ga, Ce, Mn, La, Zr:M:Cu molar ratio is 9:4:87); (d) comparison of",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "product selectivity and STYmethanol for the ZrMOx/Cu (Zr:M:Cu=9:4:87) inverse catalysts at a WHSV of 48000 mL⋅gcat",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "−1⋅h−1 at 220 ◦C. (The Zr:Zn:Cu=30:20:50 is the optimized ratio of conventional",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "M). The ZrZnOx/Cu (9:4:87) and Cu/ZnO/ZrO2 (Zr:Zn:Cu=87:4:9) cat­",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "reactor. The ZrZnOx/Cu (9:4:87) and Cu/ZnO/ZrO2 (Zr:Zn:Cu=87:4:9)",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "(flow rate = 10 mL/min) and waiting for the signals to be stable. The H-",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "was used to analyze the signal of m/z = 2 (H2), 3 (HD), 4 (D2), 18 (H2O),",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "40 (Ar). All the signal is normalized by m/z = 40 to eliminate the var­",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "X(CO2)% =",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "S(CH3OH)% =",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "∑n(products)",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "S(CO)% =",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "∑n(products)",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "cat •h−1)=nin(CO2)•X(CO2)•S(CH3OH)•32•60",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "balance% =",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "∑n(products)",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "is a:b:c, M=Zn, In, Ga, Ce, Mn, La). Other reference binary ZnO/Cu and",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "Cu=9:4:87) inverse catalyst is further evaluated together with other",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "ZrMOx/Cu inverse catalysts (Zr:M:Cu=9:4:87) as shown in Fig. 1b-d.",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "Among all catalysts, the ZrZnOx/Cu (Zr:Zn:Cu=9:4:87) inverse catalyst",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "the ZrZnOx/Cu (Zr:Zn:Cu=9:4:87) inverse catalyst maintains a compa­",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "STYmethanol of ZrZnOx/Cu (Zr:Zn:Cu=9:4:87) inverse catalyst reaches",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "conversion=8.4%",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "selectivity=70%) at 220 ◦C, 1.7 and 1.9 times higher than ZrLaOx/Cu",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "(Zr:La:Cu=9:4:87) and ZrO2/Cu (Zr:Cu=9:91) catalysts (Fig. 1d). Some",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "conditions: CO2:H2:N2 = 24:72:4, WHSV=48000 mL⋅gcat",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "−1⋅h−1, P = 3.0 MPa); (b) the STYmethanol for the ZrZnOx/Cu and Cu/ZnO/Al2O3 commercial catalysts from 90",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "to 220 ◦C (Reaction conditions: CO2:H2:N2 = 24:72:4, WHSV=48000 mL⋅gcat",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "−1⋅h−1, P = 3.0 MPa); (c) CO2 conversion and methanol selectivity, and (d) STYmethanol of",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "ZrZnOx/Cu inverse catalyst. (Reaction conditions: CO2:H2:N2 =24:72:4, WHSV=48000 mL⋅gcat",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "−1⋅h−1, T = 220 ◦C, P = 3.0 MPa).",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "Cu is fully reduced to Cu (0) (K.E.=918.4 eV) after reduction [53,54],",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "largest amount of oxygen vacancies (g=2.003) [57,58], followed by",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "N2 = 24:72:4, P = 3.0 MPa, WHSV=144000 mL⋅gcat",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "conventional Cu/ZnO/ZrO2 (Cu:Zn:Zr=50:20:30) catalyst. The reverse",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "Therefore, the 13 mol% ZrZnOx/Cu (Zr:Zn:Cu=9:4:87) inverse catalyst",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "temperature CO2 hydrogenation on the ZrZnOx/Cu (Zr:Zn:Cu=9:4:87)",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "inverse catalyst (Fig. 7), with the Cu/ZnO/ZrO2 (Cu:Zn:Zr=9:4:87)",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "catalyst as a comparison. The ZrZnOx/Cu (Zr:Zn:Cu molar ratio =9:4:87)",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "conventional Cu/ZnO/ZrO2 (Cu:Zn:Zr=9:4:87) catalyst from 200 to",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "Cu=9:4:87) and Cu/ZnO/ZrO2 (Zr: Zn: Cu=87:4:9) are 135 ◦C and",
+      "section_id": "sec:materials",
+      "page_start": 2,
+      "page_end": 10
+    },
+    {
+      "text": "kgcat h−1 (Conv.CO2=8.4%, WHSV=48,000 mL/gcat/h) at",
+      "section_id": "sec:conclusions",
+      "page_start": 10,
+      "page_end": 10
+    },
+    {
+      "text": "MaZrOx (Ma = Cd, Ga) solid-solution catalysts for CO2 hydrogenation to methanol,",
+      "section_id": "sec:references",
+      "page_start": 11,
+      "page_end": 12
+    }
+  ],
+  "appendix_index": {
+    "appendix_detected": true,
+    "start_page": 11,
+    "sections": [
+      {
+        "title": "Appendix A. Supporting information",
+        "page": 11
+      },
+      {
+        "title": "D. Stacchiola, P. Liu, J. Hrbek, J.F. Sanz, J.A. Rodriguez, Highly active copper-ceria",
+        "page": 11
+      },
+      {
+        "title": "J. Gascon, F. Kapteijn, Challenges in the greener production of formates/formic",
+        "page": 11
+      },
+      {
+        "title": "J. Am. Chem. Soc. 138 (2016) 12440–12450.",
+        "page": 11
+      },
+      {
+        "title": "W. Wei, Y. Sun, Direct conversion of CO2 into liquid fuels with high selectivity over",
+        "page": 11
+      },
+      {
+        "title": "a bifunctional catalyst, Nat. Chem. 9 (2017) 1019–1024.",
+        "page": 11
+      },
+      {
+        "title": "J. Sehested, Quantifying the promotion of Cu catalysts by ZnO for methanol",
+        "page": 11
+      },
+      {
+        "title": "S. Zander, F. Girgsdies, P. Kurr, B.-L. Kniep, M. Tovar, R.W. Fischer, J.K. Nørskov,",
+        "page": 11
+      },
+      {
+        "title": "R. Schl¨ogl, The active site of methanol synthesis over Cu/ZnO/Al2O3 industrial",
+        "page": 11
+      },
+      {
+        "title": "F. Abild-Pedersen, F. Studt, J. Kibsgaard, S.F. Bent, J.K. Nørskov, T.F. Jaramillo, M.",
+        "page": 11
+      },
+      {
+        "title": "J. Yang, H. Ma, F. Qi, Y. Wang, Y. Zheng, M. Chen, R. Huang, S. Zhang, Z. Zhao,",
+        "page": 11
+      },
+      {
+        "title": "J. Mao, X. Meng, Q. Ji, G. Hou, X. Han, X. Bao, Y. Wang, D. Deng, Sulfur vacancy-",
+        "page": 11
+      },
+      {
+        "title": "A. Comas-Vives, C. Cop´eret, CO2-to-methanol hydrogenation on zirconia-supported",
+        "page": 11
+      },
+      {
+        "title": "C. Drouilly, D. Curulla-Ferr´e, J. P´erez-Ramírez, Indium oxide as a superior catalyst",
+        "page": 11
+      },
+      {
+        "title": "R. Huang, Y.-L. Lu, D. Gao, J.-F. Wu, Insights into bimetallic oxide synergy during",
+        "page": 11
+      },
+      {
+        "title": "J. Energy Chem. 71 (2022) 277–287.",
+        "page": 11
+      },
+      {
+        "title": "J. Catal. 379 (2019) 78–89.",
+        "page": 11
+      },
+      {
+        "title": "D. Senanayake, H.L. Xin, J.G. Chen, J.A. Rodriguez, Conversion of CO2 on a highly",
+        "page": 11
+      },
+      {
+        "title": "Y. Xu et al.",
+        "page": 11
+      },
+      {
+        "title": "J. Lin, S.D. Senanayake, D. Su, D. Ma, J.A. Rodriguez, In situ characterization of",
+        "page": 12
+      }
+    ],
+    "figure_captions": [],
+    "table_captions": []
+  },
+  "language_hint": "en",
+  "text_hash_sha256": "4c3ce7a706d131db497db3b901949536ddac885da7f65f8d47d784ff990c0602"
+}

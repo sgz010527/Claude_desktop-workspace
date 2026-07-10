@@ -1,0 +1,955 @@
+Source: [汇报]Boosting methanol production via plasma catalytic CO2 hydrogenation over a MnOx,ZrO2 catalyst
+Total pages: 11
+================================================================================
+
+--- Page 1 ---
+Catalysis
+Science &
+Technology
+PAPER
+via
+Boosting methanol production plasma
+catalytic CO hydrogenation over a MnO /ZrO 2 x 2
+Citethis:Catal.Sci.Technol.,2023,
+†
+catalyst
+13,2529
+Xuming Zhang, a Zhi Sun,aYun Shan,aHua Pan,bYuzhen Jin,aZuchao Zhu,a
+Liancheng Zhanga and Kai Li *a
+Hydrogenation of carbon dioxide (CO ) to methanol is considered as a potential approach to
+2
+simultaneouslymitigateglobalwarmingandenergycrisisissues.Asaneffectiveandeconomicoxide,MnOx
+iswidelyusedasapromoterincatalyticCO hydrogenation,butitisrarelydirectlyusedasacatalystinthis
+2
+reaction due to its poor activity. Herein, boosted methanol production over a MnOx/ZrO
+2
+catalyst was
+carried out via plasma-assisted catalytic CO hydrogenation at ambient temperature and pressure. A
+2
+space–time-yieldvalueofmethanolof4.5mg g −1h−1andasynergyfactorof87wereachievedwith
+MeOH cat
+a stable performance over fivecycles and 36 h. The in situ diffuse reflectance infrared Fourier transform
+spectroscopyandgas-phaseFTIRspectraresultsindicatethatthekeyintermediatesovertheMnOx/ZrO
+2
+Received25thNovember2022, catalyst shifted from (bi)carbonates species to HCOO and CH O species in the plasma-assisted process. 3
+Accepted9thMarch2023 Themethanolformationroutewasthusestablished.Thebeneficialeffectoftheplasmawasthegeneration
+of excited species (such as CO*, CO +, and H), which could be effectively hydrogenated to HCOO and
+DOI:10.1039/d2cy02015g 2 2
+then further to CH
+3
+O by the favorable catalytic effect of MnOx. This study proposed a new strategy for
+rsc.li/catalysis catalystdesignandmethanolsynthesisatambienttemperatureandpressure.
+Introduction pressure conditions (200–300 °C and 5–10 MPa),6 utilizing
+catalysts including Cu-based, noble metal-based (such as Pd,
+Globalcarbondioxide(CO )emissionof∼36billiontperyear Pt, Au, etc.), and oxide- (such as In O and Co O ) based
+2 x y 3 4
+is mainly responsible for global warming. Its reduction is an
+catalysts.7–11
+As an effective and economic oxide, MnO is
+x
+important strategy in converting waste to wealth and to widely used as a promoter with these catalysts in promoting
+mitigate its severe impact on the environment, thus it has CO hydrogenation; however, it has rarely been employed
+2
+attracted progressively more attention at the global scale. A directly as a catalyst.12,13 Though MnO as a promoter could
+x
+promising way to reduce CO emission is to utilize it as a enhance the activity and selectivity of the CO hydrogenation
+2 2
+resource for the production of value-added products, such as reaction, its methanol synthesis and CO conversion ability
+2
+liquidfuel,chemicals,andmaterials.1–4ConversionofCO to were found to be poor. For instance, Li et al.14 reported that
+2
+liquid fuel is considered as a potential approach to MnO nanoparticles aided in the reduction of CO to CO.
+x 2
+simultaneously mitigate global warming and energy crisis Although the interface between manganese oxide and cobalt
+issues. Methanol (CH OH) is a vital primary raw material for oxide could enhance methanol synthesis, the products
+3
+the chemical industry based on the “methanol economy” mainlyincludedCOandonlytracesofmethanolwereformed
+proposed by George Olah.5 Therefore, CO hydrogenation to when MnO was solely employed. Similar results were
+2 2
+methanolcouldworkasanimportantpathwaytosuccessfully reported in another related literature study,15 in which the
+achieveCO reduction. main products of CO and methane (CH ) were obtained. The
+2 4
+The conventional technology for CO hydrogenation selectivity of methanol could reach 22% for 20% MnO –
+2 x
+involvesheterogeneouscatalysis underhightemperature and Co O catalyst. However, further increases in the amount of
+3 4
+MnO suppressed the methanol selectivity and CO
+x 2
+aKeyLaboratoryofFluidTransmissionTechnologyofZhejiangProvince,Zhejiang conversion. For the pure MnO
+x
+catalyst, the methanol
+Sci-TechUniversity,Hangzhou310018,China.E-mail:likai6573@163.com selectivity and CO conversion were only 2% and 3%,
+2
+bZhejiangProvincialKeyLaboratoryofPollutionExposureandHealth respectively. Dalebout et al.16 also reported that the presence
+Intervention,CollegeofBiologicalandEnvironmentEngineering,ZhejiangShuren
+of MnO could even suppress methanol synthesis from CO .
+University,Hangzhou,310015,China x 2
+†Electronicsupplementaryinformation(ESI)available.SeeDOI:https://doi.org/ Moreover, no conversion could be observed over the MnO x /C
+10.1039/d2cy02015g catalystforbothCO 2 andCOhydrogenationreactionsevenat
+Thisjournalis©TheRoyalSocietyofChemistry2023 Catal.Sci.Technol.,2023,13,2529–2539 | 2529
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+View Journal | View Issue
+
+--- Page 2 ---
+Paper CatalysisScience&Technology
+260 °C and 4 MPa. Zhu et al.17 reported that MnO was likely In this study, plasma catalysis was employed to boost the
+the active phase for the CO hydrogenation reaction and the methanol synthesis from the CO hydrogenation reaction. A
+2
+main product was CH . However, a significantly low CO dielectric barrier discharge (DBD) plasma and MnO /ZrO
+4 x 2
+conversion of 3% was achieved even at 400 °C and 2.5 MPa. catalyst were used and their pronouncedly synergistic effect
+Owing to the poor activity of MnO in methanol formation, was achieved. A new reaction route of CO hydrogenation to
+x 2
+limited reports could be found in previous literature studies. methanol over a MnO /ZrO catalyst was established. The
+x 2
+Nonetheless, it is still interesting to improve the activity of reaction mechanism was investigated by in situ DRIFTS and
+MnO ,becauseofitsmeritsoflowcost,highabundance,and gaseous phase FTIR spectroscopy. Finally, a possible reaction
+x
+multivalencestates. mechanism for plasma catalytic CO hydrogenation to
+2
+Notably, non-thermal plasma is a promising alternative methanolwasproposed.
+technology for CO hydrogenation. It has a superhigh
+2
+electron temperature (1–10 eV) but a low gas temperature Experimental
+(close to room temperature). This guarantees the activation
+Experimentalsetupandgasanalysis
+of CO at ambient temperature and pressure. Moreover, it is
+2
+A coaxial DBD plasma was employed to conduct the CO
+speculated that further combination with a catalyst can aid 2
+hydrogenationreaction,asshowninFig.S1.†Astainless-steel
+in achieving a synergistic effect and a dramatic
+rod (Φ6.0 mm) was used as the high-voltage electrode and
+improvement in the reaction efficiency, and the intrinsic
+placed in the center of a quartz tube. The quartz tube with reaction over the catalyst can thus be modified and/or
+enhanced.18–21
+However, a comprehensive understanding of
+an inner diameter of 8.8 mm was used as the dielectric
+barrier. A stainless-steel mesh with a length of 50 mm was
+the reaction mechanism of plasma catalytic hydrogenation
+wrapped around the quartz tube as a grounded electrode.
+of CO is still lacking. In situ analysis technology has rarely
+2
+The catalyst(1.0 g)waspackedintothe plasmazone. Ahigh-
+been employed in this system, in particular, in the plasma
+frequency AC power supply (CTP-2000 K, Nanjing Suman)
+catalytic hydrogenation of CO to methanol. It has been
+2
+was employed to power the reactor. The discharge voltage
+suggested that plasma activated species, including excited
+and charges were measured using a digital oscilloscope
+CO , CO, H, and O radicals, induce a range of gas phase
+2
+and surface reactions for CO hydrogenation to methanol.22 (TDS2024C, Tektronix) equipped with two voltage probes
+2
+(TCP0030 and P6015A, Tektronix). Lissajous diagrams were
+Thus, the reaction route could be enhanced by the
+obtained to determine the discharge power and analyze the
+interaction between the plasma and catalyst. Owing to this
+dischargecharacteristics.
+synergistic effect, a methanol yield synergy factor (plasma
+High purity hydrogen and CO were employed as the feed
+catalysis/(plasma only + catalysis)) of 1.6 was reported. 2
+gas and their flow rates were controlled using mass flow Moreover, an enhanced conversion of CO hydrogenation to
+2
+CH on a Co/Al O catalyst was reported.23 The plasma controllers (MFCs, SEC-4400 M, Horiba-Stec). A gas
+4 2 3
+chromatography system (GC-2014, Shimadzu) equipped with
+activated species led to a dramatic improvement in the
+formation of CH and an optimal synergy factor of ∼3.6 was two flame ionization detectors (FIDs) and a thermal
+4
+conductivity detector (TCD) was employed for the online
+obtained. The plasma catalytic reaction showed a
+significantly lower activation energy (∼40 kJ mol −1) measurement of the products. One FID channel was
+compared with the thermal catalytic reaction (∼80 kJ mol −1). configured for gaseous hydrocarbons (C1 to C5), while the
+other FID was used for the determination of oxygenates (C1
+The diffuse reflectance infrared Fourier transform
+toC4).TheTCDwasusedforthedetectionofCO .Moreover,
+spectroscopy (DRIFTS) results indicated that CO activation x
+2
+to measure the total volume flowrate of the gaseous product,
+could be promoted with the assistance of the plasma
+activated H species. Kim et al.24 employed the in situ adisplacement-typegasflowmeter(DrycalDefiner220,Mesa
+labs)wasusedattheexitoftheDBDreactor.
+DRIFTS and X-ray absorption fine-structure analysis to
+The CO conversion and products selectivities are
+determine the reaction mechanism. The vibrationally excited 2
+calculatedasfollows:
+CO and H species were suggested to significantly enhance
+2
+the key reaction pathway of decomposition of the formate CO conversionð%Þ¼ CO 2 converted ×100 (E1)
+intermediate to produce CO on the Pd 2 Ga/SiO 2 catalyst, and 2 CO 2 input
+finally the thermodynamic equilibrium limitation was
+overcome. Wang et al.25 reported that plasma could promote CH OHselectivityð%Þ¼ CH 3 OHproduced ×100 (E2)
+3 CO converted
+the Mo-doped CeO catalyst to achieve CO decomposition 2
+2 2
+to CO at room temperature and a synergy factor of 3 was
+CH produced
+attained. Though the reaction enhancement and synergistic CH selectivityð%Þ¼ 4 ×100 (E3)
+4 CO converted
+effect of plasma catalysis for CO hydrogenation have been 2
+2
+extensively investigated, the design and establishment of a
+COproduced
+new reaction route has rarely been reported till date. In COselectivityð%Þ¼ ×100 (E4)
+CO converted
+2
+particular, an alternative route for methanol formation
+induced by plasma catalysis has not been reported yet. The space–time-yield of methanol (STY, mg /(g h)) can
+MeOH cat
+2530 | Catal.Sci.Technol.,2023,13,2529–2539 Thisjournalis©TheRoyalSocietyofChemistry2023
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 3 ---
+CatalysisScience&Technology Paper
+becalculatedasfollows: reaction, the CO conversion and product formation could
+2
+not be observed at the temperature of 300 °C. At higher
+CH OHproduced
+STY¼ 3 (E5) temperature (>350 °C), CO conversion was activated,
+2
+m cat however, the only product was CO, as shown in Fig. S4.† For
+plasma only, CO could be converted even at ambient
+2
+wherem denotestheweightofthepackedcatalyst.
+cat temperature and its conversion was 5%, the product was
+mainly CO with traces of CH (selectivity of 1%). After
+4
+Catalystpreparationandcharacterization
+coupling with ZrO , CO conversion increased to 6%,
+2 2
+The MnO /ZrO catalyst was prepared by the incipient nonetheless, the product distribution remained almost the
+x 2
+wetness impregnation method. The ZrO powder was same. In contrast, when the MnO /ZrO catalyst was
+2 x 2
+impregnated with an aqueous solution of Mn(NO ) at employed, CO conversion increased slightly to 6.2% and,
+33 2
+ambient temperature for 2 h, which was followed by drying more interestingly, the CH OH formation was boosted and
+3
+at 110 °C for 10 h and calcination at 500 °C for 4 h in air. its selectivity increased significantly from nearly 0 to 8.7%. A
+The nominal metal loading of Mn was fixed at 1 wt%, since space–time-yield (STY) value of 4.5 mg /(g h) was
+MeOH cat
+it had the optimal methanol selectivity, as shown in Fig. S2.† achieved. Noteworthily, no other oxygenates or liquid
+The catalyst was reduced by plasma (10 W) in hydrogen flow products could be found and the only liquid product was
+for30minbeforetheactivitytest. CH OH. Obviously, the CH OH could only be found in the
+3 3
+X-ray diffraction (XRD) patterns were obtained using an configuration of plasma with the MnO /ZrO catalyst in the
+x 2
+X-ray diffractometer (UItimaIV, Rigaku). H temperature- above-mentioned four tested configurations. The synergy
+2
+programmed reduction (TPR) was conducted using a factor (methanol selectivity of plasma catalysis/(plasma only
+PCA1200 apparatus equipped with a TCD. X-ray + catalysis)) was calculated. The temperature of 90 °C was
+photoelectron spectroscopy (XPS) measurements were selected for the catalysis conditions here according to the
+performedusingaphotoelectronspectrometer(ESCALab250). actual temperature of the plasma catalysis process (Fig. S5†).
+The catalyst elemental mapping was characterized with a FEI The catalysis part of the synergy factor could be defaulted to
+Tecnai G2 F20 high resolution transmission electron 0, since there was no CO conversion and CH OH formation
+2 3
+microscope. below 300 °C (Fig. S4†). Asuperhigh synergyfactor of 87 was
+achieved with the combination of plasma and MnO /ZrO .
+x 2
+InsituDRIFTSandgas-phaseFTIRspectroscopy This synergy factor is much higher than those reported
+previously, as presented in Table S2.† This indicates that A spectrometer (Jasco FT/IR-4700) was employed to record
+plasma and the MnO /ZrO catalyst could obtain an efficient
+the in situ DRIFTS and gas-phase FTIR spectra at room x 2
+synergistic effect, which could significantly boost the CH OH
+temperature. A DRIFTS cell was designed for the in situ 3
+synthesisprocess.
+measurement of plasma catalytic CO hydrogenation, as
+2
+shown in Fig. S3.† A DBD produced plasma was introduced The effect of H 2 /CO 2 molar ratio on CO 2 conversion, CH 3 -
+OH selectivity, and STY value at a discharge power of 5 W
+to the catalyst surface in the cell, and a corundum cover was
+andtotalflowrateof40mLmin
+−1wasinvestigated,asshown
+placed around the catalyst to prevent arc formation. For the
+in Fig. 1b. With the increase in the H /CO molar ratio from
+gas-phase FTIR spectra measurement, a thermal/plasma 2 2
+1 to 4, the CO conversion and CH OH selectivity elevated
+catalysis reactor was employed and its exhaust gas was 2 3
+from 4.7% and 3.3% to 7.4% and 9.3%, respectively. The
+introduced into the FTIR spectrometer. Both the in situ
+maximum STY value of 4.5 mg /(g h) was obtained at
+DRIFTS and gas-phase FTIR spectra were recorded with a MeOH cat
+resolution of 4 cm
+−1
+and 32 scans. The samples were pre-
+the H
+2
+/CO
+2
+molar ratio of 3. Moreover, the CH
+4
+selectivity
+also increased slightly with the H /CO molar ratio and it
+reducedbyplasmapriortothetest. 2 2
+reached 4% at H /CO = 4 (Fig. S6†). The increased H /CO
+2 2 2 2
+Results and discussion molar ratio was responsible for the improvement of CO
+2
+conversion, and CH OH and CH selectivities. This could be
+3 4
+PlasmacatalyticCO hydrogenationtomethanol
+2 attributed to the fact that the reversible reaction (3H + CO
+2 2
+The plasma catalytic CO hydrogenation to methanol was → CH OH + H O) equilibrium gradually shifted to the right
+2 3 2
+conducted at a discharge power of 5 W, with a H /CO molar direction with an increase in the H /CO molar ratio.
+2 2 2 2
+ratio of 3/1 and a total gas flow rate of 40 mL min
+−1.
+However,ontheotherhand,thedroppingCO concentration
+2
+Comparative analysis of the thermal catalysis at 300 °C, with induced the decrease of the STY value at a high H /CO
+2 2
+plasmaonlyandwithplasmacatalysisreactionconfiguration molarratioof4.
+was carried out and is illustrated in Fig. 1a. The three The effect of the total flow rate on CO conversion, CH -
+2 3
+reaction routes including thermal catalysis with MnO /ZrO OH selectivity, and STY value at a discharge power of 5 W
+x 2
+catalyst,plasmaonly,andplasmacatalysiswithZrO showed and H /CO molar ratio of 4 was investigated, as shown in
+2 2 2
+a similar product distribution, while the plasma catalysis Fig. 1c. The highest CO conversion of 11%, CH OH
+2 3
+configuration with MnO /ZrO catalyst exhibited a totally selectivity of 10%, and STY of 5.4 mg /(g h) were
+x 2 MeOH cat
+different distribution. For the conventional thermal catalysis obtainedatatotalflowrateof30mLmin
+−1.Withthefurther
+Thisjournalis©TheRoyalSocietyofChemistry2023 Catal.Sci.Technol.,2023,13,2529–2539 | 2531
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 4 ---
+Paper CatalysisScience&Technology
+Fig.1 (a)Comparisonofthethermalcatalysis,plasmaonly,andplasmacatalysisreactionroutesforCO hydrogenationtomethanol;theeffects
+2
+of(b)H /CO molarratioand(c)totalflowrateontheCO conversion,methanolselectivity,andSTYvalueofmethanol;and(d)variationsinCO
+2 2 2 2
+conversionandmethanolselectivitywithtime-on-stream.
+increase of total flow rate, the CO conversion, STY value, hydrogenation reaction and the CH OH formation reaction
+2 3
+and CH OH and CH selectivities dropped. This could be was slightly inhibited. The other proof is illustrated in Fig.
+3 4
+ascribed to the reducing resident reaction time and energy S7.† The CO conversions at room temperature and 100 °C
+2
+density (Q/P, where Q is the total gas flow rate and P is the did notshow muchdifference, whilethemethanolselectivity
+discharge power). In other words, the CO hydrogenation dropped with temperature. Although the CH OH selectivity
+2 3
+reaction did not have enough time and energy to form underwent a slight decrease during testing for a prolonged
+CH OH. time, it could become stable and then regain its initial
+3
+For the plasma catalytic CO hydrogenation reaction, a activity after an interval of time without any regeneration
+2
+stabilitytestwasalsoconductedatadischargepowerof5W, process. This indicates that the plasma catalytic CO
+2
+atotalflowrateof30mLmin
+−1,andaH
+/CO molarratioof hydrogenationreactionexhibitedgoodstability.
+2 2
+4, as shown in Fig. 1d. The stability test was conducted for
+five cycles. The time interval between each cycle was ∼10 h
+Physicochemicalpropertiesofthecatalysts
+and the test was restarted without any regeneration process.
+In the first reaction cycle, CO conversion remained at Fig. 2a exhibits the XRD patterns of ZrO and fresh and
+2 2
+around 10% during the 15 h test. The CH OH selectivity was reduced MnO /ZrO catalysts. All samples exhibited the same
+3 x 2
+10.4% at the beginning of the reaction and then started to diffractionpeaks,whichcouldbeascribedtoZrO (JCPDS78-
+2
+decrease slightly and finally reached a stable state with a 0048). Notably, no peak belonging to MnO could be
+x
+selectivity of 9% for 11 h. After a 10 h gap, the second distinguished.TheMnO specieswasuniformlydispersedon
+x
+reaction cycle was conducted. The CH OH selectivity could theZrO surface,asshowninFig.S8.†
+3 2
+return to 10% in the beginning and then the slight decrease H -TPR profiles of ZrO and fresh MnO /ZrO catalyst are
+2 2 x 2
+was repeated. The same tendency was observed in the next presented in Fig. 2b. For the ZrO sample, only a small peak
+2
+threereactioncycles.Thiscouldbeattributedtotheelevation at a temperature of 640 °C was observed, which could be
+in the reactor temperature with a long-time discharge. The ascribed to the surface reduction of ZrO . For MnO /ZrO ,
+2 x 2
+reactor temperature increased from room temperature to new peaks appeared in the range of 200–400 °C. The two
+around 90 °C, as detected using an IR camera after several peaks at ∼230 and 320 °C could be deconvolved, which
+hours of discharge (Fig. S5†). The increased temperature corresponded to the reduction of Mn4+ to Mn3+ and Mn3+ to
+altered the thermodynamic equilibrium of the CO
+Mn2+,respectively.26–28
+2
+2532 | Catal.Sci.Technol.,2023,13,2529–2539 Thisjournalis©TheRoyalSocietyofChemistry2023
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 5 ---
+CatalysisScience&Technology Paper
+Fig.2 (a)XRDpatterns,(b)H
+2
+-TPRprofiles,and(c)Mn2pand(d)O1sXPSspectrafortheZrO
+2
+andMnOx/ZrO
+2
+catalysts.
+XPS analysis of Mn 2p was performed and the results Plasma-addedinsituDRIFTSstudy
+are shown in Fig. 2c. For all MnO /ZrO catalysts, the x 2
+binding energies of Mn 2p located at 641.0, 642.5, and The in situ DRIFTS spectra of plasma catalysis (room
+643.5 eV were distinguished, which could be assigned to temperature) and thermal catalysis (300 °C) of CO
+2
+Mn2+, Mn3+, and Mn4+, respectively.29–32 Their hydrogenation over the MnO /ZrO catalyst were obtained
+x 2
+concentrations for the fresh sample were 44.9%, 16.4%, upon exposure to the H + CO gas stream at ambient
+2 2
+and 38.7%, respectively. After reduction by plasma, the pressure, as shown in Fig. 3. The obtained spectra for the
+contents of Mn3+ and Mn4+ decreased to 14.5% and plasma catalysis and thermal catalysis systems showed a
+35.4%, respectively, and that of Mn2+ increased to 50.1% totally different distribution of intermediates. For the
+accordingly. Although the reduction temperatures of Mn3+ thermal catalysis reaction, bands at wavenumbers of 1325,
+and Mn4+ were in the range of 200–400 °C according to 1405, 1505, and 1632 cm −1 were observed and their peak
+the H -TPR results, plasma could achieve their reduction intensities increased with time. All of them belonged to (bi)
+2
+even at room temperature. This indicates that plasma carbonate (CO /HCO )
+species.34–37
+These (bi)carbonate
+3 3
+could work as an efficient reduction method for the Mn- species could also be distinguished in the first few minutes
+based catalyst. For the used sample, the contents of Mn3+ in the plasma catalysis reaction, while their peaks intensities
+and Mn2+ further decreased and increased to 10.9% and did notshow anyobvious improvementwithfurtherincrease
+53.2%, respectively, while that of Mn4+ remained of exposure time. Instead, new bands at 1050, 1361, 1578,
+unchanged. This indicated the occurrence of reduction and 1591 cm
+−1
+appeared at 3 min. The band at 1050 cm
+−1
+under the plasma reaction process since the reaction corresponded to the CH O
+species,38–41
+suggesting the
+3
+atmosphere consisted of a high concentration of formation of CH OH. The peaks at 1361, 1578, and 1591
+3
+hydrogen. cm
+−1couldbeattributedtotheformationofformate(HCOO)
+Two peaks were obtained in the O 1s XPS spectra for all
+species.42–44GaseousCOcouldalsobeobservedintheentire
+the samples, as shown in Fig. 2d. The main peak at a process, as indicated by the bands at 2123 and 2175 cm
+−1.
+binding energy of 529.7 eV belonged to the lattice oxygen Moreover, a new shoulder band appeared at 2191 cm
+−1
+at 3
+of ZrO . The shoulder peak at 531.4 eV could be ascribed min, which was ascribed to the absorbed CO on Mn3+/Mn2+
+2
+to the surface chemisorbed oxygen.26,33 The content of species.45 This indicates that the MnO /ZrO catalyst could
+x 2
+surface chemisorbed oxygen was 21.7% for the calcined bereducedbyplasma.
+sample and it remained unchanged even after reduction The ZrO sample showed the presence of similar kinds of
+2
+and the reaction test. intermediate species to the MnO /ZrO catalyst, however, the
+x 2
+Thisjournalis©TheRoyalSocietyofChemistry2023 Catal.Sci.Technol.,2023,13,2529–2539 | 2533
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 6 ---
+Paper CatalysisScience&Technology
+Fig.3 InsituDRIFTSspectraof(a)plasmacatalysisand(b)thermalcatalysisofCO
+2
+hydrogenationoverMnOx/ZrO
+2
+catalysts.
+accumulated amount of its intermediates species was temperatures.46,47 However, their conversion and
+different, as shown in Fig. 4. For the ZrO sample, the hydrogenation were difficult, and CO could be obtained only
+2
+intermediate was only the (bi)carbonates species in the at temperatures above 300 °C (Fig. S4†). The (bi)carbonates
+thermal catalysis process. The bands were mainly at underwent a different accumulation tendency in thermal and
+wavenumbers of 1625, 1425, and 1325 cm
+−1.
+Notably, the plasma catalysis processes. Their peak intensities kept on
+band at 1515 cm
+−1
+was much weaker than that for MnO / increasingwithtimeunderthermalcatalysisconditions,while
+x
+ZrO , clearly indicating that this band might be induced and they reached maximum quickly in a very short time (within 3
+2
+intensifiedbytheadditionofMnO .Forplasmacatalysis,the min)and then remained constantinplasma catalysisprocess.
+x
+accumulation tendencies of the (bi)carbonate and HCOO This suggested that the formation of (bi)carbonates could be
+speciesfortheZrO samplewerethesameasthoseofMnO / inhibited by plasma. In the presence of plasma, the HCOO
+2 x
+ZrO ,whilethepeaksintensitiesofHCOOspeciesweremuch species could even be formed over the ZrO sample. Its
+2 2
+weaker. Moreover, no CH O species could be distinguished formation could be further enhanced and the CH O species
+3 3
+inthecaseofplasmacatalysiswithZrO .Thisresultsuggests appeared as MnO was loaded. The HCOO and CH O species
+2 x 3
+that the ZrO sample exhibited a much weaker CO are consideredas key intermediates inthe CO hydrogenation
+2 2 2
+hydrogenation ability, which is consistent with the CH OH to methanol reaction.1,48 These results suggest that the
+3
+selectivity (nearly 0, Fig. 1). The gaseous CO band was also reactionrouteovertheZrO andMnO /ZrO catalystschanged
+2 x 2
+observed, which resulted from the plasma gaseous phase whentheprocesswasintegratedwithplasma.
+reactionratherthanthecatalyticsurfacereaction.
+Obviously, the pronounced intermediate over the ZrO and
+2
+Reactionmechanismforthecombinationofplasmaand
+MnO /ZrO catalyst included the (bi)carbonates species in the
+x 2
+thermalcatalysisprocess;however,itwasHCOOintheplasma
+MnOx/ZrO
+2
+catalysis system. The (bi)carbonates species are one of the In order to further identify the contributions of the
+intermediates for the formation of CO at high intermediates to CH OH formation and the reaction route,
+3
+2534 | Catal.Sci.Technol.,2023,13,2529–2539 Thisjournalis©TheRoyalSocietyofChemistry2023
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 7 ---
+CatalysisScience&Technology Paper
+Fig.4 InsituDRIFTSspectraof(a)plasmacatalyticand(b)thermalcatalyticCO hydrogenationoverZrO .
+2 2
+gas-phase FTIR spectroscopy was conducted. The variations CH were formed only on the catalyst surface. HCOO, (bi)
+4
+in peaks intensities with time-on-stream were recorded over carbonates, and CH O species accumulated on the catalyst
+3
+the MnO /ZrO catalyst, as shown in Fig. 5. The test involved surface during this process as mentioned above, and the
+x 2
+three stages as follows: 1) CO hydrogenation (H + CO ) corresponding results are presented in Fig. 3. Under argon
+2 2 2
+under plasma or thermal conditions, 2) argon purging, and purging and plasma turned off condition, the contents of all
+3) the hydrogenation reaction in H flow under plasma or gaseous products decreased and finally disappeared. The
+2
+thermal conditions. Each stage lasted for 30 min. In the first intermediatesremainedonthecatalystsurfaceandthenwere
+stage, gaseous products were formed and the intermediates further hydrogenated in the third stage. Gaseous CH OH,
+3
+accumulated on the catalyst surface. The gaseous products CH , and CO were clearly distinguished. This indicates that
+4
+were removed byargon purgingin the second stage and only intermediates including HCOO, (bi)carbonates, and CH O
+3
+surface intermediates remained. These surface intermediates species accumulated over the MnO /ZrO catalyst could be
+x 2
+were hydrogenated and the gaseous products were recorded further hydrogenated to CH OH, CH , and CO in the plasma
+3 4
+inthelaststage. catalysisprocess.CH formationlastedforover30min,while
+4
+For the plasma catalysis system (Fig. 5(a and b)), gaseous the other two dropped to nearly 0 in 15 min. This is due to
+products including CH OH, CH , and CO could be observed thefactthattheintermediatescouldbeoverhydrogenatedto
+3 4
+when H + CO flow and plasma-assisted studies were CH underapurehydrogenatmosphereandtheformationof
+2 2 4
+conducted, which were consistent with the products detected CH OHandCOwasinhibited.
+3
+by GC (Fig. 1). Their peaks intensities increased dramatically For the thermal catalysis system (Fig. 5(c and d)), only
+atthe beginning of the reaction and quickly reached a stable gaseous CO could be distinguished in the first stage in the
+state. The production time of CH OH and CH was slightly presence of H + CO flow and at 300 °C. The CO peak
+3 4 2 2
+delayed compared with that of CO. This is attributed to the intensity was three orders of magnitude weaker than that
+fact that CO was mainly formed in the gaseous phase by under the plasma catalysis process. This result is consistent
+plasma and could be quickly detected, while CH OH and with the thermal catalysis result, since the CO product was
+3
+Thisjournalis©TheRoyalSocietyofChemistry2023 Catal.Sci.Technol.,2023,13,2529–2539 | 2535
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 8 ---
+Paper CatalysisScience&Technology
+Fig.5 Thegas-phaseFTIRspectraof(aandb)plasmacatalysisand(candd)thermalcatalysis.
+hardly detected at this low temperature (Fig. 1). During this surface of MnO /ZrO catalyst during the CO pre-absorption
+x 2 2
+process, the (bi)carbonates intermediates were accumulated. process. In the hydrogenation stage of plasma, the peak
+However,onlytracesofgaseousCOcouldbedistinguishedin intensitiesof(bi)carbonatesgraduallydecreasedandnoother
+thethirdhydrogenationstageat300°C.Thisimpliesthatthe species were formed on the catalyst surface. Traces of
+hydrogenation of (bi)carbonates species was difficult under gaseous CO were detected and no CH OH or CH could be
+3 4
+thermalconditionsandthattheonlyproductwasCO. distinguished. This indicates that the (bi)carbonates species
+To better comprehend the contribution of (bi)carbonates werehardlyhydrogenatedorconvertedtoCH OHevenunder
+3
+in the plasma catalysis reaction, CO was pre-absorbed over plasma conditions. In this context, the reaction route of (bi)
+2
+the MnO /ZrO catalyst, followed by argon purging and carbonates hydrogenation to CH OH could be excluded for
+x 2 3
+plasma hydrogenation. The intermediates over the catalyst boththeplasmacatalysisandthermalcatalysisprocesses.
+surface and the gaseous phase FTIR spectra during the TheCH Ospecieswasconsideredasthekeyintermediates
+3
+hydrogenation stage were recorded, as shown in Fig. 6. Only forCO hydrogenationtoCH OHbecauseitcouldreadilyget
+2 3
+the (bi)carbonates species could be distinguished over the converted to CH OH.1,48 In this study, Fig. 3 exhibits the
+3
+Fig.6 (a)InsituDRIFTSand(b)gas-phaseFTIRspectraoftheplasmahydrogenationof(bi)carbonatesovertheMnOx/ZrO
+2
+catalyst.
+2536 | Catal.Sci.Technol.,2023,13,2529–2539 Thisjournalis©TheRoyalSocietyofChemistry2023
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 9 ---
+CatalysisScience&Technology Paper
+existenceof averyweak bandin theplasmacatalysisprocess or CH could be formed. Notably, the plasma catalysis
+4
+and the peak intensity ratio of CH O/HCOO is only 0.02. combinesthemeritsoftheplasmaandcatalyst.Thereaction
+3
+Therefore, it is plausible to confirm that the HCOO species procedure was proposed as follows: first, the gaseous CO
+2
+dominated the formation of CH OH in the plasma and H could be quickly activated to CO*, CO +, and H
+3 2 2 2
+hydrogenationstage(Fig.5).Consequently,thereactionroute species by plasma. Second, the plasma activated CO could
+2
+of CO hydrogenation to CH OH over the MnO /ZrO catalyst be easily absorbed over the MnO /ZrO surface and further
+2 3 x 2 x 2
+followedtheHCOO-routeintheplasmacatalysisprocess. converted to HCOO species under the action of H species.
+Although the reaction intermediates over the catalyst Third, the key intermediate of HCOO underwent continuous
+surface were identified, the contribution of gaseous CO still hydrogenation by H to form the CH O species. Finally, the
+3
+requiredclarificationbecauseCOhydrogenationtoCH OHis CH OH was formed. Besides, the methane formation route
+3 3
+atypicalcatalyticroute,49,50whereCOcouldbeformedinthe could also exist. The HCOO was continuously hydrogenated
+plasma catalysis process. To identify its contribution, a two- toCH speciesandfinallyCH .
+x 4
+stage reaction was employed, as shown in Fig. S9.† As the A new reaction route for CO hydrogenation to CH OH
+2 3
+feed gas with ∼1 vol% CO was introduced to the reactor, the over the MnO /ZrO catalyst was thus established. It was
+x 2
+thermal catalysis still showed no CH OH production and the found that plasma played an important role in this process
+3
+plasma catalysis process even underwent a big drop of CH - and was responsible for the formation of key intermediates. 3
+OH selectivity. These results indicate that CO did not The (bi)carbonates species dominated the reaction in the
+contribute to the CH OH synthesis in both plasma catalysis absence of plasma and were hardly converted both under
+3
+andthermalcatalysisreactions. plasmaandhightemperatureconditions.Aftercouplingwith
+Based on the results of the in situ DRIFTS and gas-phase plasma, the reaction was pronounced by HCOO and the (bi)
+FTIR spectroscopy, the key intermediates were definite and carbonates formation was significantly suppressed. The
+the (bi)carbonates and CO were excluded from the CH OH reaction shifted to a typical HCOO route. The plasma
+3
+synthesis reaction route. A possible reaction mechanism of activated species, i.e., CO*, CO +, and H species, were
+2 2
+CO hydrogenation in plasma, thermal catalysis, and plasma responsiblefortheestablishmentofthereactionroute.These
+2
+catalysis processes was proposed, as shown in Fig. 7. The radicals could be adsorbed directly on the catalyst surface,
+CO molecule has a stable structure and its activation is and it is speculated that this process requires a much lower
+2
+normallydifficult.Althoughthegastemperatureofplasmais energy.22,54
+close to room temperature, its electron temperature is MnO was the other key factor for CH OH synthesis,
+x 3
+extremelyhigh(1–10eV).Therefore,itcaneasilyactivateCO in particular, the formation of HCOO and CH O species. 2 3
+to form excited species (CO*, CO +) and eventually form CO Although ZrO could also produce HCOO species in the
+2 2 2
+directly.24,51–53 However, the hydrogenation reaction was presence of plasma, it showed a limited ability for HCOO
+limited and thus the product was mainly CO. For the formation and could not further convert it to CH O
+3
+conventional thermal catalysis reaction, CO could be species. After loading with MnO , the formation of HCOO
+2 x
+absorbedandactivatedbythecatalyst.Theonlyintermediate was boosted and the formation of CH O was achieved,
+3
+was(bi)carbonatesoverZrO andMnO /ZrO catalystsatboth and finally the CH OH synthesis route was established.
+2 x 2 3
+room temperature and high temperature. The (bi)carbonate The activity of MnO for CH OH synthesis might be
+x 3
+species were hardly hydrogenated. The CO product could be ascribed to the high content of Mn2+ species, as indicated
+achieved only at temperatures above 300 °C and no CH OH by XPS analysis.
+3
+Fig.7 ApossibleschematicmechanismofCO hydrogenationviaplasma,thermalcatalysis,andplasmacatalysisprocesses.
+2
+Thisjournalis©TheRoyalSocietyofChemistry2023 Catal.Sci.Technol.,2023,13,2529–2539 | 2537
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 10 ---
+Paper CatalysisScience&Technology
+Finally, it was shown that the synergy factor (87) with the the top-notch talent support program of Zhejiang Province
+MnO /ZrO catalyst is much higher than those reported in (Grant No. 2019R51002), the National Natural Science
+x 2
+the literature dealing with other catalysts (<13, Table FoundationofChina(GrantNo.51876194andU1909216),the
+S2†).22,55–58
+Thus, the reaction routes to CH OH reported in Public Welfare Research Projects of Zhejiang Province (Grant
+3
+thisstudyshednewlightonCO hydrogenationtoCH OHat No. LGF21B070003), and the Science Foundation of Zhejiang
+2 3
+room temperature and pressure. Undeniably, a lot more Sci-Tech University (Grant No. 19022108-Y, 21022310-Y, and
+systematic explorations are further needed to increase CH - 21022092-Y).
+3
+OH selectivity, which is expected to be achieved by
+optimization of the plasma configurations, which will be References
+pursuedinfutureresearch.
+1 D. Wang, Z. Xie, M. D. Porosoff and J. G. Chen, Chem,
+Conclusions 2021,7,2277–2311.
+2 B.TangandF.X.Xiao,ACSCatal.,2022,12,9023–9057.
+In this study, plasma-assisted catalytic hydrogenation of CO 2 3 K. Wei, H. Guan, Q. Luo, J. He and S. Sun, Nanoscale,
+to methanol was conducted via the combination of DBD 2022,14,11869–11891.
+plasma and MnO /ZrO catalyst. The CH OH formation was
+x 2 3 4 A. Liu, M. Gao, X. Ren, F. Meng, Y. Yang, L. Gao, Q. Yang
+boosted by the synergistic effect between the plasma and the andT.Ma,J.Mater.Chem.A,2020,8,3541–3562.
+catalyst. An STY value of 4.5 mg /(g h) and a synergy MeOH cat 5 G.A.Olah,A.GoeppertandG.K.S.Prakash,Beyondoiland
+factor of 87 for CH OH were achieved at the H /CO ratio of
+3 2 2 gas: The methanol economy, Wiley-VCH: Weinheim, 2nd edn,
+3 and at ambient temperature and pressure. However, the
+2009.
+CH OH selectivity was nearly zero for thermal catalysis with
+3 6 J. Zhong, X. Yang, Z. Wu, B. Liang, Y. Huang and T. Zhang,
+the MnO x /ZrO 2 catalyst, with plasma only and plasma Chem.Soc.Rev.,2020,49,1385–1413.
+catalysis with ZrO . The plasma catalysis process showed
+2 7 S. Navarro-Jaen, M. Virginie, J. Bonin, M. Robert, R.
+good stability for over five cycles and a 36 h test. In situ
+Wojcieszak and A. Y. Khodakov, Nat. Rev. Chem., 2021, 5,
+DRIFTS and gas-phase FTIR spectra were employed to 564–579.
+investigate the reaction mechanism. The results reveal that
+8 M. Zabilskiy, V. L. Sushkevich, M. A. Newton, F. Krumeich,
+the key intermediates over the MnO /ZrO catalyst shifted
+x 2 M. Nachtegaal and J. A. van Bokhoven, Angew. Chem.,
+from(bi)carbonatespeciestoHCOOandCH 3 Ospeciesinthe 2021,60,17053–17059.
+presenceofplasmaandtheCH OHformationroutewasthus
+3 9 J. Wang, G. Zhang, J. Zhu, X. Zhang, F. Ding, A. Zhang, X.
+established. The plasma-produced excited species (such as GuoandC.Song,ACSCatal.,2021,11,1406–1423.
+CO*, CO +, and H) could be effectively hydrogenated to 2 2 10 F. Sha, Z. Han, S. Tang, J. Wang and C. Li, ChemSusChem,
+HCOO and then further to CH
+3
+O by the favorable effect of 2020,13,6160–6181.
+MnO x . The reaction routes to CH 3 OH reported in this study 11 G. Varga, A. Sápi, T. Varga, K. Baán, I. Szenti, G. Halasi, R.
+shed new light on CO 2 hydrogenation to CH 3 OH at room Mucsi, L. Óvári, J. Kiss, Z. Fogarassy, B. Pécz, Á. Kukovecz
+temperature and pressure, suggesting potential industrial andZ.Kónya,J.Catal.,2020,386,70–80.
+applications. 12 Q. Sun, B. W. J. Chen, N. Wang, Q. He, A. Chang, C. M.
+Yang,H.Asakura,T.Tanaka,M.J.Hülsey,C.H.Wang,J.Yu
+Author contributions
+andN.Yan,Angew.Chem.,Int.Ed.,2020,59,20183–20191.
+13 J. Mou, X. Fan, F. Liu, X. Wang, T. Zhao, P. Chen, Z. Li, C.
+Xuming Zhang: conceptualization, methodology, formal
+YangandJ.Cao,Chem.Eng.J.,2021,421,129978.
+analysis. Zhi Sun: investigation, formal analysis,
+14 C. Li, G. Melaet, W. T. Ralston, K. An, C. Brooks, Y. Ye, Y.
+methodology. Yun Shan: visualization. Hua Pan: writing –
+Liu, J. Zhu, J. Guo, S. Alayoglu and G. A. Somorjai, Nat.
+review & editing. Yuzhen Jin: formal analysis. Zuchao Zhu:
+Commun.,2015,6,6538.
+writing– review &editing. Liancheng Zhang:formal analysis.
+15 K. Stangeland, D. Y. Kalai, Y. Ding and Z. Yu, J. CO2 Util.,
+Kai Li: conceptualization, supervision, writing – review &
+2019,32,146–154.
+editing.
+16 R. Dalebout, L. Barberis, N. L. Visser, J. E. S. van der
+Conflicts of interest Hoeven, A. M. J. van der Eerden, J. A. Stewart, F. Meirer,
+K. P. de Jong and P. E. de Jongh, ChemCatChem, 2022, 14,
+e202200451.
+Therearenoconflictstodeclare.
+17 Y.Zhu,X.Pan,F.Jiao,J.Li,J.Yang,M.Ding,Y.Han,Z.Liu
+Acknowledgements andX.Bao,ACSCatal.,2017,7,2800–2804.
+18 A. George, B. X. Shen, M. Craven, Y. L. Wang, D. R. Kang,
+This work was supported by the National Natural Science C. F. Wu and X. Tu, Renewable Sustainable Energy Rev.,
+Foundation of China (Grant No. 22006166, 11775189, and 2021,135,109702.
+U1709209), the Key Research and Development Program of 19 S. Liu, L. R. Winter and J. G. Chen, ACS Catal., 2020, 10,
+Zhejiang Province (Grant No. 2019C03117 and 2021C01102), 2855–2871.
+2538 | Catal.Sci.Technol.,2023,13,2529–2539 Thisjournalis©TheRoyalSocietyofChemistry2023
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online
+
+--- Page 11 ---
+CatalysisScience&Technology Paper
+20 L.Dou,Y.Liu,Y.Gao,J.Li,X.Hu,S.Zhang,K.Ostrikovand 39 L. Wang, E. Guan, Y. Wang, L. Wang, Z. Gong, Y. Cui, X.
+T.Shao,Appl.Catal.,B,2022,318,121830. Meng, B. C. Gates and F.-S. Xiao, Nat. Commun., 2020, 11,
+21 E. C. Neyts, K. Ostrikov, M. K. Sunkara and A. Bogaerts, 1033.
+Chem.Rev.,2015,115,13408–13446. 40 M. Yang, J. Yu, X. Tong, X. Sun, H. Xu and J. Sun, Chem.
+22 L. Wang, Y. H. Yi, H. C. Guo and X.Tu, ACS Catal., 2018, 8, Commun.,2021,57,7509–7512.
+90–100. 41 L. Luo, M. Wang, Y. Cui, Z. Chen, J. Wu, Y. Cao, J. Luo, Y.
+23 J.Wang,X.Wang,M.S.AlQahtani,S.D.Knecht,S.G.Bilén, Dai, W. X. Li and J. Bao, Angew. Chem., 2020, 132,
+W.ChuandC.Song,Chem.Eng.J.,2023,451,138661. 14542–14550.
+24 D.Kim,H.Ham,X.Chen,S.Liu,H.Xu,B.Lu,S.Furukawa, 42 W. Wang, Z. Qu, L. Song and Q. Fu, J. Catal., 2020, 382,
+H.Kim,S.Takakusagi,K.SasakiandT.Nozaki,J.Am.Chem. 129–140.
+Soc.,2022,144,14140–14149. 43 S. Dang, B. Qin, Y. Yang, H. Wang, J. Cai, Y. Han, S. Li, P.
+25 L. Wang, X. M. Du, Y. H. Yi, H. Y. Wang, M. Gul, Y. M. Zhu GaoandY.Sun,Sci.Adv.,2020,6,eaaz2060.
+andX.Tu,Chem.Commun.,2020,56,14801–14804. 44 O. A. Ojelade and S. F. Zaman, Catal. Surv. Asia, 2020, 24,
+26 S. Wu, H. Liu, Z. Huang, H. Xu and W. Shen, Chem. Eng. J., 11–37.
+2023,452,139341. 45 P. A. J. M. Angevaare, J. R. S. Aarden, J. R. Linn, A. P. Zuur
+27 B. Zhang, J. Ji, B. Liu, D. Zhang, S.Liu and H. Huang, Appl. and V. Ponec, J. Electron Spectrosc. Relat. Phenom., 1990, 54–
+Catal.,B,2022,315,121552. 55,795–804.
+28 Y.Wang,K.Liu,J.Wu,Z.Hu,L.Huang,J.Zhou,T.Ishihara 46 A. M. Bahmanpour, M. Signorile and O. Kröcher, Appl.
+andL.Guo,ACSCatal.,2020,10,10021–10031. Catal.,B,2021,295,120319.
+29 W. Yang, X. Zhao, Y. Wang, X. Wang, H. Liu, W. Yang, H. 47 F. C. Meunier, D. Tibiletti, A. Goguet, D. Reidand R. Burch,
+Zhou,Y.A.Wu,C.Sun,Y.PengandJ.Li,Catal.Sci.Technol., Appl.Catal.,A,2005,289,104–112.
+2022,12,5932–5941. 48 X.Jiang,X.Nie,X.Guo,C.SongandJ.G.Chen,Chem.Rev.,
+30 W. Yang, Y. Peng, Y. Wang, Y. Wang, H. Liu, Z. A. Su, W. 2020,120,7984–8034.
+Yang, J. Chen, W. Si and J. Li, Appl. Catal., B, 2020, 278, 49 V.Dieterich,A.Buttler,A.Hanel,H.SpliethoffandS.Fendt,
+119279. EnergyEnviron.Sci.,2020,13,3207–3252.
+31 R. Li, L. Zhang, S.Zhu, S.Fu, X. Dong, S.Ida, L. Zhangand 50 K. A. Ali, A. Z. Abdullah and A. R. Mohamed, Renewable
+L.Guo,Appl.Catal.,A,2020,602,117715. SustainableEnergyRev.,2015,44,508–518.
+32 Y.Huang,Y.Liu,W.Wang,M.Chen,H.Li,S.Lee,W.Ho,T. 51 Y. Wang, Y. Chen, J. Harding, H. He, A. Bogaerts and X. Tu,
+HuangandJ.Cao,Appl.Catal.,B,2020,278,119294. Chem.Eng.J.,2022,450,137860.
+33 W. Li, X. Nie, X. Jiang, A. Zhang, F. Ding, M. Liu, Z. Liu, X. 52 Y. Sun, J. Wu, Y. Wang, J. Li, N. Wang, J.Harding, S.Mo, L.
+GuoandC.Song,Appl.Catal.,B,2018,220,397–408. Chen, P. Chen, M. Fu, D. Ye, J. Huang and X. Tu, JACS Au,
+34 H. Zhao, R. Yu, S. Ma, K. Xu, Y. Chen, K. Jiang, Y. Fang, C. 2022,2,1800–1810.
+Zhu, X. Liu, Y. Tang, L. Wu, Y. Wu, Q. Jiang, P. He, Z. Liu 53 A.Bogaerts,A.Berthelot,S.Heijkers,S.Kolev,R.Snoeckx,S.
+andL.Tan,Nat.Catal.,2022,5,818–831. Sun,G. Trenchev,K.VanLaerandW.Wang,PlasmaSources
+35 X. Ye, C. Yang, X. Pan, J. Ma, Y. Zhang, Y. Ren, X. Liu, L. Li Sci.Technol.,2017,26,34.
+andY.Huang,J.Am.Chem.Soc.,2020,142,19001–19005. 54 J.C.Whitehead,J.Phys.D:Appl.Phys.,2016,49,243001.
+36 T. Yan, N. Li, L. Wang, W. Ran, P. N. Duchesne, L. Wan, 55 Z. Cui, S. Meng, Y. Yi, A. Jafarzadeh, S. Li, E. C. Neyts, Y.
+N. T. Nguyen, L. Wang, M. Xia and G. A. Ozin, Nat. Hao, L. Li, X. Zhang, X. Wang and A. Bogaerts, ACS Catal.,
+Commun.,2020,11,6095. 2022,12,1326–1337.
+37 L. F. Rasteiro, R. A. De Sousa, L. H. Vieira, V. K. Ocampo- 56 Y. Men, Y. Liu, Q. Wang, Z. Luo, S. Shao, Y. Li and Y. Pan,
+Restrepo,L. G. Verga,J. M. Assaf, J. L. F. Da Silva andE. M. Chem.Eng.Sci.,2019,200,167–175.
+Assaf,Appl.Catal.,B,2021,302,120842. 57 M. Ronda-Lloret, Y. Wang, P. Oulego, G. Rothenberg, X. Tu
+38 C. Y. Wu, L. L. Lin, J. J. Liu, J. P. Zhang, F. Zhang, T. Zhou, and N. R. Shiju, ACS Sustainable Chem. Eng., 2020, 8,
+N. Rui, S. Y. Yao, Y. C. Deng, F. Yang, W. Q. Xu, J. Luo, Y. 17397–17407.
+Zhao, B. H.Yan,X. D. Wen, J. A.Rodriguezand D. Ma,Nat. 58 N. Joshi and S. Loganathan, Plasma Processes Polym.,
+Commun.,2020,11,5767. 2021,18,2000104.
+Thisjournalis©TheRoyalSocietyofChemistry2023 Catal.Sci.Technol.,2023,13,2529–2539 | 2539
+.MP
+50:92:1
+5202/82/01
+no
+yrtsudnI
+thgiL
+fo
+ytisrevinU
+uohzgnehZ
+yb
+dedaolnwoD
+.3202
+hcraM
+90
+no
+dehsilbuP
+View Article Online

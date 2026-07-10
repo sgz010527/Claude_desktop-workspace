@@ -1,0 +1,3310 @@
+源文件: Plasma-catalytic CO2 methanation over Ni supported on MCM-41 catalysts, Effect of metal dispersion and process optimization.pdf
+总页数: 10
+提取字符数: 57359
+============================================================
+
+--- PAGE 1 ---
+Carbon Capture Science & Technology 11 (2024) 100194
+Contents lists available at ScienceDirect
+Carbon Capture Science & Technology
+journal homepage: www.elsevier.com/locate/ccst
+Full Length Article
+Plasma-catalytic CO methanation over Ni supported on MCM-41 catalysts:
+2
+Effect of metal dispersion and process optimization
+Shaowei Chen a, b , Tianqi Liu a, Jiangqi Niu c, Jianguo Huang a, Xinsheng Peng a, d , Huanyu Zhou b,
+Huanhao Chen b, ∗ , Xiaolei Fan a, e , ∗ ∗
+a Institute of Wenzhou, Zhejiang University, Wenzhou 325006, PR China
+b State Key Laboratory of Materials-Oriented Chemical Engineering, College of Chemical Engineering, Nanjing Tech University, Nanjing 211816, PR China
+c Department of Chemical Systems Engineering, Graduate School of Engineering, Nagoya University, Furo-cho, Chikusa-ku, Nagoya 464-8603, Japan
+d State Key Laboratory of Silicon Materials, School of Materials Science and Engineering, Zhejiang University, Hangzhou, Zhejiang 310027, PR China
+e Department of Chemical Engineering, School of Engineering, The University of Manchester, Oxford Road, Manchester M13 9PL, United Kingdom
+a r t i c l e i n f o a b s t r a c t
+Keywords: Catalytic carbon dioxide (CO
+2
+) conversion technologies can be important components in carbon capture, stor-
+N
+C
+CO
+a
+o
+t
+n
+2
+a
+-
+l
+m
+t
+y
+h
+s
+e
+e
+i
+t
+s
+r
+h
+m
+a
+a
+n
+l
+a
+p
+ti
+l
+o
+a
+n
+sm a (NTP) a
+t
+v
+i
+g
+a
+o
+e
+l
+n
+u
+a
+e
+g
+n
+-
+l
+a
+d
+o
+d
+b
+d
+u
+a
+e
+t
+l
+i
+d
+l
+l
+y
+i z
+c
+i
+a
+h
+n
+t
+e
+i
+m
+o
+p
+n
+a
+i c
+s
+f
+t
+a
+o
+l
+d
+r
+s
+e
+C
+u
+c
+n
+O
+a
+d
+d
+2
+e
+e
+m
+r
+s .
+m
+i t
+E
+i
+i
+g
+l
+l
+e
+d
+a
+c
+t
+c
+t
+i
+r
+o
+o
+i
+n
+n
+fi
+d
+e
+a
+i
+d
+n
+t i
+d
+o
+n
+n
+o
+p
+s
+n
+o
+.
+-
+s
+t
+I
+s
+h
+f
+i b
+e
+th
+r
+le
+m
+e
+f
+a
+h
+u
+l
+y
+t
+b
+u
+p
+r
+r
+la
+i
+e
+d
+s
+e
+m
+p
+c
+a
+r
+o
+o
+n
+(
+c
+o
+N
+e
+m
+s
+T
+s
+P
+i c
+i
+)
+s
+a
+c
+c
+c
+a
+o
+t
+t
+u
+i
+a
+v
+p
+l
+i
+y
+l
+t
+e
+y
+s
+d
+i s
+a
+w
+n
+e
+d
+i
+n
+t
+a
+h
+h
+b
+a
+r
+l
+v
+e
+e
+n
+e
+s
+e
+C
+g
+w
+a
+O
+a
+in
+2
+b
+e
+l
+h
+e
+d
+y
+e
+s
+d
+n
+i
+r
+g
+e
+o
+n
+r
+g
+g
+i
+e
+fi
+y
+n
+c
+a
+a
+a
+t
+n
+n
+i
+d
+o
+t
+n
+a
+g
+t
+r
+i
+t
+e
+n
+e
+e
+t
+n
+n
+o
+-
+Metal dispersion
+hydrogen, it can be the promising solution to address the energy and carbon emission challenges. To enhance
+Ar addition
+Residence time
+the energy efficiency of NTP-catalytic systems, bespoke catalyst design and process optimization are necessary.
+Here, using Ni catalysts supported on mesoporous MCM-41 and NTP-catalytic CO
+2
+methanation as the model
+systems, the effects of Ni metal dispersion, argon (Ar) addition and residence time on the NTP catalysis were also
+studied. The findings show that (i) increased metal dispersion alone did not lead to significant enhancement in
+t
+v
+h
+s
+e
+. 2
+p
+6
+e
+.
+r
+8
+f o
+×
+rm
+1
+a
+0
+n
+−
+c
+5
+e
+m
+o
+o
+f
+l/
+N
+(
+T
+s·
+P
+g
+N
+c
+i
+a
+)
+t
+f
+a
+o
+l
+r
+y s
+2
+is
+5 .
+(
+1
+e .
+%
+g. ,
+d
+C
+is
+H
+p
+4
+e r
+p
+si
+r
+o
+o
+n
+d
+)
+u
+,
+c
+(
+t
+i
+i
+i
+o
+)
+n
+A
+r
+r
+a
+a
+te
+d
+:
+d
+3
+it
+1
+io
+.4
+n
+×
+to
+1
+t
+0
+h
+−
+e
+5
+s
+m
+ys
+o
+t
+l
+e
+/
+m
+(s ·
+l
+g
+e
+N
+d
+i
+)
+t o
+fo
+t
+r
+h
+4
+e
+2
+d
+.6
+e c
+%
+re a
+N
+se
+i
+d
+d i
+m
+sp
+e
+e
+t
+r
+h
+s
+a
+io
+n
+n
+e
+production rate (e.g., CH
+4
+selectivity decreased by ∼19 % due to the increase in Ar addition to the system from 5
+to 50 mL/min), and (iii) optimization of the residence time could improve the performance of NTP-catalytic CO
+2
+methanation (i.e., an extension of the residence time to 0.69 s resulted in the higher CO
+2
+conversion of 72.7 %
+and CH
+4
+selectivity of 95.9 % at 9.6 kV than that at 0.49 s and 11 kV).
+1. Introduction though CH
+4
+is considered as less valuable end product, its production
+is less challenging as well with wider operating window ( Karakaya and
+Excessive CO
+2
+emissions from various human activities and massive Parks, 2023 ). In addition, CO
+2
+methanation is an essential step in the
+consumption of fossil fuels have produced significant environmental im- Power-to-Gas technology as well ( Hervy et al., 2021 ), in which concen-
+pacts on our societies such as global warming ( Brewer et al., 2014 ; trated CO
+2
+(captured from various sources) and green H
+2
+from water
+Mikkelsen et al., 2010 ). CO
+2
+capture, storage and utilization are consid- electrolysis powered by renewables (such as wind and solar) are used
+ered the necessary strategies to address such issues ( Chen and Yan, 2022 ; to produce green CH
+4
+( Chen et al., 2019 ). Hence, the further applica-
+Bhatia et al., 2019 ). Among various CO
+2
+utilization strategies, CO
+2
+hy- tion/use of the green methane from such processes should be circular
+drogenation, especially when green hydrogen and renewable energy are rather than linear. In addition to being used as a fuel, CH
+4
+from CO
+2
+used, is a promising way to convert CO
+2
+into various fuels/chemicals, methanation can also be employed as the renewable feedstock to be fur-
+such as methane, methanol, ethanol, olefins and syngas ( Gao et al., ther converted to other value-added chemicals/fuels (e.g., via methane
+2020 ; Ra et al., 2020 ; Jiang et al., 2023 ; Chen and Fan, 2023 ). Compared partial oxidation). In addition, under extreme conditions, CO
+2
+metha-
+to other CO
+2
+hydrogenation reactions, CO
+2
+methanation (also known nation can be useful. For example, the National Aeronautics and Space
+as the Sabatier reaction) is thermodynamically favored ( Karakaya and Administration (NASA) has employed CO
+2
+methanation in the closed
+Parks, 2023 ). Compared to methanol, ethanol and light olefins, al- cycle life support system of space station, allowing the reclaiming of
+∗ Corresponding author.
+∗∗ Corresponding author at: Institute of Wenzhou, Zhejiang University, Wenzhou 325006, PR China.
+E-mail addresses: h.chen@njtech.edu.cn (H. Chen), xiaolei.fan@manchester.ac.uk (X. Fan) .
+https://doi.org/10.1016/j.ccst.2024.100194
+Received 1 January 2024; Received in revised form 17 January 2024; Accepted 17 January 2024
+2772-6568/©2024 The Author(s). Published by Elsevier Ltd on behalf of Institution of Chemical Engineers (IChemE). This is an open access article under the CC
+BY license ( http://creativecommons.org/licenses/by/4.0/ )
+
+--- PAGE 2 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+oxygen from CO
+2
+breathed from astronauts (to water) ( Hwang et al., 2.2. Catalyst preparation
+2008 ).
+Compared to the conventional thermal catalysis, electrified pro- The Ni supported on MCM-41 catalysts were prepared using the
+cesses can be more effective and efficient to enable the CO
+2
+activation strong electrostatic adsorption and traditional impregnation method,
+and conversion. Exemplified by non-thermal plasma (NTP) catalysis, respectively, which were denoted as Ni/MCM-41-SEA and Ni/MCM-41-
+it can enable various CO
+2
+conversions under near ambient condition, IWI ( Zou et al., 2023 ). The pristine PZC (point of zero charge) value
+such as methanation, methanol synthesis and dry reforming ( Guo and of MCM-41 was measured to be 6.1 (as shown in Fig. S1, and the test
+Chen, 2022 ; Zhang et al., 2023 ; Chen et al., 2024 ; Wang et al., 2018 ; method is described in the Supporting Information, SI).
+Wang et al., 2022 ). Importantly, the electrified processes can theoreti- To synthesize Ni/MCM-41-SEA, a dilute ammonia solution with the
+cally be integrated with the renewable energy to achieve the chemical pH value of about 11 was prepared by adding 6 mL of ammonia wa-
+energy storage. The catalyst design requirements for NTP catalysis are ter to 374 mL of deionized water. Next, 0.106 g of Ni(CH
+3
+COO)
+2
+·4H
+2
+O
+different from the thermal catalysis due to the difference in the activa- was added to the dilute ammonia solution, resulting in the formation of
+tion of reactant molecules, that is, on a hot catalyst surface in thermal metal amine cations (Ni(NH
+3
+)
+6
+2 + ) as indicated by the solution color
+catalysis vs. in the gas discharge in NTP catalysis. In addition, special change to light blue. Subsequently, 0.475 g of MCM-41 was added,
+considerations may be needed since the energetic gas discharge may and the mixture was vigorously stirred for 15 min, allowing for the ad-
+destroy the formed products as well. However, this aspect was not thor- sorption of the metal amine cations onto the electronegative MCM-41.
+oughly investigated by the community till now. For example, in NTP- The resulting solid product was obtained by centrifugation (8000 rpm,
+catalytic CO
+2
+methanation over Ni-based catalysts, trial-and-error ap- 6 min), followed by leaving the powder overnight at room tempera-
+proaches were mainly employed to investigate the effect of catalyst ture and subsequent drying at 120 °C for 4 h. Finally, the sample was
+supports such as metal oxides (e.g., Al
+2
+O
+3
+( Ahmad et al., 2020 )) and reduced in pure hydrogen flow (100 ml/min) at 550 °C for 1 hour to
+zeolites (e.g., silicalite-1 ( Chen et al., 2020 )), rare earth oxides (e.g., produce Ni/MCM-41-SEA.
+as CeO
+2
+and ZrO
+2
+) ( Chen et al., 2023 ; Jia et al., 2019 ), hydrotalcite To synthesize Ni/MCM-41-IWI, 0.475 g of MCM-41 was suspended
+( Zhang et al., 2023 ), and organic metal frameworks (MOFs, e.g., UiO- in 30 mL of water. Then, 0.106 g of Ni(CH
+3
+COO)
+2
+·4H
+2
+O was added
+66 ( Xu et al., 2019 )). Our previous studies attempted the effect of one to the suspension and vigorously stirred at room temperature for 1 h.
+aspect of catalyst design parameters, metal site accessibility, on NTP- Subsequently, the mixture was heated in a water bath at 70 °C. Finally,
+catalysis (viz. CO
+2
+methanation ( Chen et al., 2020 ) and NH
+3
+synthesis the solid product underwent the same drying and reduction treatment
+( Wang et al., 2022 )). The findings suggest the significant importance as described above to give Ni/MCM-41-IWI.
+of accessibility (of metal sites) to avoid extended diffusion path for the
+plasma-induced reactive short-lived species which might annihilate dur-
+2.3. Catalyst characterization
+ing diffusion (note that the ‘cold’ catalyst surface in NTP system can-
+not enable the conversion of the ground states). In addition, surface
+The catalysts were characterized using various techniques includ-
+and structural properties (such as basicity and porous structures) were
+ing high-resolution transmission electron microscopy (HRTEM), X-ray
+found important as well to affect the NTP catalytic systems ( Chen et al.,
+diffraction (XRD), inductively coupled plasma optical emission spec-
+2023 ; Wang et al., 2022 ; Xu et al., 2022 ). Therefore, for a specific NTP-
+catalysis, rational design of the bespoke NTP catalysts is very necessary
+troscopy (ICP-OES), hydrogen (H
+2
+) chemisorption, nitrogen (N
+2
+) ph-
+to improve the process efficiency.
+ysisorption, H
+2
+temperature programmed reduction (H
+2
+-TPR), and H
+2
+pulse chemisorption. Relevant technical information regarding these
+Here this work first investigates the effect of metal dispersion of
+characterization techniques is detailed the SI.
+the supported Ni catalysts on NTP catalysis using CO
+2
+methanation
+as the model system. Specifically, the strong electrostatic adsorption
+and traditional impregnation methods were used to tune the dispersion 2.4. NTP-assisted CO
+2
+methanation
+of Ni catalysts on mesoporous MCM-41 silica. The former was proved
+to be able to prepare the supported Ni catalysts with high dispersion The NTP-catalytic CO
+2
+methanation was conducted using a dielec-
+than the latter ( Zou et al., 2023 ). The two catalysts were carefully tric barrier discharge (DBD) plasma reactor (the experimental rig is
+characterized and assess comparatively in NTP-catalytic CO
+2
+metha- shown in Fig. 1 ). The reactor was constructed using quartz tube (8 mm
+nation to understand the relevant effects. Additionally, our previous o.d. ×6 mm i.d.) with a high-voltage electrode (i.e., a tungsten needle
+study also demonstrated the importance of process optimization to im- with a 1.5 mm outer diameter), positioned in the center of the tube and
+prove CO
+2
+methanation under NTP conditions ( Zhang et al., 2023 ). a copper mesh (25- or 35-mm length, wrapping around the quartz tube)
+With the aim to improve the process efficiency, this work investi- as the grounding electrode. Input voltage was monitored using an os-
+gates the influence of Ar addition and residence time on the process as cilloscope (Tektronix, TBS1000C) and a high-voltage probe (Tektronix,
+well. P6015A), and the plasma discharge was ignited using a power supply
+(Nanjing Suman Plasma Technology Co., Ltd., CTP-2000 K). The cata-
+lyst (about 320 mg, pelletized with the particle sizes of 450–600 μm)
+was packed in the discharge zone and held by quartz wool. Prior to
+2. Experimental the catalytic tests, the catalyst was pre-treated in a 20 % H
+2
+/Ar at-
+mosphere for 30 min under the plasma condition (voltage = 8 kV, fre-
+2.1. Chemicals and materials quency = 7.4 kHz, flow rate = 50 mL/min). To initiate the NTP-catalysis,
+a gas mixture of H
+2
+/CO
+2
+(molar ratio of 4) was introduced into the
+All chemicals and materials were purchased from commercial sup- DBD plasma reactor by mass flow controllers (Beijing Sevenstar). The
+pliers and used as received. MCM-41 (XF nano) was employed as the applied peak voltage was in a range of 8 to 11 kV at a fixed frequency
+support, and nickel acetate tetrahydrate (Ni(CH
+3
+COO)
+2
+·4H
+2
+O, Macklin, of 7.4 kHz. Water formed by CO
+2
+methanation was condensed and col-
+99 %) was used as the nickel precursor for preparing the catalysts. Ul- lected using a water trap. The dry gas composition from the outlet of
+trapure deionized water (which was produced by Direct-Q®Water Pu- the reactor was analyzed using a gas chromatograph (GC9720Plus, Zhe-
+rification System) was employed in all the experiments. Other chemicals jiang Fuli Analytical Instruments Co., Ltd., details of the GC is presented
+used by this work include ammonia solution (NH
+3
+·H
+2
+O, 28–30 %, Mack- in the SI). In-situ optical emission spectroscopy (OES) was conducted to
+lin), sodium hydroxide (NaOH, 98 %, Chron chemicals), hydrochloric probe the species in the discharge zone using an optical spectrometer
+acid (HCl, 37 %, AR, Xilong Scientific Co., Ltd.). (Maya2000Pro, Ocean Optics) at wavelengths of 200–1115 nm.
+2
+
+--- PAGE 3 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+Fig. 1. Schematic of the experimental rig used for NTP catalytic CO
+2
+hydrogenation.
+During the experiments under NTP conditions, the actual flow rate 3. Results and discussion
+from the outlet of the plasma reactor was measured by a bubble flow
+meter to ensure the accurate calculation of CO
+2
+conversion ( X
+CO2
+, %), 3.1. Physicochemical properties of the catalysts
+CH
+4
+selectivity ( S
+CH4
+,%) and CO selectivity ( S
+CO
+,%) using Eqs. (1) –(3) :
+Fig. 2 a and b present the XRD patterns of the as-prepared and
+𝑋 𝐶𝑂 2 (%) = 𝐶 𝑂 2 ,𝑖 𝐶 𝑛 𝑂 − 2 𝐶 ,𝑖𝑛 𝑂 2 ,𝑜𝑢𝑡 ×100 (1) r a e lo d n u g c e w d it N h i / t M he C M ba - r 4 e 1 d - S M EA C M an -4 d 1 N su i/ p M p C or M t. - 4 T 1 h - e IW b I r o c a a d t a d ly iff st r s a , c r t e io sp n e p ct e i a v k e l a y t ,
+2 𝜃= 23°in all samples is attributed to the characteristic diffraction of
+𝐶𝐻
+𝑆 𝐶𝐻 4 (%) = 𝐶 𝑂 2 ,𝑖𝑛 − 4 𝐶 ,𝑜𝑢 𝑂 𝑡 2 ,𝑜𝑢𝑡 ×100 (2) a ly m st o s r e p x h h o i u b s i t M d C is M tin -4 c 1 t d m iff at r e a r c i t a io l n ( G p a e o a k e s t a fo l. r , t 2 h 0 e 2 s 2 u ) p . p T o h r e t e a d s N pr i e s p p a e r c e i d es c p a r ta e- -
+pared by different synthesis methods ( Fig. 2 a). Specifically, the XRD
+𝐶𝑂
+𝑆 𝐶𝑂 (%) = 𝐶 𝑂 2 ,𝑖𝑛 − 𝑜 𝐶 𝑢𝑡 𝑂 2 ,𝑜𝑢𝑡 ×100 (3) p 3 a 7 t .3 te , r 4 n 3 o .3 f , t a h n e d a 6 s- 2 p .9 re °, p c a o re rr d e s N p i o / n M d C in M g - t 4 o 1 - t I h W e I ( 1 s 1 h 1 o ) w , s ( 2 d 0 i 0 ff ) r a a c n t d io ( n 2 2 p 0 e ) a k cr s y a s t -
+tal planes of NiO ( Ahmad et al., 2020 ; Zhang and Liu, 2021 ). Conversely,
+where CO
+2, in
+and CO
+2, out
+are the molar flow rate (mol/s) of CO
+2
+in the
+the pattern of the as-prepared Ni/MCM-41-SEA suggest the presence
+feed and outlet of the reactor, respectively; CH
+4, out
+is the molar flow
+of nickel phyllosilicate (2 𝜃 = 33.7 and 60.9°). The possible explana-
+rate (mol/s) of CH
+4
+in the outlet of reactor; and CO
+out
+is the molar flow
+tion is that during the synthesis process, proportion or Ni2 + from the
+rate
+E
+(
+n
+m
+er
+o
+g
+l
+y
+/s )
+e ffi
+of
+c
+C
+ie
+O
+n c
+i
+y
+n t
+(
+h
+E
+e
+E ,
+o u
+g
+C
+tl
+H
+e
+4
+t
+/
+o
+k
+f
+W
+re
+h
+a
+)
+c t
+a
+o
+n
+r
+d
+.
+CH
+4
+production rate ( r
+CH4
+,
+[
+d
+N
+ur
+i(
+i
+N
+ng
+H
+r
+3
+o
+)
+o
+6
+]
+m
+2 +
+t e
+w
+m
+a
+p
+s
+e r
+n
+a
+o
+tu
+t
+r
+a
+e
+d
+d
+so
+ry
+r
+i
+b
+n
+e
+g
+d
+. T
+b
+h
+y
+e
+a
+r
+n
+e
+i
+l
+o
+e
+n
+as
+s
+e
+,
+d
+w
+N
+h
+i
+i
+2
+c
++
+h
+c
+m
+an
+ig
+t
+h
+h
+t
+e n
+b e
+r e
+r
+a
+e
+c
+l
+t
+e
+w
+as
+i
+e
+th
+d
+mol/(s ‧ g
+Metal
+)) were defined by Eqs. (4) and (5) , respectively.
+silicate ions (generated under alkaline conditions) to form nickel phyl-
+𝐸 𝐸 = 𝑚𝑜𝑙𝑒𝑠𝑜𝑓𝐶𝐻 4 𝑝𝑟𝑜𝑑 𝑢𝑐𝑒𝑑 ( 𝑚𝑜𝑙∕𝑠 ) ×16( 𝑔∕𝑚𝑜𝑙) (4) losilicate ( Yang et al., 2015 ). A previous study has shown that the
+𝑑 𝑖𝑠𝑐ℎarg 𝑒𝑝𝑜𝑤𝑒𝑟 ( 𝑘𝑊 ) strong Ni ‒O ‒Si interaction in nickel phyllosilicate benefited the forma-
+tion of highly dispersed small Ni nanoparticles after thermal reduction
+𝑟 𝐶𝐻 4 = 𝐶𝑂 2 ,𝑖𝑛 × 𝑊 𝑋 𝑀 𝐶 𝑒 𝑂 𝑡𝑎 2 𝑙 ×𝑆 𝐶𝐻 4 (5) ( in H u N a i n /M g e C t M al - . 4 , 1 2 - 0 S 2 E 3 A ) . i F n u d r ic th a e ti r v m e o o r f e , h n ig o h N N iO iO d i d ff is r p ac e t r i s o io n n p . e H ak e r w e, a s s i o m b i s l e a r r v r e e d -
+sults were obtained, that is, after thermal reaction of the as-prepared
+where the plasma discharge power of the systems was the actual in-
+catalysts, diffraction peaks corresponding to the (111), (200), and (220)
+put power of the power supply measured by a smart socket (Xiaomi,
+diffraction peaks of metallic Ni (at 2 𝜃= 44.50, 51.85 and 76.40°, respec-
+ZNCZ301KK); W
+Metal
+is the mass of loaded Ni in the catalyst (g) by ICP-
+tively ( Mikhail et al., 2021 )) were identified for both catalysts ( Fig. 2 b),
+OES.
+The turnover frequency (based on CO
+2
+conversion, TOF
+CO2
+, s−1 ) was
+b
+lo
+u
+w
+t,
+e
+t
+r
+h
+t
+e
+h a
+p
+n
+e a
+t
+k
+h a
+in
+t
+t
+o
+e
+f
+n
+t
+s
+h
+it
+e
+y
+r
+o
+e
+f
+d
+t
+u
+h
+c
+e
+e d
+r e
+N
+d
+i
+u
+/
+c
+M
+ed
+C M
+N
+-
+i/
+4
+M
+1-
+C
+IW
+M
+I
+-
+,
+4
+s
+1
+u
+-
+g
+S
+g
+E
+e
+A
+s t
+i
+i
+s
+n g
+si g
+s
+n
+m
+i
+a
+fi
+l
+c
+le
+a
+r
+n t
+N
+ly
+i
+determined according to Eq. (6) :
+nanoparticles in the reduced catalyst prepared by the SEA method. This
+𝑇 𝑂𝐹 𝐶𝑂 2 = 𝑋 𝐶 𝑊 𝑂 2 𝐶 × 𝑎𝑡 𝐶 × 𝑂 𝐷 2 , × 𝑖𝑛 𝑋 × 𝑁 𝑊 𝑖 𝑁𝑖 (6) is co T n h fi e r N m 2 e d ad b s y o r H p R ti T on E M an , d w d h e ic s h o r w pt i i l o l n b e i s d o i t s h c e u r s m se s d a l n a d te p r. o re size distribu-
+tion (PSD) curves of the materials are shown in Fig. 2 c and d. In Fig. 2 c,
+where M
+Ni
+(58.69 g/mol) is the atomic weight of Ni; X
+Ni
+is the metal
+all three samples exhibit typical type-IV adsorption isotherms. Pristine
+c
+𝐷
+on
+(%
+te
+)
+n t
+is
+( g
+th N e i
+/
+N
+g
+c i a d t
+)
+i s
+o
+p
+f
+e
+t
+r
+h
+s
+e
+io
+c
+n
+a t
+(
+a
+d
+l
+e
+y
+t
+s
+e
+t
+r
+;
+m
+W
+i N n i e
+i
+d
+s
+b
+th
+y
+e
+p
+m
+ul
+a
+s
+s
+e
+s
+d
+o
+H
+f t
+2
+h
+c
+e
+h
+c
+e
+a
+m
+ta
+i
+l
+s
+y
+o
+s
+r
+t
+p
+(
+t
+g
+io
+);
+n
+a
+).
+n d
+MCM-41 displays an H1 hysteresis loop and a distinct saturated adsorp-
+3
+
+--- PAGE 4 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+Fig. 2. XRD patterns of (a) the as-prepared catalysts and (b) reduced catalysts; (c) N
+2
+adsorption-desorption isotherms of the as-prepared catalysts; (d) Pore size
+distribution (PSD) of the catalysts from (c).
+Table 1
+Physicochemical properties of the MCM-41 and the Ni/MCM-41-SEA and Ni/MCM-41-IWI catalysts.
+Sample W
+Metal
+a (wt.%) Specific surface area (m2 /g) Specific pore volume (cm3 /g) D b (%)
+S
+BET
+S
+micro
+S
+ext
+V
+total
+V
+micro
+V
+meso
+MCM-41 – 929 46 883 0.83 0.23 0.60 –
+Ni/MCM-41-IWI 4.88 446 184 262 0.33 0.09 0.24 25.1
+Ni/MCM-41-SEA 5.13 587 28 559 0.64 0.04 0.60 42.6
+a Ni loading of the as-prepared catalysts, measured by ICP-OES
+b Metal dispersion of the as-prepared catalysts, measured by H
+2
+pulse chemisorption.
+tion plateau, proving the uniform pore size (of ∼3 nm) in the MCM-41 of Ni nanoparticles inside the MCM-41 pores, which could reduce the
+framework ( Fig. 2 d). Ni/MCM-41-SEA, in comparison to Ni/MCM-41- pore diameter (to be discussed later based on HRTEM). For Ni/MCM-
+IWI, exhibits a larger hysteresis loop, suggesting the presence of meso- 41-IWI, significant reduction in S
+BET
+and relevant mesoporous features
+pores with larger diameters. This could be attributed to the alkaline (i.e., specific external surface area, S
+ext
+, and mesopore volume, V
+meso
+as
+condition employed by the SEA synthesis, which caused the desilica- shown in Table 1 ) was noticed, which indicates the possible formation
+tion of the siliceous MCM-41 support leading to the partial damage of of large Ni aggregates on MCM-41, causing pore blockage. Based on
+the framework. As shown in Table 1 , compared to MCM-41, the spe- the findings and discussion above, regardless the synthesis method, the
+cific surface area (S
+BET
+) of Ni/MCM-41-SEA dropped, i.e., 929 m2 /g introduction of metal sites will inevitably jeopardize the porous struc-
+vs. 587 m2 /g. Fig. 2 d also shows that the PSD of Ni/MCM-41-SEA is ture of the support. In the case of Ni/MCM-41-SEA, the highly dispersed
+much wider than that of the pristine MCM-41 in a range of 2.5–5 nm. Ni species might reside within the framework allowing the retention of
+Although the uniform hexagonal channels of MCM-41was partially dam- porous features. Conversely, in the case of Ni/MCM-41-IM, the large
+aged during the SEA synthesis, the resulting Ni/MCM-41-SEA catalyst is Ni particles might be on the external surface of the support to clog the
+primarily mesoporous as evidenced by its textual properties in Table 1 . pores, resulting in a significant reduction in pore volumes ( Table 1 ).
+Additionally, Ni/MCM-41-SEA also shows a comparatively smaller mean The reduction behavior and metal-support interaction of the
+pore diameter (than MCM-41), possibly due to the uniform dispersion Ni/MCM-41-IWI and Ni/MCM-41-SEA catalyst was assessed by H
+2
+-TPR.
+4
+
+--- PAGE 5 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+systems, which was produced by CO
+2
+dissociation by electron impact.
+Comparatively, the inclusion of the Ni catalysts could enhance CO
+2
+con-
+version and CH
+4
+selectivity significantly, especially at high voltages (of
+10 and 11 kV). The findings confirm the unique synergy between plasma
+discharge and catalyst which could promote the surface reactions signif-
+icantly to produce CH
+4
+rather than CO under NTP conditions. In specific,
+the presence of metallic Ni nanoparticles could enable the formation of
+various surface carbonates and formates, which are key intermediates
+for CH
+4
+production ( Chen et al., 2019 ; Chen et al., 2020 ). A comparison
+of the performance of the two catalysts under the NTP conditions shows
+that Ni/MCM-41-SEA performed better than Ni/MCM-41-IWI over the
+range of voltage investigated. Specifically, at 11 kV over Ni/MCM-41-
+SEA, the CO
+2
+conversion rate was ∼71 %, CH
+4
+selectivity was ∼95 %,
+and CH
+4
+production rate was 31.4 ×10−5 mol/(s·g
+Ni
+) (Table S1).
+Here in situ OES was conducted to probe the optical emissions (due
+to de-excitation of excited atoms/molecules in gas discharge) from dif-
+ferent systems. At 11 kV and 7.4 kHz, the OES spectra of the four sys-
+tems above are shown in Fig. 6 , suggesting similar energetic species pro-
+duced in these systems, i.e., CO, CO
+2
++ , CH, CO
+2
+, and C
+2
+swan ( Guo and
+Chen, 2022 ; Ahmad et al., 2020 ; Fatima et al., 2021 ), whose emissions
+Fig. 3. H
+2
+-TPR profiles of the Ni/MCM-41-SEA and Ni/MCM-41-IWI catalysts.
+reside primarily in the band range of from 300 to 500 nm, as shown
+in Figs. 6 and S3. According to Ullah et al. (2023) , the reduced elec-
+tric field in a DBD reactor is typically above 100–200 Td, where 1 Td
+Fig. 3 shows that Ni/MCM-41-IWI only has one sharp reduction peak equals 10−2 1 Vm2 . Such electric field favors ionization and dissociation
+at about 351 °C, which is due to the reduction of the weakly supported processes over the vibrational excitation of molecules. From the pres-
+NiO species on the support ( Patil et al., 2021 ). Conversely, Ni/MCM- ence of high-intensity CO2 + and CO peaks in the four spectra, it can be
+41-SEA exhibited a rather different TPR profile with four reduction determined that the ionization and dissociation of CO
+2
+mainly occurred
+peaks at about 310, 364, 530, and 657 °C, respectively. The main peak in our reaction system. Additionally, the presence of a small amount of
+at 530 °C demonstrating a strong interaction between nickel species CH species in the spectra suggests the production of CH
+4
+.
+and the siliceous MCM-41 enabled by the SEA synthesis, agreeing well As shown in Fig. S4, at different applied voltages the peak intensity
+with the previous findings ( Zou et al., 2023 ). The reduction peak at of the plasma-activated species in the NTP systems with packing materi-
+657 °C can be attributed to the reduction of the remaining nickel phyl- als follows the order of Ni/MCM-41-SEA < Ni/MCM-41-IWI < MCM-41,
+losilicate. Additionally, the presence of shoulder peaks at 310 and 364 °C which is opposite to the activity of these systems for CO
+2
+hydrogenation.
+suggests the presence of a smaller amount of NiO in Ni/MCM-41-SEA Based on the results one can infer that the presence of Ni in the NTP sys-
+that weakly interacts with the support ( Du et al., 2021 ). Overall, the tems facilitates the conversion of the activated species (generated by the
+H
+2
+-TPR results show that the metal-support interaction is significantly gas discharge) on its surface. Hence, the concentrations of these species
+stronger in the catalyst prepared by the SEA synthesis compared to that in the gas phase of the NTP systems with the catalysts are lower than that
+of Ni/MCM-41-IWI by the conventional impregnation method. of the MCM-41 (inert) system, resulting in the diminished peak intensity
+HRTEM characterization shows the particle size and distribution of detected by OES. It is worth noting that the plasma only system shows a
+Ni nanoparticles on the two catalysts, as depicted in Figs. 4 a and 4 b. In significantly higher absolute peak intensity than the systems with pack-
+details, spherical Ni nanoparticles with uniform diameters of approxi- ing materials. However, it is not fair to perform the direct comparison
+mately 2.3 nm are found on Ni/MCM-41-SEA, possibly within the frame- of the OES results with the packed NTP systems since the presence of
+work of MCM-41. Conversely, as shown in Figs. 4 d and 4 e, Ni nanopar- packing materials could absorb and/or scatter proportion of the emitted
+ticles on Ni/MCM-41-IWI have irregular morphologies with an average light, affecting the OES detection. Additionally, according to the reac-
+of about 6.0 nm. Hence, the Ni nanoparticles should be deposited on the tion stoichiometry of CO
+2
+methanation (i.e., CO
+2
++ 4H
+2
+→CH
+4
++ 2H
+2
+O),
+external surface of Ni/MCM-41-IWI. The characteristics of Ni phases on the production of 1 mol CH
+4
+is accompanied with 2 mol H
+2
+O. The rate
+the two catalysts were further revealed by surface EDX elemental map- of CO
+2
+methanation was increased significantly due to the presence of
+ping analysis ( Fig. 4 c and f), confirming the more uniform dispersion Ni/MCM-41-SEA, thus leading to a relatively high H
+2
+O concentration in
+of Ni nanoparticles on Ni/MCM-41-SEA than Ni/MCM-41-IWI. Overall, the reaction system. Therefore, the effect of H
+2
+O concentration on the
+the findings from the HRTEM characterization are in line with that by intensity of OES spectra could be non-negligible due to the quenching
+XRD and H
+2
+-TPR characterization, confirming that the stronger interac- effect of water on electrons, which could explain the relatively weak
+tion between Ni and Si within nickel phyllosilicate (which was formed intensity of OES signal from the Ni/MCM-41-SEA system compared to
+due to the SEA synthesis) inhibited metal agglomeration effectively. In other systems.
+contrast, the conventional impregnation synthesis only led to the weak Overall, Ni/MCM-41-SEA shows the better ostensible physiochem-
+interaction between Ni and MCM-41, which eventually resulted in the ical properties, i.e., higher Ni dispersion (i.e., D : 43 % vs. 25 %, by
+formation of large Ni aggregates after reduction ( Huang et al., 2023 ). H
+2
+pulse chemisorption, SI), smaller sizes of Ni nanoparticles (i.e.,
+2.3 ± 0.1 nm vs. 6.0 ± 0.2 nm) and better mesoporous features (e.g., S
+ext
+:
+3.2. Performance of NTP catalytic CO
+2
+methanation 559 m2 /g vs. 262 m2 /g). However, the activity data above show that
+compared to Ni/MCM-41-IWI, Ni/MCM-41-SEA did not incur the signif-
+The activity of Ni/MCM-41-IWI, Ni/MCM-41-SEA was assessed un- icant performance enhancement, e.g., in comparison with Ni/MCM-41-
+der the NTP conditions. As shown in Fig. 5 a, compared to the plasma IWI, CO
+2
+conversion and CH
+4
+selectivity of Ni/MCM-41-SEA (at 11 kV)
+only system, the inclusion of the pristine MCM-41 packing in the NTP improved with only ∼6 % and 5 % increment, respectively. Based on
+system could only increase the absolute CO
+2
+conversion marginally at the metal dispersion and the absolute CO
+2
+conversion (at 11 kV), the
+higher applied peak voltages of 10 and 11 kV. The two catalyst-free con- turnover frequency of the NTP-catalytic systems was calculated (Table
+trol systems were able to produce CH
+4
+but with poor selectivity to CH
+4
+S2), showing that Ni/MCM-41-IWI outperformed Ni/MCM-41-SEA. The
+of < 20 %. CO was detected as the main product from the two control contradicting results indicate that although the Ni nanoparticles were
+5
+
+--- PAGE 6 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+Fig. 4. (a) and (b) HRTEM images of Ni/MCM-41-SEA; (c) EDX elemental mapping of Ni in Ni/MCM-41-SEA; (d) and (e) HRTEM images of Ni/MCM-41-IWI; (f)
+EDX elemental mapping of Ni in Ni/MCM-41-IWI. Insets in Figs. (b) and (e) are the corresponding particle size distribution (by Nano Measurer 1.2).
+Fig. 5. Performance of NTP-catalytic CO
+2
+methanation as a function of applied voltage: (a) CO
+2
+conversion and (b) product selectivity (CO
+2
+/H
+2
+ratio = 1:4, total
+flow rate = 50 mL/min, applied peak voltage = 8–11 kV, frequency = 7.4 kHz).
+highly dispersed across MCM-41, they were not fully utilized during the ysis suggest that in this work suggesting that the strong metal-support
+NTP catalysis, suggesting the importance of site accessibility (note that interaction in Ni/MCM-41-SEA ( Fig. 3 ) did not lead to the significantly
+the characterization above suggests that Ni particles are mainly sup- enhanced surface reactions.
+ported on the external surface of MCM-41). Considering the low bulk temperature of the NTP system ( < 200 °C),
+To know the intrinsic activity of the two catalysts, thermal catalysis the activity of the two NTP-catalytic systems might be related to the
+was conducted under comparable conditions (regarding feed gas compo- intrinsic activity of the supported Ni nanoparticles at 250 °C. Overall,
+sition and total flow rate) at 250–450 °C. Fig. S5 shows similar reaction based on the activity data from the NTP and thermal catalytic experi-
+profiles of the two catalysts with Ni/MCM-41-SEA performed slightly ments here, the Ni/MCM-41-SEA catalyst with a much higher dispersion
+better than Ni/MCM-41-IWI. For example, at 250 °C, Ni/MCM-41-SEA ( ∼43 %) did not show the significantly better catalytic performance than
+is more selective to methane than Ni/MCM-41-IWI, i.e., 66 % vs. 58 %. Ni/MCM-41-IWI (Ni dispersion of ∼25 %), and further investigation on
+However, at higher temperatures of 400 and 450 °C, the activity of the the nature of the Ni sites on different catalysts, as well as the activity of
+two catalysts is comparable. The findings from thermal and NTP catal- different plasma-induced species on different Ni sites, is needed. Com-
+6
+
+--- PAGE 7 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+and ratio of CO
+2
+/H
+2
+(which is 50 mL/min and 1:4), and (ii) Ar dilution
+of CO
+2
+/H
+2
+with a fixed total flow rate of 50 mL/min (the CO
+2
+/H
+2
+ratio
+is fixed at 1:4).
+Fig. 7 a shows the experimental results of case (i). With Ar addi-
+tion (5, 10, 25 and 50 mL/min, respectively) to the CO
+2
+/H
+2
+feed, the
+total flow rate was increased to 55, 60, 75 and 100 mL/min, respec-
+tively. Regarding the absolute CO
+2
+conversion and CH
+4
+selectivity, they
+dropped in the experiments with Ar addition at ≥ 10 mL/min though
+the concentrations of the energetic species (i.e., CO/CO
+2
++ /CO
+2
+/CH)
+were improved (Fig. S6). Such adverse effect due to Ar addition was
+more significant on CO
+2
+conversion than CH
+4
+selectivity. Especially in
+the experiment with 50 mL/min Ar addition (corresponding to a total
+100 mL/min feed flow rate), the measured CO
+2
+conversion is 49.0 %,
+being significantly lower than that in the Ar-free experiment (CO
+2
+con-
+version = ∼71 %). Comparatively, CH
+4
+selectivity dropped by about
+20 % (from 95 % to 75 %). The adverse effect also led to the decrease in
+the CH
+4
+production rate, as shown in Fig. 7 b. This could be attributed to
+the reduction in residence time of the system due to the increase in the
+total flow rate, which was estimated at about 0.49 s at a total flowrate
+of 50 mL/min and halved at 100 mL/min (estimation of the residence
+time for the NTP-catalytic system is presented in the SI). The correlation
+Fig. 6. OES spectra of the plasma only system and the NTP system employing
+between the CH
+4
+production rate and residence time is shown in Fig. S7.
+the packing of MCM-41, Ni/MCM-41-SEA and Ni/MCM-41-IWI. (experimental In case (ii), at a constant total flow rate of 50 mL/min maintain-
+conditions: total flow rate of 50 mL/min, CO 2 /H 2 ratio = 1:4, applied peak volt- ing the CO 2 /H 2 ratio of 1:4, experiments were carried out by diluting
+age = 11 kV, frequency = 7.4 kHz). the feed stream with 10, 20, and 50 vol.% Ar, corresponding to the
+feed gas composition of H
+2
+/CO
+2
+/Ar = 72 vol.%/18 vol.%/10 vol.%,
+64 vol.%/16 vol.%/20 vol.%, and 40 vol.%/10 vol.%/50 vol.%, respec-
+pared to other reported Ni based catalysts in the NTP-catalysis (Table tively. Like case (i), a small amount of Ar (at 5 mL/min) benefited to CO
+2
+S1), the catalytic performance of Ni/MCM-41-SEA is average, suggesting conversion slightly (72% vs. 71 % for the Ar free system), and further
+that further catalyst design/optimization is still needed. Ar addition (at 10–50 mL/min) decreased CO
+2
+conversion, as shown in
+Fig. 8 . Regarding CH
+4
+selectivity and production rate, they were reduced
+3.3. Effect of Ar on NTP-catalytic CO 2 methanation gradually by increasing the flow rate of Ar dilution. The performance de-
+teriorated most in the system with 50 vol.% Ar dilution with the lowest
+In a NTP system, Ar is a heavy atomic mass inert gas with a relatively CH
+4
+production rate of 11.4 ×10−5 mol/(s·g
+Ni
+). Similarly, the reduced
+h
+m
+i
+e
+g
+t
+h
+a s
+fi
+t
+r
+a
+s
+b
+t
+l
+i
+e
+o
+A
+ni
+r
+z
+(
+a
+A
+ti
+r
+o
+∗
+n
+) (
+e
+Z
+n
+e
+e
+n
+r
+g
+g y
+a n
+(i
+d
+.e
+T
+.,
+u
+1
+,
+5
+2
+.
+0
+8
+1
+e
+7
+V
+;
+)
+G
+,
+h
+w
+a
+h
+ss
+ic
+e
+h
+m
+c
+i
+a
+e
+n
+t a
+b
+l
+e
+.,
+i
+2
+o
+0
+n
+1
+iz
+2
+e
+)
+d
+. T
+to
+h e
+fo
+A
+rm
+r∗
+e
+to
+n
+t
+e
+a
+r
+l
+g
+fl
+y
+o
+e
+w
+ffi
+r
+c
+a
+i
+t
+e
+e
+n c
+o
+y
+f 1
+(i
+0
+n
+0
+a
+m
+N
+L
+T
+/m
+P-
+i
+a
+n
+s
+)
+s i
+w
+st
+a
+e
+s
+d
+a
+C
+ls
+O
+o
+2
+r e
+d
+p
+is
+o
+s
+r
+o
+t
+c
+e
+i
+d
+a t
+p
+io
+re
+n
+v i
+s
+o
+y
+u
+st
+s
+e
+ly
+m
+d
+w
+ue
+it h
+to
+t h
+A
+e
+r
+possesses significant energy, being able to impact electrons during elas- or N
+2
+addition ( Wang et al., 2021 ).
+tic collisions and enabling these electrons to achieve higher energy states In the experiments of case (ii), one can assume that the residence
+( Wang et al., 2021 ). The energized electrons might play a crucial role time remained constant. Hence, the decreased performance could be
+in electron collision reactions as they possess sufficient energy to either due to the dilution effect by Ar, which decreases the number of reactive
+ionize other atoms/molecules or excite them to high-energy states. Addi- species per unit volume, reducing the chances for interactions/collisions
+tionally, Ar∗ may enable Penning dissociation of CO 2 /H 2 ( Eqs. (7) –(9) ) among these species. A further discussion of the above phenomenon
+( Zeng and Tu, 2017 ). In comparison to a NTP system operating under a from the basics of plasma physics was conducted below. To ensure the
+pure CO 2 atmosphere, the CO 2 /Ar system exhibits a superior Townsend stability of the plasma morphology, inhibiting the occurrence of large
+ionization coefficient, which indicates an increase in electron generation discharge currents and preventing the transition from the glow mode to
+per unit path length, allowing for a lower voltage to initiate plasma dis- the arc or filamentary mode, a capacitor was serially connected in the
+charge, thereby achieving easier and more stable discharges ( Xu et al., circuit to absorb transient high currents, typically appearing as high-
+2017 ). Ramakers et al. ( Ramakers et al., 2015 ) quantified the electron frequency components. In other words, the introduction of Ar did not
+density, mean electron energy, and the rate constant for CO 2 dissocia- cause significant fluctuations in the discharge current, ensuring the rel-
+tion in a DBD plasma, and the findings demonstrate that the inclusion ative stability of electron temperature and electron density in plasma.
+of Ar enhances all these parameters within the CO 2 DBD system. Furthermore, the mean free path from the perspective of plasma gen-
+𝑒− + 𝐴𝑟 →𝑒− + 𝐴𝑟∗ (7) eration is √an essential parameter to be considered, as calculated by
+𝜆= ( 𝑘
+B
+𝑇 ∕ 2𝜋 𝑑2 𝑝, 𝜆- mean free path expressed in the length units; 𝑇 -
+temperature of the gas; 𝑝 - pressure of the gas; 𝑑 - kinetic diameter of
+𝐶 𝑂 2 + 𝐴𝑟∗ →𝐶 𝑂 + 𝑂 + 𝐴𝑟 (8) a particle, CO 2 with 𝑑 of 330 pm, H 2 with 𝑑 of 289 pm, Ar with 𝑑 of
+340 pm; 𝑘
+B
+- Boltzmann constant, 𝑘
+B
+= 1 . 380649 ×10 −23 J∕K) . For CO
+2
+,
+𝐻
+2
++ 𝐴𝑟∗ →𝐻 + 𝐻 + 𝐴𝑟 (9) H 2 , and Ar, the 𝜆 values are 83.97 nm, 109.48 nm, and 79.1 nm, re-
+spectively. As a result, Ar has the shortest mean free path. Under the
+Previous studies investigated the effect of Ar addition on CO 2 dis- same electric field, the shorter mean free path results in lower energy
+sociation ( Wang et al., 2021 ) and hydrogenation ( Zeng and Tu, 2017 ), absorption. Additionally, due to Ar having the highest first ionization
+showing the positive effect on these systems. Here, using the best per- energy (15.8 eV) compared with CO
+2
+(13.77 eV) and H
+2
+(15.43 eV), it
+formed catalyst, i.e., Ni/MCM-41-SEA, the effect of Ar addition (to the implies that Ar is relatively less prone to be ionized.
+feed gas mixture) on the performance of the NTP-catalysis was investi- It is demonstrated that with the introduction of Ar and the presence
+gated systematically, hoping to boost the process performance (regard- of a stabilizing capacitor, the same input voltage did not effectively pro-
+ing conversion and selectivity). In detail, two sets of experiments were mote the excitation or ionization of Ar, and thus, it did not facilitate
+performed, that is, (i) Ar addition without changing the total flow rate
+7
+
+--- PAGE 8 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+Fig. 7. Effect of Ar addition on the performance of NTP catalytic CO
+2
+methanation over the Ni/MCM-41-SEA catalyst at 11 kV and 7.4 kHz (a) CO
+2
+conversion and
+CH
+4
+selectivity and (b) CH
+4
+production rate (all experiments were performed at the constant H
+2
+and CO
+2
+flow rate of 40 and 10 mL/min, respectively).
+Fig. 8. Effect of Ar dilution on the performance of NTP catalytic CO
+2
+methanation over the Ni/MCM-41-SEA catalyst at 11 kV and 7.4 kHz (a) CO
+2
+conversion and
+CH
+4
+selectivity and (b) m (all experiments were performed at a constant total flow rate of 50 ml/min and fixed CO
+2
+/H
+2
+ratio of 1:4).
+the transfer of energy from the excited state of Ar to CO
+2
+or H
+2
+. Con- additional bare MCM-41 pellets (with the same particle sizes) were used
+sequently, the presence of Ar in the plasma reaction field has a certain to dilute the packed bed to make the bed length equivalent to ∼35 mm.
+negative effect, i.e., diluting the reactant concentration. It resulted in a Based on the calculation, the residence time was enhanced from 0.49 s
+decrease in the reaction rate because based on the Arrhenius equation of to 0.69 s. Fig. 9 a shows the comparison of the catalytic performance
+𝑘 = 𝐴𝑒𝑥𝑝 (− 𝐸∕𝑅𝑇 ) , in which A represents collision probability, the rate between the NTP-catalytic systems with different discharge lengths (or
+constant k is significantly reduced. This reduction can be the fundamen- residence time). Clearly, an increase in residence time under NTP con-
+tal reason for the lowered CO
+2
+conversion rate and CH
+4
+selectivity. In ditions could improve the system performance considerably at same or
+addition, when considering the specific energy input on CO
+2
+, whether similar applied voltages. For example, at the lowest applied voltage of
+case (i) or case (ii), the introduction of Ar leads to a change in the energy 8 kV, the 35-mm system achieved a CO
+2
+conversion of ∼42 % and CH
+4
+distribution within the system. Specifically, when a certain amount of selectivity of ∼91 %, being significantly higher than the ∼9 % CO
+2
+con-
+energy is present in the system, the dilution of Ar results in a decrease version and ∼51 % CH
+4
+selectivity by the 25-mm system. Note that an
+in the specific energy input on CO
+2
+. This reduction in energy input may increase in the discharge length (from 25 mm to 35 mm) leads to the in-
+also contribute to the decrease in CO
+2
+conversion. crease in the capacitance of the discharge gap accordingly, causing the
+discharge system to be in a resistor–capacitor (RC) resonance state. At
+3.4. Effect of residence time on NTP-catalytic CO
+2
+methanation RC resonance, the exact voltage used by the 25-mm system could not be
+applied to the 35-mm system, and hence during experiments the power
+To investigate the effect of residence time on the system, the dis- source was adjusted to ensure a stable discharge (Table S3).
+charge length of the systems was extended from 25 mm to 35 mm. The Increasing the residence time extends the duration that reactants stay
+amount of the catalyst ( ∼320 mg Ni/MCM-41-SEA) was maintained, and within the reaction zone, which enhances the likelihood of CO
+2
+/H
+2
+to
+8
+
+--- PAGE 9 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+Fig. 9. Effect of discharge length on performance of NTP catalysis CO
+2
+hydrogenation methanation over the Ni/MCM-41-SEA catalyst (a) CO
+2
+conversion and CH
+4
+selectivity; (b) Energy efficiency (based on CH
+4
+yield) (experimental conditions: total flow rate of 50 mL/min, CO
+2
+/H
+2
+ratio = 1:4, applied peak voltage of 8–11 kV,
+frequency of 7.4 kHz).
+be activated by gas discharge, thus promoting their participation in the lectivity), we then investigated the influence of Ar addition to the sys-
+NTP-catalysis which is reflected by the improved CO
+2
+conversion and tem. By keeping the CO
+2
+/H
+2
+ratio constant, two scenarios were studied,
+CH
+4
+selectivity. Additionally, at a comparable discharge power, an in- that is (i) Ar addition without changing the total flow rate of CO
+2
+/H
+2
+crease in discharge volume means a larger discharge space. This ex- (which is 50 mL/min), and (ii) Ar dilution of CO
+2
+/H
+2
+with a fixed to-
+pansion causes the electric field to cover a broader area, which may tal flow rate of 50 mL/min. The results revealed that in both cases
+lead to a decrease in the average electric field intensity across the dis- a small amount of Ar addition benefited CO
+2
+conversion slightly, but
+charge region. A reduced electric field intensity favors the vibrational reduced CH
+4
+selectivity and production rate. Excessive addition of Ar
+excitation of CO
+2
+molecules, preventing the direct dissociation of CO
+2
+to the system led to the severe decline in methanation performance,
+(to CO species) that occurs at high electric field strengths ( Ullah et al., which could be attributed to either the reduced residence time (case i)
+2023 ). The vibrationally excited CO
+2
+could benefit CH
+4
+formation as and dilution of the reactant due to the presence of non-excited/ionized
+evidenced by the significantly improved CH
+4
+selectivity in the 35-mm (case ii). A further study was conducted to understand the effect of res-
+systems ( Fig. 9 a). idence time on the NTP-catalysis, showing that the residence time is
+In the 35-mm system, at 9.6 kV, CO
+2
+conversion of 72.7 % and a key factor to tune the NTP system. Specifically for CO
+2
+methana-
+CH
+4
+selectivity of 95.9 % are achieved, being better than the best tion, an increase in residence time (by increasing the bed length via
+performance (71.0 % and 94.9 %, respectively, for CO
+2
+conversion dilution) might reduce the electric field intensity favoring the vibra-
+and CH
+4
+selectivity) achieved by the 25-mm system at the highest tional excitation of CO
+2
+molecules, which benefited CO
+2
+conversion
+applied voltage of 11 kV. Accordingly, the results lead to better en- and CH
+4
+formation on the catalyst surface significantly, as well as the
+ergy efficiency, as shown in Fig. 9 b. An additional control experiment system energy efficiency. Findings of the work suggest (i) catalyst de-
+was conducted using a 35 mm packed bed of Ni/MCM-41-SEA (about sign is still an important aspect to improve NTP-catalysis, and highly
+450 mg), and the results are shown in Fig. S8. Compared to the 35- dispersed metal catalysts might not be utilized fully in NTP-catalysis;
+mm system with ∼320 mg Ni/MCM-41-SEA (diluted with MCM-41), as and (ii) the performance of an NTP-catalysis could be tuned by process
+a function of the applied voltage, a similar trend was measured with engineering, and once a candidate NTP catalyst is identified, system-
+slightly improved CO
+2
+conversion (increments of 2.0 %) and similar CH
+4
+atic investigation the NTP system is necessary to improve the energy
+selectivity. efficiency.
+4. Conclusions
+Declaration of competing interest
+In this study, Ni supported on MCM-41 catalysts were prepared and
+We confirm that all authors whom contributed to this work have no
+studied for NTP-catalytic CO
+2
+methanation. We first explored the effect
+conflict of interest.
+of Ni dispersion on the NTP catalysis. In detail, two synthesis methods of
+SEA and IWI were used to regulate the Ni dispersion on the catalysts, i.e.,
+Ni/MCM-41-SEA and Ni/MCM-41-IWI. Compared to Ni/MCM-41-IWI, Acknowledgments
+Ni/MCM-41-SEA possesses smaller Ni nanoparticles (i.e., 2.3 ± 0.1 nm
+vs. 6.0 ± 0.2 nm) and higher Ni dispersion (i.e., 43 % vs. 25 %), as well This project has received funding from the special innovation project
+as showed slightly better catalytic performance in the NTP catalysis with fund from the Institute of Wenzhou, Zhejiang University for support-
+CO
+2
+conversion of 71 % and CH
+4
+selectivity of 95 %, respectively (64 % ing the work (No. XMGL-KJZX-202204). H.C. also thanks the Jiangsu
+and 90 % for Ni/MCM-41-IWI). However, the TOF values of the two Specially-Appointed Professors Program, the National Natural Science
+catalysts show the opposite. Based on the activity data from the thermal Foundation of China (No. 22278204 ), and the International Science
+catalysis, we infer that high metal dispersion does not guarantee a good and Technology Cooperation Project of Innovative Supporting Plan
+specific performance under NTP conditions. from Jiangsu Provincial Department of Science and Technology (No.
+Based on the Ni/MCM-41-SEA catalyst, with the aim of improving BZ2022040).
+the NTP-catalysis (regarding the absolute CO
+2
+conversion and CH
+4
+se-
+9
+
+--- PAGE 10 ---
+S.Chen,T.Liu,J.Niuetal. CarbonCaptureScience&Technology11(2024)100194
+References Jiang, Y., Wang, K., Wang, Y., Liu, Z., Gao, X., Zhang, J., Ma, Q., Fan, S., Zhao, T.S.,
+Yao, M., 2023. Recent advances in thermocatalytic hydrogenation of carbon dioxide
+Ahmad, F., Lovell, E.C., Masood, H., Cullen, P.J., Ostrikov, K.K., Scott, J.A., Amal, R., 2020. to light olefins and liquid fuels via modified Fischer-Tropsch pathway. J. CO 2 Util.
+Low-temperature CO2 methanation: synergistic effects in plasma-Ni hybrid catalytic 67, 102321 .
+system. ACS Sustain. Chem. Eng. 8, 1888–1898 . Karakaya, C., Parks, J., 2023. Thermochemical processes for CO 2 hydrogenation to fuels
+Bhatia, S.K., Bhatia, R.K., Jeon, J.M., Kumar, G., Yang, Y.H., 2019. Carbon dioxide capture and chemicals: challenges and opportunities. Appl. Energy Combust. Sci. 15, 100171.
+and bioenergy production using biological system –A review. Renew. Sustain. Energy Mikhail, M., Costa, P.D., Amouroux, J., Cavadias, S., Tatoulian, M., Ognier, S.,
+Rev. 110, 143–158 . Gálvez, M.E., 2021. Effect of Na and K impurities on the performance of Ni/CeZrOx
+Brewer, P.J., Brown, R.J.C., Miller, M.N., Miñarro, M.D., Murugan, A., Milton, M.J.T., catalysts in DBD plasma-catalytic CO 2 methanation. Fuel 306, 121639 .
+Rhoderick, G.C., 2014. Preparation and validation of fully synthetic standard gas Mikkelsen, M., Jorgensen, M., Krebs, F.C., 2010. The teraton challenge. A review of fixa-
+mixtures with atmospheric isotopic composition for global CO2 and CH4 monitor- tion and transformation of carbon dioxide. Energy Environ. Sci. 3, 43–81 .
+ing. Anal. Chem. 86, 1887–1893 . Patil, B.S., Cherkasov, N., Srinath, N.V., Lang, J., Ibhadon, A.O., Wang, Q., Hessel, V.,
+Chen
+E
+,
+n
+H
+vi
+.,
+r o
+F
+n
+a
+.
+n
+P
+,
+r
+X
+o
+.
+t
+,
+.
+2
+3
+0
+7
+2
+,
+3
+1
+.
+6
+A
+8
+p
+–
+p
+1
+l
+7
+ic
+7
+a
+.
+tions of zeolite-based catalysts in CO
+2
+utilization. Energy 2
+C
+0
+a
+2
+ta
+1
+l
+.
+.
+T
+T
+h
+o
+e
+d a
+r
+y
+o l
+3
+e
+6
+o
+2
+f
+,
+h
+2
+e
+–
+t
+1
+er
+0
+o
+.
+geneous catalysts in the plasma-catalytic ammonia synthesis.
+Chen, H., Goodarzi, F., Mu, Y., Chansai, S., Mielby, J.J., Mao, B., Sooknoi, T., Hardacre, C., Ra, E.C., Kim, K.Y., Kim, E.H., Lee, H., An, K., Lee, J.S., 2020. Recycling carbon diox-
+Kegnæs, S., Fan, X., 2020a. Effect of metal dispersion and support structure of ide through catalytic hydrogenation: recent key developments and perspectives. ACS
+Ni/silicalite-1 catalysts on non-thermal plasma (NTP) activated CO2 hydrogenation. Catal. 10, 11318–11345 .
+Appl. Catal. B Environ. 272, 119013 . Ramakers, M., Michielsen, I., Aerts, R., Meynen, V., Bogaerts, A., 2015. Effect of argon
+Chen, H., Guo, W., Fan, X., 2023. In: Mechanochemical Synthesis of Bimetallic NiCO Sup- or helium on the CO 2 conversion in a dielectric barrier discharge. Plasma Process.
+Chen
+p
+C
+,
+o
+O
+H
+r
+2
+t
+.
+e
+,
+H
+d
+M
+y
+o
+d
+u
+n
+r
+,
+o
+a
+Y
+g
+.
+C
+e
+,
+n
+e
+S
+O
+a
+h
+t 2
+a
+i o
+o
+C
+n
+,
+a
+,
+Y
+t
+3
+a
+.,
+l
+.
+y
+C
+A
+s
+h
+t
+C
+a
+w
+S
+n
+i
+E
+s
+t
+a
+h
+n
+i
+g
+,
+L
+i
+e
+S
+n
+s
+.
+e
+,
+s
+e
+X
+M
+ri
+i
+n
+a
+e
+n
+g
+ta
+g
+A
+l
+,
+L
+u
+H
+o
+,
+.
+a
+p
+,
+d
+p
+J
+i
+.
+i
+n
+a
+7
+g
+o
+–
+,
+f
+1
+o
+Y
+6
+r
+.
+.
+,
+N
+H
+o
+a
+n
+r
+-
+d
+T
+a
+h
+c
+e
+r
+r
+e
+m
+,
+a
+C
+l
+. ,
+P
+F
+la
+a
+s
+n
+m
+,
+a
+X .
+C
+,
+a
+2
+t
+0
+a
+2
+ly
+0
+t
+b
+ic
+.
+Ullah
+p
+P
+,
+l
+o
+a
+S
+l
+s
+y
+.
+m
+,
+m
+G
+a
+.
+a
+-
+1
+a
+o
+2
+s
+,
+s
+,
+Y
+i s
+7
+.
+t
+,
+5
+e
+D
+5
+d
+o
+–
+C
+7
+u
+O
+6
+, L
+3
+2
+.
+.
+,
+m
+Li
+e
+u
+t
+,
+h
+Y
+an
+.,
+a
+S
+t
+h
+io
+a
+n
+o
+:
+,
+a
+T .
+c
+,
+r
+Y
+it
+a
+i
+n
+ca
+g
+l
+, Y
+re
+.,
+v
+M
+iew
+ur p
+o
+h
+f
+y
+r
+,
+e
+A
+ce
+.B
+nt
+.,
+s
+2
+t
+0
+u
+2
+d
+3
+ie
+.
+s
+R
+.
+e
+P
+c
+l
+e
+a
+n
+sm
+t t
+a
+r e
+C
+n
+h
+d
+e
+s
+m
+in
+.
+Nonthermal plasma (NTP) activated metal-organic frameworks (MOFs) catalyst for Plasma Process. 43, 1335–1383 .
+Chen
+c
+,
+a t
+H
+a
+.
+l
+,
+y
+M
+tic
+u ,
+C
+Y
+O
+. 2 , S
+h
+h
+y
+a
+d
+o
+ro
+,
+g
+Y
+e
+.
+n
+,
+a
+C
+t
+h
+io
+a
+n
+n
+.
+s a
+A
+i
+I
+,
+C
+S
+h
+.,
+E
+X
+J
+u
+.
+,
+6
+S
+6
+.
+,
+,
+e
+S
+1
+te
+6
+r
+8
+e
+5
+,
+3
+C
+.
+. E., Xiang, H., Zhang, R., Jiao, Y.,
+Wan
+w
+g,
+i t
+B
+h
+. ,
+s
+L
+e
+i
+g
+,
+m
+X
+e
+.,
+n
+W
+te
+a
+d
+n
+m
+g,
+i c
+X
+r
+.
+o
+,
+-
+S
+p
+u
+l
+,
+a s
+H
+m
+.,
+a
+Z
+r
+h
+e
+a
+a
+n
+c
+g
+to
+,
+r
+B
+.
+. ,
+W
+2
+a
+0
+s
+2
+te
+1 .
+D
+E
+i
+ff
+sp
+e
+o
+c
+s
+t
+a
+o
+l
+f
+S
+N
+u
+2
+st
+a
+a
+n
+in
+d
+.
+A
+E
+r
+n e
+o
+r
+n
+g
+C
+y
+O
+3
+2
+, 3
+c
+2
+o
+5
+n
+–
+v
+3
+e
+3
+rs
+7
+i
+.
+o n
+Hardacre, C.J.C.S., 2019. Coupling non-thermal plasma with Ni catalysts supported Wang, L., Yi, Y.H., Guo, H.C., Tu, X., 2018. Atmospheric pressure and room temperature
+W on o r B l E d T S A c i) z . e olite for catalytic CO 2 methanation. Technology 9, 4135–4145 (Singap 9 sy 0 n – t 1 h 0 e 0 si . s of methanol through plasma-catalytic hydrogenation of CO 2 . ACS Catal. 8,
+Chen, Q., Meng, S.Y., Liu, R., Zhai, X.H., Wang, X.K., Wang, L., Guo, H.C., Yi, Y.H., 2024. Wang, X., Xu, S., Yang, W., Fan, X., Pan, Q., Chen, H., 2022a. Development of Ni-Co
+P
+hi
+la
+g
+s
+h
+m
+s
+a
+e
+-
+le
+ca
+ct
+t
+i
+a
+v
+ly
+it
+t
+y
+ic
+. A
+C
+p
+O
+p 2 l .
+h
+C
+y
+a
+d
+t
+r
+a
+o
+l.
+g
+B
+en
+E
+a
+n
+ti
+v
+o
+i
+n
+ro
+t
+n
+o
+.
+m
+En
+e
+e
+t
+r
+h
+g
+a
+y
+n o
+3
+l
+4
+o
+2
+v
+.
+er CuO-MgO/Beta catalyst with s
+a
+u
+n
+p
+d
+p
+C
+o
+H
+rt
+4
+ed
+: r
+o
+e
+n
+su
+S
+lt
+B
+s
+A
+a
+-
+n
+1
+d
+5
+l
+c
+e
+a
+s
+t
+s
+a
+o
+l
+n
+y
+s
+s t
+l
+s
+e
+f
+a
+o
+r
+r
+n t
+n
+.
+o
+C
+n
+a
+-t
+r
+h
+b
+e
+o
+r
+n
+m
+C
+a
+a
+l
+p
+p
+t
+l
+u
+a
+r
+s
+e
+m
+S
+a
+c
+a
+i.
+s
+T
+si
+e
+s
+c
+te
+h
+d
+n o
+c
+l
+o
+.
+-
+5
+co
+,
+n
+1
+v
+0
+e
+0
+r
+0
+s
+6
+io
+7
+n
+.
+of CO2
+Chen, W., Yan, S., 2022. The decoupling relationship between CO2 emissions and eco- Wang, Y.L., Yang, W.J., Xu, S.S., Zhao, S.F., Chen, G.X., Weidenkaff, A., Hardacre, C.,
+nomic growth in the Chinese mining industry under the context of carbon neutrality. Fan, X.L., Huang, J., Tu, X., 2022b. Shielding protection by mesoporous catalysts for
+J. Clean. Prod. 379, 134692 . improving plasma-catalytic ambient ammonia synthesis. J. Am. Chem. Soc. .
+Du, H., Ma, X., Jiang, M., Yan, P., Zhao, Y., Zhang, Z.Conrad, 2021. Efficient Ni/SiO2 Xu, S., Whitehead, J.C., Martin, P.A., 2017. CO 2 conversion in a non-thermal, barium
+catalyst derived from nickel phyllosilicate for xylose hydrogenation to xylitol. Catal. titanate packed bed plasma reactor: the effect of dilution by Ar and N2. Chem. Eng.
+Today 365, 265–273 . J. 327, 764–773 .
+Fatima, H., Ullah, M.U., Ahmad, S., Imran, M., Sajjad, S., Hussain, S., Qayyum, A., 2021. Xu, S.S., Slater, T.J.A., Huang, H., Zhou, Y.T., Jiao, Y.L., Parlett, C.M.A., Guan, S.L., Chan-
+Spectroscopic evaluation of vibrational temperature and electron density in reduced sai, S., Xu, S.J., Wang, X.R., Hardacre, C., Fan, X.L., 2022. Developing silicalite-1 en-
+pressure radio frequency nitrogen plasma. SN Appl. Sci. 3, 646 . capsulated Ni nanoparticles as sintering-/coking-resistant catalysts for dry reforming
+Gao, B., Zhang, J., Yang, J.H., 2022. Bimetallic Cu-Ni/MCM-41 catalyst for efficiently of methane. Chem. Eng. J. 446 .
+selective transfer hydrogenation of furfural into furfural alcohol. Mol. Catal. 517, Xu, W., Dong, M., Di, L., Zhang, X., 2019. A facile method for preparing UiO-66 encapsu-
+112065 . lated Ru catalyst and its application in plasma-assisted CO2 methanation. Nanomate-
+Gao, P., Zhang, L., Li, S., Zhou, Z., Sun, Y., 2020. Novel heterogeneous catalysts for CO2 rials .
+hydrogenation to liquid fuels. ACS Cent. Sci. 6, 1657–1670 . Yang, M., Jin, P., Fan, Y., Huang, C., Zhang, N., Weng, W., Chen, M., Wan, H., 2015.
+Ghassemi, M., Mohseni, H., Niayesh, K., Shayegani, A.A., 2012. A detailed model for dis- Ammonia-assisted synthesis towards a phyllosilicate-derived highly-dispersed and
+charge initiation in argon at atmospheric pressure in presence of dielectric barriers. long-lived Ni/SiO 2 catalyst. Catal. Sci. Technol. 5, 5095–5099 .
+IEEE Trans. Dielectr. Electr. Insul. 19, 865–876 . Zeng, Y., Tu, X., 2017. Plasma-catalytic hydrogenation of CO2 for the cogeneration of CO
+G
+H
+u
+er
+o
+v
+,
+m
+y
+W
+,
+a l
+.
+M
+,
+p
+C
+.
+l
+,
+a
+h
+s
+M
+e
+m
+n
+a
+,
+a
+i s
+H
+c
+tr
+a
+.,
+e
+t
+l
+a
+2
+l
+l
+o
+0
+y
+,
+2
+t i
+2
+J
+c
+.
+.
+,
+C
+M
+B
+O
+e
+r 2
+c
+i t
+h
+m
+o
+a
+,
+e
+n
+L
+t
+o
+h
+.
+c
+,
+a
+h
+R
+n
+e
+a
+i
+m
+z
+t
+a
+i
+i
+o
+n
+c
+n
+a
+d
+.
+l
+,
+I
+s
+M
+n
+y
+d
+n
+.,
+.
+t h
+E
+B
+e
+n
+a
+s
+g
+s
+i
+s
+s
+.
+e
+C
+o
+t,
+h
+f
+e
+N
+E
+m
+.
+i
+,
+–
+.
+Y
+K
+R
+/
+a
+e
+C
+r
+s
+a
+e
+.
+,
+O
+6
+Y
+2 1
+.
+,
+,
+c
+1
+a
+M
+t
+6
+a
+a
+6
+l
+h
+y
+6
+e
+s
+–
+t
+u
+1
+t
+f
+6
+,
+o
+7
+r
+M
+4
+n
+.
+.
+o
+,
+n
+2
+t
+0
+h
+2
+e
+1
+r-
+. Zhan
+A
+a
+g
+n
+p
+,
+d
+p
+Y
+l
+C
+.
+. ,
+H
+P
+L
+h
+4
+i
+y
+u
+i
+s
+,
+n
+.
+Q
+5
+a
+.
+0
+,
+d
+,
+2
+i e
+1
+0
+l
+8
+2
+e
+4
+c
+1
+0
+t
+.
+r
+0
+i
+N
+c
+4
+i
+.
+c
+b
+k
+a
+e
+rr
+l
+i
+p
+er
+h y
+d
+l
+i
+l
+s
+o
+c
+s
+h
+il
+a
+i
+r
+c
+g
+a
+e
+te
+r e
+d
+a
+e
+c
+r
+t
+i
+o
+v
+r
+e
+:
+d
+e
+N
+ffe
+i/
+c
+S
+t
+i
+o
+O
+f
+2
+a
+c
+rg
+a
+o
+ta
+n
+l y
+a
+s
+d
+ts
+d i
+f
+t
+o
+io
+r
+n
+C
+.
+O
+J
+2
+. P
+m
+h
+e
+y
+t
+s
+h
+.
+a
+D
+-
+s P c o a w le e , r e -t x o p - e g r a i s m : e C n O t 2 a l m re e s t u h l a t n s a a t n io d n s i i m n u a l c a a ti t o a n ly . t J ic . C fl O ui 2 d U iz t e i d l. b 5 e 0 d , 1 re 0 a 1 c 6 t 1 o 0 r . a t demonstration Zhan n g a , t i Y o . n , : W id a e n n g t , i f B y . i J n . g , J e i ff , e Z c .Q t o ., f J s i i a la o n , o Y l . L g . r , o S u h p a o co , n Y c ., e n C t h r e a n ti , o H n. . H J. . , C F O a 2 n , U X t . i L l. . , 5 2 0 0 , 2 1 3 0 . 1 P 5 l 8 a 7 s . m a–
+Huang, G., Sun, Z., Yu, Z., Liu, Y.Y., Wang, Y., Wang, W., Wang, A., Hu, Y., 2023. Sup- catalytic CO2 methanation over NiFen/(Mg, Al)Ox catalysts: catalyst development
+p
+ri
+o
+z
+r
+a
+t
+t
+e
+io
+d
+n
+N
+p
+i
+2 e
+P
+rf o
+ca
+rm
+ta
+a
+ly
+n
+s
+c
+t
+e
+s
+.
+d
+J
+e
+.
+r
+C
+iv
+a
+e
+t
+d
+a l
+f
+.
+r
+4
+o
+1
+m
+9 ,
+n
+3
+ic
+7
+k
+–
+e
+4
+l
+8
+p
+.
+h yllosilicate with enhanced hydrodesulfu-
+Zou,
+a n
+R
+d
+.,
+p
+B
+r
+r
+o
+a
+c
+m
+es
+l
+s
+e y
+o
+,
+p t
+G
+im
+.A
+i
+.
+s
+,
+a
+X
+ti
+u
+o
+,
+n .
+S
+C
+.,
+h
+C
+em
+ha
+.
+n
+E
+s
+n
+a
+g
+i,
+.
+S
+J
+.
+.
+,
+4
+P
+6
+a
+5
+n
+.
+chal, M., Chen, H., Zhou, Y., Gao, P.,
+Hwang, H.T., Harale, A., Liu, P.K.T., Sahimi, M., Tsotsis, T.T., 2008. A membrane-based Hou, G., Holmes, S.M., Hardacre, C., Jiao, Y., Logsdail, A.J., Fan, X., 2023. Anchor-
+3
+re
+1
+a
+5
+c
+,
+t i
+1
+v
+1
+e
+6
+s
+–
+e
+1
+p
+2
+a
+4
+r
+.
+a tion system for CO
+2
+removal in a life support system. J. Memb. Sci. i
+a
+n
+d
+g
+e
+h
+a
+i
+l
+g
+u
+h
+m
+ly
+in
+d
+a
+i
+t
+s
+e
+p
+d
+e r
+b
+s
+e
+e
+t
+d
+a
+m
+ze
+e
+o
+t
+l
+a
+it
+l
+e
+n
+f
+a
+o
+n
+r
+o
+c
+p
+a
+a
+t
+r
+a
+t
+l
+i
+y
+c
+s
+le
+is
+s
+.
+b
+C
+y
+a t
+s
+a
+t
+l
+r
+.
+o
+S
+n
+c
+g
+i .
+e
+T
+le
+e
+c
+c
+t
+h
+r
+n
+os
+o
+t
+l
+a
+. .
+t ic adsorption (SEA) on
+Jia, X., Zhang, X., Rui, N., Hu, X., Liu, C.J., 2019. Structural effect of Ni/ZrO
+2
+catalyst on
+CO
+2
+methanation with enhanced activity. Appl. Catal. B Environ. 244, 159–169 .
+10

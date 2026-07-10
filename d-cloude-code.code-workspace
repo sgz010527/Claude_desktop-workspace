@@ -1,0 +1,28 @@
+{
+  "folders": [
+    {
+      "name": "📁 .cloude code（主工作区）",
+      "path": "D:\\.cloude code"
+    },
+    {
+      "name": "📁 DFT计算",
+      "path": "E:\\.DFT计算"
+    },
+    {
+      "name": "📁 知识库",
+      "path": "D:\\.cloude code\\知识库"
+    }
+  ],
+  "settings": {
+    // 工作区全局设置
+    "window.title": "📁 .cloude code — ${rootName}",
+    "workbench.startupEditor": "none",
+    "explorer.compactFolders": false
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "yzhang.markdown-all-in-one"
+    ]
+  }
+}

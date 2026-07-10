@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "script": "collect_metadata.py",
+  "title": "The pivotal role of oxygen vacancies in oxide nanoparticles for high-performance CO2-to-methanol over inverse ZrZnOx/Cu catalysts",
+  "authors": [
+    "Yangzhi Xu",
+    "Zhixue Hou",
+    "Shitao Peng",
+    "Shufang Zhao",
+    "Xiangxia"
+  ],
+  "year": "2025",
+  "venue": "Chemical Engineering Journal",
+  "doi": "10.1016/j.cej.2025.170583",
+  "local_pdf_path": "D:/.cloude code/文献阅读/The Pivotal Role of Oxygen Vacancies in Oxide Nanoparticles for High-Performance CO2-to-Methanol over Inverse ZrZnOxCu Catalysts.pdf",
+  "source_type": "seed_record",
+  "metadata_sources": [
+    "seed_record",
+    "crossref",
+    "openalex"
+  ],
+  "paper_id": "doi:10.1016/j.cej.2025.170583",
+  "source": "crossref",
+  "source_url": "https://doi.org/10.1016/j.cej.2025.170583",
+  "published": "2025",
+  "affiliations": [
+    "State Key Laboratory of Chemical Engineering",
+    "Zhejiang University of Technology",
+    "Zhejiang University"
+  ],
+  "identity_confidence": "high",
+  "identity_confidence_reasons": [
+    "doi_present"
+  ]
+}

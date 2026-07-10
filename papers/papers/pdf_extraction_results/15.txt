@@ -1,0 +1,938 @@
+﻿SOURCE: Uniform silica-infused ZIF-67 derived Fischer Tropsch cobalt catalyst integrated with ZSM-5 for sustainable aviation fuel synthesis.pdf
+TOTAL PAGES: 11
+CHARS: 65278
+============================================================
+
+--- PAGE 1 ---
+Chemical Engineering Journal 532 (2026) 174364
+Contents lists available at ScienceDirect
+Chemical Engineering Journal
+journal homepage: www.elsevier.com/locate/cej
+(cid:0)
+Uniform silica-infused ZIF-67 derived Fischer Tropsch cobalt catalyst
+integrated with ZSM-5 for sustainable aviation fuel synthesis
+Guoqing Chena, Zhongchen Maa, Wenli Gua, Pu Liua, Tian Lana, Yong Lua,b,*
+aState Key Laboratory of Petroleum Molecular & Process Engineering, Shanghai Key Laboratory of Green Chemistry and Chemical Processes, School of Chemistry and
+Molecular Engineering, East China Normal University, Shanghai, 200062, China
+bInstitute of Eco-Chongming (IEC), Shanghai, 202151, China
+A R T I C L E I N F O A B S T R A C T
+Keywords: The direct production of sustainable aviation fuel (SAF) through Fischer(cid:0) Tropsch synthesis (FTS) has garnered
+Fischer(cid:0) Tropsch synthesis significant interest within the energy and petrochemical sectors. However, attaining high SAF selectivity remains
+Sustainable aviation fuel a critical hurdle, as the inherent maximum selectivity for the C8 (cid:0) C16 hydrocarbon fraction in traditional FTS
+Cobalt
+process hovers around 41%. Here, we report a promising bifunctional catalyst system for FTS to SAF, featuring
+ZIF-67
+cobalt nanoparticles (Co NPs) embedded within amorphous silica (Co@xSi) integrated with ZSM-5 zeolite. The
+ZSM-5
+optimal catalyst system was identified by combining Co@3Si derived from an APTES-infused ZIF-67 (with a 3:1
+mass ratio of APTES to ZIF-67) with two mass fractions of a ZSM-5 (Co@3Si&2Z5). This formulation achieved a
+75.2% selectivity to C8 (cid:0) C16 hydrocarbons with an iso-paraffins proportion of 24.3%, while effectively mini-
+mizing CH4 formation to 6.3%. It also sustained a high CO conversion of 85.1% and was stable for at least 168 h.
+The Co@3Si, leveraging its abundant active cobalt sites and distinctive confined structure, not only improved CO
+adsorption and activation but also extended the residence time of (cid:0) CHx intermediates on the surface of Co NPs,
+thereby efficiently facilitating the formation of long-chain hydrocarbons. The ZSM-5 zeolite facilitated the se-
+lective catalytic cracking and isomerization of long-chain hydrocarbons, effectively converting them into SAF-
+range paraffins. The collaborative synergy between the two core components forms an efficient catalytic pro-
+cess akin to an assembly line, enabling the highly selective direct transformation of syngas into SAF.
+1. Introduction exhibit exceptional catalytic performance in FTS [9–15]. Among these,
+cobalt nanoparticles (Co NPs) are regarded as highly effective catalysts
+Direct synthesis of sustainable aviation fuel (SAF) through for FTS, due to their high selectivity for long-chain hydrocarbons and
+Fischer(cid:0) Tropsch process has garnered considerable attention as a stra- their relatively low activity in the water gas shift reaction [16]. How-
+tegic research focus, due to its potential to mitigate carbon emissions ever, the cobalt-catalyzed FTS process inherently produces a wide range
+and foster sustainable growth within the aerospace sector [1–3]. SAF of hydrocarbon products, from methane (C1) to heavy waxes (C50), and
+primarily consists of C8 (cid:0) C16 hydrocarbons, including paraffins, olefins, is fundamentally governed by the Anderson–Schulz–Flory (ASF) law.
+and cycloalkanes [4,5], which have traditionally been derived from This limits the maximum available selectivity for the C8 (cid:0) C16 SAF-range
+petrochemical feedstocks, thus accounting for a substantial portion of hydrocarbons to approximately 41% [17]. Consequently, surpassing the
+aviation-related carbon emissions [6–8]. In this context, advancing constraints imposed by the ASF law to effectively improve SAF yield and
+efficient and practical catalytic processes for syngas-to-SAF conversion selectivity remains an ongoing and formidable challenge within the field
+is crucial for establishing a circular carbon economy and driving the of catalytic fuel synthesis.
+green transformation within the aviation sector. This is vital for Recent advances have marked significant progress in the develop-
+achieving carbon neutrality goals and decreasing dependence on fossil ment of catalysts for high-efficiency conversion of syngas to SAF via FTS
+energy sources. [18–24]. The predominant approach involves a dual-stage process:
+Transition metals such as cobalt (Co), iron (Fe), and ruthenium (Ru) initially, dissociated CO is hydrogenated and polymerized on cobalt-
+* Corresponding author at: State Key Laboratory of Petroleum Molecular & Process Engineering, Shanghai Key Laboratory of Green Chemistry and Chemical
+Processes, School of Chemistry and Molecular Engineering, East China Normal University, Shanghai, 200062, China.
+E-mail address: ylu@chem.ecnu.edu.cn(Y. Lu).
+https://doi.org/10.1016/j.cej.2026.174364
+Received 16 December 2025; Received in revised form 5 February 2026; Accepted 17 February 2026
+Available online 24 February 2026
+1385-8947/© 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+
+--- PAGE 2 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+based catalysts to form long-chain hydrocarbons, primarily linear par- certain mass fraction of the Co@3Si catalyst, derived from an APTES-
+affins [16]; subsequently, these long-chain hydrocarbons are subjected infused ZIF-67 with a 3:1 mass ratio of APTES to ZIF-67, with two
+to cracking and isomerization over acidic zeolites, typically ZSM-5, additional mass fractions of ZSM-5 with a Si/Al molar ratio of 170,
+allowing precise control over the hydrocarbon chain length within the designated as Co@3Si&2Z5. The impact of the mass ratio of APTES to
+C8 (cid:0) C16 range [23]. Central to this approach is the synergistic tuning of ZIF-67 in ZIF-67@APTES precursors for Co@xSi (x =0, 1, 3, and 5) as
+chain growth activity of Co sites and acidic properties of zeolite. well as ZSM-5 loading in Co@3Si&yZ5 (y =1, 2, and 3) bifunctional
+Consequently, the development of bifunctional catalysts that integrate catalysts was thoroughly evaluated in their catalytic performance for
+cobalt-based FTS active phases with zeolitic acid functionalities has syngas-to-SAF. The catalysts were extensively characterized by using
+become a core strategy, leading to recent breakthroughs. Notable ex- powder X-ray diffraction (XRD), N2 adsorption–desorption, scanning
+amples include catalysts such as Co/Al-SBA-15 [23], CoMn/ZSM-5 [25], electron microscopy (SEM), transmission electron microscopy (TEM),
+Co/Ymeso-La [3], and Co/Al-TUD-1 [26]. Despite the potential of cobalt- and X-ray photoelectron spectroscopy (XPS) to elucidate the structur-
+based catalysts, many current formulations are merely physical blends e–performance relationship. Furthermore, the critical role of Co sites
+of cobalt-based active components and zeolites, prepared through con- and acid sites during the reaction was investigated by in situ diffuse
+ventional incipient wetness impregnation. This approach inherently reflectance infrared Fourier transform spectroscopy (in situ DRIFTS) and
+impedes the development of synergistic structural and functional probe reactions of n-hexadecane cracking and isomerization, offering
+properties. As a result, these bifunctional catalysts typically face three preliminary insights into the underlying reaction mechanisms governing
+main obstacles: First, the metal loading is capped, often below 20 wt%, the catalytic process.
+which leads to inadequate catalytic activity, with CO conversion
+frequently dipping below 50%. Second, the random interplay between 2. Experimental section
+active Co sites and strong acidic sites within the zeolites tends to foster
+the overproduction of light gaseous hydrocarbons (C1 (cid:0) C4), where 2.1. Chemicals
+selectivity often surpasses 20%. Third, the selectivity for the target
+C8 (cid:0) C16 fraction remains unacceptably low, typically below 50%. To The following chemicals were used as received without further
+surmount these drawbacks, the development of new bifunctional cata- treatment: Co(NO3)2 ⋅6H2O (Sinopharm Chemical Reagent, ≥99%), ab-
+lysts capable of synergistic action to simultaneously enhance catalytic solute ethanol (Greagent, ≥99.7%), 3-Aminopropytriethoxysilane
+performance and target product selectivity, is paramount for advancing (APTES, Macklin, ≥99%), 2-Methylimidazole (2-MI, Macklin, ≥99%),
+the field. ZSM-5 (Macklin, Si/Al =170), SiO2 (Aladdin, SSA =200 m2 g (cid:0) 1) and
+Cobalt-based materials derived from metal organic frameworks deionized water obtained from a custom-designed purification system.
+(MOFs) have become promising candidates for advanced FTS catalysts,
+benefiting from their unique structural features [27–35]. These mate- 2.2. Catalyst synthesis
+rials allow for ultra-high metal loadings (>50 wt%) while maintaining
+excellent metal dispersion, representing a breakthrough approach in 2.2.1. Synthesis of ZIF-67
+designing high-performance cobalt-based FTS catalysts. However, under The synthesis of flaky ZIF-67 involved the following steps: Initially,
+demanding catalytic conditions such as high-temperature calcination 2.9 g of Co(NO3)2 ⋅6H2O and 6.5 g of 2-methylimidazole were each
+and reactive environments, MOFs often suffer from structural instability, dissolved in 200 mL of deionized water. These solutions were then
+as thermal decomposition of organic linkers leads to framework collapse rapidly mixed and stirred at room temperature for 12 h, resulting in a
+and severe aggregation of metal nodes [36]. To tackle this challenge, purple suspension. The precipitate was subsequently collected by
+various structural reinforcement methods have been developed to filtration, washed thoroughly with deionized water, and finally dried at
+enhance their effectiveness in heterogeneous catalysis. Notably, the 100 ◦C for 12 h to yield the ZIF-67 product.
+construction of MOFs@SiO2 nanoreactors stands out [37–39]. By
+encapsulating high-density metal active sites within a silica matrix, the 2.2.2. Synthesis of Co@xSi
+architectures not only improve thermal stability but also establish a The Co@xSi catalysts were prepared through a post-synthetic pro-
+confined catalytic environment. Such features are crucial for enhancing cess. First, 1.0 g of ZIF-67 powder was ultrasonically dispersed in 20 mL
+catalytic performance in FTS, particularly in increasing the yield of C5+ of ethanol containing APTES to form a homogeneous suspension. Then,
+liquid hydrocarbons. For example, Sun et al. [28] innovatively an appointed amount of deionized water was dropwise added, and the
+employed ZIF-67@SiO2 as a precursor and, through a carefully mixture was subjected to hydrolysis for 12 h. The resulting purple
+controlled pyrolysis and calcination process, successfully fabricated a colloid was filtered, washed with deionized water, and vacuum-dried at
+Co@SiO2 catalyst with metal loading exceeding 50 wt% and reducibility 100 ◦C for 12 h to yield the ZIF-67@APTES precursors. Finally, the ZIF-
+above 80%. This catalyst exhibited exceptional FTS activity and 67@APTES precursors were calcined in air at 500 ◦C for 3 h (with a
+remarkable operational durability. Furthermore, Qin et al. [37] engi- heating rate of 2 ◦C min (cid:0) 1; obtaining Co3O4@xSi) and subsequently
+neered a hollow-structured Co@SiO2 nanoreactor, featuring high- reduced in a 10 vol% H2/N2 at 450 ◦C for 12 h, yielding the final Co@xSi
+density Co NPs embedded within a mesoporous silica shell. This archi- catalyst (x =0, 1, 3, and 5; representing the mass ratio of APTES to ZIF-
+tecture effectively maximized metal dispersion while maintaining weak 67).
+metal-support interaction, establishing a stable and confined catalytic
+microenvironment. This design implementation resulted in a remark- 2.2.3. Synthesis of Co@3Si&yZ5
+able enhancement in FTS activity and achieved a very high C5+selec- The fresh Co3O4@3Si catalyst (1.0 g) was mechanically blended with
+tivity exceeding 90%. Despite notable progress, the C5+ hydrocarbon 1.0–3.0 g of ZSM-5 (hereinafter denoted as Z5) in a ceramic mortar for
+liquids produced in these processes are still predominantly linear par- 10 min to obtain a homogeneous mixture. The blends were subsequently
+affins, which do not fully satisfy the stringent criteria for SAF. Conse- pelletized using a hydraulic press at 20 MPa, crushed and sieved to
+quently, additional isomerization stages are crucial to augment the collect 40–60 mesh particles for catalysis evaluation (Fig. S1). The
+proportion of branched hydrocarbons in these fuel streams. resulting pellets underwent reduction in a 10 vol% H2/N2 at 450 ◦C for
+In this work, Co NPs uniformly encapsulated within an amorphous 12 h to yield the Co@3Si&yZ5 bifunctional catalyst (y =1, 2, and 3;
+silica matrix (named Co@xSi), exhibiting enhanced FTS activity and representing the mass ratio of ZSM-5 to Co@3Si).
+selectivity for SAF, were effectively synthesized through pyrolysis of For comparison, reference Co catalysts were prepared by an
+APTES-infused ZIF-67 precursors (ZIF-67@APTES). A versatile bifunc- incipient-wetness impregnation method, using ZSM-5 and SiO2 as
+tional catalyst was subsequently tailored by physical blending of a respective supports. Specifically, an aqueous solution containing 2.5 g of
+2
+
+--- PAGE 3 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+Co(NO3)2 ⋅6H2O was used to impregnate 2.0 g of ZSM-5 (or SiO2), at 50 ◦C. Then, the N2 flow was used as flush gas at 50 ◦C for 0.5 h to
+yielding the Co/ZSM-5 (or Co/SiO2) catalyst. All subsequent thermal remove gaseous CO in the reaction chamber. After that, the spectra for
+treatments were conducted under the previously detailed conditions. chemically adsorbed CO on catalyst surface were recorded. In syngas-
+DRIFTS experiments, the spectra were collected over the catalysts in a
+2.3. Catalyst characterization flow of syngas (H2/CO = 2) at 240 ◦C. Afterwards, the sample was
+purged with pure N2 for 0.5 h, and the spectra were collected again.
+The specific surface area (SSA) and pore size distribution were
+determined by Nitrogen adsorption-desorption isotherms at (cid:0) 196 ◦C on
+a BELSORP-MAX gas adsorption analyzer. Catalyst Co content was 2.4. Catalyst evaluation
+determined by inductively coupled plasma-mass spectroscopy (ICP-OES;
+Thermo IRIS Intrepid IIXSP, USA). X-ray powder diffraction (XRD) The performance of FTS was evaluated in a stainless steel high-
+patterns were collected by a Rigaku Ultima IV diffractometer (Japan) pressure fixed-bed reaction device with a length of 300 mm and an
+employing a Cu Kα radiation at 30 kV and 25 mA, across a 2θ angel of inner diameter of 8 mm. This reaction apparatus (WFSM-3060, Xian-
+10–90◦and a scanning speed of 10◦min (cid:0) 1. Thermogravimetric analysis quan Industrial and Trading Co., Ltd., China) has been optimized to
+(TGA) was carried out on a Mettler Toledo TGA-DSC 3+thermogravi- minimize the number of pipelines, and all pipelines are accompanied by
+metric analyzer (Switzerland) to qualify coke amount on used catalysts, heating jackets with a constant temperature of 200 ◦C to prevent the
+by heating samples in air from room temperature to 800 ◦C at a ramp of condensation of liquid products. In addition, the online gas chroma-
+10 ◦C min (cid:0) 1. Morphological and nanostructural characterizations were tography with a high-temperature valve box (270 ◦C) ensures the
+carried out using a ZEISS Gemini 300 scanning electron microscope fluidity of liquid products in the six-way valve and its matching pipe-
+(SEM) and a JEOL JEM-2100F (Japan) transmission electron microscopy lines, thus enabling stable and continuous rapid analysis of the products.
+(TEM). Surface chemical states were analyzed by X-ray photoelectron Before the reaction, 0.5 g of catalyst was first diluted with 1.0 g of quartz
+spectroscopy (XPS) on an AXIS SUPRA system (Shimadzu/Kratos) using sand (40–60 mesh) and reduced in a 10 vol% H2/N2 flow at 450 ◦C for
+a standard Al Kα X-ray source (300 W) with an analyzer pass energy of 12 h. Additionally, all FTS reactions were carried out under the condi-
+40.0 eV. All binding energies were referenced to the adventitious C 1s tions of P =2.0 MPa, T =240 ◦C, H2/CO/Ar =64/32/4 (volume ratio,
+line at 284.8 eV. with Argon as an internal standard gas), and a total GHSV =3600 mL
+The chemisorption, temperature programmed reduction (TPR) and gc (cid:0) a 1 t h (cid:0) 1. The effluent gas products were monitored by an online gas
+temperature programmed desorption (TPD) experiments were per- chromatography equipped with a 3 m TDX-01 column and a thermal
+formed on a TPDR apparatus (TP-5080, Xianquan Industrial and Trading conductivity detector (TCD), was used for analyzing permanent gases
+Co. Ltd., China) connected with a thermal conductivity detector (TCD) such as Ar, CO, CO2, and CH4. The all hydrocarbons were first analyzed
+and a mass spectrometer (Proline Dycor, AMETEK Process Instrument, by an online gas chromatograph equipped with HP-PONA (0.5 μm, 50 m
+USA). The H2-TPR measurement was performed in a 10 vol% H2/N2 ×0.20 mm, (cid:0) 60-350 ◦C) and flame ionization detector (FID), was used
+carrier gas (30 mL min (cid:0) 1) at a heating rate of 10 ◦C min (cid:0) 1, spanning a for analyzing hydrocarbon products. C1 (cid:0) C28 calibration was performed
+temperature range from 30 to 900 ◦C. The surface metal atom quanti- with C1 (cid:0) C28 paraffins calibration standards. In the GC-FID analysis,
+fication of cobalt-catalysts was conducted through H2 chemisorption isoparaffins were detected as the peaks before the calibrated n-paraffins
+analyses. The sample of 100 mg was reduced at 450 ◦C for 12 h in a 10 peak. Moreover, the heavy hydrocarbons were trapped by a trap located
+vol% H2/N2 flow, and then evacuated at 400 ◦C for 1 h in N2 flow prior between the reactor and back pressure valve and analyzed using an off-
+to measurement of H2 titration at 100 ◦C. Co dispersion was determined line simulated distillation analysis using a gas chromatograph fitted with
+from H2 adsorption data using the formula D =96×/81.6/R, where D a 10 m DB-2887 capillary column, an FID, and a cold on-column
+represents Co dispersion, X indicates H2 uptake and R denotes the degree injector. All product analysis reports were obtained after the reaction
+of Co reduction [37]. stabilized, with a carbon balance of 95 ±5%. The calculations for CO
+The CO-TPD/MS experiments were carried out to examine the conversion and products selectivity are provided in formulas (1) to (5),
+interaction between Co active sites and carbon monoxide. The sample of while the carbon chain growth factor α is calculated from formula (6):
+100 mg was pretreated at 300 ◦C for 1 h under He flow. Subsequently, ( / )
+C
+lo
+O
+w e
+a
+d
+d s
+b
+o
+y
+r p
+p
+t
+u
+io
+rg
+n
+i n
+w
+g
+a
+w
+s p
+it
+e
+h
+r f
+H
+o
+e
+rm
+at
+e d
+5 0
+a t
+◦ C
+5 0
+fo
+◦
+r
+C
+0 .
+f
+5
+o r
+h
+1
+. T
+h
+h e
+to
+t e
+f
+m
+ul
+p
+ly
+e r
+a
+a
+d
+t
+s
+u
+o
+r
+r
+e
+b
+w
+C
+a
+O
+s
+,
+t h
+fo
+e
+l
+n
+- COconversion:XCO (%)= 1(cid:0) A
+A
+o C
+i C n
+u O
+O
+t / A
+A
+o A
+i A n
+u r
+r
+t ×100% (1)
+ramped from 30 to 900 ◦C at a rate of 10 ◦C min (cid:0) 1 in He flow for CO-TPD /
+a s
+(T
+p n e
+P
+a c
+S
+ly t
+R
+r s o
+)
+i s m
+m
+. e
+e
+T t
+a
+h e
+s
+r e
+u
+.
+r
+M I
+e
+n
+m
+S a
+e
+s d
+n
+ig d
+ts
+n i t
+w
+a io l
+e
+n
+r
+o ,
+e
+f t
+c
+C e
+a
+m O
+rr
+p
+i
+(
+e
+e m
+d
+ra /
+o
+t z u
+u
+r
+t
+= e
+t
+-
+o
+p 2 r
+e
+8 o
+v
+) g
+a
+r w
+l
+a
+u
+m a
+a
+s
+t
+m
+e
+r e e
+t
+d
+h
+c o
+e
+s r
+C
+u d r
+O
+e f d a
+d
+c b
+i
+e
+s
+y
+s
+r
+o
+e a
+c
+a
+ia
+c m t
+t
+i
+i
+a o
+o
+s n
+n
+s CO2selectivity:SCO2 (%)=(cid:0) Ai
+C
+n
+O
+/ A A C i
+A
+n O
+r
+2 (cid:0) A A o A o
+C
+u u r
+O
+t t / × A f o
+A
+C u
+r
+O t )2 ×fCO ×100% (2)
+ability of catalysts. In this procedure, the sample of 100 mg was pre-
+treated at 300 ◦C for 1 h under He flow, then exposed to a 10 vol% CO/
+CH4selectivity:SCH4 (%)
+/
+a H t e 5 fl 0 o w ◦C a f t o 5 r 0 0 ◦ . C 5 f h o r a 1 n d h t t o h e f n u ll c y o o ad li s n o g r b d o C w O n , fo to ll o 3 w 0 e ◦ d C b . y T p h u e r C gi O n - g a d w s i o th rb H ed e =(cid:0) / A / CH4 ) Ao A u r t×fCH4 / ×100%
+sample was subsequently heated linearly to 800 ◦C at a heating rate of Ai C n O Ai A n r (cid:0) Ao C u O t Ao A u r t ×fCO (cid:0) ACO2 Ao A u r t×fCO2
+10 ◦C min (cid:0) 1 in a 10 vol% H2/N2 flow for TPSR-MS analysis. The MS (3)
+signal of CH4 (m/z =16) was monitored by a mass spectrometer.
+In situ diffuse reflection infrared Fourier transform spectroscopy where Ao C u O t and Ao A u r t are the TCD peak area of CO and Ar at the outlet,
+(DRIFTS) experiments were carried out on a Nicolet Nexus 670 spec- Ai
+C
+n
+O
+and Ai
+A
+n
+r
+are the TCD peak area of CO and Ar at the inlet, ACO2 and
+trometer equipped with a commercial in situ reaction cell and a mercury ACH4 is the TCD peak area of CO2 and CH4 at the outlet, fCO, fCO2 and fCH4
+cadmium telluride (MCT) detector. Prior to experiments, the catalyst are the calibration factor of CO, CO2 and CH4.
+w t b h y a e s b s r a y e c s d k te u g m c ro e d w u n a in d s a c s o p 1 o e 0 c le t v d r o u t l m o % 5 r H 0 ec 2 o / o r N r d 2 2 i 4 n fl 0 g o ◦ w t C o a u f t a n 4 c d i 5 e l 0 i r t a p ◦ t C u e r f e t o h r N e 1 2 a 2 p n h u a r . l y g S s i u n is b g s , o e f f q o s u l p l e o e n w c t t l e r y d a , Cnselectivity:Sn (%)=∑ m n A = a n 1 xA × n f × n fn ×100% (4)
+w
+co
+a
+l
+s
+le
+u
+ct
+s
+e
+e
+d
+d
+u
+a
+n
+s
+d
+t
+e
+h
+r
+e
+i n
+p r
+s
+o
+it
+b
+u
+e
+c
+g
+o
+a
+n
+s
+d i
+a
+t
+t
+i o
+t
+n
+h
+s
+e
+. S
+d
+y
+e
+n
+si
+g
+r
+a
+e
+s
+d
+(
+t
+H
+em
+2/
+p
+C
+e
+O
+r a
+=
+tu
+2
+re
+)
+s
+o
+.
+r
+I
+C
+n
+O
+C O
+(>
+-D
+99
+R
+.
+I
+9
+F
+%
+TS
+)
+C5+selectivity:S5+ (%)=(1(cid:0) SCH4 (cid:0) S2 (cid:0) S3 (cid:0) S4 )×100% (5)
+experiments, the catalysts were first exposed to CO (>99.9%) for 0.5 h
+3
+
+--- PAGE 4 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+( ) [ ( )]
+ln W n n =n×lnα+ ln (1(cid:0) α α)2 (6) f p r o a r m at e i w on o . r k Im r p e o m r a ta in n e tl d y , p t r h e e d o F m TI i R n a s n p t e l c y t r p u r m es e o r f v Z e I d F - e 6 v 7 e @ n A a P ft T e E r S S f iO ea 2 t u in re c d o r a -
+prominent absorption band around 1150 cm (cid:0) 1, along with a shoulder
+band near 1200 cm (cid:0) 1, indicative of Si-O-Si stretching vibrations akin to
+where An is the FID peak area of hydrocarbon product, fn is the cali-
+those observed in APTES-derived colloidal silica [36]. This supported
+bration factor of hydrocarbon products, n is the corresponding carbon
+number. Wn represents the mass fraction of Cn in hydrocarbons. t t h io e n e , f o fe th ct e i r v e t w in o c o b r a p n o d r s a t a i t o n 2 9 o 7 f 0 S i c O m 2 (cid:0) in 1 t a o n t d h e 2 9 Z 4 IF 0 - 6 c 7 m f (cid:0) ra 1 m ar e e w i o d r e k n . t I i n fi e a d d d a i s -
+The catalytic cracking of n-hexadecane (n-C16H34) was performed in
+characteristic of ethoxy groups originating from APTES, further con-
+the same type of reactor. The catalyst was reduced in a 10 vol% H2/N2
+flow at 450 ◦C for 12 h. Subsequently, under a continuous flow of H2 gas firming the presence of organic residues linked to silane coupling agent.
+at 50 mL min (cid:0) 1, n-C16H34 was fed into the reactor by a high-pressure TGA results in Fig. S5 showed that ZIF-67@APTES offered a markedly
+lower weight loss of ~31% compared to pristine ZIF-67 (~71%), indi-
+pump (Elite P230, Eilite Analytical instrument Co. Ltd., Dalian, China)
+to initiate cracking reaction. The effluent products were analyzed online
+rectly supporting the effective incorporation of SiO2 into the ZIF-67
+framework. The EDX elemental mapping images clearly showed the
+using gas chromatography with an FID. Hydrocarbon selectivity calcu-
+homogeneous distribution of Si within the ZIF-67@APTES composite,
+lations were performed following the same methodology as for FTS.
+indicating that silicon species are predominantly integrated as oligo-
+meric silicate units within the ZIF-67 framework (Fig. S6). XPS analysis
+3. Results and discussion
+further elucidated the local coordination and chemical states of the sil-
+icon species incorporated within the ZIF-67. As shown in Fig. S7, the Si
+3.1. Synthesis of Co@xSi catalysts
+2p3/2 binding energy for ZIF-67@APTES was reduced by 1.3 eV
+compared to bulk SiO2, most likely due to the formation of Si-O-M (M =
+The synthetic methodology of Co@xSi, exemplified by the repre-
+Co or H) coordination bonds within the ZIF-67 framework [36].
+sentative Co@3Si, is schematically depicted in Scheme 1. Initially,
+Furthermore, the Co 2p3/2 binding energy offered valuable information
+uniform and smooth flaky ZIF-67 crystals were synthesized, as illus-
+regarding the coordination chemistry of Co atoms within in ZIF-67
+trated in the SEM image (Fig. 1a). However, metal-organic frameworks
+framework (Fig. S8). Compared to the pristine ZIF-67, the ZIF-
+such as ZIF-67 often face challenges in preserving their intrinsic physi-
+67@APTES exhibited a marginal increase in the Co 2p3/2 binding en-
+cochemical stability and structural integrity during harsh reaction
+ergy, implying a potential electron-donating interaction between Co
+conditions [36]. To address this issue, post-synthetic strategy was
+centers and the introduced silicon species via oxygen bridging. How-
+implemented to enhance their thermal and structural stability. Using
+ever, the minimal shift of just 0.1 eV indicated a low density of Co-O-Si
+APTES as a silicon source, siliceous linkers (e.g., Si(cid:0) OH or Si(cid:0) O(cid:0) Si)
+hetero-linkages in ZIF-67@APTES [36].
+were incorporated into the ZIF-67 framework through hydrolysis, suc-
+To develop a Co-based catalyst for FTS, the ZIF-67@APTES was
+cessfully obtaining the ZIF-67@APTES precursor material (Fig. 1b). XRD initially calcined in air at 500 ◦C for 3h, resulting in a catalyst precursor
+analyses verified that both ZIF-67 and ZIF-67@3Si exhibited pro-
+designated as Co3O4@3Si. Importantly, original three-dimensional (3D)
+nounced and crystalline phase-identified structures (Fig. S2). It should
+flaky architecture was well preserved even after such calcination treat-
+be observed that the incorporation of silica onto the pore surface of ZIF-
+ment (Figs. 1c and S9). Subsequently, the Co3O4@3Si precursor was
+67 resulted in a notable reduction in the intensity of the characteristic reduced in a 10 vol% H2/N2 flow at 450 ◦C for 12h to obtain the
+peaks of ZIF-67, indicating partial crystallinity loss. This observation
+representative Co@3Si catalyst. The TEM images showed that the
+corroborated the effective doping of SiO2 species within the ZIF-67.
+Co@3Si catalyst was characteristic of a high-density of Co NPs uniformly
+Moreover, both samples displayed type II N2 adsorption-desorption
+embedded within SiO2 while maintaining a 3D flake-like morphology
+isotherms characterized by atypical hysteresis loops, confirming the (Fig. 1d–f). The HR-TEM visualization further confirmed that the Co NPs
+d ( m F e 2 i v g e g . l (cid:0) S o 1 3 p ) m a a n e n n d d t T p o a o f b r e l m e v e S o s 1 o lu ) p . m o T r e h o e ( u 0 y s . 0 a s 2 l t s r – o u 0 c . p t 0 u o 4 r s e s c e m s d s u 3 e e d g (cid:0) t r o 1 e ) l , a t h t w i e v i e t S h ly i O t h l 2 o e w i a n v S c e o S r r A a p g o ( e 4 r a 3 p t – o i 5 o r n 1 e w 0 of . e 2 r m 0 e 3 e e n t m a m ll b i ( e c F d i C d g o e . d 1 ( e P w – D i f t ) F h , # i c n 1 o 5 r a r – m e 0 s o 8 p r 0 o p 6 n h ) d o . i u n T s g h S e to i O E t 2 D h , e X w ( i e 1 t l 1 h e 1 m l ) a e t c n t r i t y c a s e l t a f m r ll i o a n p g g r p e a s in p s h g p i a c im c p e a l d a g n e a e s t
+size decreasing from 4 to 2.8 nm. The pore size reduction was attributed
+illustrated a homogeneous spatial distribution of both Co and Si
+to the pore-filling caused by SiO2 incorporation. throughout the 3D flake-like architecture (Fig. 1g–i). ICP-OES analysis
+The structural and chemical modifications resulting from SiO2
+revealed that Co loading in the Co@3Si catalyst reached up to 56wt%
+incorporation into ZIF-67 were further characterized using FTIR, with
+(Table S2). The above results evidenced the effective synthesis of a
+the results shown in Fig. S4. As can be seen, both ZIF-67 and ZIF-
+structurally robust Co@3Si catalyst with a high Co loading and highly
+67@APTES exhibited characteristic absorption bands of 1320–1580
+cm (cid:0) 1, corresponding to the stretching vibrations of the organic linker (2- dispersed Co NPs, achieved through a promising post-synthetic
+approach.
+methylimidazole). These observations indicated that the ZIF-67
+Scheme 1. Synthesis of representative Co@3Si. (I) In situ hydrolysis of APTES (3 g) molecules in the pores of ZIF-67 (1 g) to obtain a ZIF-67@APTES. (II) Formation
+of silica-confined Co NPs by calcining ZIF-67@APTES in air and subsequently reducing with H2.
+4
+
+--- PAGE 5 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+Fig. 1. SEM/TEM characterization. SEM images of (a) ZIF-67, (b) ZIF-67@APTES (ZIF-67 to APTES mass ratio of 3:1), and (c) Co3O4@3Si; TEM analysis of Co@3Si:
+(d) TEM image, (e) HR-TEM image, (f) FFT pattern of Co nanoparticles, (g) HAADF-STEM image (inset: elemental line-scanning profiles), (h, i) EDX elemental
+mapping images of Co (red) and Si (gold).
+3.2. Effect of SiO2-infusion content on physicochemical features of present in the spinel-phase Co3O4. Notably, the Co 2p peak intensity
+catalysts became weakened progressively with increasing silica incorporation
+levels, alongside a notable ~1.0 eV positive shift in binding energy. This
+3.2.1. Fresh Co3O4@xSi clearly indicated the formation of a SiO2 encapsulating layer and a
+As shown in Fig. 2a, all unreduced Co3O4@xSi catalysts exhibited strengthened Co3O4-SiO2 interfacial interaction [37]. Consequently, the
+XRD peaks at 2θ of 31.7◦, 36.9◦, 45.1◦, 59.4◦, and 65.4◦, corresponding incorporation of silica resulted in a marginal reduction in the overall
+to the (220), (311), (400), (511), and (440) crystallographic planes of reducibility of catalysts (Table S2), while appropriately strengthening
+Co3O4 phases (PDF#43-1003), respectively [37]. The incorporation of the metal-support interaction.
+silica markedly reduced the diffraction peak intensity of Co3O4,
+signaling the formation of smaller, more uniformly dispersed Co oxide 3.2.2. Reduced Co@xSi
+nanoparticles. The textural properties of the Co3O4@xSi catalysts are The Co@xSi catalysts obtained from the reduction of Co3O4@xSi
+detailed in Fig. 2b. As can be seen, all catalysts exhibited Type II samples were characterized using SEM and TEM to analyze their micro-
+adsorption-desorption isotherms featuring atypical hysteresis loops, and nano-structural morphology. Not surprisingly, the Co@0Si sample
+indicating the formation of irregular mesoporous structures [39]with a (99wt% Co content, Table S2) showed complete obliteration of flake-
+broad pore size distribution ranging from 2 to 50 nm. like morphology originating from ZIF-67 alongside extensive sintering
+The reducibility of Co3O4 in freshly calcined catalysts was examined Co crystals with a large particle size of ~35nm (Fig. 3a, e, and i), pri-
+by the H2-TPR method, with the profiles shown in Fig. 2c. To ensure marily due to the rapid decomposition of organic linkers and pro-
+comparability, the sample dosage for H2-TPR experiments were nounced aggregation of Co3O4 during thermal pyrolysis [37]. In
+normalized based on the Co loading in each catalyst. In the H2-TPR contrast, the Co@1Si catalyst exhibited a markedly high dispersion of Co
+profiles, peaks I and II below 400 ◦C correspond to the stepwise reduc- NPs, with an average particle diameter of ~19.1 nm (Fig. 3b, f, and j).
+tion of surface and bulk Co3O4 via CoO to Co [37]. Peak III is attributed However, due to the low SiO2 infusion levels in Co@1Si, sintering of
+to the reduction of SiO2-encapsulated Co3O4, a process limited by H2 some Co NPs inevitably occurred, leading to the formation of some
+diffusion. The peak above 600 ◦C (peak IV) indicates the reduction of a larger agglomerates. Notably, the Co@3Si catalyst exhibited superior Co
+minor fraction of Co silicate species [16,31,37]. The freshly calcined dispersion, with uniformly distributed Co NPs of ~13.7nm in size
+catalysts were also analyzed using XPS, with the Co 2p spectra shown in encapsulated within APTES-derived SiO2 (Fig. 3c, g, and k). This
+Fig. 2d. The peaks of Co 2p3/2 and Co 2p1/2 were detected within the configuration created a well-defined confined catalytic architecture.
+binding energy ranges of 780.1–781.2 eV and 796.1–797.1 eV, respec- Such a structure is advantageous for FTS, as it enhances reactant diffu-
+tively. These peaks are characteristic of
+Co2+
+and
+Co3+
+oxidation states sion and stabilizes surface intermediates effectively [38]. With further
+5
+
+--- PAGE 6 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+Fig. 2. (a) XRD patterns, (b) N2 adsorption-desorption isotherms and pore size distributions, (c) H2-TPR profiles, and (d) XPS spectra of Co3O4@xSi catalysts
+before reduction.
+Fig. 3. (a–d) SEM images, (e–h) TEM images (inset: particle distribution), (i–l) HR-TEM images, and (m) respective 3D architectural illustrations of Co@xSi catalysts
+obtained by reducing Co3O4@xSi at 450 ◦C.
+6
+
+--- PAGE 7 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+increased SiO2 infusion level in Co@5Si, there was a noticeable rise in increasing from 5 m2 g (cid:0) 1 for the Co@0Si to 58 m2 g (cid:0) 1 for the Co@3Si,
+SiO2 particle agglomeration on flake-like catalyst surface (Fig. 3d, h, and alongside a rise in pore volume from 0.13 cm3 g (cid:0) 1 to 0.28 cm3 g (cid:0) 1
+l), potentially resulting in mass transfer restrictions. Despite this, the Co (Table S1). Furthermore, the H2 chemisorption analysis (Table S2)
+NPs remained highly dispersed and were firmly anchored within the revealed that the Co@3Si catalyst possessed the highest Co dispersion (D
+robust SiO2 support. The 3D architectural illustration in Fig. 3m further %), ensuring optimal active site availability for enhanced FTS.
+elucidates the morphological evolution of Co@xSi catalyst as SiO2
+infusion level increases, emphasizing the progressive confinement of Co
+NPs within SiO2 support. 3.3. Catalytic performance
+The Co NPs size for the Co@xSi catalysts was also determined by
+XRD using the Scherrer equation, showing a consistent decrease with 3.3.1. Co@xSi catalyst
+increasing SiO2 infusion level from ~26 nm in Co@0Si to ~18 nm in The catalysts were examined in the FTS reaction using a feed gas
+Co@1Si, and further to ~13 nm in both the Co@3Si and Co@5Si. This with an H2/CO molar ratio of 2 at 240 ◦C, 2 MPa and a GHSV of 3600 mL
+observation is in line with the Co NPs size assessments using TEM (Fig. 2 gc (cid:0) a 1 t h (cid:0) 1, with the results shown in Fig. 4 and Table S3. As shown in
+and Table S2). The incorporation of silica considerably improved the Fig. 4a, the Co@0Si catalyst achieved a low CO conversion of 15.1%
+textural properties of the catalysts, with the specific surface area with a C5+selectivity of 76.4%, because of the limited active Co sites
+caused by severe agglomeration of Co particles during catalyst
+Fig. 4. Reaction results for the FTS using (a) Co@xSi and (b) Co@3Si&yZ5 (y =1, 2, and 3; the mass ratio of ZSM-5 to Co@3Si). Detailed product distribution of the
+FTS using (c) Co@3Si and (d) Co@3Si&2Z5. (e) Reaction results over time on stream for the FTS using Co@3Si&2Z5. (f) Comparison of SAF yield (to see Table S3 for
+detailed data). Reaction conditions: 240 ◦C, 2.0 MPa, 3600 mL gc (cid:0) a 1 t h (cid:0)1 (calculated on the basis of weight of only Co@3Si), H2/CO/Ar =64/32/4.
+7
+
+--- PAGE 8 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+preparation. As expected, the silica incorporation markedly improved efficiency, thereby promoting the synthesis of higher molecular weight
+both the CO conversion and C5+ selectivity. Specifically, the Co@1Si hydrocarbons.
+catalyst achieved a notable increase in CO conversion to 42.2% and C5+ The performance of the engineered Co@3Si&2Z5 catalyst was
+selectivity to 84.9%, while more impressive performance was observed assessed across various operating conditions. Upon elevating the reac-
+over the Co@3Si, with CO conversion escalating to 78.5% and C5+ tion temperature from 210 to 240 ◦C, a substantial increase in CO con-
+selectivity increasing to 91.8%. It is noteworthy that the Co@3Si ach- version was observed, rising from 26.6% to 85.1%, with C5+selectivity
+ieved a high C8 (cid:0) C16 selectivity of 65.5%, while CH4 formation remained consistently exceeding 86% (Fig. S12). Further increasing the reaction
+minimal at just 5.4%. However, excessive infusion of APTES resulted in temperature to 250 ◦C yielded a CO conversion of 98.2%, but this was
+SiO2 accumulation on Co NPs and the development of hardly reducible accompanied by a marked decline in C5+selectivity to 78.1%. Conse-
+Co2SiO4 species (Fig. 2c–d), which diminished both the catalytic effi- quently, 240 ◦C identified as the optimal reaction temperature for this
+ciency and the accessibility of active sites [31]. Consequently, the catalyst. In contrast to the temperature effect, increasing the GHSV from
+Co@5Si catalyst showed diminished catalytic efficiency, with the CO 2400 to 12,000 mL gc (cid:0) a 1 t h (cid:0) 1 resulted in a decrease in CO conversion from
+conversion declining to 62.7% and the C5+ selectivity decreasing to 94.1% to 31.8%, while the C5+selectivity dropped from 88.7% to 77.1%
+90.2%. These findings indicated that the Co@3Si catalyst exhibits high (Fig. S13). It is important to recognize that in typical industrial FTS
+metal dispersion and an optimal core–shell-like architecture (Fig. 3), operations, lower space velocities are favored to achieve high single-
+endowing it with high FTS activity for producing of long-chain hydro- pass CO conversion and minimize energy consumption and the cost
+carbons. Compared to the Co/SiO2 and Co/ZSM-5 catalysts prepared via associated with unreacted syngas recycling. However, the elevated
+conventional impregnation method, the Co@3Si catalyst exhibited a GHSV conditions employed in this study were deliberately chosen to
+notable enhancement in FTS performance, approximately 2.2-fold, and a more effectively showcase the structural merits and performance capa-
+greater than 20% improvement in the selectivity toward C8 (cid:0) C16 frac- bilities of the developed integrated bifunctional catalyst.
+tions (Table S3). This is evidenced by the enhanced TOF, particularly for The catalytic performance of a composite catalyst hinges on the
+the Co@3Si, compared to the Co@0Si. synergistic interplay between its distinct active sites. The interfacial
+contact between Co@3Si and ZSM-5 was investigated, with the results
+3.3.2. Co@3Si&yZ5 catalyst shown in Fig. S14. Clearly, physically blending the powder components
+Although the as-developed Co@3Si catalyst has exhibited excep- of Co@3Si and ZSM-5 resulted in proximity of Co active sites and acid
+tional activity and selectivity in FTS for C8 (cid:0) C16 hydrocarbon chain sites, thereby enhancing the cracking efficiency of long-chain hydro-
+formation, an optimal SAF composition requires not only linear paraf- carbons. This powder-mixing approach also boosted CO conversion,
+fins but also a specific proportion of isomerized paraffins—typically suggesting that the intimate contact between ZSM-5 and Co@3Si
+around 20 wt%—to satisfy critical fuel performance criteria such as low- accelerated CO dissociation at the Co active sites during the FTS process.
+temperature fluidity. To further refine the hydrocarbon distribution and This observation was likely due to the enhanced hydrophobicity of ZSM-
+enhance fuel quality, the promising Co@3Si catalyst was physically 5, attributed to its high Si/Al ratio (170), which effectively mitigated
+blended with ZSM-5 (denoted as Z5) zeolite (Fig. S10), which was water adsorption on the catalyst surface. Further validation from the
+examined in the syngas-to-SAF process. The influence of mass ratio of Z5 dehydration experiment in Fig. S15 confirmed that incorporating ZSM-5
+to Co@3Si in Co@3Si&yZ5 catalysts on their catalytic activity and increased the overall hydrophobicity of the catalyst. This created a more
+selectivity was systematically studied to evaluate its potential for conducive surface microenvironment for CO dissociation on the Co sites,
+Fischer–Tropsch-based SAF production. As shown in Fig. 4b and leading to improved catalytic activity. Conversely, the dual-bed
+Table S4, increasing Z5/Co@3Si mass ratio (y, from 0 to 3) initially configuration exhibited marginally lower catalytic performance
+enhanced the CO conversion while the selectivity for C16+hydrocarbons compared to the powder-mixed system, potentially because of the
+dropped sharply from 22.6% to zero. Among them, the Co@3Si&2Z5 increased spatial separation between the two catalytic components.
+catalyst showed attractive catalytic performance in the syngas-to-SAF The enduring operational durability of a catalyst is a vital metric for
+process, achieving a high C8 (cid:0) C16 SAF-range paraffins selectivity of evaluating its suitability for industrial deployment. In Fig. 4e, CO con-
+75.2% with a low CH4 selectivity of 6.3% at a high CO conversion of version and product selectivity for the syngas-to-SAF using the
+85.1%, while reaching a high iso-paraffins proportion of 24.3% in Co@3Si&2Z5 are plotted against time on stream. This catalyst was
+C8 (cid:0) C16 products. In case of Co@3Si&3Z5 with a Z5 to Co@3Si mass stable for at least 168 h, maintaining ~85% CO conversion along with
+ratio of 3, although the long-chain C16+ hydrocarbons underwent high selectivity toward C5+ liquid fuels and SAF, exceeding 85% and
+complete cracking or extensive isomerization, the formation of 75%, respectively. Furthermore, the C5+liquid products were effectively
+byproducts such as CH4 (9.4%) and C2 (cid:0) C4 gaseous hydrocarbons collected using a cold trap, which distinctly separated into a waxy oil
+(10.3%) increased significantly. Excessive Z5 loading might block active phase and water (Fig. S16). The waxy oil phase was analyzed by simu-
+Co sites and increase diffusion barriers for reactants and products lated distillation (Fig. S17), revealing a hydrocarbon distribution profile
+moving through pore channels, impeding their access to or departure that aligns with chromatographic analysis results. The FTIR and 13C
+from catalytic centers, which ultimately decreases overall catalytic ef- NMR spectroscopic results further confirmed the absence of any
+ficiency. Additionally, an overabundance of acid sites promoted exces- detectable aromatic hydrocarbon compounds in the liquid products
+sive cracking, leading to the formation of unwanted light hydrocarbons (Figs. S18 and S19). In addition, Fig. S20 shows the TEM image of
+(C1 (cid:0) C4), thereby reducing the selectivity for desired products. There- Co@3Si collected from the used Co@3Si&2Z5 catalyst, showing well-
+fore, precisely adjusting the mass ratio of Z5 to Co@3Si in the bifunc- preserved structural integrity with negligible changes in Co NPs size
+tional Co@3Si&yZ5 catalyst system is crucial for balancing the cracking (Fig. S21), thereby providing direct evidence of its exceptional stability
+and isomerization of long-chain hydrocarbons, ensuring a synergistic during long-term reaction test. Thermogravimetric analysis (TGA) was
+effect that delivers both high FTS activity and high selectivity to SAF. conducted on samples subjected to varying reaction times. It was
+Detailed FTS product distribution for both the Co@3Si and observed that extending the reaction duration did not correlate with an
+Co@3Si&2Z5 was displayed in Figs. 4c–d and S11. Compared to Co@3Si increase in carbon deposition (Fig. S22). This finding indicated that the
+with negligible iso-paraffins in product, the Co@3Si&2Z5 delivered a carbonaceous deposits accumulating on Co@3Si&2Z5 primarily origi-
+high proportion of iso-paraffins (~24.3%) within the SAF-range, nated from incomplete desorption of products, thereby indicating the
+demonstrated augmented cracking efficiency and isomerization activ- catalyst's robust resistance to sintering and deactivation. In comparison
+ity. On the other hand, the chain growth probability coefficient (α) was with the reported FTS performance of Co-based catalysts (Fig. 4f,
+0.74 for the Co@3Si&2Z5, whereas it was 0.78 for the Co&3Si, indi- Table S5), the Co@3Si&2Z5 catalyst achieves a 64% yield of SAF,
+cating that the latter demonstrated a higher chain propagation significantly surpassing state-of-the-art Co-based catalysts.
+8
+
+--- PAGE 9 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+3.4. Mechanistic insight enhanced the C(cid:0) C coupling and facilitated hydrocarbon chain propa-
+gation. To deepen our understanding of the catalytic pathway, we
+To clarify the underlying mechanism dictating the dependency of monitored the evolution of IR signal after a 30 min purge with N2 to
+FTS performance on Co@xSi catalysts (Fig. 4a), in situ DRIFTS of CO examine the interaction dynamics between surface (cid:0) CHx intermediates
+adsorption and CO-TPD experiments were initially carried out. As shown and active Co sites. Clearly, the IR signature of (cid:0) CHx species was almost
+in Fig. 5a, three characteristic vibrational IR bands were observed on all entirely absent on the Co@0Si, whereas its significant presence persisted
+catalysts at 2114 cm (cid:0) 1 for gaseous CO, 2053 cm (cid:0) 1 for linearly adsorbed on the surface of Co@3Si. The results demonstrated that the Co@3Si
+CO, and 1936 cm (cid:0) 1 for bridged CO. The relative intensities of these catalyst exhibited enhanced adsorption and stabilization of (cid:0) CHx in-
+bands followed the sequence: Co@3Si >Co@5Si >Co@1Si >Co@0Si, termediates throughout the catalytic cycle, outperforming the Co@0Si
+aligning with their observed FTS performance trends (Fig. 4a). In the catalyst. The above results provided substantial evidence that silica-
+CO-TPD profiles shown in Fig. 5b, the CO desorption peak intensity encapsulated Co NPs achieved enhanced interactions with (cid:0) CHx in-
+notably escalated as the silica content in Co@xSi catalysts increased, termediates through spatial confinement effects, thus promoting carbon
+indicating enhanced surface active sites related to silica incorporation. chain elongation [16,30,41]. The high selectivity toward C5+products
+Overall, these results indicated that a high-density of Co NPs embedded observed with the Co@3Si catalyst can be principally ascribed to its
+within SiO2 markedly improved CO adsorption capacity [16,37]. Sub- engineered structural architecture, featuring a high dispersion of Co NPs
+sequent TPSR experiments performed under H2 flow after CO pre- within an amorphous SiO2. This structural configuration effectively
+adsorption demonstrated a progressive increase in the CH4 signal (m/ amplified the interaction between active Co sites and surface (cid:0) CHx
+z = 16) with the increase in the silica content (Fig. 5c), further con- species, thereby optimizing the catalytic performance.
+firming that increased SiO2 infusion levels imparted the catalyst to To clarify the function of ZSM-5 in regulating the product distribu-
+enhanced CO adsorption and dissociation capability [40]. tion of the Co@3Si&2Z5 bifunctional catalyst, n-hexadecane (n-C16H34)
+Subsequently, we conducted in situ DRIFTS experiments to monitor cracking experiments were performed. As shown in Fig. S23, in com-
+the crucial surface intermediates involved in the FTS reaction catalyzed parison with the Co@3Si&2Z5, the Co@3Si catalyst exhibits negligible
+by Co@3Si and Co@0Si catalysts for comparative mechanistic assess- activity for catalytic cracking and isomerization of n-hexadecane. Given
+ment. As shown in Fig. 5d, a series of IR absorption bands associated the incomplete conversion under the specified experimental conditions,
+with C(cid:0) H vibrational modes appeared following catalyst exposure to a the selectivity analysis deliberately omitted both residual n-C16H34 and
+syngas at 240 ◦C. The bands at 3015 cm (cid:0) 1 and 2965 cm (cid:0) 1 are attributed any isoC16H34 formed. The product distribution profile of alkane ho-
+to gaseous CH4 and (cid:0) CH3 group, respectively, while the ones at 2900 mologs C1 –C15 indicated that the predominant hydrocarbons were long-
+cm (cid:0) 1 and 2842 cm (cid:0) 1 correspond to the stretching vibrations of (cid:0) CH2 (cid:0) chain paraffins within the C9 –C13 range, with considerable indications of
+groups [30]. A strong IR signal for gaseous CH4 was detected on the isomerization processes [25,42]. The findings substantiated that the
+Co@0Si catalyst, indicating a propensity for methane formation and ZSM-5 zeolite effectively catalyzed secondary cracking and hydrocarbon
+premature termination of chain growth. In contrast, the Co@3Si offered isomerization processes.
+a subdued CH4 signal while displaying markedly increased signals for On the basis of all above results, we propose an “assembly line”
+(cid:0) CH3 and (cid:0) CH2 (cid:0) groups. This observation indicated more extensive catalytic process within our bifunctional catalyst system (Fig. 6). The
+formation of (cid:0) CHx intermediates on the surface of Co@3Si, which Co@3Si counterpart operated as a primary “catalytic unit” facilitating
+Fig. 5. (a) In situ DRIFT spectra in N2 flow after CO pre-adsorption on Co@xSi catalysts, (b) CO-TPD profiles, and (c) TPSR profile in H2 flow after pre-adsorption CO
+on Co@xSi catalysts; (d) in situ DRIFT spectra after exposing Co@0Si and Co@3Si to syngas (H2/CO =2) at 240 ◦C for 1 h (Solid lines, recorded every 10 min),
+followed by N2 purging for 0.5 h (black dash lines); (e) schematic illustration of high-performance Co@3Si for the FTS.
+9
+
+--- PAGE 10 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+Fig. 6. A mechanistic representation outlining the catalytic processes occurring along the assembly line within the bifunctional Co@3Si&2Z5 catalyst system.
+the efficient synthesis of long-chain hydrocarbons, serving as the prin- analysis, Data curation. Pu Liu: Visualization, Investigation, Formal
+cipal scaffold for carbon chain growth during FTS. Concurrently, the analysis. Tian Lan: Software, Methodology, Investigation. Yong Lu:
+ZSM-5 zeolite functioned as an efficient “molecular refinery”, accepting Writing – review & editing, Validation, Supervision, Resources, Project
+long-chain paraffins FTS products generated at the active Co sites and administration, Funding acquisition, Conceptualization.
+leveraging its acidic sites to reshape and fragment them into a SAF-range
+enriched with iso-paraffins. Specifically, when the two catalytic com-
+ponents were physically blended at an optimal ratio (Co@3Si&2Z5), the Declaration of competing interest
+primary hydrocarbon synthesis rate and subsequent refining throughput
+were effectively synchronized. This synergistic interaction guaranteed a The authors declare that they have no known competing financial
+high CO conversion (85.1%) while achieving superior selectivity toward interests or personal relationships that could have appeared to influence
+the SAF-range (75.2%) and enhanced product quality (24.3% iso- the work reported in this paper.
+paraffins in SAF-range). Conversely, previous investigations of zeolite-
+supported cobalt-based FTS catalysts, predominantly centered on opti- Acknowledgements
+mizing metal-support interactions, often faced challenges in concur-
+rently attaining high CO conversion, elevated SAF selectivity, and This work is supported by the National Key Research and Develop-
+minimized CH4 formation. This study systematically elucidated the ment Program of China (2023YFA1507903) from the Ministry of Science
+cooperative mechanism between an advanced cobalt-based FTS catalyst and Technology of the People's Republic of China and the National
+and an appropriate zeolite in optimizing the reaction process toward Natural Science Foundation of China (22572054, 22272053,
+SAF production, providing critical insights for rational development of a 22072043).
+more efficient bifunctional catalytic system.
+Appendix A. Supplementary data
+4. Conclusions
+Supplementary data to this article can be found online at https://doi.
+We have developed a high-performance bifunctional catalyst for org/10.1016/j.cej.2026.174364.
+syngas-to-SAF process by incorporating ZSM-5 zeolite with Co NPs
+embedded within an amorphous silica derived from APTES-infused co- Data availability
+balt-based ZIF-67 precursor, fabricated via a post-synthetic approach.
+The optimized Co@3Si&2Z5 catalyst exhibits exceptional catalytic No data was used for the research described in the article.
+performance, achieving 75.2% selectivity toward the C8 (cid:0) C16 fraction of
+SAF with a high iso-paraffins proportion of 24.3%, while maintaining a
+References
+high CO conversion of 85.1% and suppressing CH4 formation to 6.3%.
+Moreover, the catalyst exhibits promising stability over a continuous [1] T. Lin, Y. An, F. Yu, K. Gong, H. Yu, C. Wang, Y. Sun, L. Zhong, Advances in
+168 h testing period. Characterization studies reveal that high-density of selectivity control for Fischer–Tropsch synthesis to fuels and chemicals with high
+Co NPs in Co@3Si facilitates CO adsorption and activation, while the carbon efficiency, ACS Catal. 12 (2022) 12092–12112, https://doi.org/10.1021/
+confined structural environment prolongs the residence time of (cid:0) CHx
+[2]
+a
+K
+c
+.
+s
+C
+c
+h
+at
+e
+a
+n
+l
+g
+.2
+,
+c
+Y
+0
+.
+3
+L
+4
+i,
+0
+J
+4
+.
+.
+Kang, Q. Zhang, Y. Wang, Selectivity control by relay catalysis in
+intermediates on the Co sites, thereby promoting chain growth and fa- CO and CO2 hydrogenation to multicarbon compounds, Acc. Chem. Res. 57 (2024)
+voring long-chain hydrocarbon formation. The ZSM-5 with optimized 714–725, https://doi.org/10.1021/acs.accounts.3c00734.
+[3] J. Li, Y. He, L. Tan, P. Zhang, X. Peng, A. Oruganti, G. Yang, H. Abe, Y. Wang,
+acidity promotes catalytic cracking and isomerization processes thereby N. Tsubaki, Integrated tuneable synthesis of liquid fuels via Fischer–Tropsch
+boosting the SAF yield and quality. The cooperative integration of these technology, Nat. Catal. 1 (2018) 787–793, https://doi.org/10.1038/s41929-018-
+two functional components establishes an “assembly line” catalytic 0144-z.
+[4] J. Yang, Y. Chang, P. Ye, Z. Zhang, C. Zhang, B. Teng, Progress of biomass
+process, enabling highly selective direct conversion of syngas to SAF. gasification and Fischer–tropsch synthesis to aviation kerosene, Bioresour.
+Technol. 434 (2025) 132768, https://doi.org/10.1016/j.biortech.2025.132768.
+CRediT authorship contribution statement [5] Q. Jiang, K. Jin, L. Wei, P. Ren, H. Wang, T. Zhu, Y. Cui, Q. Zhang, X. Wen,
+C. Wang, Direct synthesis of aromatics for jet fuel by integrating CO2-FTS and
+toluene alkylation reaction, ACS Catal. 15 (2025) 13233–13242, https://doi.org/
+Guoqing Chen: Writing – original draft, Visualization, Methodol- 10.1021/acscatal.5c02897.
+ogy, Investigation, Formal analysis, Data curation, Conceptualization. [6] A. Yohannes, I. Gates, A century of evolution: progress and milestones in
+Zhongchen Ma: Visualization, Validation, Investigation, Formal anal- Fischer–Tropsch synthesis, Coord. Chem. Rev. 547 (2026) 217096, https://doi.
+org/10.1016/j.ccr.2025.217096.
+ysis, Data curation. Wenli Gu: Visualization, Investigation, Formal [7] W. Zhou, K. Cheng, J. Kang, C. Zhou, V. Subramanian, Q. Zhang, Y. Wang, New
+horizon in C1 chemistry: breaking the selectivity limitation in transformation of
+10
+
+--- PAGE 11 ---
+G. Chen et al. C h e m i c a l E n g in e e r in g J o u r n a l 532 (2026) 174364
+syngas and hydrogenation of CO2 into hydrocarbon chemicals and fuels, Chem. [25] Z. Wang, H. Wang, C. Yang, S. Wang, P. Gao, Y. Sun, Hierarchical ZSM-5 supported
+Soc. Rev. 48 (2019) 3193–3228, https://doi.org/10.1039/C8CS00502H. CoMn catalyst for the production of middle distillate from syngas, Ind. Eng. Chem.
+[8] Y. Xu, M. Ding, Development of hydrophobic catalysts for reducing the CO2 Res. 60 (2021) 5783–5791, https://doi.org/10.1021/acs.iecr.1c00374.
+emission during the conversion of syngas into chemicals and fuels, Chem. Soc. Rev. [26] J. Bai, W. Chen, F.B. Kabwe, X. Shang, G. Lin, Q. Jiang, C. Wang, Direct jet fuel
+54 (2025) 2881–2905, https://doi.org/10.1039/D4CS00731J. synthesis over Co/M-TUD-1 catalysts by the integration of mesopore confinement
+[9] L. Zhang, Y. Dang, X. Zhou, P. Gao, A. Petrus van Bavel, H. Wang, S. Li, L. Shi, effects and acid hydrocracking, Ind. Eng. Chem. Res. 64 (2025) 10414–10424,
+Y. Yang, I. Vovk, E.Y. Gao, Y. Sun, Direct conversion of CO2 to a jet fuel over CoFe https://doi.org/10.1021/acs.iecr.5c00574.
+alloy catalysts, Innovation 2 (2021) 100170, https://doi.org/10.1016/j. [27] J. Sun, L. Tao, C. Ye, Y. Wang, G. Meng, H. Lei, S. Zheng, C. Xing, X. Tao, P. Wu,
+xinn.2021.100170. J. Chen, S. Du, D. Wang, Y. Li, MOF-derived Ru1Zr1/Co dual-atomic-site catalyst
+[10] Y. Liu, Q. Cheng, S. Lyu, X. Li, S. Song, T. Ding, Y. Tian, X. Li, Strategic assembly of with promoted performance for Fischer–Tropsch synthesis, J. Am. Chem. Soc. 145
+active phases on Co-Fe bimetallic catalysts for efficient Fischer–Tropsch synthesis, (2023) 7113–7122, https://doi.org/10.1021/jacs.2c09168.
+Chem. Eng. J. 494 (2024) 152936, https://doi.org/10.1016/j.cej.2024.152936. [28] X. Sun, A. Suarez, M. Meijerink, T. van Deelen, S. Ould-Chikh, J. Zeˇcevi´c, K. de
+[11] D. Zhao, Z. Wang, S. Lyu, Y. Liu, S. Xiong, Y. Zhang, Y. Pan, Q. Cheng, X. Li, Na- Jong, F. Kapteijn, J. Gascon, Manufacture of highly loaded silica-supported cobalt
+manipulated reaction pathways boosting long-chain olefin production via Fischer–Tropsch catalysts from a metal organic framework, Nat. Commun. 8
+Fischer–tropsch synthesis over NaRu/TiO2 catalysts, Appl. Catal. B 377 (2025) (2017) 1680–1688, https://doi.org/10.1038/s41467-017-01910-9.
+125469, https://doi.org/10.1016/j.apcatb.2025.125469. [29] K. Otun, X. Liu, D. Hildebrandt, Metal-organic framework (MOF)-derived catalysts
+[12] N. Zhao, Y. Chen, X. Li, M. Nisa, X. Jiang, L. Dai, Z. Li, Preparation of high for Fischer–Tropsch synthesis: recent progress and future perspectives, J. Energy
+performance Co3O4/Al2O3 catalysts by doping Al into ZIF-67: effect of Al sources Chem. 51 (2020) 230–245, https://doi.org/10.1016/j.jechem.2020.03.062.
+on Fischer–Tropsch synthesis, Appl. Surf. Sci. 570 (2021) 151127, https://doi.org/ [30] W. Zhan, Y. Wang, J. Chen, Z. Chen, Y. Li, Boosting the Fischer–Tropsch synthesis
+10.1016/j.apsusc.2021.151127. performances of cobalt-based catalysts via geometric and electronic engineering:
+[13] H. Zhang, A. Dong, B. Liu, J. Chen, Y. Xu, X. Liu, Hydrogen spillover effects in the construction of hollow structures, Appl. Catal. B 313 (2022) 121469, https://doi.
+Fischer–Tropsch reaction over carbon nanotube supported cobalt catalysts, Catal. org/10.1016/j.apcatb.2022.121469.
+Sci. Technol. 13 (2023) 1888–1904, https://doi.org/10.1039/D3CY00014A. [31] Y. Chen, X. Li, M. Nisa, J. Lv, Z. Li, ZIF-67 as precursor to prepare high loading and
+[14] H. Yu, C. Wang, T. Lin, Y. An, Y. Wang, Q. Chang, F. Yu, Y. Wei, F. Sun, Z. Jiang, dispersion catalysts for Fischer–Tropsch synthesis: particle size effect, Fuel 241
+S. Li, Y. Sun, L. Zhong, Direct production of olefins from syngas with ultrahigh (2019) 802–812, https://doi.org/10.1016/j.fuel.2018.12.085.
+carbon efficiency, Nat. Commun. 13 (2022) 5987, https://doi.org/10.1038/ [32] H. Wang, B. Wu, Y. Cai, C. Zhou, N. Feng, G. Liu, C. Chen, H. Wan, L. Wang,
+s41467-022-33715-w. G. Guan, Core-shell-structured Co-Z@TiO2 catalysts derived from ZIF-67 for
+[15] T. Phaahlamohlaka, D. Kumi, M. Dlamini, R. Forbes, L. Jewell, D. Billing, efficient production of C5+hydrocarbons in Fischer–Tropsch synthesis, Ind. Eng.
+N. Coville, Effects of Co and Ru intimacy in Fischer–Tropsch catalysts using hollow Chem. Res. 58 (2019) 7900–7908, https://doi.org/10.1021/acs.iecr.9b00533.
+carbon sphere supports: assessment of the hydrogen spillover processes, ACS Catal. [33] Y. Chen, X. Li, L. Dai, M. Nisa, C. Liu, S. Lv, J. Lv, Z. Li, Controllable synthesis of
+7 (2017) 1568–1578, https://doi.org/10.1021/acscatal.6b03102. core-shell Co@C@SiO2 catalysts for enhancing product selectivity in
+[16] M. Rahmati, M. Safdari, T. Fletcher, M. Argyle, C. Bartholomew, Chemical and Fischer–Tropsch synthesis by tuning the mass transfer resistance, J. Energy Chem.
+thermal sintering of supported metals with emphasis on cobalt catalysts during 51 (2020) 199–206, https://doi.org/10.1016/j.jechem.2020.03.074.
+Fischer–Tropsch synthesis, Chem. Rev. 120 (2020) 4455–4533, https://doi.org/ [34] M. Nisa, Y. Chen, X. Li, X. Jiang, Z. Li, Modulating c5+selectivity for
+10.1021/acs.chemrev.9b00417. Fischer–Tropsch synthesis by tuning pyrolysis temperature of MOFs derived Fe-
+[17] Q. Cheng, Y. Tian, S. Lyu, N. Zhao, K. Ma, T. Ding, Z. Jiang, L. Wang, J. Zhang, based catalyst, J. Taiwan Inst. Chem. Eng. 131 (2022) 104170, https://doi.org/
+L. Zheng, F. Gao, L. Dong, T. Noritatsu, X. Li, Confined small-sized cobalt catalysts 10.1016/j.jtice.2021.104170.
+stimulate carbon-chain growth reversely by modifying ASF law of Fischer–Tropsch [35] N. Zhao, Y. Chen, X. Li, T. Chen, M. Nisa, Z. Li, Modulating Co reduction degree
+synthesis, Nat. Commun. 9 (2018) 3250–3259, https://doi.org/10.1038/s41467- and Fischer–Tropsch synthesis performance by reducing cobalt silicate at different
+018-05755-8. conditions, Mol. Catal. 549 (2023) 113483, https://doi.org/10.1016/j.
+[18] Z. Zhao, M. Jiang, C. Li, Y. Li, H. Zhu, R. Lin, S. Yuan, L. Yan, Y. Ding, Integrated mcat.2023.113483.
+Fischer–Tropsch synthesis and heterogeneous hydroformylation technologies [36] C. Wang, M. Kosari, S. Xi, H. Zeng, Uniform Si-infused UiO-66 as a robust catalyst
+toward high-value commodities from syngas, Chin. J. Catal. 73 (2025) 16–38, host for efficient CO2 hydrogenation to methanol, Adv. Funct. Mater. 33 (2023)
+https://doi.org/10.1016/S1872-2067(25)64701-2. 2212478, https://doi.org/10.1002/adfm.202212478.
+[19] C. Guti´errez-Antonio, F. Go´mez-Castro, J. de Lira-Flores, S. Herna´ndez, A review on [37] C. Qin, J. Bai, Y. Xu, Y. Du, J. Wang, M. Ding, A high active sites exposed hollow
+the production processes of renewable jet fuel, Renew. Sust. Energ. Rev. 79 (2017) Co@SiO2 nanoreactor for high performance Fischer–Tropsch synthesis, Fuel 323
+709–729, https://doi.org/10.1016/j.rser.2017.05.108. (2022) 124377, https://doi.org/10.1016/j.fuel.2022.124377.
+[20] E. Boymans, T. Nijbacker, D. Slort, S. Grootjes, B. Vreugdenhil, Jet fuel synthesis [38] N. Zhao, Z. Liu, T. Wang, Z. Li, Constructing core-void-shell nanoreactors for
+from syngas using bifunctional cobalt-based catalysts, Catalysts 12 (2022) enhancing production of C5–20 liquid fuels via Fischer–Tropsch synthesis, Chem.
+288–300, https://doi.org/10.3390/catal12030288. Eng. J. 522 (2025) 167808, https://doi.org/10.1016/j.cej.2025.167808.
+[21] W. Wang, Y. Liu, R. Nugroho, Techno-economic analysis of renewable jet fuel [39] Y. Chen, X. Li, J. Zhang, N. Zhao, L. Dai, X. Jiang, C. Liu, S. Lyu, Z. Li, Preparation
+production: the comparison between Fischer–Tropsch synthesis and pyrolysis, of SiO2 immobilized Co-based catalysts from ZIF-67 and the enhancement effect for
+Energy 239 (2022) 121970, https://doi.org/10.1016/j.energy.2021.121970. Fischer–Tropsch synthesis, Appl. Catal. B 289 (2021) 120027, https://doi.org/
+[22] A. de Klerk, G. Chauhan, C. Halmenschlager, F. Link, N. Montoya Sa´nchez, 10.1016/j.apcatb.2021.120027.
+B. Gartley, H. El-Sayed, R. Sehdev, R. Lehoux, Sustainable aviation fuel: pathways [40] D. Zhao, S. Lyu, Q. Cheng, Y. Liu, P. Zhao, Q. Zhang, Y. Zhang, Y. Pan, X. Li,
+to fully formulated synthetic jet fuel via Fischer–Tropsch synthesis, Energy Sci. S. Xiong, Z. Wang, X. Li, Highly efficient assembly-line production of long-chain
+Eng. 12 (2024) 394–409, https://doi.org/10.1002/ese3.1379. hydrocarbons via Fischer–Tropsch synthesis over Ru/TiO2 catalysts, J. Am. Chem.
+[23] Y. Cai, X. Xu, H. Wang, L. Wang, L. Chen, R. Li, J. Ding, H. Wan, G. Guan, Soc. 147 (2025) 20493–20503, https://doi.org/10.1021/jacs.5c02684.
+Bifunctional Co/Al-SBA-15 catalyst with tunable acidity for selective production of [41] C. Qin, B. Hou, J. Wang, G. Wang, Z. Ma, L. Jia, D. Li, Stabilizing optimal
+aviation fuel, Ind. Eng. Chem. Res. 57 (2018) 3844–3854, https://doi.org/ crystalline facet of cobalt catalysts for Fischer–Tropsch synthesis, ACS Appl. Mater.
+10.1021/acs.iecr.7b04470. Interfaces 11 (2019) 33886–33893, https://doi.org/10.1021/acsami.9b10174.
+[24] Y. Liu, B. Hou, C. Chen, L. Jia, Z. Ma, Q. Wang, D. Li, Carbon coated cobalt catalysts [42] H. Wang, Z. Wang, S. Wang, C. Yang, S. Li, P. Gao, Y. Sun, The effect of the particle
+for direct synthesis of middle n-alkanes from syngas, Fuel 327 (2022) 124889, size on Fischer–Tropsch synthesis for ZSM-5 zeolite supported cobalt-based
+https://doi.org/10.1016/j.fuel.2022.124889. catalysts, Chem. Commun. 57 (2021) 13522–13525, https://doi.org/10.1039/
+D1CC04844A.
+11

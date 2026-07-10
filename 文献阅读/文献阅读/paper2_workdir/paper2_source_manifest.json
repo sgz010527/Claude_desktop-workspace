@@ -1,0 +1,498 @@
+{
+  "status": "ok",
+  "script": "extract_source_text.py",
+  "schema_version": 1,
+  "paper_id": "doi:10.1016/j.cej.2023.144006",
+  "title": "Insights into the interfacial structure of Cu/ZrO2 catalysts for methanol synthesis from CO2 hydrogenation: Effects of Cu-supported nano-ZrO2 inverse interface",
+  "source_kind": "pdf_text",
+  "raw_sections_path": "D:\\.cloude code\\文献阅读\\paper2_workdir\\paper2_raw_sections.jsonl",
+  "full_text_md_path": "D:\\.cloude code\\文献阅读\\paper2_workdir\\paper2_full_text.md",
+  "pdf": {
+    "path": "D:\\.cloude code\\文献阅读\\Insights into the interfacial structure of Cu-ZrO2 catalysts for methanol synthesis from CO2 hydrogenation-Effects of Cu-supported nano-ZrO2 inverse interface.pdf",
+    "total_pages": 10,
+    "text_pages_extracted": 10,
+    "text_max_pages": null,
+    "text_truncated": false
+  },
+  "coverage": {
+    "total_pages": 10,
+    "text_max_pages": null,
+    "text_pages_extracted": 10,
+    "text_pages_scanned": 10,
+    "text_truncated": false,
+    "truncated_due_to_page_limit": false,
+    "appendix_detected": true,
+    "appendix_start_page": 10,
+    "references_start_page": 4
+  },
+  "sections": [
+    {
+      "section_id": "sec:preamble",
+      "kind": "preamble",
+      "title": "preamble",
+      "page_start": 1,
+      "page_end": 1,
+      "char_count": 3084,
+      "text_hash_sha256": "dd83eb3de93191080241d86a9c973adf3bfe05a2b88fd5a2007a654bc6372c7f"
+    },
+    {
+      "section_id": "sec:introduction",
+      "kind": "introduction",
+      "title": "1. Introduction",
+      "page_start": 1,
+      "page_end": 4,
+      "char_count": 17306,
+      "text_hash_sha256": "66e9e88125eeaa35c21e4d05165a739f93061bddf1d00b2dbea59de89adbe7de"
+    },
+    {
+      "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the",
+      "kind": "references",
+      "title": "references. The inset figure of Fig. 1c is the",
+      "page_start": 4,
+      "page_end": 9,
+      "char_count": 16452,
+      "text_hash_sha256": "94370ed0dcdcc902da8893a7de598ed263dc55f45deacbe69f3966ce5d531dda"
+    },
+    {
+      "section_id": "sec:acknowledgments",
+      "kind": "acknowledgments",
+      "title": "Acknowledgments",
+      "page_start": 9,
+      "page_end": 10,
+      "char_count": 1285,
+      "text_hash_sha256": "5a7dbe33c4baba26d0468eca302cc854f43b10c86862d26cefa52569af7b8a31"
+    },
+    {
+      "section_id": "sec:appendix-a-supplementary-data",
+      "kind": "appendix",
+      "title": "Appendix A. Supplementary data",
+      "page_start": 10,
+      "page_end": 10,
+      "char_count": 101,
+      "text_hash_sha256": "d59f87fb62d375ce6b7ad84873b34f2c646a5447d5af253edf77d1c8fb8fadbc"
+    },
+    {
+      "section_id": "sec:references",
+      "kind": "references",
+      "title": "References",
+      "page_start": 10,
+      "page_end": 10,
+      "char_count": 10745,
+      "text_hash_sha256": "a28239d1c2e6d8640d48b6a5f5711bffc1d0171364c941807f5c34444ba1fd98"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "char_count": 4401,
+      "section_ids": [
+        "sec:preamble",
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 2,
+      "char_count": 8145,
+      "section_ids": [
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 3,
+      "char_count": 3430,
+      "section_ids": [
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 4,
+      "char_count": 4701,
+      "section_ids": [
+        "sec:introduction",
+        "sec:references-the-inset-figure-of-fig-1c-is-the"
+      ]
+    },
+    {
+      "page": 5,
+      "char_count": 3700,
+      "section_ids": [
+        "sec:references-the-inset-figure-of-fig-1c-is-the"
+      ]
+    },
+    {
+      "page": 6,
+      "char_count": 3781,
+      "section_ids": [
+        "sec:references-the-inset-figure-of-fig-1c-is-the"
+      ]
+    },
+    {
+      "page": 7,
+      "char_count": 1531,
+      "section_ids": [
+        "sec:references-the-inset-figure-of-fig-1c-is-the"
+      ]
+    },
+    {
+      "page": 8,
+      "char_count": 6012,
+      "section_ids": [
+        "sec:references-the-inset-figure-of-fig-1c-is-the"
+      ]
+    },
+    {
+      "page": 9,
+      "char_count": 2475,
+      "section_ids": [
+        "sec:references-the-inset-figure-of-fig-1c-is-the",
+        "sec:acknowledgments"
+      ]
+    },
+    {
+      "page": 10,
+      "char_count": 10939,
+      "section_ids": [
+        "sec:acknowledgments",
+        "sec:appendix-a-supplementary-data",
+        "sec:references"
+      ]
+    }
+  ],
+  "captions": {
+    "figures": [
+      {
+        "id": "Scheme 1",
+        "caption": "Schematic illustration of the preparation of × molCu% Cu/ZrO2 catalysts. (A) 10–40 molCu% Cu/ZrO2 catalysts prepared by sequential precipitation.",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Fig 1",
+        "caption": "Structural characterization of",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Fig 2",
+        "caption": "EM images of Cu/ZrO2 catalysts. HRTEM images of (A) 10 molCu%, (B) 40 molCu%, and (C) 90 molCu% Cu/ZrO2 catalysts. STEM-HAADF imaging and",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the"
+      },
+      {
+        "id": "Fig 3",
+        "caption": "Catalytic performance of Cu/ZrO2 catalysts. (A) The illustration of the changing of interfacial structure of Cu/ZrO2 catalysts. (B) Product selectivity",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the"
+      },
+      {
+        "id": "Fig 4",
+        "caption": "Catalytic performance evaluation and Ea measurements of 10 molCu%, 40 molCu% and 90 molCu% Cu/ZrO2 catalysts. (A) CO2 conversion and CH3OH",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the"
+      },
+      {
+        "id": "Fig 5",
+        "caption": "The relationship between STYmethanol and the structure of Cu/ZrO2 catalysts. Correlation between STYmethanol and (A) Cu surface area; (B) the Cu particle",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the"
+      },
+      {
+        "id": "Fig 6",
+        "caption": "The H2-D2 exchange experiment of Cu/ZrO2 catalysts. (A) 10 molCu%; (B) 40 molCu%; and (C) 90 molCu% Cu/ZrO2 catalysts.",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the"
+      },
+      {
+        "id": "Fig 7",
+        "caption": "High-pressure in situ DRIFTS study of 90 molCu% and 40 molCu% Cu/ZrO2 catalysts. (A-B) CO2 hydrogenation process and (D-E) the hydrogenation of",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the"
+      }
+    ],
+    "tables": []
+  },
+  "math_index": [
+    {
+      "text": "(CO2 + 3H2 → CH3OH + H2O, ΔH◦= −49.5 kJ/mol) is a mild",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "X’Pert PRO using Cu Kα radiation (λ = 1.5418 Å) at 40 kV and 40 mA.",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "nCO2 =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "DCu = 2Y",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "SCu =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "X • MCu • 1.47 • 1019 = DCu • Nav • ωCu",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "where Nav = the Avogadro constant, MCu = relative atomic mass",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "dCu = 1.07/D(nm)",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "quartz tube (i.d. = 8 mm) and reduced in 10 vol% H2/Ar (flow rate = 30",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "feed was switched to 5 %vol D2/5 %vol H2/Ar (flow rate = 20 mL/min)",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "Analysis System) was used to analyze the signal of m/z = 2 (H2), 3 (HD),",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "respect to m/z = 40 to eliminate the variations of response in mass",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "(CO2: H2: N2 = 24: 72: 4) was introduced into the reactor, and the",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "X(CO2)% =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "S(CH3OH)% =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "∑n(products)",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "S(CO)% =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "∑n(products)",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "=nin(CO2)•X(CO2)•S(CH3OH)•32•60",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "Carbonbalance% =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "∑n(products)",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "H2 = 1:3) was introduced into the reactor, and the pressure was grad­",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "= 1:3 (8 mL⋅min−1), and the spectrum was collected for another 90 min",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 4
+    },
+    {
+      "text": "catalysts was evaluated at 3.0 MPa of H2:CO2:N2 = 72:24:4. Because CO2",
+      "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the",
+      "page_start": 4,
+      "page_end": 9
+    },
+    {
+      "text": "−1•h−1. Reaction condition: 220 ◦C, 3.0 MPa of H2:CO2:N2 = 72:24:4.",
+      "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the",
+      "page_start": 4,
+      "page_end": 9
+    },
+    {
+      "text": "selectivity, and (B) STY of methanol, GHSV = 48000 mL• gcat",
+      "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the",
+      "page_start": 4,
+      "page_end": 9
+    },
+    {
+      "text": "First, 3.0 MPa of CO2:H2 = 1:3 mixture was introduced into the IR",
+      "section_id": "sec:references-the-inset-figure-of-fig-1c-is-the",
+      "page_start": 4,
+      "page_end": 9
+    },
+    {
+      "text": "including (C) methanol vapor, (F) C = O (~1586 cm−1, formate) and (G) methoxy (1154 cm−1) versus reaction time over 90 molCu% Cu/ZrO2 inverse catalyst and 40",
+      "section_id": "sec:acknowledgments",
+      "page_start": 9,
+      "page_end": 10
+    }
+  ],
+  "appendix_index": {
+    "appendix_detected": true,
+    "start_page": 10,
+    "sections": [
+      {
+        "title": "Appendix A. Supplementary data",
+        "page": 10
+      },
+      {
+        "title": "J. Clim. 14 (11) (2001) 2458–2468.",
+        "page": 10
+      },
+      {
+        "title": "L. Yu, Y.W. Li, C. Shi, X.D. Wen, D. Ma, Low-Temperature Hydrogen Production",
+        "page": 10
+      },
+      {
+        "title": "G. Yang, J. Cai, W. Wei, Y.H. Sun, Direct Conversion of CO2 into Liquid Fuels with",
+        "page": 10
+      },
+      {
+        "title": "J. Gascon, F. Kapteijn, Challenges in the Greener Production of Formates/Formic",
+        "page": 10
+      },
+      {
+        "title": "F. Paul, M. Ruggiero-Mikołajczyk, R. Grabowski, J. Słoczy´nski, Influence of ZrO2",
+        "page": 10
+      },
+      {
+        "title": "J. Limtrakul, CO2 Hydrogenation to Methanol over Cu/ZrO2 Catalysts: Effects of",
+        "page": 10
+      },
+      {
+        "title": "J. Am. Chem. Soc. 138 (38) (2016) 12440–12450.",
+        "page": 10
+      },
+      {
+        "title": "J. Energy Chem. 40 (2020) 22–30.",
+        "page": 10
+      },
+      {
+        "title": "W. Xu, J. Luo, Y. Zhao, B. Yan, X.-D. Wen, J.A. Rodriguez, D. Ma, Inverse ZrO2/Cu",
+        "page": 10
+      },
+      {
+        "title": "J. Phys. Chem. C 126 (25) (2022) 10399–10407.",
+        "page": 10
+      },
+      {
+        "title": "C. Yang, C.-M. Yang, M. Choi, S.M. Kozlov, N. Yan, Engineering Nanoscale H",
+        "page": 10
+      },
+      {
+        "title": "J. Am. Chem. Soc. 140 (33) (2018) 10530–10535.",
+        "page": 10
+      },
+      {
+        "title": "M. Versluijshelder, J.W. Geus, Effect of the Reduction Treatment on the Structure",
+        "page": 10
+      },
+      {
+        "title": "J. Lin, S.D. Senanayake, D. Su, D. Ma, J.A. Rodriguez, In Situ Characterization of",
+        "page": 10
+      },
+      {
+        "title": "K. Deng, C.B. Murray, J.A. Rodriguez, S.D. Senanayake, Effect of Ni Particle Size on",
+        "page": 10
+      },
+      {
+        "title": "H. Chien, Z. Zhang, G.E. Wilson, A.V. Berenov, S.J. Skinner, K.L. Sedransk",
+        "page": 10
+      },
+      {
+        "title": "D. Senanayake, J.A. Rodriguez, J.M. Assaf, R. Giudici, E.M. Assaf, Effect of",
+        "page": 10
+      },
+      {
+        "title": "J. Yang, H. Ma, F. Qi, Y. Wang, Y. Zheng, M. Chen, R. Huang, S. Zhang, Z. Zhao,",
+        "page": 10
+      },
+      {
+        "title": "J. Mao, X. Meng, Q. Ji, G. Hou, X. Han, X. Bao, Y. Wang, D. Deng, Sulfur Vacancy-",
+        "page": 10
+      }
+    ],
+    "figure_captions": [],
+    "table_captions": []
+  },
+  "language_hint": "en",
+  "text_hash_sha256": "42c55f922115910aede925f1e71e384e14498d2c49cd39373d9e1b6080bb9e05"
+}

@@ -1,0 +1,846 @@
+﻿SOURCE: [甲烷]Cooperatively enhanced coking resistance via boron nitride coating over.pdf
+TOTAL PAGES: 10
+CHARS: 52556
+============================================================
+
+--- PAGE 1 ---
+AppliedCatalysisB:Environmental302(2022)120859
+Contents lists available at ScienceDirect
+Applied Catalysis B: Environmental
+journal homepage: www.elsevier.com/locate/apcatb
+Cooperatively enhanced coking resistance via boron nitride coating over
+Ni-based catalysts for dry reforming of methane
+Jiang Denga, Kankan Bua, Yongjie Shena, Xiaoyu Zhanga, Jianping Zhanga,
+Kajornsak Faungnawakijb, Dengsong Zhanga,*
+aInternational Joint Laboratory of Catalytic Chemistry, State Key Laboratory of Advanced Special Steel, College of Sciences, Shanghai University, 200444 Shanghai,
+China
+bNational Nanotechnology Center, National Science and Technology Development Agency, 111 Thailand Science Park, Pathum Thani 12120, Thailand
+A R T I C L E I N F O A B S T R A C T
+Keywords: Dry reforming of methane provides a feasible solution to reduce the greenhouse gas via simultaneously con-
+Dry reforming of methane verting CH4 and CO2 into useful syngas. However, conventional Ni-based catalysts suffer from deactivation due
+CO2 conversion to serious carbon coking during dry reforming of methane process. Herein, we propose a concept by reducing
+Ni-based catalysts
+crystallinity of formed carbon and accelerating carbon oxidization to enhance the coking resistance of Ni-based
+Boron nitride
+catalysts. This concept was conducted through a boron nitride coating strategy over reducible oxides supported
+In-situ Raman
+Ni catalysts, in which the increased carbon diffusion barrier, induced by the boron nitride coating, would lead to
+more amorphous carbon. While the amorphous carbon was efficiently gasified by active oxygen species derived
+from reducible oxides. Our findings demonstrate that the coke issues can be solved by building a dynamic carbon
+removal route.
+1. Introduction the dilemma between the activity and stability [20]. Recently, the boron
+nitride was explored as the novel support for Ni-based catalysts to
+Recycling CO2 and CH4 to produce syngas (CO, H2) through dry enhance the coke resistance in DRM reaction and the new strong met-
+reforming of methane (DRM) will reduce greenhouse emissions and al–support interactions induced by the reaction was also presented
+satisfy the demand for various chemical products [1–4]. Ni-based cata- [21–23]. Despite the well coking resistance of BN supported Ni catalysts,
+lysts are widely explored to catalytic DRM reaction considering their the precious mechanism was still controversial. Some researchers pro-
+activity and inexpensiveness. However, the extensive carbon deposition posed the Ni nanoparticle with a small size could effectively inhibit the
+would cause the quick deactivation of the catalysts. Usually, the carbon deposition but also maintain excellent activity, however, the
+methane decomposition and the Boudouard reaction are the two main requirement of the specific Ni precursors or complex processes was
+reason for the carbon formation and the former one dominate the coke frustrated [24–26]. Moreover, researchers also proposed single
+accumulation at elevated temperature (> 700 ◦C) [5,6]. Accordingly, crystal-MgO can serve as the support for Ni-based catalysts which could
+two effective routes for reducing the carbon formation include inhibi- significantly suppress the carbon deposition [22,27]. However, it still
+tion of the Boudouard reaction/CH4 decomposition and acceleration of lacked of in situ techniques to unravel the mechanism of coking
+the gasification of deposited carbon [7–9]. resistance.
+Normally, coke issue was addressed through the optimization of the Carbon dioxide was the main oxidant in the reaction gas, whose
+supports and active species [10–13]. An effective approach to inhibit the activation was critical for carbon removal [28,29]. An alternative option
+carbon deposition was to passivate the highly reactive step sites of Ni was available via increasing the feed ratio of CO2/CH4 or storage CO2
+clusters [14–16]. For example, alkaline metals could occupy the step or with alkaline earth metal oxide (CaO) [29,30]. Furthermore, reducible
+edge sites of Ni cluster thus suppressed the deep decomposition of metal oxides such as CeO2 [31–33], ZrO2 [34], La2O3 [34], or their solid
+methane and alleviated carbon deposition [17–19]. The passivation solution [35,36] with plentiful oxygen vacancy was favorable for CO2
+strategy could achieve the coke resistance at the cost of activity implying activation which was promising as the support for Ni-based catalysts.
+* Corresponding author.
+E-mail address: dszhang@shu.edu.cn (D. Zhang).
+https://doi.org/10.1016/j.apcatb.2021.120859
+Received 22 July 2021; Received in revised form 23 October 2021; Accepted 25 October 2021
+Availableonline29October2021
+0926-3373/©2021ElsevierB.V.Allrightsreserved.
+
+--- PAGE 2 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+However, plentiful active oxygen species could also contribute to the 2.1.4. Ni/γ-Al2O3 synthesis
+C-H activation and lead to uncontrollable CH4 decomposition. For 1.0 g γ-Al2O3 was dispersed into 80 mL DI water and 0.55 g Ni
+example, the surface adsorbed oxygen species could be regulated by (NO3)2.6H2O was added then underwent magnetic stirring for 1 h at
+treating with different gas or doping with rare-earth metal and the ox- room temperature. The suspension liquid was vaporized through rotary
+ygen species could enhance the DRM reaction [37,38]. Although, the evaporation at 45 ◦C and dried in the 60 ◦C overnight. The powder was
+activity of DRM was promoted, the coke issue became severer. Basically, calcined at 550 ◦C for 3 h in air at a ramp rate of 2 ◦C/min and resulted in
+the formed carbon was characterized as amorphous and/or graphitic NiO/γ-Al2O3. The metal loading was determined by ICP-OES.
+structure in which the former one was easier to be gasified [39]. The
+strategy by only optimizing the activation of CO2 cannot inhibit the 2.1.5. Ni/γ-Al2O3@BN synthesis
+carbon deposition effectively because of the sluggish gasification of 1.0 g NiO/γ-Al2O3 was dispersed 100 mL DI water, 3.25 g boracic
+graphitic carbon. acid and 0.07 g urea was added. The suspension liquid was vaporized
+Generally, the carbon precursors would give rise to carbon atoms through rotary evaporation at 45 ◦C and dried in the 60 ◦C overnight
+which will dissolved into Ni nanoparticles [40]. Subsequently, the car- after ultrasonic treatment within 1 h. The powder was calcined at 900 ◦C
+bon would dissolve out and diffuse to the edge or step sites and then give for 5 h in N2 at a ramp rate of 5 ◦C/min and resulted in NiO/
+rise to the graphitic carbon [41]. We wonder whether the structure of γ-Al2O3@BN. The NiO/γ-Al2O3@BN was reduced by 10% H2/N2 at 30
+formed carbon can be controlled via increasing the carbon diffusion mL/min at 750 ◦C for an hour at ramp rate of 10 ◦C/min and give rise to
+barrier rather than the passivation strategy. Hence, we developed a the Ni/γ-Al2O3@BN.
+boron nitride (BN) coating strategy and strive to improve the coke
+resistance of ZrO2 supported Ni-based catalysts by controlling the 2.1.6. LaNiO3 synthesis
+structure of formed carbon and accelerating the gasification of coke. The Ni(NO3)2.6H2O, La(NO3)3 ⋅6H2O and citric acid (the molar ratio is
+BN was particularly chosen as its well thermostability and chemical 1:1:2) were dissolved into solvent (Ethane: H2O =30 mL: 10 mL). After
+inertness. Compared to the oxides with low oxygen storage capacity stirring for 2 h, the suspension liquid was vaporized through rotary
+such as MgO, SiO2, and γ-Al2O3, ZrO2 featured well reducibility could evaporation at 45 ◦C and dried at 60 ◦C overnight. The as-obtained
+enhance the rate of carbon gasification [35]. The higher thermal sta- powder was annealed at 400 ◦C for 2 h, and then program to 800 ◦C
+bility of ZrO2 compared to CeO2 also was favorable for DRM reaction for 4 h with a ramp rate of 2 ◦C/min. The oxides were reduced by 10%
+with high operation temperature [38]. Based on our density functional H2/N2 at 30 mL/min at 750 ◦C for an hour at ramp rate of 10 ◦C/min and
+(DFT) calculation results, the energy barrier for carbon atom diffusion gave rise to the LaNiO3. The BN coating procedure is as the same as Ni/
+over BN coated Ni (111) was enhanced. Thus, it was favorable to form ZrO2@BN.
+amorphous carbon in BN coated catalysts. Moreover, the enhanced CO2
+activation ability also occurred on BN coated catalysts and the derived 2.2. Characterization of the catalysts
+active oxygen species would facilitate the carbon gasification. As a
+result, the BN coated catalyst showed great stability with no activity loss X-ray Diffraction (XRD). X-ray powder diffraction patterns were
+during 200 h DRM reaction. This strategy is also applicable to other collected via a Rigaku D/Max-2200 V diffractometer (3KW, Cu Kα as the
+reducible metal oxides which indicate its potential of wide use. radiation source, Rigaku, Japan) for 2θ =10–90◦ at a scan rate of 7◦/
+min. Transmission Electron Microscopy (TEM). HRTEM and TEM were
+2. Experiments implemented on a JEM-2100F. The samples were dispersed into the
+ethanol and then drop cast to the 200 mesh copper grids with carbon
+2.1. Catalyst preparation film TEM grids for observations.
+2.1.1. ZrO2 colloidal sol synthesis 2.2.1. In situ X-ray diffraction (in situ XRD)
+13.0 g KCl was dissolved into 80 mL DI water. ZrOCl2 ⋅8H2O was In situ XRD experiments were conducted over Bruker D8 advances
+dissolved into 250 mL DI water. The KCl solution was mixed with ZrOCl2 diffractometer (3KW, Cu Kα as the radiation source, LYNXEYE_XE_T).
+solution. The mixture was then put into 500 mL Teflon autoclave and The primary soller slit is 4.1◦, the secondary soller slit is 4.0◦. 20–30 mg
+underwent hydrothermal treatment at 180 ◦C for 72 h. 2.4 L HCl (0.1 M) catalysts were filled into the reactor (Anton Paar, XRK900). Before the
+was added into the autoclave after cooling down to the room tempera- measurement, the catalysts were pretreated at 300 ◦C under N2 (30 mL/
+ture. The suspension was filtered and the residue was washed until pH = min) for 30 min. The reaction temperature was set at 750 ◦C under N2
+3.8. Nano ZrO2 can be obtained after annealing at 400 ◦C for 3 h. (30 mL/min). Then, the gases (CH4/CO2/N2 = 10/10/30 mL⋅min (cid:0) 1)
+were injected and the XRD patterns were collected. The N2 was intro-
+2.1.2. Ni/ZrO2 synthesis duced to dilute the reaction gas and slowed down the rate of carbon
+1.0 g ZrO2 was dispersed into 80 mL DI water and 0.55 g Ni deposition which can ensure the enough time to collect informative
+(NO3)2 ⋅6H2O was added then underwent magnetic stirring for 1 h at data.
+room temperature. The suspension liquid was vaporized through rotary
+evaporation at 45 ◦C and dried in the 60 ◦C overnight. The powder was 2.2.2. Temperature-programmed reduction in hydrogen (H2-TPR)
+calcined at 400 ◦C for 3 h in air at a ramp rate of 2 ◦C/min and resulted in H2-TPR experiments were carried out on a Micromeritics AutoChem
+NiO/ZrO2. The metal loading was determined by ICP-OES. The NiO/ II 2950 instrument. Approximately, the calcined sample before reduc-
+ZrO2 was reduced by 10% H2/N2 at 30 mL/min at 750 ◦C for an hour at tion was pretreated in Ar (30 mL/min) at 300 ◦C for 30 min. The sample
+ramp rate of 10 ◦C/min and give rise to the Ni/ZrO2. was heated up to 750 ◦C at 10 ◦C/min in a 10% H2/Ar mixture gas flow
+(30 mL/min).
+2.1.3. Ni/ZrO2@BN synthesis
+1.0 g NiO/ZrO2 was dispersed 100 mL DI water, 3.25 g boracic acid 2.2.3. Temperature-programmed desorption in CO2 with mass spectra
+and 0.07 g urea was added. The suspension liquid was vaporized (CO2 –TPD-MS)
+through rotary evaporation at 45 ◦C and dried in the 60 ◦C overnight CO2 –TPD-MS were carried out using a Micromeritics AutoChem II
+after ultrasonic treatment within 1 h. The powder was calcined at 900 ◦C 2920 instrument with on-line mass spectrum (MS, Pfeiffer Omnistar).
+for 5 h in N2 at a ramp rate of 5 ◦C/min and resulted in NiO/ZrO2@BN. After reduction, the catalysts were preadsorbed with CO2 of 50 mL/min
+The NiO/ZrO2@BN was reduced by 10% H2/N2 at 30 mL/min at 750 ◦C at 50 ◦C for 1 h followed by Ar purge at the same temperature for
+for an hour at ramp rate of 10 ◦C/min and give rise to the Ni/ZrO2@BN. another 30 min to remove physisorbed CO2. Temperature programming
+2
+
+--- PAGE 3 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+was then initiated with a heating rate of 10 ◦C /min in 50 mL/min of He n
+until 800 ◦C. TOF= m × C W H4 × D
+catal Ni MNi
+2.2.4. Temperature programmed surface reaction (TPSR)
+Where nCH4 is molar conversion rate of CH4, mcatal is the weight of
+CH4-TPSR was carried out using a Micromeritics AutoChem II 2920
+catalyst used, WNi is the mass fraction of Ni in catalysts, D is the metal
+instrument connecting with on-line mass spectrum (MS, Pfeiffer
+Omnistar). The catalysts were reduced in a quartz reactor at 750 ◦C for 1
+dispersion determined by H2-pluse measurement.
+h using 10% H2/Ar with 30 mL/min. The quartz reactor cooled down to
+2.2.10. Density functional theory (DFT) calculations
+the room temperature under the atmosphere of He with 30 mL/min.
+Our spin-polarized DFT calculations have been carried out with the
+Then, the pure CH4 was injected with temperature programming. The
+Vienna Ab initio Simulation Package (VASP) [42] using the
+temperature of the capillary and injection port is 150 and 120 ◦C
+Perdew-Burke-Ernzerhof (PBE) [43] functional and the projector
+respectively for the online-MS.
+augmented wave (PAW) [44] method. For all calculations, a plane wave
+energy cutoff of 400eV was used and the Brillouin zone integration was
+2.2.5. Thermal gravimetric analyses (TGA) performed using Monkhorst-Pack scheme with 3×3×1 k-points [45].
+TG was tested by NETZSCH STA 449 F1. 10 mg of sample were used
+For geometry optimizations, the force and energy convergences were
+in each measurement with heating from room temperature to 900 ◦C 0.02eV/Å and 10 (cid:0) 6 eV, respectively. In this work, the Ni (111) (4×4)
+under air atmosphere.
+slab surface containing 64 Ni atoms was employed. The 0.5 monolayer
+BN overlayer was composed of 8 B atoms and 8N atoms and the
+2.2.6. X-ray photoelectron spectroscopy (XPS)
+monolayer BN overlayer consisted of 16 B atoms and 16N atoms. During
+XPS was performed using a RBD upgraded PHI 5000C ESCA system.
+geometry optimizations, the bottom 2 Ni layers were fixed to their bulk
+positions and all the rest atoms were fully relaxed. A vacuum space of
+2.2.7. In situ diffuse reflectance infrared Fourier transform spectra (in situ
+15Å was added in the direction perpendicular to the surface to prevent
+DRIFTS)
+interactions between periodic images. In addition, in this study, to un-
+In situ DRIFTS experiments were carried out on a Nicolet is50 FT-IR
+derstand the migration phenomena and its associated diffusion barriers,
+spectrometer. For the in situ DRIFTS DRM reaction, the catalyst was
+the climbing image nudged elastic band (CI-NEB) was applied to locate
+w pr a e s t r s e e a t t e a d t 5 w 5 i 0 th ◦ fl C o a w n i d n g t h N e 2 g a a t s 3 e 0 s 0 ( C ◦ H C 4 f / o C r O 3 2 0 / m N2 in = . T 1 h 0 e / n 1 , 0 th /3 e 0 t e m m L p ⋅ e m ra in tu (cid:0) r 1 e ) t s h u e rf d ac if e f u o si r o n in b a B r N ri - e n r i s c . k T e h l e i n a t d e s r o fa rp ce ti o w n a e s n d er e g fi y n ( e E d a d b s) y o E f a C d s o (C n ) th = e E N C i / N (1 i 1 ( 1 or )
+m w th e L e r ⋅ e m ca i i t n n a j (cid:0) l e y 1 c s ) t t e s s d t p . r r F e e a o - m a r d t h s w o e r i i b t n h e d si fl t C u o O w D 2 i R n ( I 1 g F 0 T N m S 2 t L r ⋅ ( a m 3 n 0 i s n ie (cid:0) m n 1 t ) L ⋅ r f m e o a r i c n 1 t (cid:0) i h o 1) n a n o w d f a C t s h H e i 4 n n a t r C n o H d d 4 u C c ( O 1 e 2 d 0 , s E E t C C r / u a B c r N t e - u N t r i h ) e – s e E a e N n n i d e ( o r i g s r o i E e la s B N t o e -N f d i a ) c – d a E s r o C b . r o p H n t e i a o r t n e o , m s E t , C r u r /N e c s i t p u (o e re r c s t E i , v C N e /B l i y N ( . - 1 N T 1 i) h 1 , e ) E a N ( c o i t r ( i o v B r a N t E i - o B N N n i - N e ( i n 1 ) e 1 a r 1 n g ) d y )
+during the whole test. The reaction temperature was set at 550 ◦C and
+(Ea) was calculated to evaluate the diffusion barriers, which was defined
+the spectra were collected. by Ea =ETS –EIS. Here, ETS and EIS are the energies of transient state and
+initiating state structures.
+2.2.8. In situ Raman spectroscopy
+10–20 mg samples were put into the ceramic tube of the Linkam
+3. Results and discussion
+reactor. The Raman experiments were carried out on the LabRAM HR
+Evolution by using 325 nm laser (The ND filter is 10%, hole value is
+100). The spectra were acquired in the range of 1000–2000 cm (cid:0) 1. The 3.1. Characterization of catalyst
+spectral resolution employed was 4 cm (cid:0) 1. The in situ Raman was con-
+The BN coating process was carried out through the impregnation
+ducted in a gas mixture with CH4/CO2/N2 =10/10/10 mL/min.
+and subsequent annealing process. The micro-structure of Ni/ZrO2 and
+Ni/ZrO2@BN were characterized through TEM. The pristine ZrO2
+2.2.9. Catalytic activity test
+nanoparticles show the random shape with size ranging from 50 to
+The catalytic activity and stability of the catalysts (120 mg diluted by
+80nm (Fig. S1). The loaded Ni nanoparticles form the clumps with the
+0.6 g 20–40 mesh quartz) were conducted in a quartz fixed-bed tubular
+ZrO2 nanoparticles. After the BN coating process, a BN coating was
+= rea 2 c 5 to /2 r 5 w i m th L / a m to in ta , l G g H as S V flo = w 2 ra 5 t , e 0 0 k 0 e p m t L co ⋅g n (cid:0) s 1 t ⋅ a h n (cid:0) t 1 a ) t . 5 T 0 h e m s L t / a m bi i l n it y (C w O a 2 s / C ca H r 4 - found over Ni nanoparticles but not the ZrO2 (Fig. S2). The BN coating
+might be ascribed to the higher surface energy of Ni nanoparticles
+ried out at 750 ◦C for 200 h. An online GC was equipped with TCD
+because of its much smaller particles size compared to ZrO2 [46]. The
+analyzed the products. The conversion of CH4 and CO2 (X%) was
+lattice fringe of encapsulated nanoparticle (Fig. 1A) is calculated as
+calculated based on the following equation:
+0.20nm corresponding to the Ni (111) plane. The average lattice dis-
+X (%)=
+[CH
+4
+]
+in
+(cid:0) [CH
+4
+]
+out
+tance of ZrO2 (Fig. 1B Line 2) is 0.158nm corresponding to the ((cid:0) 222)
+CH4 [CH
+4
+]
+in
+plane of ZrO2. The BN layers with interlayer spacing of 0.33nm and
+thickness of 2.1nm were found on Ni nanoparticles (Fig. 1B Line 3).
+X (%)= [CO 2 ] in (cid:0) [CO 2 ] out Additionally, some incomplete coating (Fig. S2B) allowed the exposure
+CO2 [CO 2 ] in of Ni which might serve as the active sites for CH4 activation. Based on
+the element mapping analysis (Fig. S3A–F), the ZrO2 proved the
+Where [CH4]in and [CO2]in are the peak areas of specific species framework for the aggregation of Ni, while the B and N appeared around
+measured by gas chromatography for the blank tube at room tempera- the Ni. The crystal structures of Ni/ZrO2 and Ni/ZrO2@BN were char-
+ture. [CH4]out and [CO2]out is the peak area of specific species during the acterized by the XRD patterns. As shown in Fig. S4, the XRD patterns of
+DRM reaction. Ni/ZrO2 are indexed to ZrO2 (PDF#37-1484) and Ni (PDF#04-0850).
+The H2/CO ratio of product was determined by: However, the content of BN is too low to be detected through XRD.
+There was negligible change in terms of the full width at half maximum
+H H produced
+2 = 2 of Ni (111) peaks which suggested no sintering happened at the high
+CO COproduced
+temperature treatment (800◦C) during BN coating process. Accord-
+The turnover frequencies (s (cid:0) 1) were calculated according following ingly, the diameter of Ni over Ni/ZrO2@BN was as similar as that of
+equation: Ni/ZrO2 (Table 1 and Fig. S5). The variations of interaction between Ni
+3
+
+--- PAGE 4 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+Fig. 1. (A) HRTEM image and (B) the corresponding intensity surface plots of Ni/ZrO2@BN.
+Table 1
+Properties of fresh and spent catalysts.
+Catalysts Ni mass loading (wt%)a Metal disperse (%)b Average Particle Size of Nic IG/ID Grain size of graphitic carbon (nm)d
+Fresh catalysts Spent catalysts
+Ni/ZrO2 9.48 4.8 14.3±3.8 22.6±5.2e 1.69 7.44
+Ni/ZrO2@BN 7.27 6.1 14.5±5.1 15.4±4.9f 0.93 4.09
+a Data derived from ICP-OES.
+b Data derived from the H2 pulse measurements at room temperature.
+c The average particle size of Ni was calculated from TEM photos.
+d Results calculated based on Grain size (nm)=4.4 [IG/ID].
+e The spent Ni/ZrO2 was characterized after 30h DRM reaction.
+f The spent Ni/ZrO2@BN was characterized after 200h DRM reaction.
+nanoparticles with support were studied through H2 temperature pro-
+grammed reduction (H2-TPR). The reduction peak (Fig. 2) of Ni/Z-
+rO2@BN is around 585◦C derived from the transformation from NiO to
+Ni which is much higher than that of Ni/ZrO2 indicating a stronger
+interaction induced by BN coating.
+3.2. Performance of catalysts
+Prior to the DRM test, the catalysts were treated with 10% H2/N2 at
+750◦C for 60min. As shown in Fig. 3A, the initial conversion of CH4 and
+CO2 over Ni/ZrO2 is 78% and 86%, respectively, and a gradual decline of
+CH4 and CO2 conversion was found with prolonged reaction time. While
+for the Ni/ZrO2@BN, the CH4 and CO2 conversion kept highly constant
+during the 50h DRM reaction. The H2/CO ratio is around 0.95 for all the
+catalysts suggesting that reverse water gas reaction gently happened.
+Note the Ni content in Ni/ZrO2@BN (7.27wt%, Table 1) is lower than
+that in Ni/ZrO2 (9.48wt%, Table 1), a higher apparent CH4 and CO2
+Fig. 3. (A) CH4, CO2 conversion and the H2/CO ratio over Ni/ZrO2 and Ni/
+ZrO2@BN. Conditions: T=750◦C, CH4/CO2 =1/1, total flow=50mL/min
+(GHSV of 25,000mL⋅gcat (cid:0)1⋅h (cid:0)1); (B) CH4, CO2 conversion and H2/CO ratio of
+Ni/ZrO2@BN with time on stream of 200h and the thermodynamic equilibrium
+conversion of CO2 and CH4.
+consumption rate was found for Ni/ZrO2@BN (Fig. S6). Notably, there
+was negligible activity loss for Ni/ZrO2@BN after 200h DRM reaction
+Fig. 2. Plots of TPR profiles for Ni/ZrO2@BN and Ni/ZrO2. (Fig. 3B). The robust stability was also better than the BN–nanoceria
+4
+
+--- PAGE 5 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+interface-confined Ni catalysts reported in our previous report [33]. higher intrinsic activity, less sintering issue, robust stability, and much
+Hence, the BN coated strategy enables the higher activity and better better coke resistance than Ni/ZrO2. Moreover, the formed coke in spent
+on-stream stability. The spent catalysts were then characterized by Ni/ZrO2@BN featured less graphitic property.
+thermogravimetric analysis (TGA) (Fig. 4A) in which only 2.8wt% coke
+formed on Ni/ZrO2@BN even after 200h DRM reaction. However, a
+3.3. In situ XRD measurements
+serious carbon deposition occurred to Ni/ZrO2 with 24.6wt% deposited
+carbon after 30h DRM reaction. The coke formation rate of spent
+N th i a / t Z r o O f 2 @ N B i/ N Z r w O a 2 s 1 ( . 8 9 6 m .7 g m c ⋅ g g c N ⋅ i g (cid:0) N 1 i ⋅ (cid:0) h 1 (cid:0) ⋅h 1 (cid:0) w 1 h ) ic ( h F i w g. a s S s 7 ig A n ) i . fi c M a o n r tl e y o v lo e w r, e r N t i h / a Z n - d gr e a r p i B v h a e i s d t i i c c C a * l c l a w y r , i b l t o l h n d e i s v s C i o a H l v s 4 a e t u i u n n r t d a o t e e t r h d ta e p k N e re i c c c i o r p y m i s t t p a a t l l e i o l t a e n t d t [ i 4 c d e 8 e ] a c . o n T m d h w p e o il i s l n i t g i s i o i v t n e u , r X i t s h R e e D t n o w t t h h a e e s
+r th O a 2 n @ t B h N at e o x f h N ib i i / t Z ed rO h 2 i g ( h 4 e .7 r t v u s r n 2 o .1 ve s r (cid:0) f 1 r ) e , q w u h en ic c h y i o s f a C l H so 4 s ( u T p O e F r C io H r 4 ) o a r t c 6 o 5 m 0 p ◦ a C - u rO se 2 d @ B to N m (F e i a g s . u 5 r ) e . W th it e h l t a h t e ti i c n e t r v o a d r u ia c t t i i o o n n o o f f r e N a i c t o io v n er g a N s i e / s Z ( r C O H 2 4, a C nd O 2 N ), i t / h Z e -
+rable to other Ni-based catalysts (Fig. S7A and Table S1). Considering
+Ni (111) peak in both Ni/ZrO2@BN and Ni/ZrO2 moved to lower
+both intrinsic activity and coking resistance, Ni/ZrO2@BN also ranked
+diffraction angle indicating Ni lattice expanding (Fig. 5A) which should
+at the front (Fig. S7A and Table S1) comparing to Ni-based catalysts
+attribute to the insertion of the carbon [49]. With the proceeding of
+reported in other literatures. Some catalysts such as Ni/Mg@Al2O3
+DRM reaction, the Ni (111) peak in both Ni/ZrO2@BN and Ni/ZrO2
+s a h n o d w th e e d T in O i F ti C a H ll 4 y d h ro ig p h p e e r d T fr O o F m CH 5 4 . 3 bu s (cid:0) t 1 s u to ff 2 er .9 ed s (cid:0) fr 1 o w m it h se in ri o ti u m s e c o o n k i s n t g re i a s m su e o s f s c h h i a f n te g d e b o a f c th k e w p h e i a c k h p w o a s s it a io tt n r i o b f u N te i d (1 t 1 h 1 e ) e o x v s e o r lu N ti i o / n Z r o O f 2 c @ ar B b N o n s . u T gg h e e s s t l e i d g h le tl s y s
+20h [24]. The Raman spectra were carried out to explore the properties
+of the deposited carbon and the intensity of D band (~1400cm (cid:0) 1) to G carbon formation compared with Ni/ZrO2. The lattice variation was
+band (1590cm (cid:0) 1) (IG/ID) were used to track the graphitic degree of the c
+d
+a
+e
+l
+c
+c
+l
+u
+in
+la
+e
+t e
+o
+d
+f l
+v
+a
+i
+t
+a
+ti c
+B
+e
+r a
+d
+g
+i
+g
+st a
+e
+n
+q
+c
+u
+e
+a t
+a
+i
+t
+o n
+d ir
+fo
+ec
+r
+ti
+a
+o n
+b e
+o
+t
+f
+t e
+N
+r
+i
+c
+(
+o
+1
+m
+1
+p
+1
+a
+)
+r
+f
+i
+o
+so
+r
+n
+N i
+(
+/
+F
+Z
+ig
+rO
+. 5
+2@
+B)
+B
+.
+N
+T h
+a
+e
+t
+formed carbon (Fig. S7B and Table 1). The IG/ID of spent Ni/ZrO2@BN
+30min was caused by exsolution of carbon. Subsequently, the increase
+0.93 is much lower than that of catalysts in absence of BN (1.69) (Fig. 4B
+of lattice distance suggested the carbon derived from CH4 decomposition
+and Table 1). The crystal size of the deposition carbon calculated based
+further inserted into the lattice of Ni. Because of the efficient carbon
+on Raman [47] (Fig. 4B and Table 1) over Ni/ZrO2@BN is 4.09nm
+removal in Ni/ZrO2@BN, the accumulation of carbon was inhibited. The
+which is smaller than that of spent Ni/ZrO2 (8.2nm). It demonstrated
+decline of lattice distance at direction of Ni (111) for Ni/ZrO2@BN
+that the deposited carbons on catalysts in absence of BN own more stable
+happened again at 60min. The increase and decrease of the lattice
+structure which might be more difficultly undertaken gasification. The
+distance happened periodically demonstrating sequential carbon disso-
+graphitic carbon nanotubes can be also evidenced by scanning electron
+lution and exsolution occurred over Ni/ZrO2@BN. The lattice distance
+microscope (SEM) and transmission electron microscope (TEM) photos
+at direction of Ni (111) decreased slightly at 20min for Ni/ZrO2 sug-
+(Figs. S8 and S9). For the spent Ni/ZrO2@BN, the graphitic carbon is
+gested the exsolution carbon was not distinct. However, the subsequent
+rarely to be observed. On the other side, the large and mass graphitic
+increase of lattice distance indicated the carbon further inserted into the
+carbon nanotubes grow from the spent Ni/ZrO2. Moreover, the diameter
+Ni lattice. The remarkably decrease of lattice distance of Ni in 50min
+of Ni over spent Ni/ZrO2@BN after 200h DRM reaction slightly
+demonstrated large amount of carbon exsoluted. Compared to Ni/Z-
+increased from 14.5±5.1nm to 15.4±4.9nm (Table 1 and Fig. S10).
+However, more serious sintering (14.3±3.8 vs 22.6±5.2) happened to
+rO2@BN, Ni/ZrO2 shows larger lattice expanding suggesting more car-
+bon dissolved into the Ni (Fig. 5B and the inset). Eventually, the XRD
+spent Ni/ZrO2 after 30h DRM reaction (Table 1 and Fig. S10). To
+pattern cannot be observed at the prolonged reaction time due to the
+explore the variation of BN layer, the XPS spectra of N 1s and B 1s for
+serious carbon deposition over Ni/ZrO2. Based on the results of in-situ
+Ni/ZrO2@BN before and after DRM reaction was collected (Fig. S11).
+XRD, the sluggish removal of carbon in Ni/ZrO2 cannot maintain the
+The decrease of B 1s and N 1s should be attributed to the partially
+dynamic balance between carbon formation and removal which would
+coverage of carbon after the DRM reaction. The more distinct decrease
+give rise to the serve carbon disposition.
+of intensity for N 1s suggested the BN might be partially etched during
+the DRM reaction [23]. To explore the properties of deposited carbon,
+3.4. In situ Raman spectroscopic measurement
+the photoelectron spectra of C 1s were collected (Fig. S12). The content
+of sp2-C in spent Ni/ZrO2@BN was 36.3% which was lower than that of
+To further explore the dynamics of the carbon formation and
+spent Ni/ZrO2 (52.5%) which was consistent with the Raman results.
+removal, in situ Raman spectroscopy was used to identify the deposited
+The spent Ni/ZrO2@BN was further characterized by HRTEM (Fig. S13)
+in which the BN layer still existed but with the thinner thickness. The
+carbon during the DRM reaction over Ni/ZrO2@BN and Ni/ZrO2. It
+Based on the experimental results above, the Ni/ZrO2@BN exhibited
+should be note that the D band is negligible over Ni/ZrO2@BN because
+of the quick removal of the amorphous carbon with CO2 (Figs. 6A and
+Fig. 4. (A) TG analysis results of spent catalysts in which the spent Ni/ZrO2 and Ni/ZrO2@BN was collected after 30h and 200h DRM reaction, respectively; (B) IG/
+ID and the crystalline size of deposited carbon over spent catalysts.
+5
+
+--- PAGE 6 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+Fig. 5. In situ XRD patterns of (A) Ni/ZrO2@BN and Ni/ZrO2 collected at 750◦C under the atmosphere of CH4/CO2/N2 =1/1/3 with total flow of 50mL/min for
+70min; and (B) the variation of the lattice distance at direction of Ni (111) and the corresponding schematic diagram during the in situ XRD measurements.
+Fig. 6. In situ Raman spectra of (A) Ni/ZrO2@BN and (B) Ni/ZrO2 with CH4/CO2/N2 =1/1/1 with total flow of 30mL/min for the first 20min, then the CH4 was cut
+off for the rest 20min; and (C) the variation of G band intensity over Ni/ZrO2@BN and Ni/ZrO2 based on in situ Raman spectra results.
+S14). The G band at around 1540cm (cid:0) 1 ascribable to the graphitic car- Ni/ZrO2@BN. Based on the in situ Raman results, the BN layer in Ni/
+bon quickly emerged at the first 8min for both Ni/ZrO2@BN and Ni/ ZrO2@BN would inhibit the formation of graphitic carbon. Also, the
+ZrO2 (Fig. 6A and B). Different from Ni/ZrO2@BN whose G band re- deposited carbon can be thoroughly removed with abundant CO2, and
+mains stable along the DRM reaction, the G band of Ni/ZrO2 increased obviously, the carbon deposition rate is beyond the gasification rate for
+continually indicating the more serious carbon deposition (Fig. 6C). The Ni/ZrO2.
+more stable coke in the spent Ni/ZrO2 was also confirmed by the results
+of O2-TPO for the spent catalysts (Fig. S15). The constant intensity of the 3.5. DFT calculations
+G band of Ni/ZrO2@BN suggested the dynamic balance between carbon
+formation and removal which was consistence with the results of in situ The plane surfaces of bare Ni nanoparticle are modeled by the close-
+XRD. Theoretically, the graphitic carbon can be oxidized by CO2 ther- packed Ni (111) surface of four-layer slabs with p (4×4) unit cells. The
+modynamically when the temperature was higher than 708◦C as carbon atom located at hollow site with adsorption energy of (cid:0) 7.0eV.
+calculated. The CH4 was then turn off and the G band intensity of Ni/ The carbon diffusion barrier was calculated as 0.21eV from one hollow
+ZrO2@BN decreased instantly while it took 12min to remove the carbon site to another one (Fig. 7A). The BN-nickel interface is modeled by a Ni
+over Ni/ZrO2 (Fig. 6C) which suggested more quick carbon removal over (111) surface with 0.5 monolayer BN overlayer. The BN overlayer is
+6
+
+--- PAGE 7 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+Fig. 7. DFT calculation results of carbon diffusion over different models. (A) carbon diffusion on Ni (111); and (B) carbon diffusion on Ni (111) covered by 0.5
+monolayer BN.
+bound to the nickel surface through the strong chemical adsorption as active adsorbed O and the Oβ at the lower BE is the lattice O (Fig. 8). The
+the adsorption energy of BN over Ni (111) was calculated as 0.053eV Oα percentage in Ni/ZrO2@BN is 35.4% which is higher than Ni/ZrO2
+(Fig. S16). The adsorption energy of carbon over hollow site in the (14.9%). Moreover, the Oα can serve as the oxidant that can remove
+interface is (cid:0) 5.84eV which is weaker than the counterparts in bare Ni deposition carbon and empower Ni/ZrO2@BN the faster gasification
+(111). The diffusion energy barrier is 0.77eV (Fig. 7B) when the carbon capability than Ni/ZrO2. The active adsorbed O derived from the redox
+diffused from hollow sites of Ni to BN overlayered sites which suggested metal oxides is important for the coke removal. When the ZrO2 was
+the carbon diffusion would be difficult on the BN covered Ni. Because of replaced by the LaNiO3, the BN coated catalysts show the similar posi-
+the BN layer, the carbon diffusion needed overcome the extra barrier tive effect (Figs. S18 and S19). However, when replacing ZrO2 with
+caused by the BN. The high energy diffusion barrier would lead to less Al2O3, the coke issue is still not alleviated (Figs. S20 and S21) even with
+graphitic structure [50]. Also, the BN layer can stabilize the sublayered higher IG/ID. Moreover, the results from the temperature programmed
+carbon making it difficult to exsolution (Fig. S17). The DFT calculation desorption of CO2 combined with mass spectra (CO2-TPD-MS) show the
+results indicated the BN coated Ni (111) was not favorable for carbon main CO2 desorption peak position at 499◦C over Ni/ZrO2@BN which is
+accumulation and formed the graphitic carbon on the surface. higher than that of Ni/ZrO2 (387◦C) signifying a stronger adsorption
+towards CO2 (Fig. 8B and C). Additionally, the CO2 MS signal of Ni/
+ZrO2@BN was higher than that of Ni/ZrO2 which suggested the higher
+3.6. Surface properties and TPSR desorption amount of CO2. According to the results of CO2-TPD-MS, CO
+emerged at 480◦C for Ni/ZrO2@BN. While the CO MS signal output at
+The O 1s spectrum of Ni/ZrO2@BN clearly evidenced the presence of 422◦C for Ni/ZrO2. Because of the continuous release of CO above
+two types of O where the Oα located at higher BE corresponds to the
+Fig. 8. (A) XPS spectra of O 1s over the Ni/ZrO2@BN and Ni/ZrO2; CO2-TPD-MS of (B) Ni/ZrO2@BN and (C) Ni/ZrO2.
+7
+
+--- PAGE 8 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+563◦C (Fig. 8B) for Ni/ZrO2@BN, Ni/ZrO2@BN showed a stronger CO2
+adsorption which would facilitate the DRM reaction at high tempera-
+ture. The CH4-TPSR was further conducted as shown in Fig. S22. The
+lower initial CH4 decomposition temperature (390◦C) over Ni/ZrO2
+compared to Ni/ZrO2@BN (495◦C) suggested the activation of CH4 in
+Ni/ZrO2@BN was inhibited compared to Ni/ZrO2. Because of the better
+activation of both CH4 and CO2, Ni/ZrO2 showed a better initial DRM
+performance than that of Ni/ZrO2@BN. However, the continuous
+decline of activity for Ni/ZrO2 caused by the serve carbon decomposi-
+tion leaded a poor stability. According to CO2-TPD-MS results, Ni/
+ZrO2@BN showed stronger adsorption of CO2 and was able to active CO2
+at lower temperature which was favorable for carbon removal. Addi-
+Fig. 10. schematic illustration of the possible reaction mechanism over Ni/
+tionally, active adsorbed O derived from the redox metal oxides is vital
+ZrO2@BN based on in situ DRIFTS results and in situ Raman results.
+to maintain the dynamic balance between carbon deposition and
+removal.
+The formate was regarded as the important intermediates for DRM re-
+action, as it will decompose into H2 and CO [21,22]. The C* derived
+3.7. Reaction mechanism from the fully decomposition of CH4 would accumulate on the surface of
+the catalysts. More amorphous structure would be formed with BN
+In order to understand the DRM reaction mechanism, in situ diffuse coating. Furthermore, the O* derived from the reducible oxides would
+reflectance infrared Fourier transform spectroscopy (DRIFTS) experi- contribute to the gasification of formed carbon and give rise to CO or
+ment was carried over Ni/ZrO2@BN by flowing both CH4 and CO2. CO2, which maintained the dynamic balance between carbon deposition
+According to Figs. 9A and S23, the monodentate formate located at and carbon removal.
+1602cm (cid:0) 1 [51] emerged at 20s and the peak intensity increased with
+reaction time. Subsequently, the CO peak appeared at 30s and the in- 4. Conclusion
+tensity of CO peak increased with the proceeding of reaction. The bi-
+carbonate came out at 40s and quickly disappeared with the reaction In summary, the coke issue in DRM has been addressed through the
+time suggesting the efficient conversion from bicarbonate to bidentate BN coating and cooperation with reducible oxide support. The BN layer
+formate. Meanwhile, the decrease of monodenate carbonate was slug- can improve the energy barrier for C* migration which resulted in more
+gish compared to bicarbonate and the peak of monodenate carbonate amorphous carbon. The enhanced CO2 adsorption and activation after
+was still observed at 60s. Furthermore, the transient state experiment BN coating will accelerate the gasification of carbon. Hence, the dy-
+with pre-adsorption of CO2 and followed by CH4 flowing was carried namic balance of carbon formation and removal will efficiently suppress
+out. The background was collected after pre-adsorption of CO2 in which the carbon accumulation over Ni/ZrO2@BN. As a result, the Ni/
+the negative peaks derived from the consumption species and the posi- ZrO2@BN shows robust stability with no activity loss after 200h DRM
+tive peaks came from the as-formed new species. As exhibited in Figs. 9B reaction. Moreover, the BN coating strategy was applied to other
+and S24, the cumulative of both bicarbonate formate and monodenate reducible metal oxides proving its universality. Our research results
+suggested the strong adsorption of CO2 corresponding to the provide the novel strategy to solve the coke issue which can be appli-
+CO2-TPD-MS results. With flowing of CH4, the bicarbonate carbonate cable widely to other methane conversion reactions.
+was consumed and the bidentate formate emerged accordingly. In
+contrast, the monodentate carbonate could be still observed at 60s CRediT authorship contribution statement
+which also suggested the inefficient conversion of monodentate.
+Based on the in-situ DRIFTS results, the possible reaction mechanism Jiang Deng: Investigation, Writing – original draft. Kankan Bu:
+over Ni/ZrO2@BN was clarified as shown in Fig. 10. Firstly, CO2 will be Investigation. Yongjie Shen: Investigation. Xiaoyu Zhang: Investiga-
+activated by the catalysts and give rise to the O* and CO*. Subsequently, tion. Jianping Zhang: Writing – review & editing. Kajornsak Faung-
+CH4 undergo the decomposition over Ni and the resulted CH2* will react nawakij: Writing – review & editing. Dengsong Zhang:
+with O* and produce the formate. Additionally, the O* will also react Conceptualization, Supervision, Writing – review & editing, Funding
+with CO2* and give rise to the bidentate carbonate or monodentate acquisition.
+carbonate. The carbonate will react with H* and form formate after
+dehydration where the conversion of bicarbonate is more efficiently.
+Fig. 9. (A) in situ DRIFT spectra of DRM reaction and (B) in situ DRIFT spectra of transient state reaction with pre-adsorption of CO2 for 1h and subsequent CH4
+flowing and over Ni/ZrO2@BN; the background was collected after pre-adsorption of CO2.
+8
+
+--- PAGE 9 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+Declaration of Competing Interest [19] A.E.C. Luna, M.E. Iriarte, Carbon dioxide reforming of methane over a metal
+modified Ni-Al2O3 catalyst, Appl. Catal. A-Gen. 343 (2008) 10–15.
+[20] X. He, Y. Deng, Y. Zhang, Q. He, D. Xiao, M. Peng, Y. Zhao, H. Zhang, R. Luo,
+The authors declare that they have no known competing financial T. Gan, H. Ji, D. Ma, Mechanochemical kilogram-scale synthesis of noble metal
+interests or personal relationships that could have appeared to influence single-atom catalysts, Cell Rep. Phys. Sci. 1 (2020), 100004.
+the work reported in this paper. [21] Y. Cao, P. Maitarad, M. Gao, T. Taketsugu, H. Li, T. Yan, L. Shi, D. Zhang, Defect-
+induced efficient dry reforming of methane over two-dimensional Ni/h-boron
+nitride nanosheet catalysts, Appl. Catal. B: Environ. 238 (2018) 51–60.
+Acknowledgments [22] K. Bu, J. Deng, X. Zhang, S. Kuboon, T. Yan, H. Li, L. Shi, D. Zhang, Promotional
+effects of B-terminated defective edges of Ni/boron nitride catalysts for coking- and
+This work was financially supported by the National Key R&D Pro- sintering-resistant dry reforming of methane, Appl. Catal. B: Environ. 267 (2020),
+118692.
+gram of China (2017YFE0132400). We also thank for the computing [23] J. Dong, Q. Fu, H. Li, J. Xiao, B. Yang, B. Zhang, Y. Bai, T. Song, R. Zhang, L. Gao,
+time in Shanghai Supercomputer Center. J. Cai, H. Zhang, Z. Liu, X. Bao, Reaction-induced strong metal-support interactions
+between metals and inert boron nitride nanosheets, J. Am. Chem. Soc. 142 (2020)
+17167–17174.
+Appendix A. Supporting information [24] T. Margossian, K. Larmier, S.M. Kim, F. Krumeich, A. Fedorov, P. Chen, C.
+R. Müller, C. Cop´eret, Molecularly tailored nickel precursor and support yield a
+stable methane dry reforming catalyst with superior metal utilization, J. Am.
+Supplementary data associated with this article can be found in the
+Chem. Soc. 139 (2017) 6919–6927.
+online version at doi:10.1016/j.apcatb.2021.120859. [25] D. Baudouin, K.C. Szeto, P. Laurent, A. De Mallmann, B. Fenet, L. Veyre,
+U. Rodemerck, C. Cop´eret, C. Thieuleux, Nickel-silicide colloid prepared under
+References mild conditions as a versatile Ni precursor for more efficient CO2 reforming of CH4
+catalysts, J. Am. Chem. Soc. 134 (2012) 20624–20627.
+[26] C.M. Damaskinos, J. Zavaˇsnik, P. Djinovi´c, A.M. Efstathiou, Dry reforming of
+[1] C. Palmer, D.C. Upham, S. Smart, M.J. Gordon, H. Metiu, E.W. McFarland, Dry methane over Ni/Ce0.8Ti0.2O2-δ: The effect of Ni particle size on the carbon
+reforming of methane catalysed by molten metal alloys, Nat. Catal. 3 (2020) pathways studied by transient and isotopic techniques, Appl. Catal. B: Environ. 296
+83–89.
+(2021), 120321.
+[2] L re .C fo . r B m u i e n l g e n o s f , m V. e V th . a G n a e l v i i n t t a e , n H si . fi P e o s e C lm O a 2 n u , t C ili . z D at e i t o a n v e v r i n a i e L r e , C G h .B a . t e M li a e r r i ’ n s , p S r u in p c e i r p - l d e r , y [27] F p . o r C o h u e s n s g i , n X g . l e D -c u r a y n st , a K ll . i n X e ie M , D g r O y m re o fo n r o m lit in h g s a o t f r C e H d 4 u / c C e O d 2 t e b m y p s e ta ra b t l u e r N e, i A na n n g o ew cr . y C st h a e ls m o . n
+Science 354 (2016) 449–452. Int. Ed. 60 (2021) 18792–18799.
+[3] S.D. Angeli, S. Gossler, S. Lichtenberg, G. Kass, A.K. Agrawal, M. Valerius, K. [28] K. Yuan, J.-Q. Zhong, X. Zhou, L. Xu, S.L. Bergman, K. Wu, G.Q. Xu, S.L. Bernasek,
+P. Kinzel, O. Deutschmann, Reduction of CO2 emission from off-gases of steel H.X. Li, W. Chen, Dynamic oxygen on surface: catalytic intermediate and coking
+i
+1
+n
+1
+d
+8
+u
+5
+s
+2
+tr
+–
+y
+1 1
+b
+8
+y
+5
+d
+7
+r
+.
+y reforming of methane, Angew. Chem. Int. Ed. 60 (2021) b
+4
+a
+3
+r
+3
+r
+0
+ie
+–
+r
+4 3
+in
+3 9
+th
+.
+e modeled CO2 reforming of CH4 on Ni (111), ACS Catal. 6 (2016)
+[4] I.V. Yentekakis, P. Panagiotopoulou, G. Artemakis, A review of recent efforts to [29] P. Wu, Y. Tao, H. Ling, Z. Chen, J. Ding, X. Zeng, X. Liao, C. Stampfl, J. Huang,
+promote dry reforming of methane (DRM) to syngas production via bimetallic Cooperation of Ni and CaO at interface for CO2 reforming of CH4: a combined
+catalyst formulations, Appl. Catal. B: Environ. 296 (2021), 120210. theoretical and experimental study, ACS Catal. 9 (2019) 10060–10069.
+[5] M. Akri, S. Zhao, X. Li, K. Zang, A.F. Lee, M.A. Isaacs, W. Xi, Y. Gangarajula, J. Luo, [30] S. Tian, F. Yan, Z. Zhang, J. Jiang, Calcium-looping reforming of methane realizes
+Y. Ren, Y.-T. Cui, L. Li, Y. Su, X. Pan, W. Wen, Y. Pan, K. Wilson, L. Li, B. Qiao, in situ CO2 utilization with improved energy efficiency, Sci. Adv. 5 (2019)
+H. Ishii, Y.-F. Liao, A. Wang, X. Wang, T. Zhang, Atomically dispersed nickel as eaav5077.
+coke-resistant active sites for methane dry reforming, Nat. Commun. 10 (2019) [31] Z. Liu, D.C. Grinter, P.G. Lustemberg, T.-D. Nguyen-Phan, Y. Zhou, S. Luo,
+5181. I. Waluyo, E.J. Crumlin, D.J. Stacchiola, J. Zhou, J. Carrasco, H.F. Busnengo, M.
+[6] N.D. Charisiou, S.L. Douvartzides, G.I. Siakavelas, L. Tzounis, V. Sebastian, V. Ganduglia-Pirovano, S.D. Senanayake, J.A. Rodriguez, Dry reforming of
+V. Stolojan, S.J. Hinder, M.A. Baker, K. Polychronopoulou, M.A. Goula, The methane on a highly-active Ni-CeO2 catalyst: effects of metal-support interactions
+relationship between reaction temperature and carbon deposition on nickel on C-H bond breaking, Angew. Chem. Int. Ed. 55 (2016) 7455–7459.
+catalysts based on Al2O3, ZrO2 or SiO2 supports during the biogas dry reforming [32] M. Li, A.C. van Veen, Tuning the catalytic performance of Ni-catalysed dry
+reaction, Catalysts 9 (2019) 676. reforming of methane and carbon deposition via Ni-CeO2-x interaction, Appl. Catal.
+[7] S.A. Theofanidis, V.V. Galvita, H. Poelman, G.B. Marin, Enhanced carbon-resistant B: Environ. 237 (2018) 641–648.
+dry reforming Fe-Ni catalyst: role of Fe, ACS Catal. 5 (2015) 3028–3039. [33] M. Lu, X. Zhang, J. Deng, S. Kuboon, K. Faungnawakij, S. Xiao, D. Zhang, Coking-
+[8] S.M. Kim, P.M. Abdala, T. Margossian, D. Hosseini, L. Foppa, A. Armutlulu, W. van resistant dry reforming of methane over BN–nanoceria interface-confined Ni
+Beek, A. Comas-Vives, C. Coperet, C. Mueller, Cooperativity and dynamics increase catalysts, Catal. Sci. Tech. 10 (2020) 4237–4244.
+the performance of NiFe dry reforming catalysts, J. Am. Chem. Soc. 139 (2017) [34] A. Lo¨fberg, J. Guerrero-Caballero, T. Kane, A. Rubbens, L. Jalowiecki-Duhamel,
+1937–1949.
+Ni/CeO2 based catalysts as oxygen vectors for the chemical looping dry reforming
+[9] S. Zhang, M. Ying, J. Yu, W. Zhan, L. Wang, Y. Guo, Y. Guo, NixAl1O2-δ mesoporous of methane for syngas production, Appl. Catal. B: Environ. 212 (2017) 159–174.
+catalysts for dry reforming of methane: the special role of NiAl2O4 spinel phase and [35] A.L.A. Marinho, R.C. Rabelo-Neto, F. Epron, N. Bion, F.S. Toniolo, F.B. Noronha,
+its reaction mechanism, Appl. Catal. B: Environ. 291 (2021), 120074. Embedded Ni nanoparticles in CeZrO2 as stable catalyst for dry reforming of
+[10] Y. Tang, Y. Wei, Z. Wang, S. Zhang, Y. Li, L. Nguyen, Y. Li, Y. Zhou, W. Shen, F. methane, Appl. Catal. B: Environ. 268 (2020), 118387.
+F. Tao, P. Hu, Synergy of single-atom Ni1 and Ru1 sites on CeO2 for dry reforming [36] B. Safavinia, Y. Wang, C. Jiang, C. Roman, P. Darapaneni, J. Larriviere, D.
+of CH4, J. Am. Chem. Soc. 141 (2019) 7283–7293. A. Cullen, K.M. Dooley, J.A. Dorman, Enhancing CexZr1–xO2 activity for methane
+[11] S.A. Theofanidis, R. Batchu, V.V. Galvita, H. Poelman, G.B. Marin, Carbon dry reforming using subsurface Ni dopants, ACS Catal. 10 (2020) 4070–4079.
+gasification from Fe–Ni catalysts after methane dry reforming, Appl. Catal. B: [37] M. Zhang, J. Zhang, Z. Zhou, S. Chen, T. Zhang, F. Song, Q. Zhang, N. Tsubaki,
+Environ. 185 (2016) 42–55. Y. Tan, Y. Han, Effects of the surface adsorbed oxygen species tuned by rare-earth
+[12] B
+of
+. Y
+m
+a
+e
+n
+t
+g
+h
+,
+a
+J
+n
+.
+e
+D
+o
+e
+v
+n
+e
+g
+r
+,
+N
+H
+i
+.
+/
+L
+γ-
+i
+A
+, T
+l2
+.
+O
+Y
+3
+a n
+ca
+,
+t
+J
+a
+.
+l y
+Z
+s
+h
+t
+a
+s
+n
+b
+g
+y
+, D
+ra
+.
+t
+Z
+io
+h
+n
+a
+a
+n
+l
+g
+ly
+, C
+st
+o
+e
+k
+e
+i
+r
+n
+in
+g
+g
+-r e
+m
+si
+e
+s
+t
+t
+a
+a
+l
+n
+-s
+t
+u
+d
+p
+r
+p
+y
+o
+r
+r
+e
+t
+f orming
+E
+m
+n
+e
+v
+t
+i
+a
+r
+l
+o
+d
+n
+o
+.
+p
+2
+i
+6
+n
+4
+g
+(
+o
+2
+n
+0 2
+d
+0
+ry
+),
+r
+1
+e
+1
+fo
+8
+r
+5
+m
+2
+i
+2
+n
+.
+g of methane over Ni/ZrO2 catalyst, Appl. Catal. B:
+interaction, iScience 24 (2021), 102747. [38] M. Zhang, J. Zhang, Y. Wu, J. Pan, Q. Zhang, Y. Tan, Y. Han, Insight into the effects
+[13] Y. Lu, D. Guo, Y. Zhao, Y. Zhao, S. Wang, X. Ma, Enhanced performance of xNi@ of the oxygen species over Ni/ZrO2 catalyst surface on methane reforming with
+yMo-HSS catalysts for DRM reaction via the formation of a novel SiMoOx species, carbon dioxide, Appl. Catal. B: Environ. 244 (2019) 427–437.
+Appl. Catal. B: Environ. 291 (2021), 120075. [39] I.V. Yentekakis, P. Panagiotopoulou, G. Artemakis, A review of recent efforts to
+[14] A. Fouskas, M. Kollia, A. Kambolis, C. Papadopoulou, H. Matralis, Boron-modified promote dry reforming of methane (DRM) to syngas production via bimetallic
+Ni/Al2O3 catalysts for reduced carbon deposition during dry reforming of methane, catalyst formulations, Appl. Catal. B: Environ. 296 (2021), 120210.
+Appl. Catal. A-Gen. 474 (2014) 125–134. [40] Y. Bai, H. Yue, J. Wang, B. Shen, S. Sun, S. Wang, H. Wang, X. Li, Z. Xu, R. Zhang,
+[15] R. Franz, T. Kühlewind, G. Shterk, E. Abou-Hamad, A. Parastaev, E. Uslamin, E.J. F. Wei, Super-durable ultralong carbon nanotubes, Science 369 (2020) 1104–1106.
+M. Hensen, F. Kapteijn, J. Gascon, E.A. Pidko, Impact of small promoter amounts [41] R. Zhang, Y. Zhang, F. Wei, Horizontally aligned carbon nanotube arrays: growth
+on coke structure in dry reforming of methane over Ni/ZrO2, Catal. Sci. Tech. 10 mechanism, controlled synthesis, characterization, properties and applications,
+(2020) 3965–3974. Chem. Soc. Rev. 46 (2017) 3661–3715.
+[16] S. Chen, J. Zaffran, B. Yang, Descriptor design in the computational screening of [42] G. Kresse, J. Furthmüller, Efficient iterative schemes for ab initio total-energy
+Ni-based catalysts with balanced activity and stability for dry reforming of calculations using a plane-wave basis set, Phys. Rev. B 54 (1996) 11169–11186.
+methane reaction, ACS Catal. 10 (2020) 3074–3083. [43] J.P. Perdew, K. Burke, M. Ernzerhof, Generalized gradient approximation made
+[17] S. Dama, S.R. Ghodke, R. Bobade, H.R. Gurav, S. Chilukuri, Active and durable simple, Phy. Rev. Lett. 77 (1996) 3865–3868.
+alkaline earth metal substituted perovskite catalysts for dry reforming of methane, [44] G. Kresse, D. Joubert, From ultrasoft pseudopotentials to the projector augmented-
+Appl. Catal. B: Environ. 224 (2018) 146–158. wave method, Phys. Rev. B 59 (1999) 1758–1775.
+[18] J. Juan-Juan, M.C. Roman-Martinez, M.J. Illan-Gomez, Effect of potassium content [45] H.J. Monkhorst, J.D. Pack, Special points for Brillouin-zone integrations, Phys.
+in the activity of K-promoted Ni/Al2O3 catalysts for the dry reforming of methane, Rev. B 13 (1976) 5188–5192.
+Appl. Catal. A-Gen. 301 (2006) 9–15.
+9
+
+--- PAGE 10 ---
+J. Deng et al. A p p l i e d C a t a l y s i s B : E n v i r o n m e n t a l302(2022)120859
+[46] L. Gao, Q. Fu, M. Wei, Y. Zhu, Q. Liu, E. Crumlin, Z. Liu, X. Bao, Enhanced nickel- mechanism of multiwalled carbon nanotube growth on supported nickel
+catalyzed methanation confined under hexagonal boron nitride shells, ACS Catal. 6 nanoparticles by in situ synchrotron X-ray diffraction, density functional theory,
+(2016) 6814–6822. and molecular dynamics simulations, ACS Catal. 9 (2019) 6999–7011.
+[47] P. Mallet-Ladeira, P. Puech, C. Toulouse, M. Cazayous, N. Ratel-Ramond, [50] J.-X. Kang, D.-F. Zhang, G.-C. Guo, H.-J. Yu, L.-H. Wang, W.-F. Huang, R.-Z. Wang,
+P. Weisbecker, G.L. Vignoles, M. Monthioux, A Raman study to obtain crystallite L. Guo, X.-D. Han, Au catalyzed carbon diffusion in Ni: a case of lattice
+size of carbon materials: a better alternative to the Tuinstra–Koenig law, Carbon 80 compatibility stabilized metastable intermediates, Adv. Funct. Mater. 28 (2018)
+(2014) 629–639. 1706434.
+[48] S. Helveg, C. Lo´pez-Cartes, J. Sehested, P.L. Hansen, B.S. Clausen, J.R. Rostrup- [51] P. Hongmanorom, J. Ashok, G. Zhang, Z. Bian, M.H. Wai, Y. Zeng, S. Xi, A. Borgna,
+Nielsen, F. Abild-Pedersen, J.K. Nørskov, Atomic-scale imaging of carbon nanofibre S. Kawi, Enhanced performance and selectivity of CO2 methanation over
+growth, Nature 427 (2004) 426–429. phyllosilicate structure derived Ni-Mg/SBA-15 catalysts, Appl. Catal. B: Environ.
+[49] A. Gili, L. Schlicker, M.F. Bekheet, O. Go¨rke, D. Kober, U. Simon, P. Littlewood, 282 (2021), 119564.
+R. Schoma¨cker, A. Doran, D. Gaissmaier, T. Jacob, S. Selve, A. Gurlo, Revealing the
+10

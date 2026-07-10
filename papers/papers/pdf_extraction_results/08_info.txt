@@ -1,0 +1,36 @@
+﻿SOURCE: Atomic-scale CuOx–Fe3O4₋x--TiO2 heterostructures with defect synergy for highly selective and efficient reverse water–gas shift reaction.pdf
+TOTAL PAGES: 16
+CHARS: 87894
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+Chemical Engineering Journal 530 (2026) 173387
+Contents lists available at ScienceDirect
+Chemical Engineering Journal
+journal homepage: www.elsevier.com/locate/cej
+Atomic-scale CuO –Fe O ₋ /TiO heterostructures with defect synergy for
+x 3 4 x 2
+highly selective and efficient reverse water–gas shift reaction
+Po-Wen Chenga, Fa-Chih Paia, Chien-Yi Liua, Chih-Wei Hub,1,*, Ching-Yi Chouc,
+Guo-Wei Leed, Chia-Shing Wud, Chun-Hong Kuoc, Kuang-Kuo Wange, Po-Chun Chenf,
+Tsan-Yao Chena,g,h,i,1,**
+aDepartment of Engineering and System Science, National Tsing Hua University, Hsinchu, 30013, Taiwan
+bNational Synchrotron Radiation Research Center, 101, Hsin-An Rd., Hsinchu, 300044, Taiwan
+cDepartment of Applied Chemistry, National Yang Ming Chiao Tung University, Hsinchu, 30013, Taiwan
+dTaiwan Space Agency, 8F, 9 Prosperity 1st Road, Hsinchu Science Park, HsinChu City, 300, Taiwan
+eDepartment of Materials and Optoelectronic, National Sun Yat-sen University, Taiwan
+fDepartment of Materials Science and Engineering, National Taiwan University of Science and Technology, Taipei, 106335, Taiwan
+gInstitute of Analytical and Environmental Science, National Tsing Hua University, Hsinchu, 30013, Taiwan
+hInstitute of Nuclear Engineering and Science, National Tsing Hua University, Hsinchu, 30013, Taiwan
+iDepartment of Chemical Engineering, Chung-Yuan Christian University, Taoyuan City, 32314, Taiwan
+A B S T R A C T
+The reverse water–gas shift (RWGS) reaction, which converts CO2 and H2 into CO, is a pivotal step in carbon-neutral energy cycles and chemical feedstock pro-
+duction. While Cu-based catalysts exhibit near-ideal CO selectivity, their activity is limited; conversely, non–Cu-based catalysts, particularly Ni and Co, often suffer
+from excessive hydrogenation to CH4, leading to a fundamental activity–selectivity trade-off. Here, we report a TiO2-supported Fe3O4 ₋ x catalyst uniformly decorated
+with atomic-scale CuOx clusters via a combined chemical adsorption–reduction and spontaneous oxidation strategy. Notably, introducing only 0.75 wt% Cu increases
+the CO and CH₄ production yield of Fe/TiO2 by 653% and 57-fold, respectively—demonstrating exceptional promotional efficiency with minimal Cu loading. The
+design integrates (i) interfacial electronic modulation through multiple Ti–O–Fe–Cu heterointerfaces to precisely tune lattice oxygen bond energies and stabilize
+*COOH intermediates; (ii) defect synergy among TiO2 oxygen vacancies, CuOx defect sites, and Fe oxide defect sites to cooperatively promote CO2 activation, Oads
+removal, and H2 dissociation; and (iii) reaction-pathway optimization to enhance CO yield, suppress CH4 formation, and lower the apparent activation energy,
+enabling high CO selectivity and productivity below 300 ◦C. Comprehensive HAADF-STEM, XRD, XAS, and XPS analyses reveal dynamic interfacial electron
+redistribution and vacancy regeneration under reaction conditions, establishing a direct structure–function relationship. This work pro

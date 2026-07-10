@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "script": "collect_metadata.py",
+  "title": "Insights into the interfacial structure of Cu/ZrO2 catalysts for methanol synthesis from CO2 hydrogenation: Effects of Cu-supported nano-ZrO2 inverse interface",
+  "authors": [
+    "Yangzhi Xu"
+  ],
+  "year": "2023",
+  "venue": "Chemical Engineering Journal",
+  "doi": "10.1016/j.cej.2023.144006",
+  "local_pdf_path": "D:/.cloude code/文献阅读/Insights into the interfacial structure of Cu-ZrO2 catalysts for methanol synthesis from CO2 hydrogenation-Effects of Cu-supported nano-ZrO2 inverse interface.pdf",
+  "source_type": "seed_record",
+  "metadata_sources": [
+    "seed_record",
+    "crossref",
+    "openalex"
+  ],
+  "paper_id": "doi:10.1016/j.cej.2023.144006",
+  "source": "crossref",
+  "source_url": "https://doi.org/10.1016/j.cej.2023.144006",
+  "published": "2023",
+  "affiliations": [
+    "Zhejiang University of Technology",
+    "Peking University",
+    "Beijing National Laboratory for Molecular Sciences",
+    "Kunming University of Science and Technology",
+    "Zhejiang University"
+  ],
+  "identity_confidence": "high",
+  "identity_confidence_reasons": [
+    "doi_present"
+  ]
+}

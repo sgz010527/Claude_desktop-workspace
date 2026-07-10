@@ -1,0 +1,61 @@
+============================================================
+Origin 2021 图表导出说明
+============================================================
+
+图表已在Origin 2021中成功绘制！
+
+请按照以下步骤导出图表为PNG文件：
+
+方法一：使用Origin内置Python脚本
+------------------------------------------------------------
+1. 在Origin中点击菜单: Tools -> Python -> Run Script
+2. 选择文件: D:\.cloude code\export_origin_graphs.py
+3. 点击 Run 执行
+4. 图表将自动导出到: D:\.cloude code\origin_figures\
+
+方法二：手动导出每个图表
+------------------------------------------------------------
+1. 在Origin中激活要导出的图表窗口
+2. 点击菜单: File -> Export Graphs
+3. 设置:
+   - Format: PNG Image (*.png)
+   - Resolution: 300 DPI
+   - Path: D:\.cloude code\origin_figures\
+4. 点击OK导出
+
+需要导出的图表列表:
+------------------------------------------------------------
+Graph1 -> Fig3_adsorption_energy.png (吸附能柱状图)
+Graph2 -> Fig4_energy_profile.png (能量剖面图)
+Graph3 -> Fig6_dos.png (态密度图)
+Graph4 -> Fig9_cohp.png (COHP分析图)
+Graph5 -> Fig10_convergence.png (收敛性测试图)
+Graph6 -> Fig11_temperature.png (温度影响图)
+Graph7 -> Fig12_dband.png (d带中心图)
+
+方法三：保存Origin项目后导出
+------------------------------------------------------------
+1. 在Origin中点击菜单: File -> Save Project As
+2. 保存到: D:\.cloude code\origin_figures\DFT_Plots.opju
+3. 之后可以随时打开项目继续编辑和导出
+
+============================================================
+数据来源
+------------------------------------------------------------
+Excel数据文件: D:\.cloude code\DFT_Calculation_Data.xlsx
+绘图脚本: D:\.cloude code\run_origin_plot.py
+
+============================================================
+当前Origin中的图表
+------------------------------------------------------------
+Origin 2021窗口已打开，包含以下图表:
+- Graph1: 吸附能柱状图
+- Graph2: 能量剖面图
+- Graph3: 态密度图
+- Graph4: COHP分析图
+- Graph5: 收敛性测试图
+- Graph6: 温度影响图
+- Graph7: d带中心图
+
+请在Origin窗口中查看和导出这些图表。
+============================================================

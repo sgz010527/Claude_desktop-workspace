@@ -1,0 +1,1383 @@
+{
+  "status": "ok",
+  "script": "plan_figures.py",
+  "paper_id": "doi:10.1016/j.cej.2023.144006",
+  "figure_plan": {
+    "paper_id": "doi:10.1016/j.cej.2023.144006",
+    "figures": [
+      {
+        "id": "Fig 7",
+        "caption": "High-pressure in situ DRIFTS study of 90 molCu% and 40 molCu% Cu/ZrO2 catalysts. (A-B) CO2 hydrogenation process and (D-E) the hydrogenation of",
+        "kind": "method_overview",
+        "section": "机制流程",
+        "reason": "这张图概括了整体方法或系统流程；如果匹配置信度足够高，最适合放在 `### 机制流程` 帮助快速建立执行链理解。",
+        "priority": 1,
+        "anchor_text": "机制流程",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_009_fig_fig_7.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_009_fig_fig_7.png",
+          "width": 1472,
+          "height": 1349,
+          "size_bytes": 695660,
+          "label": "Fig. 7",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.545107,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.641511,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 685,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 8,
+            "score": 8,
+            "matched_terms": [
+              "fig. 7",
+              "high-pressure",
+              "situ",
+              "drifts",
+              "molcu",
+              "catalysts"
+            ],
+            "snippet": "erstand the reaction mechanism on both conventional and inverse interface configurations (Fig. 7). Signals in the range of 3100 ~ 2800 cm−1 and 1150 ~ 900 cm−1 (marked in the dashed rect",
+            "images": [
+              {
+                "filename": "page_008_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_008_img_01.png",
+                "width": 1890,
+                "height": 787,
+                "size_bytes": 304116
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_fig_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_008_fig_fig_6.png",
+                "width": 1282,
+                "height": 603,
+                "size_bytes": 189845,
+                "label": "Fig. 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.212369,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.853436,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 126,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 9,
+            "score": 8,
+            "matched_terms": [
+              "fig. 7",
+              "high-pressure",
+              "situ",
+              "drifts",
+              "molcu",
+              "catalysts"
+            ],
+            "snippet": "ll authors. All authors have given their approval to the final version of the manuscript. Fig. 7. High-pressure in situ DRIFTS study of 90 molCu% and 40 molCu% Cu/ZrO2 catalysts. (A-B) C",
+            "images": [
+              {
+                "filename": "page_009_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_009_img_01.png",
+                "width": 1643,
+                "height": 1745,
+                "size_bytes": 1049227
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_009_fig_fig_7.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_009_fig_fig_7.png",
+                "width": 1472,
+                "height": 1349,
+                "size_bytes": 695660,
+                "label": "Fig. 7",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.545107,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.641511,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 685,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "high-pressure",
+              "situ",
+              "drifts",
+              "molcu",
+              "catalysts"
+            ],
+            "snippet": "-ZrO2 inverse configuration is a more suitable structure for methanol synthesis from CO2. High-pressure in situ DRIFTS experiment shows that the adsorbed formate and methoxy intermediates over",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 21342
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 3",
+        "caption": "Catalytic performance of Cu/ZrO2 catalysts. (A) The illustration of the changing of interfacial structure of Cu/ZrO2 catalysts. (B) Product selectivity",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_006_fig_fig_3.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_006_fig_fig_3.png",
+          "width": 1472,
+          "height": 1167,
+          "size_bytes": 281577,
+          "label": "Fig. 3",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.471565,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.570146,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 428,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 5,
+            "score": 8,
+            "matched_terms": [
+              "fig. 3",
+              "catalytic",
+              "performance",
+              "catalysts"
+            ],
+            "snippet": "f Cu/ZrO2 catalysts from ZrO2-supported nano-CuO to CuO-supported nano-ZrO2 continuously (Fig. 3A). The catalytic performance of CO2 hydrogenation to methanol over Cu/ZrO2 catalysts was",
+            "images": [
+              {
+                "filename": "page_005_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_img_01.png",
+                "width": 1417,
+                "height": 1559,
+                "size_bytes": 2487939
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_005_fig_fig_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_fig_fig_2.png",
+                "width": 1472,
+                "height": 1171,
+                "size_bytes": 1248055,
+                "label": "Fig. 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.473104,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.569254,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 381,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 8,
+            "matched_terms": [
+              "fig. 3",
+              "catalytic",
+              "performance",
+              "catalysts",
+              "illustration",
+              "changing"
+            ],
+            "snippet": "st is the 90 molCu% Cu/ZrO2. In particular, when the ZrO2 loading is less than 10 mol%, a Fig. 3. Catalytic performance of Cu/ZrO2 catalysts. (A) The illustration of the changing of inte",
+            "images": [
+              {
+                "filename": "page_006_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_006_img_01.png",
+                "width": 1421,
+                "height": 1552,
+                "size_bytes": 446636
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1167,
+                "size_bytes": 281577,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.471565,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.570146,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 428,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "catalytic",
+              "performance",
+              "catalysts",
+              "changing"
+            ],
+            "snippet": "ption of Cu-supported nano-ZrO2 interface is prob­ ably the main reasons for the improved catalytic performances of inverse catalysts. 1. Introduction The problem of increasing atmospheric",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 21342
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 4",
+        "caption": "Catalytic performance evaluation and Ea measurements of 10 molCu%, 40 molCu% and 90 molCu% Cu/ZrO2 catalysts. (A) CO2 conversion and CH3OH",
+        "kind": "main_result",
+        "section": "关键结果",
+        "reason": "这张图或表直接承载主结果，适合放在关键结果部分。",
+        "priority": 2,
+        "anchor_text": "关键结果",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_007_fig_fig_4.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_4.png",
+          "width": 1472,
+          "height": 1037,
+          "size_bytes": 304970,
+          "label": "Fig. 4",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.419102,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.622171,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 258,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 5,
+            "score": 8,
+            "matched_terms": [
+              "fig. 4",
+              "catalytic",
+              "performance",
+              "molcu"
+            ],
+            "snippet": "the 40 molCu% Cu/ZrO2 catalyst and the 90 molCu% Cu/ZrO2 inverse catalyst were performed (Fig. 4). The 90 molCu% Cu/ZrO2 catalyst with the oxide-metal inverse configuration exhibits the",
+            "images": [
+              {
+                "filename": "page_005_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_img_01.png",
+                "width": 1417,
+                "height": 1559,
+                "size_bytes": 2487939
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_005_fig_fig_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_fig_fig_2.png",
+                "width": 1472,
+                "height": 1171,
+                "size_bytes": 1248055,
+                "label": "Fig. 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.473104,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.569254,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 381,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "fig. 4",
+              "catalytic",
+              "performance",
+              "evaluation",
+              "measurements",
+              "molcu"
+            ],
+            "snippet": "accompanied is able to enhance the hydrogen coverage over the inverse ZrO2-Cu interface, Fig. 4. Catalytic performance evaluation and Ea measurements of 10 molCu%, 40 molCu% and 90 molC",
+            "images": [
+              {
+                "filename": "page_007_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_img_01.png",
+                "width": 1890,
+                "height": 794,
+                "size_bytes": 350228
+              },
+              {
+                "filename": "page_007_img_02.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_img_02.png",
+                "width": 1531,
+                "height": 1397,
+                "size_bytes": 491122
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_fig_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_4.png",
+                "width": 1472,
+                "height": 1037,
+                "size_bytes": 304970,
+                "label": "Fig. 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.419102,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.622171,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 258,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_fig_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_5.png",
+                "width": 1472,
+                "height": 688,
+                "size_bytes": 246234,
+                "label": "Fig. 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.278047,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.657812,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 538,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "catalytic",
+              "performance",
+              "molcu"
+            ],
+            "snippet": "ption of Cu-supported nano-ZrO2 interface is prob­ ably the main reasons for the improved catalytic performances of inverse catalysts. 1. Introduction The problem of increasing atmospheric",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 21342
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 1",
+        "caption": "Structural characterization of",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_004_fig_fig_1.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_004_fig_fig_1.png",
+          "width": 1653,
+          "height": 454,
+          "size_bytes": 256169,
+          "label": "Fig. 1",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "reject",
+            "quality_reason_codes": [
+              "large_text_block_suspected"
+            ],
+            "page_coverage_ratio": 0.206026,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.57319,
+            "paragraph_text_chars": 541,
+            "table_body_rows": 0,
+            "caption_text_chars": 602,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "reject_visual_quality"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 4,
+            "score": 7,
+            "matched_terms": [
+              "fig. 1",
+              "structural",
+              "characterization"
+            ],
+            "snippet": "AES results in Table S1). XRD patterns of the fresh x molCu% Cu/ZrO2 samples are shown in Fig. 1A. The diffraction characteristics of the monoclinic CuO phase (JCPDS 80–1268)[32]at 2θ of",
+            "images": [
+              {
+                "filename": "page_004_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_004_img_01.png",
+                "width": 1568,
+                "height": 1270,
+                "size_bytes": 659824
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_fig_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_004_fig_fig_1.png",
+                "width": 1653,
+                "height": 454,
+                "size_bytes": 256169,
+                "label": "Fig. 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected"
+                  ],
+                  "page_coverage_ratio": 0.206026,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.57319,
+                  "paragraph_text_chars": 541,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 602,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 1,
+            "matched_terms": [
+              "structural"
+            ],
+            "snippet": "o and precipitation sequence of Cu and Zr precursors in the oxalate precipitation method. Structural char­ acterizations demonstrate that the interface structure gradually transforms from th",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 21342
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          },
+          {
+            "page_number": 5,
+            "score": 1,
+            "matched_terms": [
+              "characterization"
+            ],
+            "snippet": "inverse catalysts. 3.2. Catalytic performance of Cu/ZrO2 catalysts Based on the structure characterization results, we have managed to tune the interfacial structure of Cu/ZrO2 catalysts from ZrO2",
+            "images": [
+              {
+                "filename": "page_005_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_img_01.png",
+                "width": 1417,
+                "height": 1559,
+                "size_bytes": 2487939
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_005_fig_fig_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_fig_fig_2.png",
+                "width": 1472,
+                "height": 1171,
+                "size_bytes": 1248055,
+                "label": "Fig. 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.473104,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.569254,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 381,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 2",
+        "caption": "EM images of Cu/ZrO2 catalysts. HRTEM images of (A) 10 molCu%, (B) 40 molCu%, and (C) 90 molCu% Cu/ZrO2 catalysts. STEM-HAADF imaging and",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_005_fig_fig_2.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_fig_fig_2.png",
+          "width": 1472,
+          "height": 1171,
+          "size_bytes": 1248055,
+          "label": "Fig. 2",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.473104,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.569254,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 381,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 5,
+            "score": 8,
+            "matched_terms": [
+              "fig. 2",
+              "images",
+              "catalysts",
+              "hrtem",
+              "molcu",
+              "stem-haadf"
+            ],
+            "snippet": "ges from ZrO2 of 10 molCu% Cu/ZrO2 catalyst to CuO of 90 molCu% Cu/ZrO2 inverse catalyst (Fig. 2A-2C), due to the change of Cu-Zr ratio. Unlike the particle size of Cu that can be deter­",
+            "images": [
+              {
+                "filename": "page_005_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_img_01.png",
+                "width": 1417,
+                "height": 1559,
+                "size_bytes": 2487939
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_005_fig_fig_2.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_005_fig_fig_2.png",
+                "width": 1472,
+                "height": 1171,
+                "size_bytes": 1248055,
+                "label": "Fig. 2",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.473104,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.569254,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 381,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 4,
+            "score": 3,
+            "matched_terms": [
+              "images",
+              "catalysts",
+              "hrtem",
+              "molcu"
+            ],
+            "snippet": "the structure of Cu and ZrO2 in different Cu/ZrO2 catalysts. The lattice fringes in HRTEM images show Fig. 1. Structural characterization of Cu/ZrO2 catalysts. (A) XRD patterns of calcin",
+            "images": [
+              {
+                "filename": "page_004_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_004_img_01.png",
+                "width": 1568,
+                "height": 1270,
+                "size_bytes": 659824
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_fig_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_004_fig_fig_1.png",
+                "width": 1653,
+                "height": 454,
+                "size_bytes": 256169,
+                "label": "Fig. 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected"
+                  ],
+                  "page_coverage_ratio": 0.206026,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.57319,
+                  "paragraph_text_chars": 541,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 602,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 2,
+            "matched_terms": [
+              "catalysts",
+              "molcu"
+            ],
+            "snippet": "023 Elsevier B.V. All rights reserved. Insights into the interfacial structure of Cu/ZrO2 catalysts for methanol synthesis from CO2 hydrogenation: Effects of Cu-supported nano-ZrO2 inverse",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 21342
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 5",
+        "caption": "The relationship between STYmethanol and the structure of Cu/ZrO2 catalysts. Correlation between STYmethanol and (A) Cu surface area; (B) the Cu particle",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_007_fig_fig_5.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_5.png",
+          "width": 1472,
+          "height": 688,
+          "size_bytes": 246234,
+          "label": "Fig. 5",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.278047,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.657812,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 538,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 6,
+            "score": 8,
+            "matched_terms": [
+              "fig. 5",
+              "between",
+              "stymethanol",
+              "structure",
+              "catalysts"
+            ],
+            "snippet": "ire the rela­ tionship of interfacial structures with the activity of methanol synthesis (Fig. 5). The exposed Cu surface area was quantitatively determined by selective N2O oxidation fo",
+            "images": [
+              {
+                "filename": "page_006_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_006_img_01.png",
+                "width": 1421,
+                "height": 1552,
+                "size_bytes": 446636
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1167,
+                "size_bytes": 281577,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.471565,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.570146,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 428,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "fig. 5",
+              "relationship",
+              "between",
+              "stymethanol",
+              "structure",
+              "catalysts"
+            ],
+            "snippet": "TY of methanol, GHSV = 48000 mL• gcat −1•h−1; (C) methanol-based Ea; and (D) CO-based Ea. Fig. 5. The relationship between STYmethanol and the structure of Cu/ZrO2 catalysts. Correlation",
+            "images": [
+              {
+                "filename": "page_007_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_img_01.png",
+                "width": 1890,
+                "height": 794,
+                "size_bytes": 350228
+              },
+              {
+                "filename": "page_007_img_02.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_img_02.png",
+                "width": 1531,
+                "height": 1397,
+                "size_bytes": 491122
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_fig_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_4.png",
+                "width": 1472,
+                "height": 1037,
+                "size_bytes": 304970,
+                "label": "Fig. 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.419102,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.622171,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 258,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_fig_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_5.png",
+                "width": 1472,
+                "height": 688,
+                "size_bytes": 246234,
+                "label": "Fig. 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.278047,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.657812,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 538,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "stymethanol",
+              "structure",
+              "catalysts"
+            ],
+            "snippet": "lation of the exposed Cu surface area, Cu particle size, and CO2 adsorption capacity with STYmethanol reveal that there is an optimal coverage of fine ZrO2 particles and the Cu supported nano",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 21342
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Fig 6",
+        "caption": "The H2-D2 exchange experiment of Cu/ZrO2 catalysts. (A) 10 molCu%; (B) 40 molCu%; and (C) 90 molCu% Cu/ZrO2 catalysts.",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_008_fig_fig_6.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_008_fig_fig_6.png",
+          "width": 1282,
+          "height": 603,
+          "size_bytes": 189845,
+          "label": "Fig. 6",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.212369,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.853436,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 126,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 7,
+            "score": 8,
+            "matched_terms": [
+              "fig. 6",
+              "exchange",
+              "experiment",
+              "catalysts",
+              "molcu"
+            ],
+            "snippet": "the catalysts, the ignite temperature of H-D exchange reaction shifts from 125 to 60 ◦C (Fig. 6), suggesting the continuous metallic Cu phase is more active for hydrogen dissociation th",
+            "images": [
+              {
+                "filename": "page_007_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_img_01.png",
+                "width": 1890,
+                "height": 794,
+                "size_bytes": 350228
+              },
+              {
+                "filename": "page_007_img_02.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_img_02.png",
+                "width": 1531,
+                "height": 1397,
+                "size_bytes": 491122
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_007_fig_fig_4.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_4.png",
+                "width": 1472,
+                "height": 1037,
+                "size_bytes": 304970,
+                "label": "Fig. 4",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.419102,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.622171,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 258,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              },
+              {
+                "filename": "page_007_fig_fig_5.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_007_fig_fig_5.png",
+                "width": 1472,
+                "height": 688,
+                "size_bytes": 246234,
+                "label": "Fig. 5",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.278047,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.657812,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 538,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 8,
+            "score": 8,
+            "matched_terms": [
+              "fig. 6",
+              "exchange",
+              "experiment",
+              "catalysts",
+              "molcu"
+            ],
+            "snippet": "enhanced hydrogen dissociation and active H coverage on the continuous metallic Cu phase (Fig. 6)[25] and the weakened adsorption energies of oxygenate intermediates on the discretely di",
+            "images": [
+              {
+                "filename": "page_008_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_008_img_01.png",
+                "width": 1890,
+                "height": 787,
+                "size_bytes": 304116
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_008_fig_fig_6.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_008_fig_fig_6.png",
+                "width": 1282,
+                "height": 603,
+                "size_bytes": 189845,
+                "label": "Fig. 6",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.212369,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.853436,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 126,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 1,
+            "score": 3,
+            "matched_terms": [
+              "experiment",
+              "catalysts",
+              "molcu"
+            ],
+            "snippet": "s a more suitable structure for methanol synthesis from CO2. High-pressure in situ DRIFTS experiment shows that the adsorbed formate and methoxy intermediates over 90 molCu% Cu/ZrO2 inverse",
+            "images": [
+              {
+                "filename": "page_001_img_01.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_01.jpeg",
+                "width": 236,
+                "height": 298,
+                "size_bytes": 21342
+              },
+              {
+                "filename": "page_001_img_02.jpeg",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_02.jpeg",
+                "width": 248,
+                "height": 271,
+                "size_bytes": 34672
+              },
+              {
+                "filename": "page_001_img_03.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_001_img_03.png",
+                "width": 119,
+                "height": 119,
+                "size_bytes": 491
+              }
+            ],
+            "figure_assets": []
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      },
+      {
+        "id": "Scheme 1",
+        "caption": "Schematic illustration of the preparation of × molCu% Cu/ZrO2 catalysts. (A) 10–40 molCu% Cu/ZrO2 catalysts prepared by sequential precipitation.",
+        "kind": "supporting_figure",
+        "section": "深度分析",
+        "reason": "这张图更适合作为补充图，放在深度分析部分帮助解释作者论点。",
+        "priority": 3,
+        "anchor_text": "深度分析",
+        "insert_mode": "placeholder",
+        "figure_asset_candidate": {
+          "filename": "page_003_fig_scheme_1.png",
+          "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_003_fig_scheme_1.png",
+          "width": 1472,
+          "height": 962,
+          "size_bytes": 456362,
+          "label": "Scheme 1",
+          "extraction_level": "figure",
+          "quality_signals": {
+            "visual_quality_status": "usable",
+            "quality_reason_codes": [],
+            "page_coverage_ratio": 0.388936,
+            "visual_rect_count": 1,
+            "visual_body_ratio": 0.737054,
+            "paragraph_text_chars": 0,
+            "table_body_rows": 0,
+            "caption_text_chars": 526,
+            "other_caption_count": 0,
+            "other_caption_labels": []
+          },
+          "candidate_status": "usable_candidate"
+        },
+        "candidate_pages": [
+          {
+            "page_number": 3,
+            "score": 8,
+            "matched_terms": [
+              "scheme 1",
+              "schematic",
+              "illustration",
+              "preparation",
+              "molcu",
+              "catalysts"
+            ],
+            "snippet": "ts) (7) STY(CH3OH) ( gCH3OH •kg−1 cat •h−1) =nin(CO2)•X(CO2)•S(CH3OH)•32•60 22.4•mcat (8) Scheme 1. Schematic illustration of the preparation of × molCu% Cu/ZrO2 catalysts. (A) 10–40 molCu",
+            "images": [
+              {
+                "filename": "page_003_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_003_img_01.png",
+                "width": 1949,
+                "height": 1207,
+                "size_bytes": 829807
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_003_fig_scheme_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_003_fig_scheme_1.png",
+                "width": 1472,
+                "height": 962,
+                "size_bytes": 456362,
+                "label": "Scheme 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.388936,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.737054,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 526,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          },
+          {
+            "page_number": 4,
+            "score": 8,
+            "matched_terms": [
+              "scheme 1",
+              "preparation",
+              "molcu",
+              "catalysts"
+            ],
+            "snippet": "unable Cu loading from 10 ~ 90% were prepared using the oxalic acid precipitation method (scheme 1, methods)[22,31]. By changing the molar ratio and precipitation sequence of the Cu and Zr",
+            "images": [
+              {
+                "filename": "page_004_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_004_img_01.png",
+                "width": 1568,
+                "height": 1270,
+                "size_bytes": 659824
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_004_fig_fig_1.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_004_fig_fig_1.png",
+                "width": 1653,
+                "height": 454,
+                "size_bytes": 256169,
+                "label": "Fig. 1",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "reject",
+                  "quality_reason_codes": [
+                    "large_text_block_suspected"
+                  ],
+                  "page_coverage_ratio": 0.206026,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.57319,
+                  "paragraph_text_chars": 541,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 602,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "reject_visual_quality"
+              }
+            ]
+          },
+          {
+            "page_number": 6,
+            "score": 3,
+            "matched_terms": [
+              "illustration",
+              "molcu",
+              "catalysts"
+            ],
+            "snippet": "ading is less than 10 mol%, a Fig. 3. Catalytic performance of Cu/ZrO2 catalysts. (A) The illustration of the changing of interfacial structure of Cu/ZrO2 catalysts. (B) Product selectivity pr",
+            "images": [
+              {
+                "filename": "page_006_img_01.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_006_img_01.png",
+                "width": 1421,
+                "height": 1552,
+                "size_bytes": 446636
+              }
+            ],
+            "figure_assets": [
+              {
+                "filename": "page_006_fig_fig_3.png",
+                "path": "D:\\.cloude code\\skills\\DeepPaperNote\\tmp\\DeepPaperNote\\assets\\Insights_into_the_interfacial_structure_of_CuZrO2_catalysts_for_methanol_synthesis_from_CO2_hydrogenation_Effects_of_Cu_supported_nano_ZrO2_inverse_interface\\images\\page_006_fig_fig_3.png",
+                "width": 1472,
+                "height": 1167,
+                "size_bytes": 281577,
+                "label": "Fig. 3",
+                "extraction_level": "figure",
+                "quality_signals": {
+                  "visual_quality_status": "usable",
+                  "quality_reason_codes": [],
+                  "page_coverage_ratio": 0.471565,
+                  "visual_rect_count": 1,
+                  "visual_body_ratio": 0.570146,
+                  "paragraph_text_chars": 0,
+                  "table_body_rows": 0,
+                  "caption_text_chars": 428,
+                  "other_caption_count": 0,
+                  "other_caption_labels": []
+                },
+                "candidate_status": "usable_candidate"
+              }
+            ]
+          }
+        ],
+        "matching_strategy": "figure-asset-candidate"
+      }
+    ]
+  }
+}

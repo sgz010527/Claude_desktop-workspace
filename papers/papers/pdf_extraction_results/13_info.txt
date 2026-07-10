@@ -1,0 +1,56 @@
+﻿SOURCE: Research progress and the prospect of  CO2 hydrogenation .pdf
+TOTAL PAGES: 15
+CHARS: 72006
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+Carbon Letters (2023) 33:973–987 Online ISSN 2233-4998
+https://doi.org/10.1007/s42823-023-00493-4 Print ISSN 1976-4251
+REVIEW
+Research progress and the prospect of CO hydrogenation
+2
+with dielectric barrier discharge plasma technology
+Ziyi Zhang1 · Honglei Ding1,2,3,4 · Qi Zhou1,5 · Weiguo Pan1,2,3,4 · Kaina Qiu1 · Xiaotian Mu1 · Junchi Ma1 · Kai Zhang1 ·
+Yuetong Zhao1
+Received: 18 October 2022 / Revised: 6 March 2023 / Accepted: 9 March 2023 / Published online: 18 May 2023
+© The Author(s), under exclusive licence to Korean Carbon Society 2023
+Abstract
+In recent years, people are increasingly interested in CO hydrogenation to produce value-added chemicals and fuels (CH ,
+2 4
+CH OH, etc.). In the quest for an efficient treatment in C O methanation and methanolization, several technologies have been
+3 2
+practiced, and DBD plasma technology gain attention due to its easily handling, mild operating conditions, strong activation
+ability, and high product selectivity. In addition, its reaction mechanism and the effect of packing materials and reaction
+parameters are still controversial. To address these problems efficiently, a summary of the reaction mechanism is presented.
+A discussion on plasma-catalyzed CO hydrogenation including packing materials, reaction parameters, and optimizing
+2
+methods is addressed. In this review, the overall status and recent findings in DBD plasma-catalyzed C O hydrogenation are
+2
+presented, and the possible directions of future development are discussed.
+Keywords CO · Hydrogenation · Dielectric barrier discharge · Plasma
+2
+1 Introduction
+rise should be kept below 1.5 °C by 2100, which required
+a 45% reduction in greenhouse gas emissions by 2030 and
+Since the Industrial Revolution, fossil resources have been zero emissions by 2050 [3]. Therefore, how to reduce the
+fast depleted and lead to a continuous build-up of exces- C O effectively and environmentally friendly has become
+2
+sive C O concentration in the atmosphere, which is the a research hotspot.
+2
+major contributor to global warming [1, 2]. It is showed Up to now, considerable efforts have been devoted to
+in Fig. 1 that the trend of CO content in the atmosphere develop innovative, stable and cost-effective technologies
+2
+since the 1960s. The CO content is rising at an increasing for treating C O . These technologies can be divided into two
+2 2
+rate which kept pace with the Global greenhouse effect. To types: Carbon Capture and Storage (CCS) [4] and Carbon
+restrain the impact, the intergovernmental panel on climate Capture and Utilization (CCU) [5, 6]. CCS is an effective
+change (IPCC) recently recommend that the temperature method to reduce the concentration of CO in the atmos-
+2
+phere in a short period, but it can’t fundamentally solve
+the problem for the remaining CO total amount [7, 8]. By
+* Honglei Ding 2
+comparison, CCU is a promising method based on CCS for
+hlding2005@163.com
+CO treatment, which brings CO into the carbon cycle and
+2 2
+1 College 

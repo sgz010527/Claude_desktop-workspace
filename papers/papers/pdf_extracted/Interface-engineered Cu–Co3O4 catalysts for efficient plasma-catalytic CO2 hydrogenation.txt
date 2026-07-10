@@ -1,0 +1,1110 @@
+Chemical Engineering Journal 525 (2025) 169912
+Contents lists available at ScienceDirect
+Chemical Engineering Journal
+journal homepage: www.elsevier.com/locate/cej
+Interface-engineered Cu–Co O catalysts for efficient plasma-catalytic
+3 4
+CO hydrogenation
+2
+Meng Fanga,b,1, Shaowei Chena,b,c,1, Yan Shaod, Yi Chena,b, Yaru Nic,*,
+Jiangqi Niub,e,**, Sibudjing Kawie, Huanhao Chena,*, Xiaolei Fanb,f,g
+aState Key Laboratory of Materials-Oriented Chemical Engineering, College of Chemical Engineering, Nanjing Tech University, Nanjing, 211816, China
+bWenzhou Key Laboratory of Novel Optoelectronic and Nano Materials, Institute of Wenzhou, Zhejiang University, Wenzhou, 325006, China
+cState Key Laboratory of Materials-Oriented Chemical Engineering, College of Materials Science and Engineering, Nanjing Tech University, Nanjing, China
+dSchool of Environmental Science and Engineering, Nanjing Tech University, Nanjing, 211816, China
+eDepartment of Chemical and Biomolecular Engineering, National University of Singapore, 4 Engineering Drive 4, Singapore, 117585, Singapore
+fNingbo China Beacons of Excellence Research and Innovation Institute, University of Nottingham Ningbo China, 211 Xingguang Road, Ningbo, 315048, China
+gDepartment of Chemical Engineering, School of Engineering, The University of Manchester, Oxford Road, Manchester, M13 9PL, United Kingdom
+A R T I C L E I N F O A B S T R A C T
+Keywords: Nonthermal plasma (NTP) catalysis enables CO2 hydrogenation to methanol under mild conditions, yet achieving
+CO2 hydrogenation high selectivity remains challenging. Here, we report an interface-engineered Cu7Co3 catalyst reduced at 300 ◦C
+P C l u a – s C m o a 3 O ca 4 t i a n ly te s r is face d (C o u u 7 b C li o n 3 g – 3 th 0 a 0 t ) o th f a t t h d e e m liv o e n r o s m a e C ta O ll 2 i c c o c n o v u e n r t s e i r o p n a o rt f s 1 . 5 S . t 3 ru % ct u an ra d l a c h m a e r t a h c a te n r o iz l a sp ti a o c n e s – r ti e m ve e a y l i i e n ld ti m (S a T t Y el ) y o c f o 2 u .6 p l g e ⋅ d k g m c (cid:0) a e 1 t t ⋅ a h l (cid:0) li 1 c ,
+Methanol synthesis
+Cu and Co3O4 phases, with XPS evidencing interfacial electron transfer from Cu to Co3O4. This electronic
+modulation weakens H* adsorption on Cu and promotes hydrogen spillover to Co3O4, where H* adsorption is
+strengthened. In-situ diffuse reflectance infrared Fourier-transform spectroscopy (DRIFTS) shows that this
+hydrogen migration enables the Cu–Co3O4 interfacial structure to efficiently hydrogenate formate (HCOO*) and
+CO* intermediates, thereby increasing the flux of both reaction pathways. This work highlights interfacial
+electron engineering as a powerful strategy to synergistically activate dual hydrogenation routes for efficient
+plasma-catalytic CO2-to-methanol conversion.
+1. Introduction decarbonisation initiatives [5,6].
+Methanol is a vital chemical feedstock and a clean alternative fuel
+Nonthermal plasma (NTP) catalysis (or plasma catalysis) is a prom- and energy carrier for various applications [7], and plasma catalytic CO2
+ising technology for driving several challenging chemical reactions hydrogenation represents a promising pathway for sustainable produc-
+under mild conditions (such as ammonia synthesis [1], water-gas shift tion of green methanol [8,9]. To improve energy efficiency, efforts have
+(WGS) reaction [2], and CO2 conversions [3,4]). In contrast to con- been made to design and develop selective catalysts for methanol syn-
+ventional thermal catalysis that necessitates high reaction temperature thesis via plasma catalytic CO2 hydrogenation, particularly Cu-based
+and/or pressure to overcome activation barriers, NTP utilizes highly catalysts due to their intrinsic methanol selectivity under thermal con-
+energetic electrons to activate stable molecules (e.g., N2, CH4, and CO2) ditions. In 2018, Wang et al. [8] first demonstrated that Cu-based cat-
+in ambient gas discharges. In addition, plasma catalysis can enable the alysts could significantly enhance CO2 conversion and methanol yield
+intermittent production of high-value chemical feedstocks by coupling under plasma conditions. Findings by Cui et al. [10] revealed Cu species
+renewable energy sources such as solar and wind, as well as the asso- promoting CO2 activation and stabilizing relevant intermediates (such
+ciated green hydrogen, showing the potential for contributing to global as CO*, HCOO*, and CH3O*) to enhance methanol formation. In
+* Corresponding authors.
+** Correspondence to: J. Niu, Wenzhou Key Laboratory of Novel Optoelectronic and Nano Materials, Institute of Wenzhou, Zhejiang University, Wenzhou, 325006,
+China.
+E-mail addresses: nyr@njtech.edu.cn(Y. Ni), jiangqi.niu@nus.edu.sg(J. Niu), h.chen@njtech.edu.cn(H. Chen).
+1 These authors contributed equally to this work
+https://doi.org/10.1016/j.cej.2025.169912
+Received 11 August 2025; Received in revised form 1 October 2025; Accepted 19 October 2025
+Available online 21 October 2025
+1385-8947/© 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+addition to Cu-based catalysts, other metal catalysts of Fe-based [11], mL of ethanol containing 2 g of polyvinylpyrrolidone (PVP10,
+Pt-based [12], and Co-based [13] catalysts were studied as well for the (C6H9NO)n, 99.0 %, Shanghai Macklin Biochemical Technology Co.,
+catalysis, among which Co-based catalysts show good activity as well in Ltd.). Then, 1600 mg of L-ascorbic acid (C6H8O6, 99.7 %, Sinopharm
+promoting methanol synthesis in plasma catalytic CO2 hydrogenation. Chemical Reagent Co., Ltd.) solution was gradually added into the
+For example, Maria Ronda-Lloret et al. [13] showed that well-dispersed previous solution under vigorous stirring, and the mixture was heated to
+CoxOy species supported on MgO could promote methanol formation, 60 ◦C for 1 h. The resulting colloidal solution was subsequently centri-
+achieving an 11 % yield (vs. 3 % in the control CoxOy-free system). Based fuged to collect Cu NPs, which were then subjected to three alternating
+on comparative studies, they attribute the improved methanol synthesis washing cycles with deionized water and ethanol, followed by overnight
+activity to the enhanced discharge characteristics over the CoxOy/MgO drying at 60 ◦C. For preparing Co NPs, 0.55 g of cobalt (II) chloride
+packing, which was believed to facilitate the generation of reactive free hexahydrate (CoCl2 ⋅6H2O, 99.0 %, Sinopharm Chemical Reagent Co.,
+radicals and vibrationally excited species to promote the reaction. Ltd.) was dissolved in 50 mL of deionized water containing 0.55 g of
+It is worth noting that the state-of-the-art above focuses on devel- PVP10. Under constant stirring, 0.25 M sodium borohydride solution
+oping monometallic catalysts, which typically show limited function- (NaBH4, 98 %, Sinopharm Chemical Reagent Co., Ltd.) was added
+ality and inherent constraints when dealing with complex reaction dropwise, the pH was adjusted to 9.3 and the resulting mixture was
+networks. For instance, monometallic Cu catalysts suffer from low vigorously stirred for 20 min. After centrifugation, the product was
+methanol selectivity due to competitive reverse WGS reaction, along thoroughly washed three times with deionized water and subsequently
+with rapid agglomeration and deactivation of active Cu species, leading dried overnight at 100 ◦C to obtain Co NPs.
+to limited catalyst lifespan. Drawing upon experience from conventional For preparing the Cu monometallic and bimetallic catalysts, appro-
+thermal catalytic systems, developing bimetallic catalysts could be one priate amounts of Cu and/or Co NPs were mixed with SiO2 powder in a
+of the promising strategies to further enhance the process efficiency of 100 mL agate mortar containing 100 agate balls (4 mm diameter). The
+plasma catalytic CO2 hydrogenation to methanol. For example, Chen mixture was subjected to mechanical grinding for 6 h at a frequency of
+et al. [14] developed a CuO-MgO/Beta catalyst whose superior perfor- 46 Hz and a rotational speed of 500 rpm. Finally, the processed powders
+mance was attributed to the synergistic interaction between CuO and were collected from the mortar to produce bimetallic Cu–Co catalysts
+MgO species. In particular, strong CO2 adsorption on MgO was found, with varying metal concentrations. The prepared samples were calcined
+which was believed to suppress CO formation and promote methanol in static air (5 h, 500 ◦C), followed by a reduction for 2 h (10 vol% H2/
+synthesis via the formate pathway, which could not be attained by Ar) at a temperature of 300 ◦C. The catalysts were denoted as CuxCo(10-
+monometallic Cu catalysts. Recently, Wang et al. [15] reported a Ni–Co x)-300, where x represents the theoretical mass percentage of Cu loading
+bimetallic catalyst system, in which the Ni–Co interface sites simulta- (i.e., 10, 7, 5, 3, and 0 wt%) and 300 refers to the reduction temperature.
+neously suppressed surface CO formation while generating multiple Furthermore, to determine the dominant active phases in the bimetallic
+hydrogenation intermediates. Complementary density functional theory catalysts, the Cu7Co3 catalyst was reduced at different temperatures,
+(DFT) calculations revealed that Co doping facilitates methanol pro- giving the resulting catalysts of Cu7Co3-T, where T refers to the reduc-
+duction by reducing the energy barrier of the key reaction step via tion temperature employed, viz., 100, 300, and 500 ◦C. The Cu7Co3
+charge redistribution at the Ni–Co interface. These studies demonstrate refers to the as-prepared pristine catalyst (without thermal reduction).
+the potential of bimetallic catalysts for promoting methanol formation
+during plasma catalytic CO2 hydrogenation. 2.2. Characterization of catalysts
+Here, we explore the Cu–Co bimetallic systems for promoting
+methanol synthesis via CO2 hydrogenation under plasma conditions. The actual metal loadings of the as-prepared catalysts were charac-
+The main rationale behind the work is to exploit the strong H2 adsorp- terized by inductively coupled plasma mass spectroscopy (ICP-MS,
+tion ability of Cu-based materials to compensate for Co-based materials Agilent 7700; Agilent Technologies Inc.; American), as shown in
+(with relatively weak H2 adsorption), hence achieving a high methanol Table S1. The crystalline structures of the catalysts were analyzed by X-
+space-time yield (STY). Tailoring the Cu–Co interface and optimizing ray diffraction (XRD, SmartLab 9 kW; Rigaku Corporation; Japan) with
+the synergistic interaction between Cu and Co phases might be key, Cu-Kα radiation (λ =1.5406 Å). Diffraction patterns were recorded in
+deserving comprehensive investigation. In this study, the bimetallic the 2θ range of 10–80◦ with a scanning rate of 10◦ min (cid:0) 1, JEM-F200;
+Cu–Co catalysts were synthesized using a mechanochemical method JEOL Ltd.; Japan) was performed on an instrument equipped with
+(ball milling) and systematically characterized to obtain their physico- dual 100 mm2 windowless silicon drift detectors, while high-angle
+chemical properties. By correlating the variations of the Cu/Co ratio annular dark-field scanning TEM (HAADF-STEM, JEM-ARM200F;
+with the activity data, the influence of composition on the plasma cat- JEOL Ltd.; Japan) was conducted using a microscope operated at 200
+alytic system was revealed. With the identified optimal bimetallic kV. X-ray photoelectron spectroscopy (XPS, K-Alpha; Thermo Fisher
+composition, the reduction temperature was varied to tune bimetallic Scientific; American) analysis of the reduced catalysts was performed on
+Cu/Co phases and identify the corresponding dominant active phases in the specified spectrometer. The binding energy (B.E.) scale was cali-
+plasma-catalytic CO2 hydrogenation reaction. Employing in situ diffuse brated using the C 1 s peak of adventitious carbon at 284.8 eV as an
+reflectance infrared Fourier-transform spectroscopy (DRIFTS), a mech- internal reference. Under a 10 vol% H2/Ar atmosphere (total flow rate:
+anistic study of CO2 hydrogenation over the candidate catalysts was 50 mL⋅min (cid:0) 1; reduction time: 2 h), in-situ reduction XPS (Nexsa G2;
+conducted comparatively to gain insights into methanol formation in the Thermo Fisher Scientific; American) analysis was performed on the
+systems under investigation. calcined Cu7Co3 catalyst. The hydrogen temperature-programmed
+reduction (H2-TPR) and hydrogen temperature-programmed desorp-
+2. Experimental tion (H2-TPD) analyses were performed using a BELCAT II apparatus
+(BEL Japan Inc.; Japan) with a thermal conductivity detector. For H2-
+2.1. Catalysts preparation TPR, 30 mg of catalyst was pre-treated in Ar (30 mL⋅min (cid:0) 1) at 300 ◦C for
+1 h before cooling to 60 ◦C. The H2-TPR measurement was conducted in
+The catalysts were synthesized via mechanochemical ball milling a 10 vol% H2/Ar flow with a heating rate of 10 ◦C⋅min (cid:0) 1 from 60 ◦C to
+employing the SiO2 support (99.5 %, Shanghai Macklin Biochemical 600 ◦C. For H2-TPD, 30 mg of catalyst underwent in situ pretreatment
+Technology Co., Ltd.) and the pre-formed Cu and Co nanoparticles under 10 vol% H2/Ar flow (30 mL⋅min (cid:0) 1) at 300 ◦C for 2 h. Adsorption
+(NPs), which were prepared using a PVP-assisted method [16]. In detail, was performed by exposing samples to 10 vol% H2/Ar mixtures at 60 ◦C
+for the synthesis of Cu NPs, 0.363 g of copper (II) acetate (C4H6CuO4, for 1 h. Desorption profiles were recorded in a He flow (50 mL⋅min (cid:0) 1)
+99.5 %, Bide Pharmaceutical Technology Co., Ltd) was dissolved in 50 while heating from 60 to 700 ◦C at a ramp rate of 10 ◦C⋅min (cid:0) 1.
+2
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+i
+T
+n
+h
+v
+e
+e T
+r
+s
+m
+h ti e
+o
+g a m
+F
+te e
+is
+d c
+h
+h
+e
+b a
+r
+y n i
+S
+i s n
+c
+t
+i
+i
+e
+c s
+n
+it s
+t
+u t
+i
+u
+fi
+D d
+c;
+y R I
+A
+o F
+m
+f T S
+e
+p
+r
+l o a
+ic
+n s
+a
+m
+n
+a a
+)
+- F a
+e
+T s
+q
+s I
+u
+R is
+i
+t
+p
+s e
+p
+p d
+e
+e
+d
+c C t O r
+w
+o 2
+i
+m
+t
+h
+h
+e y t
+a
+d e r r
+p
+o (
+l
+g N
+a
+e
+s
+i n c
+m
+a o
+a
+t l i e o t
+i
+n
+n
+i S w
+s
+5
+i
+a
+t
+0
+u
+s ; STYi (cid:0) g
+i
+⋅kg
+cat
+-1⋅h -1 ) = Fi,out ×
+W
+1
+ca
+0
+t
+3×M ×100% (2)
+DRIFTS cell (PCT-DM-G01, FANNETM, FANNE Scientific (WenZhou) Co.,
+L
+d
+t
+.,
+d
+1
+.,
+2
+C
+m
+hi
+m
+na
+d
+)
+e
+fe
+p
+a
+th
+tu
+)
+r
+f
+i
+o
+n
+r
+g
+c
+a
+a
+P
+ta
+E
+ly
+E
+s
+K
+t
+b
+lo
+a
+a
+s
+d
+e
+i
+w
+ng
+it
+.
+h
+A
+a
+s
+c
+ta
+e
+i
+n
+n
+t
+l
+r
+e
+a
+s
+l
+s
+q
+-s
+u
+t
+a
+ee
+rt
+l
+z
+h
+h
+ig
+o
+h
+ld
+-v
+e
+o
+r
+l
+(
+t
+6
+a g
+m
+e
+m
+(H
+i
+.
+. SCO =
+FCO,out +FC
+F
+H
+C
+4,
+O
+o
+,
+u
+o
+t
+ut
++FCH3OH,out
+×100% (3)
+V.) electrode (Ø1.5 mm), insulated by a thin-walled quartz tube, is
+p
+d
+o
+o
+s
+m
+it
+e
+io
+s
+n
+e
+e
+r
+d
+v i
+~
+ng
+4
+a
+m
+s
+m
+th
+b
+e
+e
+g
+lo
+ro
+w
+u n
+th
+d
+e
+e d
+c a
+e
+t
+l
+a
+e
+l
+c
+y
+t
+s
+r
+t
+o
+s
+d
+u
+e
+r
+.
+f a
+S
+c
+y
+e
+m
+,
+m
+wi
+e
+t
+t
+h
+r ic
+th
+g
+e
+a
+s
+s
+t a
+i
+i
+n
+n
+l
+l
+e
+e
+t
+s
+/
+s
+o
+-
+u
+st
+t
+e
+le
+e
+t
+l SCH3OH(CO(cid:0)free) = FCH3O F H C ,o H u 3 t O + H,o F u C t H4,out ×100% (4)
+p w o in rt d s o ( w Ø s 3 e m na m b ) le f a IR ci l a i c ta c t e e s s fl a o l w on t g h s r id ou e g a h q t u h a e r t c z a o ta b l s y e s r t v b a e ti d o , n a w nd in t d w o o w . Z T n h Se e SCH4(CO(cid:0)free) = FCH3OH F ,o C u H t 4 + ,ou F t CH4,out ×100% (5)
+cell uses vacuum-compatible fittings and heat-resistant gaskets,
+compatible with commercial Harrick Praying Mantis. The DRIFTS where F (mol⋅h (cid:0) 1) is the molar flow rate of reactants and products, M
+s
+c
+p
+m
+e
+(cid:0)
+c
+1
+tr
+.
+a
+B e
+w
+fo
+er
+r
+e
+e m
+co
+e
+l
+a
+le
+s
+c
+u
+t
+r
+e
+e
+d
+m
+a
+e
+t
+n
+a
+ts
+n
+, a
+a
+l
+v
+l
+e
+c
+r
+a
+a
+t
+g
+a
+e
+ly
+o
+s
+f
+t s
+6
+w
+4
+e
+s
+r
+c
+e
+a
+r
+n
+e
+s
+d
+w
+uc
+it
+e
+h
+d
+a
+in
+r
+a
+e s
+1
+o
+0
+lu
+v
+t
+o
+io
+l%
+n o
+H
+f
+2
+8
+/
+r
+w
+e
+e
+p
+i
+r
+g
+e
+h
+s
+t
+e n
+o
+t
+f
+s
+t h
+th
+e
+e
+p a
+m
+c
+o
+k
+l
+e
+a
+d
+r
+c
+m
+at
+a
+a
+s
+l
+s
+y s
+o
+t
+f
+p
+p
+el
+r
+l
+o
+e
+d
+ts
+u
+(
+c
+k
+t
+g
+(
+)
+g
+.
+⋅mol (cid:0) 1), Wcat represents the
+Ar gas mixture under plasma conditions (7 kV, 7.5 kHz) for 10 min (note:
+the feed composition of 2.5 vol% CO2/7.5 vol% H2/Ar differs from that 3. Results and discussion
+in catalytic experiments). After reduction, the plasma was turned off and
+purged with pure Ar to remove the reduction gas. Then, the plasma was 3.1. Plasma catalytic CO2 hydrogenation performance
+turned on, and the background spectrum was collected. Subsequently,
+the discharge was turned off again, and the catalyst was exposed to a Comparison of catalytic and control plasma systems is shown in
+mixture of 2.5 vol% CO2/7.5 vol% H2/Ar (50 mL min (cid:0) 1) for 10 min. Figs. 1A and C. The discharge was operated at 10.2 kV with a frequency
+Then, the reaction was carried out for 20 min under plasma conditions of 7.7 kHz, with a discharge power of 11 W and a corresponding SEI of
+(7 kV, 7.5 kHz), and finally, the plasma was turned off for 10 min. It is 13.2 kJ⋅L (cid:0) 1. The corresponding voltage/current waveforms and Lissa-
+noteworthy that the reduction gas and feed gas used here differ from jous figures are provided in Fig. S2 (see Supplementary Note for details).
+those employed in the catalytic tests within the dielectric barrier As expected, CO was the dominant product in plasma catalytic CO2
+discharge (DBD) reactor, thus necessitating the use of different hydrogenation, with a STY two orders of magnitude higher than that of
+discharge parameters. CH3OH. Control experiments highlight the challenge: the plasma-only
+system exhibited limited catalytic activity, achieving ~0.5 % CO2 con-
+version with a poor CH3OH STY of 0.5 g⋅kgc (cid:0) a 1 t ⋅h (cid:0) 1 and CH3OH selectivity
+2.3. Plasma catalysis (CO-free, eliminate the dominant CO background) is only 3.7 %. Packing
+the reactor with bare SiO2 to increased CO2 conversion modestly to
+A DBD plasma reactor (6 mm i.d., 8 mm o.d.) with a water jacket was ~14.2 %，but the CH3OH STY remained comparable at 0.5 g⋅kgc (cid:0) a 1 t ⋅h (cid:0) 1.
+employed to assess the activity of the catalysts under investigation in Therefore, the inclusion of bare SiO2 packing had little impact on
+CO2 hydrogenation, as illustrated in Fig. S1. Cooling water was circu- steering the reaction toward the CH3OH pathway, yet trace amount of
+lated through the jacket to maintain the bulk reactor temperature at methanol is still detected in the absence of metallic active sites. This
+about 29 ◦C for all experiments (Fig. S1), as well as serving as the observation indicates that the catalytically active centers in such sys-
+grounding electrode for the DBD reactor. A stainless-steel rod (Ø3 mm) tems do not correspond to conventional metal sites but instead originate
+was positioned along the center axis of the reactor, serving as the H.V. from gas-phase plasma reactions. Specifically, high-energy electrons
+electrode. The plasma was generated using an AC high-voltage power excite and dissociate CO2 and H2 (e.g., CO2 +e* → CO2* +2e; CO2 +e*
+supply (Nanjing Perth Electronic Technology). The input voltage was → CO + O + e), producing reactive species that drive the dominant
+monitored using an oscilloscope (Tektronix, TBS1000C) coupled to a formation of CH4/CO in gas discharges [17,18], with only minor
+high-voltage probe (Tektronix, P6015A). The discharge zone (30 mm in methanol detected. By contrast, introducing catalysts into the DBD
+length) was uniformly packed with about 200 mg of catalyst pellets reactor markedly enhanced methanol selectivity. Systems employing the
+(450–600 μm). In additional optimization experiments, 50 mg of cata- monometallic Cu10 –300 and Co10 –300 catalysts achieved the CH3OH
+lyst particles (450–600 μm) were mixed with quartz sand and packed STY at about 1.2 and 1.3 g⋅kgc (cid:0) a 1 t ⋅h (cid:0) 1, respectively, with CH3OH selec-
+into the same discharge region to ensure consistent bed density. Before tivity is 9.8 %, confirming the active role of Cu and Co in promoting
+t H h 2 e / r A e r a m cti i o xt n u , r t e h e (5 c 0 a t m al L y ⋅ s m t w in a (cid:0) s 1 r ) e a d t u a c n e d a p in p l s i i e t d u f p o e r a 3 k 0 v m ol i t n a g u e n d of e r 9 a .2 2 k 0 V v o a l n % d m sli e g t h h t a ly n o lo l w fo e r r m th a a ti n o n th . a I t n w te i r t e h s t S i i n O g 2 l y p , a C ck O i 2 n g c . o T n h v i e s r d si i o ff n e r o e v n e c r e C ar u i 1 s 0 e – s 3 b 0 e 0 c a w u a se s
+f m re ix q t u u e r n e c y (2 o 0 f v 7 o .7 l% k H C z O . 2 T / h 60 e s v y o s l t % em H w 2/ a A s r t , h 5 e 0 n p m u L r g m ed in w (cid:0) 1 it ) h f o th r e 5 r e m a i c n ta n to t S en iO h 2 a n p c r e im co ar n i v ly e r f s a io ci n li , t w at h e e s r n e o a n s s C e u le p ct r i o v m e o g t a e s s - p su h r a f s a e c e r - e c a a c t t a io ly n z s e d th p a a t t r h a w p a id y l s y .
+remove residual air. Prior to testing, the system was stabilized under Although this shift reduces overall conversion, it is essential for
+p SE la I s : m 1 a 3 . c 2 o k n J d ⋅ i L ti (cid:0) o 1 n ) s f o (v r o 3 lt 0 a g m e i : n 1 , 0 a .2 ft e k r V w ; f h r i e c q h u e e n ffl c u y e : n 7 t . 7 g a k s H e z s ; w po er w e e s r a : m 11 p l W ed ; ach V ie a v r i i n a g ti o h n ig i h n e t r h C e H C 3 u O /C H o s l e o l a e d ct i i n v g i t r y a t ( i 1 o 0 o % f t h v e s b 4 i m % e ) t . allic CuxCo(10-x)-300
+over 20 min for each condition. Products were analyzed using a gas catalysts first explored to identify the optimal composition for methanol
+chromatograph (GC, Nanjing Hope-Pro Analysis Equipment Co., Ltd.) synthesis. Screening experiments revealed that Cu3Co7 –300 exhibited
+equipped with an HP-PLOT/Q column (Agilent Technologies, Inc.). To lower CH3OH STY than Cu10 –300, while Cu5Co5 –300 showed no sig-
+prevent product condensation, all gas lines were heated above 100 ◦C nificant improvement over the monometallic system. In contrast,
+before entering the GC. The CO2 conversion, the space time yield (STY) Cu7Co3 –300 delivered a pronounced enhancement, achieving ~15.3 %
+and selectivity of products (including CH3OH, CO, and CH4) were CO2 conversion, a CH3OH STY of ~2.6 g⋅kgc (cid:0) a 1 t ⋅h (cid:0) 1, and a CH3OH
+calculated by Eqs. 1–5. In this work, the carbon balance in the reaction selectivity of 18.1 % (about double that of the monometallic counter-
+was calculated in a range of 96–98 %. parts), together with reduced CH4 selectivity (Fig. S3A). These findings
+XCO2 = FCO2,i
+F
+n
+C
+(cid:0)
+O2
+F
+,in
+CO2,out×100% (1) h r
+b
+a
+e
+ig t
+h
+i h o
+a
+l
+v
+i f g
+i
+a
+o
+h v
+r
+t o
+w
+a ri
+i
+n d
+ll
+g i s
+b
+t t
+e
+i h n e
+d
+c t
+i
+m
+sc
+b e
+u
+i t m
+s
+h
+s
+e a
+e
+t n
+d
+a o l
+l
+l l
+a
+i c
+t
+p
+e
+a s
+r
+t y
+)
+h
+.
+n w e
+B
+r a
+u
+g y
+i
+y
+l d
+, (
+i
+t w
+n
+h
+g
+e it h
+o
+m
+n
+a e n
+t
+c
+h
+h o
+i
+a
+s
+p n t
+o
+i i s
+p
+m t
+t
+i
+i
+c u
+m
+m o
+u
+r
+m
+7 ig : i 3
+r
+n
+a
+C
+t
+o
+i
+u
+o
+f –
+,
+th
+w
+C i o
+e
+s
+3
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+Fig. 1. (A) CH3OH STY and CO2 conversion of different plasma systems under investigation; (B) CH3OH STY and CO2 conversion for the plasma catalytic systems
+employing the Cu7Co3-T catalysts; (C) Product selectivity of different plasma systems (CO; CH4 and CH3OH reported as CO-free selectivity); (D) Product selectivity of
+the Cu7Co3-T catalysts (CO; CH4 and CH3OH reported as CO-free selectivity). (Experimental conditions: 20 vol% CO2/60 vol% H2/Ar, 50 mL⋅min (cid:0)1, applied peak
+voltage of 10.2 kV, frequency of 7.7 kHz, plasma power 11 W; SEI 13.2 kJ⋅L (cid:0)1).
+next investigated the effect of reduction temperature. As shown in to metallic Cu, as well as the progressive attenuation of CuO and Cu2O
+Fig. 1B and D, CO2 conversion, CH3OH STY and selectivity exhibited a diffraction peaks. Notably, Co3O4 remains detectable at 300 ◦C without
+volcano-shape dependence on reduction temperatures. At this optimum, significant diffraction peak change. For Cu7Co3 –500, its XRD pattern
+the Cu7Co3 –300 catalyst CH4/CO produces the least amount of only shows the presence of metallic Cu, and characteristic peaks corre-
+byproducts (Fig. S3B). Further optimization with reduced catalyst sponding to Co species and copper oxides are not observed. The evolu-
+loading (50 mg mixed with quartz sand) boosted the methanol STY from tion of Cu/Co species as a function of reduction temperature indicates
+2.6 to 9.5 g⋅kgc (cid:0) a 1 t ⋅h (cid:0) 1, placing the performance within the same order of the possible correlation with the methanol synthesis activity. In detail,
+magnitude as state-of-the-art plasma-catalytic systems (Table S2). These the interaction between metallic Cu and Co3O4 might play a crucial role
+findings suggest that reduction at 300 ◦C generates an ideal Cu–Co in facilitating methanol formation in plasma catalytic CO2
+active site architecture in Cu7Co3 –300 that warrants deeper mechanistic hydrogenation.
+investigation. The crystallite size of metallic Cu and Co3O4 phases in the Cu7Co3-T
+catalysts was calculated using their XRD patterns (and the Scherrer
+equation). As shown in Fig. S4, the crystallite size of metallic Cu and
+3.2. Catalyst characterization Co3O4 was minimum in Cu7Co3 –300. Conversely, Cu sintering was likely
+in Cu7Co3 –500 since the higher reduction temperature of 500 ◦C exceeds
+To understand the activity difference caused by varying reduction the Tammann temperature of Cu (405 ◦C) [24]. The calculated larger
+temperature shown above, relevant catalysts were characterized, aiming crystallite sizes observed in Cu7Co3 –100 can be attributed to the for-
+to establish the activity-property correlation. The effect of reduction mation of a thin surface oxide layer (e.g., Cu2O, confirmed by XRD)
+temperature on the physicochemical properties of the Cu7Co3 catalysts during the low temperature reduction process [25]. This oxide layer
+was first investigated. Fig. 2A shows the wide-angle XRD patterns of inhibits the surface migration of metallic Cu atoms, leading to localized
+Cu7Co3 and Cu7Co3-T catalysts. Diffraction peaks corresponding to particle aggregation and subsequent formation of large Cu crystallites.
+Co3O4 (PDF#43–1003) [19,20], Cu (PDF#04–0836) [21], Cu2O Overall, Cu7Co3 –300 possesses the smallest crystallite size for the active
+(PDF#05–0667) [22], and CuO (PDF#44–0706) [23] are identified on phases, likely resulting in the increased active phase surface area and the
+Cu7Co3 and Cu7Co3 –100, i.e., the coexistence of multiple oxidation exposure of more active sites, which might be accountable for the
+states for both Cu and Co species. Reducing the catalyst at 300 ◦C caused measured better performance in this study.
+a significant increase in the intensity of diffraction peaks corresponding
+4
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+Fig. 2. (A) XRD patterns of Cu7Co3 and Cu7Co3-T catalysts; (B) EDS mapping of Cu7Co3 –300; XPS spectra of (C) Cu 2p region for Cu10 –300 and Cu7Co3-T catalysts (D)
+Co 2p region for Co10 –300 and Cu7Co3-T catalysts.
+The XRD results regarding Cu/Co phases are confirmed by HRTEM 951.7/952.1/952.3/952.1 eV) and
+Cu2+
+(934.0/934.1/934.5/934.2 eV
+characterization. In detail, HRTEM micrographs of the Cu7Co3-T cata- and 954.4/954.7/954.9/954.7 eV), which corresponding to metallic Cu
+lysts are shown in Fig. S5. Distinct lattice fringes corresponding to Cu or cuprous oxide and copper oxide, respectively [4,31,32]. In the Co 2p
+(200) (0.183 nm and 0.181 nm) [26,27] and Co3O4 (311) (0.245 nm and spectra, characteristic peaks of
+Co3+
+are observed at B.E. of 780.5/
+0.246 nm) [28,29] are observed in Cu7Co3 –100 and Cu7Co3 –300, whilst 780.1/779.8/780.1 eV and 795.8/795.3/795.0/795.2 eV, while Co2+
+Cu7Co3 –500 exhibits the presence of Cu (200) and CoO (111) phases species appear at B.E. of 782.6/782.4/781.8/782.3 eV and 797.2/
+with the crystal spacings of 0.184 nm and 0.246 nm [30]. These ob- 796.9/796.7/796.9 eV [33–37]. Quantitative fitting (Table S4) shows
+servations indicate that the dominant active phases in Cu7Co3 –300 are that Cu7Co3 –300 contains 78 % Cu0/Cu + and 22 % Cu2+ , whereas
+metallic Cu and Co3O4. Figs. S6 and 2B show the HAADF-STEM image Cu7Co3 –500 exhibits 70 % Cu0/Cu + and 30 % Cu2+ .
+and EDS mapping of the Cu7Co3 –300 catalyst. Spatial distribution of Cu The seemingly lower Cu2+ fraction at 300 ◦C can be rationalized by
+and Co elements is homogeneous (Fig. 2B), indicating uniform distri- two factors: (i) surface re-oxidation during air exposure coupled with the
+bution of the active sites of metallic Cu and Co3O4 throughout the shallow probing depth of XPS (3–5 nm). High-temperature reduction
+catalyst. The uniform dispersion suggests close contact between the two produces a smoother, less defective surface that more readily reforms a
+active phases, which likely enhances the synergistic catalytic effects for CuOx shell [38], yielding a higher apparent
+Cu2+
+fraction; and (ii)
+methanol synthesis under plasma conditions. stronger interfacial construction at 300 ◦C, which stabilizes Cu + inter-
+XPS analysis was performed to probe the surface composition and facial sites through Cu–Co3O4 interactions and protect the surface
+oxidation states of Cu10 –300, Co10 –300 and Cu7Co3-T catalysts (Fig. 2C against oxidation. Importantly, in both cases the surface remains
+and D, Table S3). The Cu 2p spectra of Cu10 –300, Co10 –300, dominated by Cu0/Cu + (78 % vs. 70 %).
+Cu7Co3 –100, Cu7Co3 –300 and Cu7Co3 –500 reveal the coexistence of To resolve Cu valence states more precisely, Cu LMM (Auger) anal-
+Cu0/Cu + (binding energy, B.E.: 931.8/932.2/932.5/932.3 eV and ysis (Fig. S7, Table S5) was performed [39,40]. In Cu7Co3 –300, the
+5
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+fractions of Cu0, Cu + , and Cu2+ are 48 %, 31 %, and 21 %, respectively, Co3O4, whose d-band center shifts upward. The electronic configuration
+whereas in Cu7Co3 –500 the Cu2+ fraction increases slightly to 23 %, is expected to promote hydrogen spillover from Cu to Co3O4, while
+consistent with re-oxidation inferred from XPS. While the metallic Cu is simultaneously enhancing the ability of Co3O4 to adsorb H* (to be dis-
+clearly identified by XRD (Fig. 2A), the stability of the Co3O4 phase cussed below). Such a cooperative effect provides a plausible explana-
+could raise concerns regarding possible oxidation during air exposure. tion for the superior methanol STY observed for Cu7Co3 –300. The
+To address this, in-situ XPS of Cu7Co3 –300 (Fig. S8, Table S4) confirms observed distribution of Cu and Co species thus offers compelling evi-
+that even after thermal reduction at 300 ◦C, Co remains in mixed Co3+ / dence of interfacial electron transfer, underscoring the pivotal role of
+Co2+ state (~52 %/48 %), demonstrating that the Co3O4 phase is Cu–Co3O4 interactions in steering the reaction pathway toward meth-
+intrinsically preserved under reaction conditions rather than being an anol formation.
+artifact. Together with the higher Cu0 fraction in Cu7Co3 –300 (48 %,
+LMM), these results correlate directly with its superior methanol selec- 3.3. In situ DRIFTS characterization for probing the reaction mechanism
+tivity and STY, underscoring the pivotal role of Cu–Co3O4 interfacial
+structures in steering the reaction pathway methanol formation. To elucidate the surface reaction mechanisms on Cu7Co3 –300,
+C + In o 0 3 . C T + 3 u o – 7 0 s f C h . u 4 o i r f 3 t t e h – V 3 e b r 0 r y e 0 p l , (cid:0) r a o t 0 t i b h v . e 3 e e – t t 0 h C o . e u 6 C e u 2 l e 1 e p V 0 c 3 – t / r 3 r 2 o 0 e n l 0 p a i , e c t i w a v s k t h e s r i u l t e o c o t f t u h C C r e e o u , C 1 0 0 B o / – C . 2 E 3 u p . 0 + 3 0 s / h 2 a i ( f n p T t d s e a a b w k C l e e s u r o 2 e S + f 3 a C ) n s o . h a 2 l i T + y ft h z a e e n b s d d y e . p c C o o v r o e m e 1 s r 0 e p – n a t 3 h t r 0 s a e 0 t t i , m h v a e e o n n d i D n o R C m s u IF i e 7 t T t C u a S o l D l 3 i s – c R p 3 I e C 0 F c u 0 T tr 1 S u a 0 n – s f 3 d t o u 0 e r d r 0 i p t e h c l s a a e s t w p a a m l e l a y r s s e m t c , a c a t o r a e c n l v o y d e n t u a i d c c l i t i t e n C i d o g O n 2 u r ( e s F h l i e n i y g v g d . a r 3 n C o ) t u g . e 1 s F 0 n u i – g a r 3 f . t a i 0 3 o c 0 A n e ,
+opposing shifts provide quantitative evidence for interfacial charge intermediates according to their characteristic vibrational bands,
+transfer from Cu to Co species. Moreover, systematic variations with including methoxy (CH3O* at 2926, 1463, and 1131 cm (cid:0) 1)
+reduction temperature further highlight the dynamic nature of this [14,39,47–49], formate (HCOO* at 2859 and 1586 cm (cid:0) 1) [39,47,50],
+interaction. From 100 ◦C to 300 ◦C, the Cu 2p3/2 B.E. shift positively and adsorbed CO* (1991 and 1854 cm (cid:0) 1) [51–53] (complete band as-
+( 7 f t r i C 8 v o u 2 e m 2 l . y 4 + 9 . ) t , 3 A o r 2 t e 7 . 5 s 2 8 p 0 1 e e 0 . V c 8 ◦ t i C t v e o , e V t l 9 h y ( 3 e . C 2 I C o n .5 2 u c + 2 e o ) V p n a 3 t n r ( / a C 2 d s u B t f 0 , . r E / o t C h . m e o u f + C 7 C ) 8 o u 0 a 2 0 n .1 p / d C 3 t / u f o 2 r + o B 7 m d . 7 E e 9 . c 9 . r s 8 3 e h 4 a i e . f s V 1 t e n s e ( e C V s g l o i a t g 3 o t h + i v t ) 9 l , e y 3 l r , y 4 e w . s f 5 p r h o e e i m c l V e - a d H si c e g C t p n e O i m r c O i t s e s * t n i t c ( t h 2 s e 8 b a 5 a p r n 7 r e e d a s s s n e h n d o fo c w 1 e r 5 n o 9 C f i 7 H n s c i 3 T m m O a * i (cid:0) b l a 1 l ( e ) r 2 [ s S 9 1 u 6 2 5 r ) 7 f , . a 5 , c T 4 e 1 ] h , 4 e s a 6 p n s 4 e p d c , e e C c a is t O n r d o a * n ( o 1 1 C f 1 9 u 3 C 4 1 8 o 8 0 1 – a 0 c 3 n – m 0 3 d 0 (cid:0) 0 1 , 1 0 8 ) w 3 ( i [ F 2 t 5 h i g c 4 c m . , 5 h 3 (cid:0) 5 a B 1 r ] ) ) - ,
+Co 2p3/2 B.E. for
+Co2+
+and
+Co3+
+increases again, suggesting changes in [15,56,57]. According to previous studies [14], CO*, HCOO* and CH3O*
+the electronic environment due to surface re-oxidation or phase trans- are believed to be key intermediates for methanol formation during CO2
+formation. In particular, electron donation from Cu to Co3O4 has been hydrogention. Although the Cu10 –300 and Co10 –300 catalysts exhibited
+observed in similar Cu-Co3O4 systems [41,42]. This electron transfer the presence of CO* and HCOO* species, the peak intensity differed
+decreases the electron density of Cu, downshifting its d-band center and markedly. In detail, the intensity of CO* signals (1948 and 1832 cm (cid:0) 1) is
+thus weakening H* adsorption. Conversely, the increased electron significantly lower on Co10 –300 than that on Cu10 –300 (1991 and 1854
+density on Co3O4 upshifts its d-band center, enhancing H* adsorption cm (cid:0) 1), whereas the band intensity of HCOO* (2857 cm (cid:0) 1) and CH3O*
+[43]. Importantly, metal adsorption on metallic surfaces generally tends (2927 and 1464 cm (cid:0) 1) is more prominent in Co10 –300. Such differences
+to be stronger than on metal oxides, as elemental metals (oxidation state suggest that Cu10 –300 primarily generates CH3O* via the CO* pathway,
+0) can readily donate electrons to adsorbed molecules, whereas metal whereas Co10 –300 tends to convert to CH3O* via the HCOO* pathway.
+cations in oxides generally require more energy to engage in bonding To show the dynamic evolution of the intermediates, the temporal
+[44–46]. Therefore, even after the downward shift of the d-band center, evolution of the CO*/CH3O* and HCOO*/CH3O* ratio was established
+Cu still retains a relatively strong H* adsorption capacity compared with (relevant IR bands used for the analysis are shaded using the light brown
+Fig. 3. In situ DRIFTS spectra collected over different catalysts: (A) Cu10 –300, (B) Co10 –300, and (C) Cu7Co3 –300; The ratio of CO*/CH3O* and HCOO*/CH3O*
+changes as a function of time, highlighting distinct temporal evolution trends (continuous accumulation vs. rise–fall behavior): (D) Cu10 –300, (E) Co10 –300, and (F)
+Cu7Co3 –300. (Experimental conditions: 2.5 vol% CO2/7.5 vol% H2/Ar, 50 mL⋅min (cid:0)1, applied peak voltage of 7 kV, frequency of 7.5 kHz).
+6
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+rectangles in Fig. 3). For Cu10 –300, both ratios initially increased Co10 –300 >Cu10 –300, which aligns well with the trend in methanol STY
+(Fig. 3D), suggesting that the CO2 conversion on Cu10 –300 under plasma (2.6 >1.3 >1.2 g⋅kgc (cid:0) a 1 t ⋅h (cid:0) 1, Fig. 1A), reinforcing the structure-activity
+conditions likely proceeds via two parallel pathways: (i) hydrogenation relationship.
+of the surface-adsorbed CO* species (which was from plasma-indcued Notably, as shown in Fig. 3F, the CO*/CH3O* ratio over Cu7Co3 –300
+CO2 dissociation), and (ii) hydrogenation of gas-phase excited CO2 remained comparatively stable during the in situ experiment, suggesting
+(*CO2) to form HCOO*. The simultaneous increase in the two ratios a fast CO* hydrogention pathway that quickly reaches equilibrium. In
+reflects the competitive formation and accumulation of the key in- contrast, the HCOO*/CH3O* ratio initially increased and subsequently
+termediates during the initial period of the plasma-assisted CO2 hydro- decreased, indicating transient accumulation of HCOO* species fol-
+genation. However, as the reactions proceeded, the two ratios lowed by their progressive hydrogenation. While the absolute values of
+progressed differently, that is, CO*/CH3O* decreased gradually, whilst the CO/CH3O and HCOO*/CH3O* ratios at specific time points are not
+HCOO*/CH3O* continued to increase. The findings indicate the markedly different between Cu10 –300 and Cu7Co3 –300, temporal evo-
+continuous hydrogenation of CO* species on the surface of Cu10 –300, lution diverges significantly, i.e., Cu10 –300 exhibits continuous HCOO*
+forming CH3O*, whereas HCOO* accumulates on the catalyst surface accumulation, whereas Cu7Co3 –300 effective HCOO* consumption. This
+without further transformation. The DRIFTS data and discussion above distinctinc behavior, together with the stronger CH3O* signals observed
+suggest the CO* hydrogenation pathway is likely dominating on in Fig. 3C, provides compelling evidence that both CO* hydrogenation
+Cu10 –300 and is responsible for methanol formation in the plasma- and, more critically, the HCOO* hydrogenation pathway are markedly
+assisted CO2 hydrogenation, i.e., Cu10 –300 was not capable of promot- accelerated over Cu7Co3 –300. Such enhancement can be rationalized by
+ing HCOO* hydrogenation. Conversely, as shown in Fig. 3E, both the interfacial electron transfer between Cu and Co3O4 (Fig. 2C and D),
+CO*/CH3O* and HCOO*/CH3O* ratios initially increased and then which facilitates hydrogen spillover from Cu to Co3O4 sites (to be dis-
+decreased synchronously to the plateau over Co10 –300, indicating that cussed below). The resulting hydrogen flux not only sustains efficient
+the reactions involving CO* and HCOO* reach the equilibria. Hence, CO* hydrogenation on Cu sites but also activates the formate pathway
+considering the measured activity data (Fig. 1A, i.e., comparable CO2 on Co3O4 sites, thereby accounting for the improved methanol produc-
+conversions and CH3OH STY on the two monometallic catalysts), tivity achieved by the bimetallic catalyst.
+Co10 –300 could promote both CO* and HCOO* hydrogenation pathways XRD analysi (Fig. 4A) confirm that Cu10 –300 is dominaed by metallic
+for methanol formation, but the CO* pathway is less considerable than Cu, whereas Co10 –300 primarily consists of Co3O4. Among the mixed
+that on Cu10 –300. compositions, Cu7Co3 –300 displays more pronounced diffraction peaks
+Regarding the bimetallic Cu7Co3 –300 catalyst, which exhibited the corresponding to Cu, Cu2O and CuO compared with Cu3Co7 –300 and
+highest methanol STY, the corresponding in situ DRIFTS spectra Cu5Co5 –300. H2-TPR/TPD further substantiates hydrogen spillover from
+(Fig. 3C) show the strongest CH3O* signal, a feature attributable to Cu to Co3O4 in Cu7Co3 –300. For Cu10 –300, a single reduction peak at
+enhanced adsorption strength from the aforementioned charge redis- ~308 ◦C corresponds to CuO → metallic Cu0 [14] (Fig. 4B). Co10 –300
+tribution. The observed band intensity follows the order Cu7Co3 –300 > exhibits a major reduction peak at ~385 ◦C, followed by a smaller peak
+Fig. 4. (A) XRD patterns for SiO2 and CuxCo(10-x)-300 catalysts; (B) H2-TPR profiles of the CuxCo(10-x)-300 catalysts; (C) H2-TPD profiles of CuxCo(10-x)-300; Reaction
+mechanisms illustration on the catalysts surfaces: (D) Cu10 –300; (E) Co10 –300; (F) Cu7Co3 –300.
+7
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+near 555 ◦C, attributable to Co3O4 → CoO and CoO → Co0, respectively performance. The optimized Cu7Co3 –300 catalyst achieved the
+[15,58]. In Cu7Co3 –300, the CuO → Cu0 transition shifts upward by comparatively highest performance with CO2 conversion of 15.3 %,
+22 ◦C (330 ◦C vs. 308 ◦C for Cu10 –300), while the Co3O4 → CoO and CH3OH STY of 2.6 g⋅kgc (cid:0) a 1 t ⋅h (cid:0) 1, owing to the formation of intimately
+CoO → Co0 transitions shift downward by 15 ◦C (370 ◦C vs. 385 ◦C) and coupled metallic Cu and Co3O4 phases. XPS analysis revealed interfacial
+35 ◦C (520 ◦C vs. 555 ◦C), respectively. This reciprocal shift, i.e., electron transfer from Cu to Co3O4, weakening H* adsorption and pro-
+elevated Cu reduction temperature and lowered Co oxide reduction moting hydrogen spillover (to Co3O4), which enhanced the hydroge-
+temperatures, provides strong evidence for interfacial hydrogen trans- nation capacity of Co3O4 and enabled efficient consumption of both
+fer, whereby activated hydrogen generated on Cu sites migrates to HCOO* and CO* intermediates. In-situ DRIFTS and H2-TPR/D studies
+Co3O4, facilitating its reduction. Similar spillover effects have been re- confirmed that, while monometallic Cu favors the CO* pathway and Co
+ported for other bimetallic systems [59,60], such as Cu–Ni and Cu–Fe. facilitates both CO* and HCOO* hydrogenation, the Cu–Co3O4 interface
+These findings clarify why the performance difference between in Cu7Co3 –300 simultaneously promotes both routes, particularly the
+Cu3Co7 –300 and Cu5Co5 –300 is minimal, whereas Cu7Co3 –300 exhibits formate pathway, resulting in superior methanol productivity. These
+markedly higher activity. As shown in Fig. 4B, the reduction tempera- findings provides valuable insights into the rational design of highly
+tures of Cu species in Cu3Co7 –300 (~284 ◦C) and Cu5Co5 –300 (~282 ◦C) efficient CO2 hydrogenation catalysts for plasma catalytic systems.
+are lower than that of monometallic Cu10 –300 (~308 ◦C), likely due to
+the lower Cu loading, which enhances dispersion and facilitates reduc- CRediT authorship contribution statement
+tion. However, the reduction temperatures of Co species in both cata-
+lysts (~384 ◦C and ~ 385 ◦C) remain enssentially identical to that of Meng Fang: Writing – original draft, Software, Investigation, Formal
+monometallic Co10 –300 (~385 ◦C). This indicates that at low Cu con- analysis, Data curation. Shaowei Chen: Writing – original draft, Visu-
+tent, effective Cu-Co3O4 electronic interactions are absent, preenting alization, Validation, Software, Methodology. Yan Shao: Supervision,
+hydrogen spillover from Cu to Co3O4 and offering no promotion of Co Methodology. Yi Chen: Writing – review & editing. Yaru Ni: Supervi-
+reduction. By contrast, in the optimal Cu7Co3 –300 catalyst, the Cu sion, Resources. Jiangqi Niu: Writing – review & editing, Supervision,
+reduction temperature shifts upward to ~330 ◦C (higher than that of Methodology, Investigation, Formal analysis, Data curation, Conceptu-
+Cu10 –300), while that of Co species shifts downward to ~370 ◦C (lower alization. Sibudjing Kawi: Supervision. Huanhao Chen: Supervision,
+than that of Co10 –300). This reciprocal shift demonstrates strong inter- Resources, Project administration, Funding acquisition, Conceptualiza-
+facial electron transfer from Cu to Co3O4. Consequently, the synergistic tion. Xiaolei Fan: Writing – review & editing, Supervision, Resources,
+Cu-Co3O4 in Cu7Co3 –300 accounts for its significantly enhanced meth- Project administration, Funding acquisition, Conceptualization.
+anol productivity compared to Cu3Co7 –300 and Cu5Co5 –300. H2-TPD
+analysis (Fig. 4C) reveals distinct hydrogen adsorption–desorption be- Declaration of competing interest
+haviors for the catalysts. Cu10 –300 exhibits pronounced desorption
+peaks at 119 ◦C and 442 ◦C, whilst Co10 –300 shows weaker peaks at The authors declare that they have no known competing financial
+115 ◦C and 440 ◦C, indicating a higher hydrogen adsorption capacity for interests or personal relationships that could have appeared to influence
+Cu relative to Co3O4. Importantly, Cu7Co3 –300 exhibits desorption the work reported in this paper.
+peaks at 118 ◦C and 474 ◦C, with the latter significantly exceeding those
+of the two monometallic catalysts, demonstrating that interfacial elec- Acknowledgements
+tron transfer enhances hydrogen storage/retention capacity of Co3O4
+sites via hydrogen spillover from Cu. This observation provides insight This project has received fundings from the National Natural Science
+into why the methanol STY of Cu3Co7 –300 is lower than that of Foundation of China (Nos. 22278204, W2431016), the International
+Cu10 –300. As shown in Fig. 4C, Cu10 –300's stronger desorption peaks (at Science and Technology Cooperation Project of Innovative Supporting
+119 ◦C and 442 ◦C) indicate a higher desnity of active hydrogen Plan from Jiangsu Provincial Department of Science and Technology
+adsorption sites. In contrast, Cu3Co7 –300 exhibits markedly weaker (No. BZ2022040), the State Key Laboratory of Materials-Oriented
+desorption peaks, reflecting fewer effective hydrogen adsorption sites. Chemical Engineering (Nos. SKL-MCE-24A09), the Wenzhou Munic-
+Our in situ DRIFTS study confirms that methanol formation on Cu sites ipal Science and Technology Bureau (Nos. G20240011, ZG2024051),
+proceeds predominantly through the CO* hydrogenation pathway, the National Research Foundation, Singapore, and A*STAR under its
+which requires abundant surface hydrogen. Therefore, the superior Low-Carbon Energy Research (LCER) Funding Initiative (FI) Project
+hydrogen adsorption capacity of Cu10 –300 facilitates more efficient CO* (U2102d2011, WBS: A-8000278-00-00), and Shell Global Solutions In-
+hydrogenation, resulting in a higher methanol STY than Cu3Co7 –300. ternational B.V. (WBS A-8001847-00-00).
+Integrating these findings with the CO*/HCOO* evolution observed in
+DRIFTS allows us to propose distinct mechanistic models: (i) Cu10 –300 Appendix A. Supplementary data
+primarily follows the CO* hydrogenation pathway, with limited HCOO*
+hydrogenation (Fig. 4D); (ii) Co10 –300 can facilitate both CO* and Supplementary data to this article can be found online at https://doi.
+HCOO* hydrogenation pathways (Fig. 4E); (iii) Cu7Co3 –300 achieves org/10.1016/j.cej.2025.169912.
+benefits from interfacial electron transfer from Cu to Co3O4, enabling
+dynamic hydrogen spillover. This allows Co3O4 to act as an effective Data availability
+hydrogen reservoir, accelerating the hydrogenation of both CO* and
+HCOO* into CH3O* intermediates, which are subsequently hydroge- Data will be made available on request.
+nated to CH3OH (Fig. 4F).
+References
+4. Conclusions
+[1] J. Shah, T. Wu, J. Lucero, M.A. Carreon, M.L. Carreon, Nonthermal plasma
+This study demonstrates the promising potential of a novel plasma- synthesis of ammonia over Ni-MOF-74, ACS Sustain. Chem. Eng. 7 (1) (2018)
+377–383, https://doi.org/10.1021/acssuschemeng.8b03705.
+catalytic process for CO2 hydrogenation to methanol under ambient [2] S. Xu, S. Chansai, C. Stere, B. Inceesungvorn, A. Goguet, K. Wangkawong, S.F.
+conditions using CuCo bimetallic catalysts. Systematic screening of R. Taylor, N. Al-Janabi, C. Hardacre, P.A. Martin, X. Fan, Sustaining metal–organic
+catalysts with varying Cu/Co ratios revealed that, while monometallic frameworks for water–gas shift catalysis by non-thermal plasma, Nat. Catal. 2 (2)
+(2019) 142–148, https://doi.org/10.1038/s41929-018-0206-2.
+Cu or Co can independently promote methanol production, their syn-
+[3] T. Suttikul, S. Nuchdang, D. Rattanaphra, T. Photsathain, C. Phalakornkule,
+ergistic combination (Cu7Co3 –300) delivers superior catalytic Plasma-assisted CO2 reforming of methane over Ni-based catalysts: promoting role
+8
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+of ag and Sn secondary metals, Int. J. Hydrog. Energy 47 (72) (2022) [27] Q. Li, J. Song, G.S. Liu, Y. Liu, J. Wang, X.Q. Zeng, Migration kinetics of twinning
+30830–30842, https://doi.org/10.1016/j.ijhydene.2021.12.079. disconnections in nanotwinned cu: an in situ HRTEM deformation study, Scr.
+[4] Y. Chen, S. Chen, Y. Shao, C. Quan, N. Gao, X. Fan, H. Chen, Siliceous mesocellular Mater. 194 (2021), https://doi.org/10.1016/j.scriptamat.2020.11.006.
+foam supported cu catalysts for promoting non-thermal plasma activated CO2 [28] B. Varghese, C.H. Teo, Y. Zhu, M.V. Reddy, B.V.R. Chowdari, A.T.S. Wee, V.B.
+hydrogenation toward methanol synthesis, Front. Chem. Sci. Eng. 18 (7) (2024), C. Tan, C.T. Lim, C.H. Sow, Co3O4 nanostructures with different morphologies and
+https://doi.org/10.1007/s11705-024-2419-z. their field-emission properties, Adv. Funct. Mater. 17 (12) (2007) 1932–1939,
+[5] A. Bogaerts, G. Centi, Plasma technology for CO2 conversion: a personal https://doi.org/10.1002/adfm.200700038.
+perspective on prospects and gaps, Front. Energy Res. 8 (2020), https://doi.org/ [29] M. Jayakumar, K. Hemalatha, A.A. Chander, A.K. Sahu, A.S. Prakash, Origin of
+10.3389/fenrg.2020.00111. charge storage in cobalt oxide - anchored graphene nanocomposites, Carbon 125
+[6] M.H. Hasan, T.M.I. Mahlia, M. Mofijur, I.M. Rizwanul Fattah, F. Handayani, H. (2017) 168–179, https://doi.org/10.1016/j.carbon.2017.09.002.
+C. Ong, A.S. Silitonga, A comprehensive review on the recent development of [30] R. Gao, L. Liu, Z. Hu, P. Zhang, X. Cao, B. Wang, X. Liu, The role of oxygen
+Ammonia as a renewable energy carrier, Energies 14 (13) (2021), https://doi.org/ vacancies in improving the performance of CoO as a bifunctional cathode catalyst
+10.3390/en14133732. for rechargeable Li–O2 batteries, J Mater Chem A 3 (34) (2015) 17598–17605,
+[7] S. Verhelst, J.W.G. Turner, L. Sileghem, J. Vancoillie, Methanol as a fuel for https://doi.org/10.1039/c5ta03885e.
+internal combustion engines, Prog. Energy Combust. Sci. 70 (2019) 43–88, https:// [31] T. Ghodselahi, M.A. Vesaghi, A. Shafiekhani, A. Baghizadeh, M. Lameii, XPS study
+doi.org/10.1016/j.pecs.2018.10.001. of the cu@Cu2O core-shell nanoparticles, Appl. Surf. Sci. 255 (5) (2008)
+[8] L. Wang, Y. Yi, H. Guo, X. Tu, Atmospheric pressure and room temperature 2730–2734, https://doi.org/10.1016/j.apsusc.2008.08.110.
+synthesis of methanol through plasma-catalytic hydrogenation of CO2, ACS Catal. [32] M.C. Biesinger, L.W.M. Lau, A.R. Gerson, R.S.C. Smart, Resolving surface chemical
+8 (1) (2017) 90–100, https://doi.org/10.1021/acscatal.7b02733. states in XPS analysis of first row transition metals, oxides and hydroxides: Sc, Ti,
+[9] N. Joshi, S. Loganathan, Methanol synthesis from CO2 using Ni and cu supported Fe V, Cu and Zn, Appl. Surf. Sci. 257 (3) (2010) 887–898, https://doi.org/10.1016/j.
+catalytic system: understanding the role of nonthermal plasma surface discharge, apsusc.2010.07.086.
+Plasma Process. Polym. 18 (5) (2021), https://doi.org/10.1002/ppap.202000104. [33] L. Lukashuk, N. Yigit, H. Li, J. Bernardi, K. Fo¨ttinger, G. Rupprechter, Operando
+[10] Z. Cui, S. Meng, Y. Yi, A. Jafarzadeh, S. Li, E.C. Neyts, Y. Hao, L. Li, X. Zhang, XAS and NAP-XPS investigation of CO oxidation on meso- and nanoscale CoO
+X. Wang, A. Bogaerts, Plasma-catalytic methanol synthesis from CO2 catalysts, Catal. Today 336 (2019) 139–147, https://doi.org/10.1016/j.
+hydrogenation over a supported cu cluster catalyst: insights into the reaction cattod.2018.12.052.
+mechanism, ACS Catal. 12 (2) (2022) 1326–1337, https://doi.org/10.1021/ [34] S. Mo, Q. Zhang, Q. Ren, J. Xiong, M. Zhang, Z. Feng, D. Yan, M. Fu, J. Wu, L. Chen,
+acscatal.1c04678. D. Ye, Leaf-like co-ZIF-L derivatives embedded on Co2AlO4/Ni foam from
+[11] S. Meng, L. Wu, M. Liu, Z. Cui, Q. Chen, S. Li, J. Yan, L. Wang, X. Wang, J. Qian, hydrotalcites as monolithic catalysts for toluene abatement, J. Hazard. Mater. 364
+H. Guo, J. Niu, A. Bogaerts, Y. Yi, Plasma-driven CO2 hydrogenation to CH3OH (2019) 571–580, https://doi.org/10.1016/j.jhazmat.2018.10.020.
+over Fe2O3/γ-Al2O3 catalyst, AICHE J. 69 (10) (2023), https://doi.org/10.1002/ [35] L. Xu, Q. Jiang, Z. Xiao, X. Li, J. Huo, S. Wang, L. Dai, Plasma-engraved Co3O4
+aic.18154. nanosheets with oxygen vacancies and high surface area for the oxygen evolution
+[12] Y.-L. Men, Y. Liu, Q. Wang, Z.-H. Luo, S. Shao, Y.-B. Li, Y.-X. Pan, Highly dispersed reaction, Angew. Chem. 128 (17) (2016) 5363–5367, https://doi.org/10.1002/
+Pt-based catalysts for selective CO2 hydrogenation to methanol at atmospheric ange.201600687.
+pressure, Chem. Eng. Sci. 200 (2019) 167–175, https://doi.org/10.1016/j. [36] M.C. Biesinger, B.P. Payne, A.P. Grosvenor, L.W.M. Lau, A.R. Gerson, R.S.C. Smart,
+ces.2019.02.004. Resolving surface chemical states in XPS analysis of first row transition metals,
+[13] M. Ronda-Lloret, Y. Wang, P. Oulego, G. Rothenberg, X. Tu, N.R. Shiju, CO2 oxides and hydroxides: Cr, Mn, Fe, Co and Ni, Appl. Surf. Sci. 257 (7) (2011)
+hydrogenation at atmospheric pressure and low temperature using plasma- 2717–2730, https://doi.org/10.1016/j.apsusc.2010.10.051.
+enhanced catalysis over supported cobalt oxide catalysts, ACS Sustain. Chem. Eng. [37] J. Zhong, Y. Zeng, M. Zhang, W. Feng, D. Xiao, J. Wu, P. Chen, M. Fu, D. Ye,
+8 (47) (2020) 17397–17407, https://doi.org/10.1021/acssuschemeng.0c05565. Toluene oxidation process and proper mechanism over Co3O4 nanotubes:
+[14] Q. Chen, S. Meng, R. Liu, X. Zhai, X. Wang, L. Wang, H. Guo, Y. Yi, Plasma-catalytic investigation through in-situ DRIFTS combined with PTR-TOF-MS and quasi in-situ
+CO2 hydrogenation to methanol over CuO-MgO/Beta catalyst with high selectivity, XPS, Chem. Eng. J. 397 (2020), https://doi.org/10.1016/j.cej.2020.125375.
+Appl. Catal. B Environ. 342 (2024), https://doi.org/10.1016/j. [38] C.H. Wu, B. Eren, H. Bluhm, M.B. Salmeron, Ambient-pressure X-ray photoelectron
+apcatb.2023.123422. spectroscopy study of cobalt foil model catalyst under CO, H2, and their mixtures,
+[15] Y. Wang, J. Yang, Y. Sun, D. Ye, B. Shan, S.C.E. Tsang, X. Tu, Engineering Ni-co ACS Catal. 7 (2) (2017) 1150–1157, https://doi.org/10.1021/acscatal.6b02835.
+bimetallic interfaces for ambient plasma-catalytic CO2 hydrogenation to methanol, [39] H. Zhao, R. Yu, S. Ma, K. Xu, Y. Chen, K. Jiang, Y. Fang, C. Zhu, X. Liu, Y. Tang,
+Chem 10 (8) (2024) 2590–2606, https://doi.org/10.1016/j.chempr.2024.06.022. L. Wu, Y. Wu, Q. Jiang, P. He, Z. Liu, L. Tan, The role of Cu1 –O3 species in single-
+[16] F. Zhang, B. Li, X. Quan, K. Wang, J. Xu, T. Wu, Z. Li, M. Yan, S. Liu, Y. He, Y. Shi, atom cu/ZrO2 catalyst for CO2 hydrogenation, Nat. Catal. 5 (9) (2022) 818–831,
+Y. Su, P. Xie, Revealing the dynamics of oxygen vacancy in ZnO1–x/cu during https://doi.org/10.1038/s41929-022-00840-0.
+robust methanol synthesis from CO2, ACS Catal. 14 (9) (2024) 7136–7148, https:// [40] F. Cao, G. Liu, X. Wang, L. Tan, N. Tsubaki, The relationship between electronic
+doi.org/10.1021/acscatal.4c01648. behavior of single atom catalysts and CO2 reduction to oxygenates, EnergyChem 6
+[17] E.C. Neyts, Plasma-surface interactions in plasma catalysis, Plasma Chem. Plasma (6) (2024), https://doi.org/10.1016/j.enchem.2024.100141.
+Process. 36 (1) (2015) 185–212, https://doi.org/10.1007/s11090-015-9662-5. [41] Z. Sheng, H. Zhou, Y. Zhang, J. Li, L. Wang, Sheet-like morphology CuO/Co3O4
+[18] Y.T. Shah, J. Verma, S.S. Katti, Plasma activated catalysis for carbon dioxide nanocomposites for enhanced catalysis in hydrogenation of CO2 to methanol,
+dissociation: a review, J. Indian Chem. Soc. 98 (10) (2021), https://doi.org/ Nanomaterials 13 (24) (2023), https://doi.org/10.3390/nano13243153.
+10.1016/j.jics.2021.100152. [42] P.W. Liangbo Xiea, Wenwen Zhenga, Sihui Zhanb, Yuguo Xiac, Yuepeng Liua,
+[19] M. Rashad, M. Rüsing, G. Berth, K. Lischka, A. Pawlis, Y. Zhao, CuO and Co3O4 Wenjing Yanga, Yi Lia, The strong metal–support interactions induced
+nanoparticles: synthesis, characterizations, and Raman spectroscopy, electrocatalytic three- electron oxygen reduction to hydroxyl radicals for water
+J. Nanomater. 2013 (1) (2013), https://doi.org/10.1155/2013/714853. treatment, Proc. Natl. Acad. Sci. USA 120 (2023), https://doi.org/10.1073/pnas.
+[20] S.A. Makhlouf, Z.H. Bakr, K.I. Aly, M.S. Moustafa, Structural, electrical and optical [43] M. Li, Z. Xie, X. Zheng, L. Li, J. Li, W. Ding, Z. Wei, Revealing the regulation
+properties of Co3O4 nanoparticles, Superlattice. Microst. 64 (2013) 107–117, mechanism of Ir–MoO2 interfacial chemical bonding for improving hydrogen
+https://doi.org/10.1016/j.spmi.2013.09.023. oxidation reaction, ACS Catal. 11 (24) (2021) 14932–14940, https://doi.org/
+[21] R. Juˇske˙nas, V. Karpaviˇciene˙, V. Pakˇstas, A. Selskis, V. Kapoˇcius, Electrochemical 10.1021/acscatal.1c04440.
+and XRD studies of cu–Zn coatings electrodeposited in solution with d-mannitol, [44] Q. Dang, H. Lin, Z. Fan, L. Ma, Q. Shao, Y. Ji, F. Zheng, S. Geng, S.-Z. Yang,
+J. Electroanal. Chem. 602 (2) (2007) 237–244, https://doi.org/10.1016/j. N. Kong, W. Zhu, Y. Li, F. Liao, X. Huang, M. Shao, Iridium metallene oxide for
+jelechem.2007.01.004. acidic oxygen evolution catalysis, Nat. Commun. 12 (2021) 6007, https://doi.org/
+[22] J. Pike, S.-W. Chan, F. Zhang, X. Wang, J. Hanson, Formation of stable Cu2O from 10.1038/s41467-021-26336-2.
+reduction of CuO nanoparticles, Appl. Catal. A Gen. 303 (2) (2006) 273–277, [45] G.G.V.T.T. Magkoev, D. Remar, A.M.C. Moutinho, Comparative study of metal
+https://doi.org/10.1016/j.apcata.2006.02.008. adsorption on the metaland the oxide surfaces, Solid State Commun. 122 (2002)
+[23] X. Liu, J. Xu, S. Li, Z. Chen, X. Xu, X. Fang, X. Wang, Using XRD extrapolation 341–346.
+method to design Ce-cu-O solid solution catalysts for methanol steam reforming to [46] M. Calatayud, A. Markovits, M. Menetrey, B. Mguig, C. Minot, Adsorption on
+produce H2: the effect of CuO lattice capacity on the reaction performance, Catal. perfect and reduced surfaces of metal oxides, Catal. Today 85 (2–4) (2003)
+Today 402 (2022) 228–240, https://doi.org/10.1016/j.cattod.2022.04.012. 125–143, https://doi.org/10.1016/s0920-5861(03)00381-x.
+[24] Y. Fan, R. Li, B. Wang, X. Feng, X. Du, C. Liu, F. Wang, C. Liu, C. Dong, Y. Ning, [47] W. Wang, Z. Qu, L. Song, Q. Fu, CO2 hydrogenation to methanol over cu/CeO2 and
+R. Mu, Q. Fu, Water-assisted oxidative redispersion of cu particles through cu/ZrO2 catalysts: tuning methanol selectivity via metal-support interaction,
+formation of cu hydroxide at room temperature, Nat. Commun. 15 (1) (2024), J. Energy Chem. 40 (2020) 22–30, https://doi.org/10.1016/j.jechem.2019.03.001.
+https://doi.org/10.1038/s41467-024-47397-z. [48] L. Wang, U.J. Etim, C. Zhang, L. Amirav, Z. Zhong, CO2 activation and
+[25] L. Junjie, Y. Xing, S. Tielin, C. Chaoliang, F. Jinhu, C. Siyi, L. Guanglan, Low- hydrogenation on cu-ZnO/Al2O3 nanorod catalysts: an in situ FTIR study,
+temperature and low-pressure cu–cu bonding by highly sinterable cu nanoparticle Nanomaterials 12 (15) (2022), https://doi.org/10.3390/nano12152527.
+paste, Nanoscale Res. Lett. 12 (2017), https://doi.org/10.1186/s11671-017-2037- [49] I.A. Fisher, A.T. Bell, In situ infrared study of methanol synthesis from H2/CO over
+5. Cu/SiO2 and Cu/ZrO2/SiO2, J. Catal. 178 (1998) 153–173.
+[26] V. Fallah, A. Korinek, N. Ofori-Opoku, N. Provatas, S. Esmaeili, Atomistic [50] R. Ye, L. Ma, J. Mao, X. Wang, X. Hong, A. Gallo, Y. Ma, W. Luo, B. Wang, R. Zhang,
+investigation of clustering phenomenon in the Al–cu system: three-dimensional M.S. Duyar, Z. Jiang, J. Liu, A Ce-CuZn catalyst with abundant cu/Zn-OV-Ce active
+phase-field crystal simulation and HRTEM/HRSTEM characterization, Acta Mater. sites for CO2 hydrogenation to methanol, nature, Communications 15 (1) (2024),
+61 (17) (2013) 6372–6386, https://doi.org/10.1016/j.actamat.2013.07.015. https://doi.org/10.1038/s41467-024-46513-3.
+9
+---PAGE BREAK---
+M. Fang et al. C h e m i c a l E n g i n e e r i n g J o u r n a l 525 (2025) 169912
+[51] P. Jia, Y. Liu, R. Yang, P. Luo, W. Huang, Insight into the structural sensitivity of [56] N.K. Ming Jiang, Toshihiko Ozaki, Muneyoshi Yamada, Adsorption properties of
+CuZnAl catalysts for CO hydrogenation to alcohols, Fuel 323 (2022), https://doi. cobalt and cobalt-manganese catalysts studied by in situ diffuse reflectance FTIR
+org/10.1016/j.fuel.2022.124265.
++
+using COand CO+CH2 asprobes, Appl. Catal. A Gen. 209 (2001) 59–70.
+[52] H. Zang, C. Liu, Q. Ji, J. Wang, H. Lu, N. Yu, B. Geng, Enhancing local K [57] C.B.G. Kadinov, S. Todorova, A. Palazov, IR spectroscopy study of CO adsorption
+adsorption by high-density cube corners for efficient electroreduction of CO2 to C2 and of the interaction between CO and hydrogen on alumina-supported cobalt,
++products, Chem. Sci. 15 (28) (2024) 10858–10866, https://doi.org/10.1039/ J. Chem. Soc., Faraday T rans. 94 (1998) 3027–3031.
+d4sc02170c. [58] A. Jha, D.-W. Jeong, Y.-L. Lee, I.W. Nah, H.-S. Roh, Enhancing the catalytic
+[53] J. Salimon, R.M. Herna´ndez-Romero, M. Kalaji, The dynamics of the conversion of performance of cobalt oxide by doping on ceria in the high temperature water–gas
+linear to bridge bonded CO on Cu, J. Electroanal. Chem. 538–539 (2002) 99–108, shift reaction, RSC Adv. 5 (125) (2015) 103023–103029, https://doi.org/10.1039/
+https://doi.org/10.1016/S0022-0728(02)01052-5. c5ra22704f.
+[54] L. Wang, E. Guan, Y. Wang, L. Wang, Z. Gong, Y. Cui, X. Meng, B.C. Gates, F.- [59] W. Yang, Y. Feng, W. Chu, Catalytic chemical vapor deposition of methane to
+S. Xiao, Silica accelerates the selective hydrogenation of CO2 to methanol on cobalt carbon nanotubes: copper promoted effect of Ni/MgO catalysts, J. Nanotechnol.
+catalysts, Nat. Commun. 11 (1) (2020), https://doi.org/10.1038/s41467-020- 2014 (2014) 1–5, https://doi.org/10.1155/2014/547030.
+14817-9. [60] E. de Smit, F.M.F. de Groot, R. Blume, M. Ha¨vecker, A. Knop-Gericke, B.
+[55] C. Yang, S. Liu, Y. Wang, J. Song, G. Wang, S. Wang, Z.J. Zhao, R. Mu, J. Gong, The M. Weckhuysen, The role of Cu on the reduction behavior and surface properties of
+interplay between structure and product selectivity of CO2 hydrogenation, Angew. Fe-based Fischer–Tropsch catalysts, Phys. Chem. Chem. Phys. 12 (3) (2010)
+Chem. Int. Ed. 58 (33) (2019) 11242–11247, https://doi.org/10.1002/ 667–680, https://doi.org/10.1039/b920256k.
+anie.201904649.
+10
+---PAGE BREAK---

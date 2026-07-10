@@ -1,0 +1,35 @@
+# Third-party skills (large git repos)
+skills/
+
+# Build artifacts and binaries
+CASTEP提取工具/build/
+CASTEP提取工具/dist/
+CASTEP提取工具/*.spec
+**/dist/
+**/build/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Conversation data (raw JSONL)
+conversations/**/raw.jsonl
+
+# Screenshots and temp images
+screenshots/
+识别图片存放地址/
+璇嗗埆鍥剧墖瀛樻斁鍦板湴鍧/
+截图工具/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

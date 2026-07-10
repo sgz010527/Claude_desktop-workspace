@@ -1,0 +1,432 @@
+{
+  "status": "ok",
+  "script": "extract_source_text.py",
+  "schema_version": 1,
+  "paper_id": "doi:10.1016/j.apcatb.2025.125334",
+  "title": "Optimizing CO2 hydrogenation to methanol by enriching ZnOx/Cu interfacial sites in Zn-dispersed HKUST-1 derived catalysts",
+  "source_kind": "pdf_text",
+  "raw_sections_path": "D:\\.cloude code\\文献阅读\\paper4_workdir\\paper4_raw_sections.jsonl",
+  "full_text_md_path": "D:\\.cloude code\\文献阅读\\paper4_workdir\\paper4_full_text.md",
+  "pdf": {
+    "path": "D:\\.cloude code\\文献阅读\\Optimizing CO2 hydrogenation to methanol by enriching ZnOx-Cu interfacial sites in Zn-dispersed HKUST-1 derived catalysts.pdf",
+    "total_pages": 11,
+    "text_pages_extracted": 11,
+    "text_max_pages": null,
+    "text_truncated": false
+  },
+  "coverage": {
+    "total_pages": 11,
+    "text_max_pages": null,
+    "text_pages_extracted": 11,
+    "text_pages_scanned": 11,
+    "text_truncated": false,
+    "truncated_due_to_page_limit": false,
+    "appendix_detected": false,
+    "appendix_start_page": null,
+    "references_start_page": null
+  },
+  "sections": [
+    {
+      "section_id": "sec:preamble",
+      "kind": "preamble",
+      "title": "preamble",
+      "page_start": 1,
+      "page_end": 1,
+      "char_count": 1705,
+      "text_hash_sha256": "32fdd882376579a53361ea07a28fc82980e3f79d29725ee02b8532265845fb3c"
+    },
+    {
+      "section_id": "sec:introduction",
+      "kind": "introduction",
+      "title": "1. Introduction",
+      "page_start": 1,
+      "page_end": 6,
+      "char_count": 22441,
+      "text_hash_sha256": "e6c7e1d2b0a94b4980c2a5f3031eedd557004632c888d744aebd9ea219c53fa4"
+    },
+    {
+      "section_id": "sec:method",
+      "kind": "method",
+      "title": "method.",
+      "page_start": 6,
+      "page_end": 10,
+      "char_count": 23097,
+      "text_hash_sha256": "a24f29d96ed30d75312bdffb79651cc64013c50e88c24f279dba36aaa3cdcfc7"
+    },
+    {
+      "section_id": "sec:conclusion",
+      "kind": "conclusion",
+      "title": "4. Conclusion",
+      "page_start": 10,
+      "page_end": 11,
+      "char_count": 2137,
+      "text_hash_sha256": "14b4ee861a0d0d34ea26bb32083a2fee7777a7883602afb06360b84102ed172b"
+    },
+    {
+      "section_id": "sec:acknowledgements",
+      "kind": "acknowledgments",
+      "title": "Acknowledgements",
+      "page_start": 11,
+      "page_end": 11,
+      "char_count": 288,
+      "text_hash_sha256": "a1039607c4699a8edfa0272f5b2a769bdbcef9417b52ee06a4f837dc82ee38c6"
+    },
+    {
+      "section_id": "sec:appendix-a-supporting-information",
+      "kind": "appendix",
+      "title": "Appendix A. Supporting information",
+      "page_start": 11,
+      "page_end": 11,
+      "char_count": 177,
+      "text_hash_sha256": "5be86f7f8817de99883793866793f993c4ef04d35aafaf351dc38f28992c0f8b"
+    },
+    {
+      "section_id": "sec:references",
+      "kind": "references",
+      "title": "References",
+      "page_start": 11,
+      "page_end": 11,
+      "char_count": 7636,
+      "text_hash_sha256": "b170b5ec2cbd397eb7ddb10062ab25125ed8bcbe21e31c6a8f2febfb3b7415e6"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "char_count": 4878,
+      "section_ids": [
+        "sec:preamble",
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 2,
+      "char_count": 7302,
+      "section_ids": [
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 3,
+      "char_count": 4840,
+      "section_ids": [
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 4,
+      "char_count": 4305,
+      "section_ids": [
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 5,
+      "char_count": 2520,
+      "section_ids": [
+        "sec:introduction"
+      ]
+    },
+    {
+      "page": 6,
+      "char_count": 4358,
+      "section_ids": [
+        "sec:introduction",
+        "sec:method"
+      ]
+    },
+    {
+      "page": 7,
+      "char_count": 3536,
+      "section_ids": [
+        "sec:method"
+      ]
+    },
+    {
+      "page": 8,
+      "char_count": 3058,
+      "section_ids": [
+        "sec:method"
+      ]
+    },
+    {
+      "page": 9,
+      "char_count": 8844,
+      "section_ids": [
+        "sec:method"
+      ]
+    },
+    {
+      "page": 10,
+      "char_count": 4533,
+      "section_ids": [
+        "sec:method",
+        "sec:conclusion"
+      ]
+    },
+    {
+      "page": 11,
+      "char_count": 9440,
+      "section_ids": [
+        "sec:conclusion",
+        "sec:acknowledgements",
+        "sec:appendix-a-supporting-information",
+        "sec:references"
+      ]
+    }
+  ],
+  "captions": {
+    "figures": [
+      {
+        "id": "Fig 1",
+        "caption": "Schematic diagram of the ZnO/Cu-MOF-IM catalyst synthesized from the HKUST-1 precursor. Step 1: Impregnation with Zn2+; Step 2: Calcination,",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Figure S2",
+        "caption": "where the combustion of the organic ligand (BTC) in air oc­",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Fig 2",
+        "caption": "Material structure characterization based on HKUST-1 precursor. (a) XRD patterns of HKUST-1 and (Zn)HKUST-1; SEM images of (b) HKUST-1 and (c)",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Fig 3",
+        "caption": "The crystal structure and morphology of catalysts. In situ XRD patterns and evolution of particle size of Cu and ZnO: (a) ZnO/Cu-MOF-IM, (b) ZnO-CuO-",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Fig 3d",
+        "caption": "the ZnO/Cu-MOF-IM catalyst exhibits a close distribution of",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Fig 4",
+        "caption": "Electronic structure of ZnOx/Cu interfacial sites. quasi in situ XPS of (a) Zn LMM and (b) O 1 s; (c) EPR characterization; (d) XANES spectra and; (e) the",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "section_id": "sec:introduction"
+      },
+      {
+        "id": "Fig 4a",
+        "caption": "b display the Zn LMM and O 1 s spectra of the catalysts. The",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Fig 5",
+        "caption": "Reaction performance of CO2 hydrogenation to methanol. (a) CO2 conversion as a function of temperature; (b) Methanol selectivity as a function of CO2",
+        "page": 7,
+        "pages": [
+          7
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Fig 5a",
+        "caption": "illustrates the relationship between CO₂ conversion and re­",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Fig 6",
+        "caption": "In situ DRIFTS characterization of reduced catalysts. (a)In situ DRIFTS spectra of the ZnO/Cu-MOF-IM catalyst during CO2 hydrogenation and N2/H2",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Fig 5d",
+        "caption": "As the Zn/Cu ratio increases from 0.125 to 2.0, the CO2 con­",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Fig 5e",
+        "caption": "compares the methanol STY and methanol selectivity of the",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Fig 6b",
+        "caption": "shows the behavior of adsorption intermediates on the ZnO-",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Figure S23b",
+        "caption": "shows that H2 reaction orders are much higher than CO2",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Figure S25",
+        "caption": "shows that there is not a clear correlation between nZnOx and",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "section_id": "sec:method"
+      },
+      {
+        "id": "Fig 7",
+        "caption": "Relationship between ZnOx/Cu sites and performance. (a) SCu and nZnOx obtained by CO2-N2O-tit; (b) The correlation between nZnOx and the CO2",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "section_id": "sec:method"
+      }
+    ],
+    "tables": [
+      {
+        "id": "Table 1",
+        "caption": "Physicochemical properties of the catalysts.",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "section_id": "sec:method"
+      }
+    ]
+  },
+  "math_index": [
+    {
+      "text": "Cu(NO3)2⋅3 H2O, (≥99.0 %), 1,3,5,-benzenetricarboxylic acid (BTC,",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "≥98.0 %), N, N-dimethylforamide (DMF, ≥99.0 %), polyvinyl pyrroli­",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "done (PVP, K-30), Zn(NO3)2⋅6 H2O (≥99.0 %), and Na2CO3 (≥99.5 %)",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "as ZnO/Cu-MOF-IM for x = 0.5.",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "Advance diffractometer (Cu Kα radiation, λ=1.54056 Å). The 2θ range",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "was then cooled down to 30 ◦C for 1.5 h. The mixed gas (D2/H2/Ar =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "to 300 ◦C with a ramping rate of 10 ◦C/min. The HD signal (m/z = 3) was",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "XCO2(%) = Fin × CCO2,in −Fout × CCO2,out",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "= Fin × CCO2,in −(VN2",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "SCH3OH(%) =",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "h) = XCO2 × SCH3OH × Fin × CCO2,in × 32",
+      "section_id": "sec:introduction",
+      "page_start": 1,
+      "page_end": 6
+    },
+    {
+      "text": "catalyst (24.5 %) > ZnO-CuO-CP catalyst (21.4 %) > ZnO/CuO-IM",
+      "section_id": "sec:method",
+      "page_start": 6,
+      "page_end": 10
+    },
+    {
+      "text": "shows the strongest Ov signal at g= 2.003. In contrast, the ZnO-CuO-CP",
+      "section_id": "sec:method",
+      "page_start": 6,
+      "page_end": 10
+    },
+    {
+      "text": "gas shift reaction (RWGS, ΔH = 41.2 kJ/mol). Within the temperature",
+      "section_id": "sec:method",
+      "page_start": 6,
+      "page_end": 10
+    }
+  ],
+  "appendix_index": {
+    "appendix_detected": false,
+    "start_page": null,
+    "sections": [],
+    "figure_captions": [],
+    "table_captions": []
+  },
+  "language_hint": "en",
+  "text_hash_sha256": "ea2f2cef64e7eb64e7e5a793374a8711dc1c26cb26040221d0704712b52dc61f"
+}

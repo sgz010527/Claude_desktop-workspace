@@ -1,0 +1,40 @@
+﻿SOURCE: Tandem catalysis for CO2 conversion to higher alcohols A review.pdf
+TOTAL PAGES: 31
+CHARS: 216417
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+AppliedCatalysisB:EnvironmentandEnergy345(2024)123663
+Contents lists available at ScienceDirect
+Applied Catalysis B: Environment and Energy
+journal homepage: www.elsevier.com/locate/apcatb
+Tandem catalysis for CO conversion to higher alcohols: A review
+2
+Yiming Hea,1, Fabian H. Müllerb,1, Regina Palkovitsb,c, Feng Zenga,*, Chalachew Mebrahtub,*
+aState Key Laboratory of Materials-Oriented Chemical Engineering, College of Chemical Engineering, Nanjing Tech University, Nanjing 211816, Jiangsu, China
+bInstitute for Technical and Macromolecular Chemistry, RWTH Aachen University, Worringerweg 2, 52074 Aachen, Germany
+cInstitute for Sustainable Hydrogen Economy, Forschungszentrum Jülich, Am Brainergy Park 1, 52428 Jülich, Germany
+A R T I C L E I N F O A B S T R A C T
+Keywords: In recent years, due to the substantial emission of CO2, global warming has become more severe, and there is an
+Tandem catalysis urgent need to develop technologies to reduce greenhouse gas CO2 emissions. Converting CO2 into higher al-
+CO2 conversion cohols is a promising process, as it not only produces valuable chemicals but also utilizes CO2 as feedstock.
+Higher alcohols
+Indirect pathways
+Currently, most reported catalytic approaches are based on direct hydrogenation of CO2 to synthesize higher
+alcohols. However, the synthesis of higher alcohols involves multiple steps, requiring catalysts with multiple
+functional sites and their synergistic interactions are crucial. Nevertheless, controlling catalysts at the nanoscale
+poses challenges, hindering the design of efficient multi-site catalysts. An alternative approach worth considering
+is to perform a tandem of multiple well-established catalytic reactions (e.g., methanol synthesis, CO2-Fischer-
+Tropsch-Synthesis, RWGS, syngas conversion, olefin hydration, etc.) to indirectly achieve the conversion of CO2
+into higher alcohols, instead of direct CO2 hydrogenation. Therefore, in this review, these alternative strategies of
+higher alcohols synthesis are discussed, and their potential is evaluated. First, thermodynamic analysis, the se-
+lective adjustment strategies, and the current challenges faced for direct CO2 hydrogenation are introduced.
+Then, physical integration of multiple catalysts as a feasible strategy to endow the catalyst with multifunctional
+properties is discussed. Subsequently, several feasible routes of CO2 conversion into higher alcohols and the
+advanced catalysts employed for each pathway are summarized. Finally, merits and limitations of the different
+approaches are provided, emphasizing the great potential the tandem reaction strategy holds for the efficient
+synthesis of higher alcohols by CO2 conversion.
+1. Introduction and CCU, respectively), which play a crucial role in mitigating the
+greenhouse effect [8]. Here, CO2 utilization technologies enable the
+The excessive use of fossil fuels since the beginning of the industrial valorization of CO2 into valuable chemicals while simultaneously
+revoluti

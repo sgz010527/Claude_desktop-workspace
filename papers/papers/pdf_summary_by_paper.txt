@@ -1,0 +1,60 @@
+
+################################################################################
+# PAPER 1: Hydrogen Aggregation Enhances CO2 Hydrogenation to Methanol Over In2O3‐Based Catalysts.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 2: Single atoms of indium on hafnia enable superior CO2-based methanol synthesis.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 3: Surface-engineering-of-indium-oxide-by-nickel-oxide-clusters-for-driving-methanol-production-from-co2-hydrogenation.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 4: Oxygen vacancy induced strong interaction of single atom Ru with In2O3 for improved CO2 hydrogenation to methanol.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 5: Inducing the stable Cu0-OV-Cu+ active center at the interface of Cu-Zn catalysts via doped Cr to achieve high yields of methanol in CO2 hydrogenation.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 6: Modulating Cu-Si electronic interaction to enhance CO2 hydrogenation to methanol.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 7: Atomic layer deposited zinc promoted copper catalysts for carbon dioxide hydrogenation to methanol Influence of support.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 8: Carbon nanofibers based copper,zirconia catalysts for carbon dioxide hydrogenation to methanol- Effect of copper concentration.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 9: Methanol synthesis over Cu,CeO2–ZrO2 catalysts- the key role of multiple active components.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]
+
+################################################################################
+# PAPER 10: Isolated and H2-reduced Anderson clusters catalyse low-temperature hydrogenation of CO2 to methanol.pdf
+################################################################################
+
+[... showing first 250 of 0 lines]

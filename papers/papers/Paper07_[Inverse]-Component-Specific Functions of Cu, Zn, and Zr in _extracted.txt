@@ -1,0 +1,789 @@
+Source: [Inverse]-Component-Specific Functions of Cu, Zn, and Zr in [Inverse]- ZnZrOxCu Catalysts for CO2 Hydrogenation to Methanol
+Total pages: 10
+================================================================================
+
+--- Page 1 ---
+pubs.acs.org/JACS Article
+Component-Specific Functions of Cu, Zn, and Zr in Inverse ZnZrO /
+x
+Cu Catalysts for CO Hydrogenation to Methanol
+2
+Yu Gao, Erfan Shahroudi, Stefan Bouts, Yonghui Fan, Yin Li, Peeranat Chaipornchalerm, Junbu Wang,
+Konstantin Klementiev, Nikolay Kosinov,* and Emiel J. M. Hensen*
+CiteThis:J.Am.Chem.Soc.2026,148,7378−7387 ReadOnline
+ACCESS *
+Metrics&More ArticleRecommendations sı SupportingInformation
+ABSTRACT: Cu-based ternary catalysts often outperform their
+binary counterparts in the hydrogenation of CO to methanol.
+2
+Unraveling the underlying synergistic effects among multiple
+components remains challenging and requires comprehensive
+operando characterization. In this study, we present a detailed
+investigationintothesynergisticCu−Zn−Zrinteractionsininverse
+ZnZrO /Cu catalysts, which show strong promise for enhancing
+x
+the synthesis of methanol from CO . In situ X-ray diffraction
+2
+revealed that ZrO clusters effectively stabilize Cu nanoparticles 2
+against sintering during the H reduction. Operando X-ray 2
+absorption spectroscopy at the Cu, Zn, and Zr K-edges
+demonstrated that the enhanced reducibility of Zn and Zr species
+arises from synergistic Cu−Zn−Zr interactions. Upon H reduction, partially reduced ZrO facilitated CO adsorption and 2 2 2 activation. Initially dispersed Zn2+ species were partially transformed into the CuZn alloy, which remained stable under reaction
+conditions. Notably, the CuZn alloy significantly enhanced the hydrogenation of key formate reaction intermediates to methanol.
+Moreover, Zn incorporation in Cu inhibited methanol decomposition to CO. The combined effects of efficient H activation on
+2
+highlydispersedmetallicCu,enhancedCO activationbyreducedZrO clusters,andrapidformatehydrogenationfacilitatedbythe
+2 2
+CuZnalloyrenderedinverseZnZrO /CucatalystssuperiorinmethanolformationratesascomparedtoinverseZnO/Cu,ZrO /Cu x x x
+catalysts, a commercial CuZnAl catalyst, and previously reported CuZnZr catalysts.
+■
+INTRODUCTION facilitates H O desorption, thereby mitigating Cu and Zn 2
+oxidation and reducing catalyst deactivation.7,8 In addition, ThecatalyticconversionofCO ,amajorgreenhousegas,with
+2 interfacial sites between different catalyst components can
+renewable hydrogen into chemicals is considered a promising
+strategy to mitigate climate change.1 Among various products, significantlyinfluencethecatalyticperformance.Althoughpure
+Cuexhibitslowactivityformethanolsynthesis,9,10CO canbe
+methanol is particularly attractive due to its versatility as a 2
+converted into formate (HCOO*) intermediates at Cu−ZrO
+platform chemical for producing a wide range of fuels and 2
+chemicals.2Commercialmethanolsynthesisistypicallycarried
+orCu−ZnOinterfacialsites,wherethesespeciesarestabilized
+before undergoing hydrogenation to methoxy groups and
+out using Cu/ZnO/Al O (CuZnAl) catalysts and CO -
+2 3 2 ultimately methanol.11,12 Consequently, tailoring interfacial
+containing synthesis gas (a mixture of CO and H ) at a mild
+2 properties represents an effective strategy to regulate the
+temperature (200−300 °C) and high pressure (50−100 bar).
+catalytic performance. One promising approach involves
+Although mechanistic studies have shown that CO is the
+2 constructing inverse catalysts, in which oxide clusters are
+primary reactant hydrogenated to methanol over these
+dispersed on metallic surfaces, thereby strengthening metal−
+catalysts, operating with high CO concentrations introduces
+significant kinetic and thermodyn
+2
+amic challenges.3,4 A key
+supportinteractions(MSI)comparedtobulkoxides.13Maand
+coworkers showed the potential of inverse ZrO /Cu catalysts
+practicallimitationiscatalystdeactivation,primarilyduetoCu 2
+for CO hydrogenation to methanol, reporting high methanol
+particlesinteringandoxidationatthehigherH Opressuresin 2
+2
+thereactor.5,6Therefore,developingmorerobustandefficient
+catalysts for the direct hydrogenation of CO to methanol Received: November10,2025
+2
+remains a critical challenge. Revised: January22,2026
+Cu/Zn/ZrO (CuZnZr) compositions have been recently Accepted: January26,2026
+2
+explored as promising alternative catalysts for methanol Published: February9, 2026
+synthesis. The stronger surface basicity of ZrO compared to
+2
+Al O enhancesCO adsorption,whileitslowerhydrophilicity
+2 3 2
+©2026AmericanChemicalSociety https://doi.org/10.1021/jacs.5c19915
+7378 J.Am.Chem.Soc.2026,148,7378−7387
+.)CTU(
+83:30:60
+ta
+6202
+,51
+hcraM
+no
+VINU
+IHDNAG
+AMTAHAM
+aiv
+dedaolnwoD
+.selcitra
+dehsilbup
+erahs
+yletamitigel
+ot
+woh
+no snoitpo
+rof
+senilediuggnirahs/gro.sca.sbup//:sptth
+eeS
+
+--- Page 2 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+Figure1.(a)XRDpatternsofas-preparedinverseZrO/Cusamplesrecordedatλ=0.154nm.TheScherrerequationwasusedtodeterminethe
+2
+particlesizesfromthewidthoftheCuO(111)peak;(b)H-TPRprofilesoftheinverseZrO/Cusamples;(c)HAADF-STEM-EDXmapsofas-
+2 2
+prepared20Zr80Cu;and(d)CO conversionandCOandCHOHformationratesasafunctionofmetallicCusurfacearea(reactionconditions:
+2 3
+CO/H/N (10/30/10mL/min),50mgofcatalyst,250°C,and30bar;reactiondatarecordedafter12honstream,metallicsurfaceareasderived
+2 2 2
+fromNO titration).
+2
+space−time−yield (STY) and promising stability.14,15 How- throughout the H reduction and CO hydrogenation, serving
+2 2
+ever, a systematic investigation of inverse Cu catalysts as the primary sites for H dissociation. Facile H* spillover
+2
+incorporating various promoter metal oxides for methanol promoted the reduction of the ZrO species, thereby
+2
+synthesis is still lacking. enhancing CO activation. In situ IR spectroscopy revealed
+2
+Herein, we systematically investigated inverse Cu-based that the CuZn alloy, formed during H reduction, markedly
+2
+catalysts synthesized via flame spray pyrolysis (FSP) for the accelerated the hydrogenation of formate (HCOO*) inter-
+hydrogenation of CO to methanol. Among the various mediatestoCH OH.Thiswasfurthercorroboratedbyformic
+2 3
+promoted inverse Cu catalysts (Zr, Si, Al, Ti, Ce, Ga, and acid (HCOOH) hydrogenation experiments,which confirmed
+Zn), inverse ZrO 2 /Cu exhibited the highest mass- and surface the role of the CuZn alloy in facilitating CH 3 OH formation.
+area-normalized CH OH formation rates, although with Additionally, incorporation of Zn was found to suppress CO
+3
+moderate CH 3 OH selectivity. Inverse ZnO/Cu also exhibited formation via CH 3 OH decomposition, thereby improving
+promising surface area-normalized activity, together with a CH 3 OHselectivityduringCO 2 hydrogenation.Thesynergistic
+high CH OH selectivity of 86%. Building on these results, we interplay among small metallic Cu nanoparticles, the CuZn
+3
+developed inverse ZnZrO x /Cu catalysts that exhibit enhanced alloy species, and reducible ZrO 2 clusters contributes to the
+performance in methanol synthesis, achieving a maximum superior performance of inverse ZnZrO x /Cu catalysts in CO 2
+methanol rate of 35.0 mmol/(g cat ·h) at 250 °C and 30 bar, hydrogenation to CH 3 OH.
+surpassing the performance of a commercial CuZnAl catalyst. ■
+To establish structure−performance relationships in this RESULTS AND DISCUSSION
+ternary system, we employed operando X-ray diffraction and
+ZrO Promotion for CH OH Synthesis
+spectroscopy techniques. In situ X-ray diffraction (XRD) 2 3
+results revealed a strong stabilization of Cu nanoparticles by A series of inverse ZrO /Cu samples with varying Zr content
+2
+ZrO clusters, with Cu particle sizes remaining unchanged wassynthesizedbyFSP,denotedasxZryCu(x+y=100;x=
+2
+during H reduction. Operando X-ray absorption spectroscopy 0, 5, 10, 15, 20, and 30). The XRD patterns revealed
+2
+(XAS)dataattheCu,Zn,andZrK-edgesweresimultaneously characteristicdiffractionlinesofCuOinallas-preparedZrO /
+2
+recorded to probe the electronic structure of the ternary Cu− Cu samples, along with diffraction lines of both tetragonal
+Zn−Zr catalysts. The Cu species remained fully metallic ZrO (t-ZrO ) and monoclinic ZrO (m-ZrO ) (Figure 1a).
+2 2 2 2
+7379 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 3 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+Figure 2. CO hydrogenation performance over various inverse Cu catalysts (reaction conditions: CO/H/N (10/30/10 mL/min), 50 mg of
+2 2 2 2
+catalyst,250 °C, and30bar;reaction data after12h onstream).
+The presence of Zr in inverse ZrO /Cu samples led to CuO relatively low Cu surface area and CO conversion, achieves a
+2 2
+diffraction peaks that were broader than those in the FSP- CH OH formation rate comparable to that of catalysts with
+3
+prepared CuO sample, which indicates that ZrO already higher CO conversions. These findings suggest that CH OH
+2 2 3
+stabilized small CuO particles during FSP synthesis. The synthesis is not strictly governed by Cu surface area but is
+stabilizationeffectextendedduringcatalystreduction.H 2 -TPR likelyassociatedwithCu−ZrO 2 interfacialsites.15,17Increasing
+results show that the reduction features of Cu2+ to Cu+ and Zr content beyond 5 mol % enhances Cu surface area, CO
+Cu+ to Cu0 shifted to lower temperatures with increasing Zr 2
+conversion, and CO formation rate but does not appreciably
+content (Figure 1b), consistent with the easier reducibility of
+improve CH OH formation, indicating saturation of the
+smaller CuO nanoparticles.16 High-resolution transmission beneficial Cu 3 −ZrO interfacial sites.15 This saturation
+electronmicroscopy(HRTEM)imagesandhigh-angleannular 2
+promotes CO formation via the reverse water−gas shift
+dark-field scanning transmission electron microscopy-energy
+(RWGS) reaction,resultingina declineinCH OHselectivity
+dispersiveX-rayspectroscopy(HAADF-STEM-EDX)mapsfor 3
+with increasing CO conversion (Figure S2). On the other
+the as-prepared 20Zr80Cu sample show small ZrO clusters 2
+2 hand, the decreased CH OH selectivity at higher CO
+homogeneouslydistributedoverCuOnanoparticles(Figure1c 3 2
+conversions may also result from CH OH decomposition.18
+andFigureS1).TheCO hydrogenationperformanceofthese 3
+2 The structural and chemical promotion of ZrO clusters on
+sampleswasevaluatedusingafeedofCO /H /N (10/30/10 2
+2 2 2
+mL/min)at250°Cand30bar,afterreductionin20vol%H the hydrogenation of CO 2 to CH 3 OH over Cu nanoparticles
+2
+in He at 300 °C for 1 h. The inverse ZrO /Cu catalysts motivated the exploration of other compositions, particularly
+2
+demonstrated enhanced CO 2 conversion and CO formation those exhibitinghighCH 3 OHselectivity.Accordingly,a series
+ratewithincreasing Zrcontentupto20 mol%,followed bya ofinverseCusamplescomprising10mol%ofpromoters(Al,
+slight decrease at a Zr content of 30 mol % (Figure S2). Ce,Ti,Si,Ga,andZn)and90mol%Cuweresynthesizedby
+Notably, while the pure Cu catalyst exhibited a low CH OH FSP. The samples are denoted 10x90Cu, where x represents
+3
+formation rate of 0.1 mmol/(g ·h), introducing just 5 mol % the promoter. Among the prepared samples, 10Zr90Cu
+cat
+Zr enhanced the rate to 20.0 mmol/(g ·h). These findings exhibited the highest CO conversion and CH OH formation
+cat 2 3
+highlight that incorporating a small amount of ZrO into Cu rate(Figures2andS7).Notably,10Zn90Cudemonstratedthe
+2
+catalysts can significantly boost the CH 3 OH synthesis from highest CH 3 OH selectivity of 86%, indicating that Zn
+CO 2 . The CH 3 OH formation rate increased with Zr content promotion favors CH 3 OH formation over CO,19 albeit at a
+upto10mol%andthenleveledoff.Previousstudieshavealso lower CO conversion rate. However, this catalyst showed
+2
+shown that inverse ZrO /Cu catalysts exhibit significantly
+2 continuous deactivation during a 12 h stability test (Figure
+higher CH OH STY compared to conventional Cu/ZrO
+3 2 S8), indicating that Zn is ineffective in stabilizing Cu
+catalysts, even when they contain comparable metallic Cu
+nanoparticles against sintering. In contrast, 10Zr90Cu was
+surface areas.14,15,17 Moreover, inverse ZrO /Cu catalysts
+2 stableduringsimilarstabilitytest.AsmetallicCudominatesin
+displayed higher CH OH selectivity than conventional Cu/
+3 reduced inverse catalysts, the specific surface area after H
+ZrO catalysts at equivalent CO conversions. This improve- 2
+2 2 reduction was used as an approximate measure of the active
+ment is attributed to the distinct interfacial sites formed
+surface area (Figure S6 and Table S1). When normalized to
+between Cu nanoparticles and ZrO clusters in the inverse
+configuration.17 Further studies re 2 vealed that both CO thespecificsurfacearea,10Zn90Cudemonstratedthesecond-
+2
+highest CH OH formation rate after 10Zr90Cu (Figure S7).
+conversion and CO formation rates scale with the metallic 3
+Cu surface area, as determined by N O titration at 50 °C, These findings underscore the promise of 10Zr90Cu and
+2
+across the inverse ZrO 2 /Cu catalysts (Figure 1d, Figure S3, 10Zn90Cu for CH 3 OH synthesis, with the former increasing
+and Table S1). In contrast, the CH 3 OH formation rate shows the level of CO 2 conversion and the latter improving the
+onlyaweakdependenceontheCusurfacearea.Similartrends CH 3 OH selectivity. Notably, N 2 O titration revealed a
+were observed when normalizing the activity to the total negligible metallic Cu surface area in 10Zn90Cu after H
+2
+specificsurface areameasuredby N physisorption (Figure S6 reduction(FigureS4andTableS1),indicatingthatZnspecies
+2
+and Table S1). Notably, the 5Zr95Cu catalyst, despite its covered the surface.
+7380 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 4 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+Figure 3.(a) CHOH formation rateof inverseZnZrO/Cu catalystsduringCO hydrogenation (reactionconditions: CO/H/N (10/30/10
+3 x 2 2 2 2
+mL/min), 50 mg catalyst, 250 °C, 30 bar; reaction data after 12 h on stream); (b) CHOH selectivity as a function of CO conversion for
+3 2
+20Zr80Cuand5Zn20Zr80Cu.Theresultswereobtainedbychangingthecontacttimebetweenthecatalystbedandreactants;(c)stabilitytestof
+5Zn20Zr80Cu during CO hydrogenation; and (d) CHOH conversion and CO selectivity of inverse ZnZrO/Cu catalysts during CHOH
+2 3 x 3
+decomposition(reactionconditions:2vol%CHOHinHe(50mL/min),30mgcatalyst,250°C,and1bar;reactiondatarecordedafter3hon
+3
+stream).
+Inverse ZnZrO/Cu Catalysts reductionfeatureofCu2+toCu+becamelesspronouncedand
+x
+the Cu+ to Cu0 peak shifted to higher temperatures with
+Based on the observed potential of ZrO for enhancing CO
+2 2
+increasing Zn content. The CO hydrogenation performance
+conversion and ZnO for improving CH OH selectivity, both 2
+3
+of inverse ZnZrO /Cu catalysts demonstrated an initial
+promoters were combined to further enhance CH OH x
+3
+increase in the CH OH formation rate with increasing Zn
+synthesis by CO hydrogenation. Starting from the most 3
+2
+content,with5Zn20Zr80Cuexhibitingthehighestrateof35.0
+active 20Zr80Cu sample, a series of inverse ZnZrO /Cu
+x
+samples with varying Zn content (i.e., Zn/(Zr + Cu) ratios of mmol/(g cat ·h), followed by a slight decrease for
+0.025,0.05,0.10,and0.2)werepreparedbyFSPanddenoted 10Zn20Zr80Cu and 20Zn20Zr80Cu (Figure 3a). Under the
+as xZn20Zr80Cu (x = 2.5, 5, 10, and 20). XRD patterns applied reaction conditions, 5Zn20Zr80Cu also showed a
+revealedthattheCuOparticlesbecamesmallerwithincreasing CH 3 OHratehigherthanthatofacommercialCuZnAlcatalyst
+Zn content, confirming the stabilizing effect of Zn species on (31.7 mmol/(g cat ·h)). Moreover, it outperformed most state-
+CuO (Figure S9). Notably, Zn species remained highly of-the-art catalysts reported in the literature (Figure S14 and
+dispersedevenatahighZncontentof10mol%,asindicated TableS4).ThesubstantialimprovementinCH 3 OHselectivity
+by the absence of ZnO diffraction lines. X-ray photoelectron upon Zn promotion is illustrated in Figure 3b. It was
+spectroscopy (XPS) results revealed that the surface atomic established that Zn promotion in 5Zn20Zr80Cu enhanced
+Cu/Zn ratio in inverse ZnZrO x /Cu samples is 2−4 times CH 3 OH selectivity relative to 20Zr80Cu at the same CO 2
+higher than that in the bulk (Figure S10 and Table S2). The conversion: at 10% CO 2 conversion, CH 3 OH selectivity was
+high dispersion of Zn species in the inverse ZnZrO /Cu 47% for 5Zn20Zr80Cu and 31% for 20Zr80Cu. Moreover,
+x
+catalyst was further supported by HAADF-STEM-EDX maps 5Zn20Zr80Cu displayed stable catalytic performance during a
+(Figure S11). Spatial Pearson correlation coefficients derived 160 h stability test (Figure 3c). Increasing the reaction
+from EDX pixel maps consistently showed stronger Cu−Zn pressure to 40 bar resulted in a significant increase in the
+than Zn−Zr proximity across all as-prepared inverse ZnZrO / CH OH formation rate to 47.2 mmol/(g ·h) for the
+x 3 cat
+Cu samples (Figure S12 and Table S3), suggesting that Zn 5Zn20Zr80Cu catalyst (Figure 3a). Notably, trace amounts
+preferentially decorates the CuO surface. Cu−Zn interactions of methyl formate (HCOOCH ) were detected during CO
+3 2
+were evident from H -TPR profiles (Figure S13),20 where the hydrogenation for both the 20Zr80Cu and 5Zn20Zr80Cu
+2
+7381 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 5 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+Figure4.(a)InsituXRDpatternsoftheinverseCucatalystsrecordedatλ=0.054nm.TheH reductionwasperformedat1barand300°Cwith
+2
+afeedofH/He(4/16mL/min)for30min,andEDXmapsof(b)5Zn20Zr80Cuand(c)10Zn20Zr80CuafterH reductionat300°Cfor1h.
+2 2
+Sampleswereexposedto air afterH reduction.
+2
+catalysts (Figure S15), indicating CH OH decomposition.21 activity only in HD at ∼235 °C, indicating that H activation
+3 2
+CH OH decomposition may affect the observed CH OH predominantlyoccursonmetallicCusites.Previousstudiesby
+3 3
+formation rate and product distribution, as CO is the main Burchetal.havehighlightedtheroleofZnOinfacilitatingH*
+product.18 To investigate this, CH OH decomposition experi- spilloverviasurfacehydridesorhydroxylsinCu/ZnOcatalysts
+3
+ments were conducted using a feed of 2vol % CH OH in He for CH OH synthesis.22−24 The apparent absence of an
+3 3
+at 250 °C and 1bar. As shown in Figure 3d and Figure S16, enhancedH*spilloverininverseZnZrO /Cucatalystsislikely
+x
+both CO formation rates and the CO selectivity among due to the formation of distinct Zn-containing active sites.
+productssuchasHCOOCH ,CH ,andCO weresignificantly
+3 4 2 Active Sites for CH OH Synthesis
+suppressedbytheadditionofZn,i.e.,from44.8mmol/(g ·h) 3
+cat
+in 20Zr80Cu to 2.5 mmol/(g ·h) in 20Zn20Zr80Cu, and We used in situ synchrotron XRD and operando XAS to
+cat
+from 54.9% in 20Zr80Cu to 4.8% in 20Zn20Zr80Cu, characterize the active phase in inverse ZnZrO x /Cu catalysts.
+respectively. This strong suppression of CH 3 OH decom- ThemetalCuparticlesizesin20Zr80CuandinverseZnZrO x /
+position to CO by Zn incorporation contributed to the Cu catalysts remained nearly unchanged after H 2 reduction
+improved CH OH selectivity for the inverse ZnZrO /Cu (Figure4aandFigureS21).Theparticlesizesderivedfromthe
+3 x
+catalysts during CO hydrogenation (Figure 3b). CuO(111) and Cu(111) diffraction peaks differed by only
+2
+A kinetic study showed that the apparent activation energy ∼1nm, underscoring the strong stabilization of Cu nano-
+(E a )increasedwithincreasingZncontent,from57kJ/molfor particles promoted by ZrO 2 clusters. Although ZrO 2 nano-
+20Zr80Cu to 81 kJ/mol for 5Zn20Zr80Cu, followed by a particle supports can disperse Cu clusters effectively,25,26 our
+decrease to 60 kJ/mol for 20Zn20Zr80Cu (Figure S17). The resultsshowthatZrO 2 clusterscanalsoefficientlystabilizeCu
+higher E a for inverse ZnZrO x /Cu catalysts than for 20Zr80Cu nanoparticles. The ZrO 2 clusters in the inverse Cu catalysts
+is likely due to differences in the active sites. These catalysts demonstrated slightly smaller particle sizes after H 2 reduction
+exhibited CO 2 reaction orders between 0.10 and 0.20, (Table S5). Unlike previously reported inverse ZnZrO x /Cu
+suggesting strong CO adsorption and high surface coverage samples prepared by coprecipitation, which contained ZnO
+2
+with CO -derived intermediates (Figure S18). This also clusters, theFSP-preparedinverseZnZrO /Cusamplesinthis
+2 x
+indicates that the role of ZrO clusters in the CO study contain highly dispersed Zn.15,27 ZnO diffraction
+2 2
+hydrogenation reaction relates to CO adsorption and features were absent in 2.5Zn20Zr80Cu, 5Zn20Zr80Cu, and
+2
+activation. Moreover, the catalysts exhibited comparable H 10Zn20Zr80CuafterH reduction(Figure4a).Theenhanced
+2 2
+reactionordersof 0.40−0.55 (Figure S18),suggesting thatZn Zn dispersion is further supported by the EDX maps (Figures
+incorporationdidnotsignificantlypromoteH activation.This 4b, c, and Figure S22). Additionally, high spatial Pearson
+2
+isfurthersupportedbyH −D exchangemeasurements,where correlationcoefficientsbetweenbothZn−ZrandCu−Znpairs
+2 2
+both 20Zr80Cu and inverse ZnZrO /Cu catalysts exhibited a were determined from the EDX maps of the inverse ZnZrO /
+x x
+similar onset temperature of HD formation at ∼120 °C Cu catalysts after H reduction (Figure S23 and Table S6).
+2
+(FiguresS19andS20).In contrast,aZnZrO catalyst showed These findings suggest that the enhanced Zn dispersion in
+x
+7382 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 6 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+Figure5.Operando(a)CuK-edge;(b)ZnK-edge;and(c)ZrK-edgeXANESspectraoftheinversecatalysts.TheH reductionwasperformedat
+2
+300°CwithafeedofH/He(4/16mL/min)for30min,andtheCO hydrogenationwasperformedat250°Cand4barwithafeedofCO/H
+2 2 2 2
+(5/15mL/min) for20min.
+inverse ZnZrO /Cu is due to the high Cu surface area and further supported by our Zn K-edge k2-weighted Fourier-
+x
+strong Cu−Zn and Zn−Zr interactions. transformed extended X-ray absorption fine structure (FT-
+Operando XAS investigations were conducted at the ROCK EXAFS) analysis, where 10Zn20Zr80Cu displayed the highest
+beamline(SOLEILsynchrotron,France),28 wheretheCu,Zn, Zn−Cu/Zn−Zncoordinationnumbers(FigureS34andTable
+andZrK-edgesXASspectrawerecollectedsequentiallyinthe S8).XPSanalysisrevealedalowersurfaceatomicCu/Znratio
+sameexperiment(SchemeS1andFigureS24).10Zn90Cuand of 1.6 in the reduced 10Zn20Zr80Cu catalyst compared to
+ZnZrO were used as binary references. Cu K-edge X-ray ratios of 2.8 in the fresh catalyst (from XPS) and 8.7 in the
+x
+absorption near-edge structure (XANES) confirmed that all bulk (from ICP-OES), indicating that CuZn alloy formation
+inverse Cu catalysts contained fully metallic Cu after H occurred primarily on the surface region (Figure S35). This is
+2
+reduction at 300 °C for 30 min (Figure 5a and Figures S25 furthersupportedbyinsituXRDpatterns(Figure4a),31where
+toS31),consistentwiththeH -TPRresults(FigureS13).The themetallicCudiffractionlinesinreducedinverseZnZrO /Cu
+2 x
+Cu species remained stable during subsequent CO hydro- catalysts show no shift relative to the 20Zr80Cu catalyst. In
+2
+genation at 4 bar, as evidenced by the unchanged XANES contrast, the ZnZrO catalyst retained predominantly unre-
+x
+features. Quasi-in situ XPS studies of the 10Zn90Cu catalyst duced Zn species after H reduction (Figure 5b and Figure
+2
+also revealed the exclusive formation of metallic Cu species S32), suggesting that metallic Cu played a crucial role in
+afterbothH reductionandreactioninCO hydrogenationat facilitatingZnreduction.34TheredoxbehaviorofZrO species
+2 2 2
+6 bar for 20 h (Figure S33). Notably, 10Zn90Cu in inverse catalysts remains underexplored in the literature,
+predominantly formed CuZn alloy (α-brass) upon H particularly using XAS. Previous in situ XPS studies of inverse
+2
+reduction, as indicated by the Zn K-edge XANES (Figure ZrO /Cu catalysts have reported only a minimal shift (∼0.2
+2
+5b, Figures S26 and S34).29−33 Given its negligible N O eV) to lower binding energy for Zr species during H
+2 2
+consumption after H reduction (Figure S4 and Table S1), it reduction, a change typically within the range of experimental
+2
+canbeconcludedthatN OdidnotoxidizesurfaceCuZnalloy uncertainty, thereby rendering the actual reducibility of ZrO
+2 2
+at 50 °C. The CuZn alloy in 10Zn90Cu also remained stable clusters unclear.14,35 Herein, detailed XAS investigation
+duringthesubsequentCO hydrogenation.ZnK-edgeXANES revealed that, compared to the ZnZrO containing 2.3%
+2 x
+and LCF results confirmed the formation of CuZn alloy in reduced Zr species after H reduction, 20Zr80Cu exhibited a
+2
+inverse ZnZrO /Cu catalysts upon H reduction, followed by higher Zr reduction degree (4.3%) (Figure 5c, Figures S27,
+x 2
+partial dealloying during CO hydrogenation (Figure 5b, S32, S36 and Table S7). Notably, Zn incorporation further
+2
+Figures S28−S31). The alloy fractions during CO hydro- enhanced Zr reducibility, with 7.3%, 6.3%, 7.7%, and 5.1%
+2
+genation were determined to be 37.7%, 33.9%, 69.1%, and reduced Zr species obtained in 2.5Zn20Zr80Cu,
+54.8% for 2.5Zn20Zr80Cu, 5Zn20Zr80Cu, 10Zn20Zr80Cu, 5Zn20Zr80Cu, 10Zn20Zr80Cu, and 20Zn20Zr80Cu, respec-
+and 20Zn20Zr80Cu, respectively (Table S7). This trend was tively(Figure5candFiguresS28−S31).Aslightreoxidationof
+7383 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 7 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+Figure6.(a)InsituIRspectraofthecatalystsafterCO hydrogenation(CO/H =1/3)at250°Cand20barfor20minand(b)high-pressure
+2 2 2
+HCOOH-TPHprofilesofinverseCucatalysts.Catalystswereexposedto2vol%HCOOHinHe(50mL/min),followedbyflushingwithHeand
+thenramped from50to 600°C atarateof 5°C/min in20vol% H inHe (50mL/min) at30bar.
+2
+Zr species was observed during CO hydrogenation across all accelerating the hydrogenation of HCOO* and CH O*.
+2 3
+Zr-containing samples, indicating the potential role of oxygen Although CuZn alloys are frequently observed in reduced
+vacancies(O)forfacilitatingCO adsorptionandactivationat Cu−Zn catalysts, their role in CH OH synthesis remains
+v 2 3
+the Cu−ZrO interfacial sites (Figure S18).11,36−38 These debated.40,45,47 While some studies have reported that the
+2
+findingshighlightthesynergisticredoxbehavioramongtheCu, CuZn alloy could enhance CH OH formation, potentially
+3
+Zn, and Zr species. The dynamic changes in the electronic through Zn substitution at metallic Cu step sites,48 they are
+properties of Zr and Zn species under different atmospheres generallynotconsideredessentialforCH OHformation.49−51
+3
+indicate their active roles in CO hydrogenation to CH OH. However, the present observation that the CuZn alloy
+2 3
+significantly accelerates the hydrogenation of HCOO*
+Reaction Mechanism
+intermediates re-emphasizes their potential importance in the
+To further understand the reaction pathways underlying the reaction mechanism. This finding suggests that, although not
+Zn- and Zr-promoted CH 3 OH synthesis, in situ IR spectros- strictly required, the CuZn alloy may play a more active and
+copy was performed to investigate the CO 2 hydrogenation previously underappreciated role in facilitating key elementary
+mechanisms over inverse Cu catalysts at 250 °C and 20 bar. steps in CH OH synthesis. Since the CuZn alloy did not
+3
+Formate (HCOO*) species are widely considered as the key promote H* spillover according to H −D exchange results
+2 2
+intermediates in CH
+3
+OH synthesis. Previous studies have (FigureS19),itismostlikelythatHCOO*speciesformedon
+c id e e n n te ti r fi s e f d or C H u− C Z O r O O * 2 f a o n r d ma C ti u o − n Z .15 n ,3 O 9,4 i 0 n A te s rfa sh ci o a w l n sit i e n s F a i s gu a r c e ti 6 ve a i C n u tr Z in n sic a a l l l l o y y m o o r re a a t cti C ve u . Z 45 n A a s ll t o u y d − y Z b r y O F 2 uj i i n ta te n r i fa a c n ia d l co si w te o s rk a e r r e s
+and Figure S37, 20Zr80Cu exhibits distinct IR bands also reported higher reactivity of HCOO* species on CuZn
+characteristic of HCOO* at 1351, 1362, 1576, and 1593 surfaces compared to pure Cu in model systems.46 Never-
+cm−1,41,42 alongside signals attributed to methoxy species theless, the roles of CuZn alloy and Cu−ZnO interface in
+(CH 3 O*, 1144 cm−1) and gaseous CH 3 OH (1030−1150 CH 3 OH synthesis remain highly dependent on catalyst
+cm−1).43UponZnpromotion,theintensitiesofbothHCOO* preparation, pretreatment, and reaction conditions.33,52 To
+and CH 3 O* features significantly decreased, becoming nearly further investigate the HCOO* hydrogenation promoted by
+undetectable in 2.5Zn20Zr80Cu and completely absent in the CuZn alloy, we performed high-pressure HCOOH
+10Zn20Zr80Cu. A further increase in the Zn content in temperature-programmed hydrogenation (HCOOH-TPH)
+20Zn20Zr80Cu led to a relatively small amount of HCOO*. experiments on the inverse Cu catalysts. HCOO*, formed
+These results suggest that Zn species accelerate the hydro- via HCOOH decomposition on the catalyst surface, can be
+genationofHCOO*andCH O*species.Whilethiseffecthas hydrogenated into CH OH, providing a direct measure of the
+3 3
+been observed previously in other Cu−Zn catalysts, the hydrogenation activity. Following H reduction, the catalysts
+2
+underlying mechanism remains poorly understood.15,44−46 wereexposedtoaflowof2vol%HCOOHinHe,thenflushed
+Notably, fast HCOO* hydrogenation was also observed in with pure He, and finally heated to 600 °C at 5 °C/min in a
+10Zn90CubutnotinZnZrO .XASanalysisrevealsthatCuZn H -containing atmosphere at a total pressure of 30 bar. For
+x 2
+alloy formation is predominant in 10Zn90Cu and also 20Zr80Cu,CH OHformationinitiatedat∼250°C,peakingat
+3
+abundant in inverse ZnZrO /Cu catalysts (Figure 5b). ∼443 °C (Figure 6b). The inverse ZnZrO /Cu samples
+x x
+Moreover, quasi-in situ XPS spectra of 10Zn90Cu after 20 h exhibited much lower CH OH formation temperatures, with
+3
+ofCO hydrogenationshowthattheCuZnalloywaspreserved maxima at ∼300 °C for 2.5Zn20Zr80Cu, 207 °C for
+2
+during the reaction (Figure S38). Based on these findings, we 5Zn20Zr80Cu, 209 °C for 10Zn20Zr80Cu, and 215 °C for
+propose that the CuZn alloy plays a primary role in 20Zn20Zr80Cu,indicatingenhancedHCOOHhydrogenation
+7384 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 8 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+■
+toCH OHuponZnincorporation.Furthermore,theCH OH ASSOCIATED CONTENT
+3 3
+signalincreasedwithZncontent,suggestingthatmoresurface * sı Supporting Information
+HCOOH species were converted to CH OH. This trend is
+3
+corroborated by HCOOH temperature-programmed desorp- The Supporting Information is available free of charge at
+tion (TPD) data, which show that more HCOOH desorbs https://pubs.acs.org/doi/10.1021/jacs.5c19915.
+from samples with a higher Zn content (Figure S39). Experimental methods; TEM images; ICP-OES results;
+Collectively,thesefindingsdemonstratethatZnincorporation, N O titration results; N physisorption results; in situ
+2 2
+most likely through CuZn alloy formation, substantially XRD patterns; in situ XPS spectra; H -TPR profiles;
+2
+facilitates the hydrogenation of HCOO* intermediates. This catalytic performance; H −D exchange profiles; oper-
+2 2
+mechanistic insight helps explain the enhanced CH 3 OH andoXASresults;insituIRspectra;andHCOOH-TPH
+formation rates observed in inverse ZnZrO x /Cu during CO 2 profiles (PDF)
+hydrogenation.
+The above discussion revealed the roles of reducible ZrO ■
+2 AUTHOR INFORMATION
+clusters in stabilizing Cu nanoparticles and promoting CO
+2
+activation and CuZn alloy in facilitating the hydrogenation of Corresponding Authors
+HCOO* intermediates into CH OH. A schematic illustration
+3 Nikolay Kosinov − Laboratory of Inorganic Materials and
+summarizing the proposed component-specific functions of
+Catalysis, Department of Chemical Engineering and
+Cu, Zn, and Zr in the hydrogenation of CO to CH OH is
+2 3 Chemistry, Eindhoven University of Technology, Eindhoven
+presented in Figure 7.
+5600 MB, The Netherlands; orcid.org/0000-0001-8520-
+4886; Email: n.a.kosinov@tue.nl
+EmielJ.M.Hensen−LaboratoryofInorganicMaterialsand
+Catalysis, Department of Chemical Engineering and
+Chemistry, Eindhoven University of Technology, Eindhoven
+5600 MB, The Netherlands; orcid.org/0000-0002-9754-
+2417; Email: e.j.m.hensen@tue.nl
+Authors
+Yu Gao − Laboratory of Inorganic Materials and Catalysis,
+Department of Chemical Engineering and Chemistry,
+Eindhoven University of Technology, Eindhoven 5600 MB,
+The Netherlands
+Erfan Shahroudi − Laboratory of Inorganic Materials and
+Catalysis, Department of Chemical Engineering and
+Chemistry, Eindhoven University of Technology, Eindhoven
+5600 MB, The Netherlands
+Figure7.Schematicillustrationofproposedcomponent-specificroles Stefan Bouts − Laboratory of Inorganic Materials and
+ofCu, Zn,and ZrinCO hydrogenation toCHOH.
+2 3 Catalysis, Department of Chemical Engineering and
+Chemistry, Eindhoven University of Technology, Eindhoven
+■
+5600 MB, The Netherlands
+CONCLUSION
+Yonghui Fan − Laboratory of Inorganic Materials and
+Advanced operando characterization techniques are essential
+Catalysis, Department of Chemical Engineering and
+for uncovering complex physicochemical interactions in
+Chemistry, Eindhoven University of Technology, Eindhoven
+multicomponent catalysts under reaction conditions. In this
+5600 MB, The Netherlands
+work, we systematically elucidated the structure−performance Yin Li − Laboratory of Inorganic Materials and Catalysis,
+relationshipsinFSP-preparedinverseZnZrO /Cucatalystsfor
+x Department of Chemical Engineering and Chemistry,
+the hydrogenation of CO to CH OH. In situ XRD revealed
+2 3 Eindhoven University of Technology, Eindhoven 5600 MB,
+that ZrO clusters effectively stabilize Cu nanoparticles, as
+2 The Netherlands
+evidencedbytheunchangedCuparticlesizesfollowingtheH 2 Peeranat Chaipornchalerm − Laboratory of Inorganic
+reduction. Operando XAS at the Cu, Zn, and Zr K-edges
+Materials and Catalysis, Department of Chemical
+demonstrated enhanced reducibility of Zr and Zn species in
+Engineering and Chemistry, Eindhoven University of
+the inverse ZnZrO /Cu catalysts, which was attributed to
+x Technology, Eindhoven 5600 MB, The Netherlands
+synergistic interactions among Cu, Zn, and Zr. Reduced ZrO 2 Junbu Wang − Laboratory of Inorganic Materials and
+speciespromoteCO adsorptionandactivation,assistedbyH*
+2 Catalysis, Department of Chemical Engineering and
+spillover from metallic Cu, while the CuZn alloy significantly
+Chemistry, Eindhoven University of Technology, Eindhoven
+accelerates the hydrogenation of HCOO* intermediates to
+5600 MB, The Netherlands
+CH 3 OH. These cooperative effects among Cu, Zn, and Zr Konstantin Klementiev − MAX IV Laboratory, Lund
+result in superior CH OH synthesis rates in inverse ZnZrO /
+3 x University, Lund SE-221 00, Sweden
+CucatalystscomparedtoacommercialCuZnAlreferenceand
+Complete contact information is available at:
+all CuZnZr catalysts reported in the literature. The
+https://pubs.acs.org/10.1021/jacs.5c19915
+fundamentalinsightsgainedinthisstudyprovideafoundation
+for the rational design of next-generation catalysts for CO
+2 Notes
+hydrogenation and related sustainable chemical transforma-
+tions. The authors declare no competing financial interest.
+7385 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 9 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+■
+ACKNOWLEDGMENTS Applications of Oxide-Coated Metal Nanoparticles. Surf. Sci. Rep.
+2018, 73, 117−152.
+Yu Gao gratefully acknowledges the China Scholarship
+(14)Wu,C.;Lin,L.;Liu,J.;Zhang,J.;Zhang,F.;Zhou,T.;Rui,N.;
+Council (CSC) for financial support. We thank Thijs
+Yao, S.; Deng, Y.; Yang, F.; et al. Inverse ZrO/Cu as a Highly
+2
+Moerkens for facilitating the ICP-OES measurements and EfficientMethanolSynthesisCatalystfromCO Hydrogenation.Nat.
+2
+thetechnicalassistanceatthesynchrotron.Wealsoappreciate Commun.2020, 11, 5767.
+SOLEIL Synchrotron for granting proposal no. 20241129 to (15)Xu,Y.;Wang,M.;Xie,Z.;Tian,D.;Sheng,G.;Tang,X.;Li,H.;
+perform operando XAS experiments at the ROCK beamline, Wu, Y.; Song, C.; Gao, X.; Yao,S.; Ma,D.; Lin, L. Insights into the
+and we extend our thanks to Valérie Briois for her kind Interfacial Structure of Cu/ZrO Catalysts for Methanol Synthesis
+2
+assistance.Additionally,weacknowledgetheMAXIVsynchro- from CO Hydrogenation: Effects of Cu-Supported Nano-ZrO
+2 2
+tron for proposal no. 20241189 for recording in situ XRD Inverse Interface. Chem. Eng.J. 2023, 470,144006.
+patterns at the Balder beamline, with valuable support from (16) Fujiwara, K.; Tada, S.; Honma, T.; Sasaki, H.; Nishijima, M.;
+Kikuchi, R. Influences of Particle Size and Crystallinity of Highly
+Mahesh Ramakrishnan, Damian Vico van Berkel, and Pietro
+Loaded CuO/ZrO on CO Hydrogenation to Methanol. AIChE J.
+De Angeli. 2 2
+2019, 65, No. e16717.
+■
+(17) Tada, S.; Fujiwara, K.; Yamamura, T.; Nishijima, M.; Uchida,
+REFERENCES
+S.; Kikuchi, R. Flame Spray Pyrolysis Makes Highly Loaded Cu
+(1) Wang, W.; Wang, S.; Ma, X.; Gong, J. Recent Advances in Nanoparticles on ZrO 2 for CO 2 -to-Methanol Hydrogenation. Chem.
+Catalytic Hydrogenation of Carbon Dioxide. Chem. Soc. Rev. 2011, Eng. J. 2020, 381,122750.
+40,3703−3727. (18)Ortner,N.;Zhao,D.;Mena,H.;Weiß,J.;Lund,H.;Bartling,S.;
+(2)Yarulina,I.;Chowdhury,A.D.;Meirer,F.;Weckhuysen,B.M.; Wohlrab,S.;Armbruster,U.;Kondratenko,E.V.RevealingOriginsof
+Gascon,J.RecentTrendsandFundamentalInsightsintheMethanol- Methanol Selectivity Loss in CO 2 Hydrogenation over CuZn-
+to-HydrocarbonsProcess.Nat. Catal.2018, 1, 398−411. Containing Catalysts.ACSCatal. 2023,13, 60−71.
+(3) Xu, D.; Wu, P.; Yang, B. Origin of CO as the Main Carbon (19)Li,J.;Wang,D.;Xiong,W.;Ding,J.;Huang,W.InterfacialSite
+2
+SourceinSyngas-to-MethanolProcessoverCu:TheoreticalEvidence Density Engineering of ZnO/Cu Cube Inverse Catalysts for CO
+2
+fromaCombinedDFTandMicrokineticModelingStudy.Catal.Sci. Hydrogenation Reactions.ACS Catal.2024, 14, 17413−17420.
+Technol.2020, 10, 3346−3352. (20)Zhu,J.;Ciolca,D.;Liu,L.;Parastaev,A.;Kosinov,N.;Hensen,
+(4)Shi,Y.F.;Kang,P.L.;Shang,C.;Liu,Z.P.MethanolSynthesis E. J. M. Flame Synthesis of Cu/ZnO-CeO Catalysts: Synergistic
+2
+from CO/CO Mixture on Cu-Zn Catalysts from Microkinetics- Metal-Support Interactions Promote CHOH Selectivity in CO
+2 3 2
+Guided Machine Learning Pathway Search. J. Am. Chem. Soc. 2022, Hydrogenation. ACS Catal.2021, 11,4880−4892.
+144,13401−13414. (21)Ge, Y.; Gao,Z.; Xu,Y.; Xu,M.;Qin, X.;Peng, M.;Wang, S.;
+(5)Kurtz,M.;Wilmer,H.;Genger,T.;Hinrichsen,O.;Muhler,M.; Gao, R.; Zhou, W.; Ma, D. Inverting Methanol Dehydrogenation
+Cu, B. Deactivation of Supported Copper Catalysts for Methanol Selectivity by Crowding Atomic Ni Species over α-MoC Catalysts.
+Synthesis.Catal.Lett.2003, 86, 77−80. Angew. Chem.,Int. Ed. 2025, 64,No. e202423682.
+(6)Liang,B.;Ma,J.;Su,X.;Yang,C.;Duan,H.;Zhou,H.;Deng,S.; (22)Burch,R.;Golunski,S.E.;Spencer,M.S.TheRoleofCopper
+Li, L.; Huang, Y. Investigation on Deactivation of Cu/ZnO/Al 2 O 3 and Zinc Oxide in Methanol Synthesis Catalysts. J. Chem. Soc.,
+Catalyst for CO 2 Hydrogenation to Methanol. Ind. Eng. Chem. Res. FaradayTrans.1990, 1 (86),2683−2691.
+2019, 58,9030−9037. (23) Burch, R.; Golunski, S. E.; Spencer, M. S. The Role of
+(7) Pokrovski, K.; Jung, K. T.; Bell, A. T. Investigation of CO and Hydrogen in Methanol Synthesis over Copper Catalysts. Catal. Lett.
+CO 2 Adsorption on Tetragonal and Monoclinic Zirconia. Langmuir 1990, 5, 55−60.
+2001, 17,4297−4303.
+(24) Burch, R.; Chappellt, R. J.; Golunski, S. E. Synergy between
+(8)Bisotti,F.;Moioli,E.;Manenti,F.ScreeningKineticModelsfor
+Copper and Zinc Oxide during Methanol Synthesis Transfer of
+CO -to-Methanol over CuO−ZnO−ZrO −Al O (CZZA) and
+2 2 2 3 Activating Species. J. Chem. Soc., Faraday Trans.1 1989, 85, 3569−
+CuO−ZnO−ZrO (CZZ): Are They Consistent with the Exper-
+2 3578.
+imental Evidence? A Critical Review of the Existing Kinetic Models
+(25)Yu,J.;Liu,S.;Mu,X.;Yang,G.;Luo,X.;Lester,E.;Wu,T.Cu-
+andRelevantLiteratureonExperimentalCharacterizationofCopper-
+ZrO CatalystswithHighlyDispersedCuNanoclustersDerivedfrom
+Based Catalysts for CO-to-Methanol Process. Chem. Eng. J. 2025, 2
+2 ZrO@HKUST-1CompositesfortheEnhancedCO Hydrogenation
+503,158033. 2 2
+to Methanol.Chem. Eng. J. 2021, 419, 12966.
+(9) Senanayake, S. D.; Ramírez, P. J.; Waluyo, I.; Kundu, S.;
+(26) Witoon, T.; Chalorngtham, J.; Dumrongbunditkul, P.;
+Mudiyanselage, K.; Liu, Z.; Liu, Z.; Axnanda, S.; Stacchiola, D. J.;
+Chareonpanich, M.; Limtrakul, J. CO Hydrogenation to Methanol
+Evans, J.; Rodriguez, J. A. Hydrogenation of CO to Methanol on 2
+2 over Cu/ZrO Catalysts: Effects of Zirconia Phases. Chem. Eng. J.
+CeO/Cu(111) and ZnO/Cu(111) Catalysts: Role of the Metal- 2
+Oxid x eInterfaceandImportanceofCe3+Sites.J.Phys.Chem.C2016, 2016, 293, 327−336.
+(27) Zou, T.; Arauj́o, T. P.; Krumeich, F.; Mondelli, C.; Pérez-
+120, 1778−1784.
+Ramírez,J.ZnO-PromotedInverseZrO-CuCatalystsforCO-Based
+(10)Kattel,S.;Ramírez,P.J.;Chen,J.G.;Rodriguez,J.A.;Liu,P. 2 2
+MethanolSynthesisunderMildConditions.ACSSustain.Chem.Eng.
+Active Sites for CO Hydrogenation to Methanol on Cu/ZnO
+Catalysts.Science2017 2 , 355,1296−1299. 2022, 10, 81−90.
+(11) Chang,X.; Han, X.; Pan, Y.; Hao, Z.; Chen, J.; Li, M.; Lv, J.; (28)LaFontaine,C.;Belin,S.;Barthe,L.;Roudenko,O.;Briois,V.
+Ma, X. Insight into the Role of Cu-ZrO Interaction in Methanol ROCK: A Beamline Tailored for Catalysis and Energy-Related
+2
+Synthesis from CO Hydrogenation. Ind. Eng. Chem. Res. 2022, 61, Materials from ms Time Resolution to μm Spatial Resolution.
+2
+6872−6883. SynchrotronRadiat. News 2020, 33,20−25.
+(12) Schulte, M. L.; Truttmann, V.; Doronkin, D. E.; Baumgarten, (29)Timoshenko,J.;Jeon,H.S.;Sinev,I.;Haase,F.T.;Herzog,A.;
+L.;Nicolai,A.;Beltran,D.A.M.;Summ,F.J.;Kiener,C.;Warmuth, RoldanCuenya,B.LinkingtheEvolutionofCatalyticPropertiesand
+L.;Pitter,S.;etal.MonitoringtheFateofZnintheCu/ZnO/ZrO Structural Changes in Copper-Zinc Nanocatalysts Using: Operando
+2
+Catalyst during CO-to-Methanol Synthesis at High Conversions by EXAFS and Neural-Networks.Chem. Sci.2020, 11, 3727−3736.
+2
+Operando Spectroscopy. Angew. Chem., Int. Ed. 2025, 64, (30) Herzog, A.; Rüscher, M.; Jeon, H. S.; Timoshenko, J.;
+No. e202423281. Rettenmaier, C.; Hejral, U.; Davis, E. M.; Haase, F. T.; Kordus, D.;
+(13) Zhang, J.; Medlin, J. W. Catalyst Design Using an Inverse Kühl, S.; Frandsen, W.; Bergmann, A.; Roldan Cuenya, B. Time-
+Strategy: From Mechanistic Studies on Inverted Model Catalysts to Resolved Operando Insights into the Tunable Selectivity of Cu-Zn
+7386 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387
+
+--- Page 10 ---
+Journal of the American Chemical Society pubs.acs.org/JACS Article
+NanocubesduringPulsedCO Electroreduction.Energy Environ.Sci. (49) Gao, Y.; Fan, Y.; Zhang, H.; Pornsetmetakul, P.; Mezari, B.;
+2
+2024, 17,7081−7096. Wagemakers, J.; Ramakrishnan, M.; Klementiev, K.; Kosinov, N.;
+(31) Zabilskiy, M.; Sushkevich, V. L.; Palagin, D.; Newton, M. A.; Hensen, E. J. M. Stable CO Hydrogenation to Methanol by Cu
+2
+Krumeich, F.; van Bokhoven, J. A. The Unique Interplay between Interacting with Isolated Zn Cations in Zincosilicate CIT-6. ACS
+CopperandZincduringCatalyticCarbonDioxideHydrogenationto Catal. 2025,15, 1807−1818.
+Methanol.Nat. Commun.2020, 11,2409. (50) Zabilskiy, M.; Sushkevich, V. L.; Newton, M. A.; Van
+(32) Spencer, M. S. α-Brass Formation in Copper/Zinc Oxide Bokhoven, J. A. Copper-Zinc Alloy-Free Synthesis of Methanol
+Catalysts:I.BulkEquilibriumConcentrationsofZincunderMethanol fromCarbonDioxideoverCu/ZnO/Faujasite.ACSCatal.2020,10,
+Synthesis and Water-Gas Shift Reaction Conditions. Surf. Sci. 1987, 14240−14244.
+192,323−328. (51) Kandemir, T.; Girgsdies, F.; Hansen, T. C.; Liss, K. D.;
+(33)Beck,A.;Zabilskiy,M.;Newton,M.A.;Safonova,O.;Willinger, Kasatkin, I.; Kunkes, E. L.; Wowsnick, G.; Jacobsen, N.; Schlögl, R.;
+M.G.;vanBokhoven,J.A.FollowingtheStructureofCopper-Zinc- Behrens,M.InSituStudyofCatalyticProcesses:NeutronDiffraction
+AluminaacrossthePressureGapinCarbonDioxideHydrogenation. of a Methanol Synthesis Catalyst at Industrially Relevant Pressure.
+Nat.Catal. 2021, 4,488−497. Angew. Chem.,Int. Ed. 2013, 52,5166−5170.
+(34) King, D. S.; Nix, R. M. Thermal Stability and Reducibility of (52) Choi, Y.; Futagami, K.; Fujitani, T.; Nakamura, J. The
+ZnOand Cu/ZnOCatalysts.J. Catal.1996, 160, 76−83. Difference in the Active Sites for CO 2 and CO Hydrogenations on
+(35)Wang,M.;Xu,Y.;Tang,H.;Tian,S.;Zeng,L.;Li,H.;Wu,C.; Cu/ZnO-Based Methanol Synthesis Catalysts. Catal. Lett. 2001, 73,
+Hu,Z.; Su,M.;Zheng,H.; Wang,M.; Ma,D.OptimizingMethanol 27−31.
+Synthesis from CO Hydrogenation over Inverse Zr-Cu Catalyst.
+2
+Chem. Catal.2024, 4, 100985.
+(36) Ro, I.; Liu, Y.; Ball, M. R.; Jackson, D. H. K.; Chada, J. P.;
+Sener,C.;Kuech,T.F.;Madon,R.J.;Huber,G.W.;Dumesic,J.A.
+Role of the Cu-ZrO Interfacial Sites for Conversion of Ethanol to
+2
+Ethyl Acetate and Synthesis of Methanol from CO and H. ACS
+2 2
+Catal.2016, 6, 7040−7050.
+(37) Fisher, I. A.; Bell, A. T. In-Situ Infrared Study of Methanol
+Synthesis from H/CO over Cu/SiO and Cu/ZrO/SiO. J. Catal.
+2 2 2 2 2
+1997, 172, 222−237.
+(38)Zhang,C.;Wang,L.;Chen,Y.;He,X.;Song,Y.;Gazit,O.M.;
+Zhong, Z. Shifting CO Hydrogenation from Producing CO to
+2
+CHOHbyEngineeringDefectStructuresofCu/ZrO andCu/ZnO
+3 2
+Catalysts.Chem. Eng.J. 2023, 475,146102.
+(39)Li,K.;Chen,J.G.CO HydrogenationtoMethanoloverZrO-
+2 2
+ContainingCatalysts:InsightsintoZrO InducedSynergy.ACSCatal.
+2
+2019, 9,7840−7861.
+(40)Gómez,D.;Collins,S.;Concepción,P.;Jiménez,R.;Karelovic,
+A. Elucidating the Promotional Effect of Ultra-Low Zn Content on
+CuforCO HydrogenationtoMethanol.J.Catal.2023,427,115119.
+2
+(41) Li, N.; Wang, W.; Song, L.; Wang, H.; Fu, Q.; Qu, Z. CO
+2
+Hydrogenation to Methanol Promoted by Cu and Metastable
+TetragonalCeZrO Interface. J. Energy Chem. 2022, 68,771−779.
+x y z
+(42)Kim,Y.;Trung,T.S.B.;Yang,S.;Kim,S.;Lee,H.Mechanism
+oftheSurfaceHydrogenInducedConversionofCO toMethanolat
+2
+Cu(111)Step Sites. ACSCatal. 2016,6, 1037−1044.
+(43) Xu, Y.; Gao, Z.; Xu, Y.; Qin, X.; Tang, X.; Xie, Z.; Zhang, J.;
+Song, C.; Yao, S.; Zhou, W.; Ma, D.; Lin, L. Cu-Supported Nano-
+ZrZnO as a Highly Active Inverse Catalyst for Low Temperature
+x
+Methanol Synthesis from CO Hydrogenation. Appl. Catal., B 2024,
+2
+344,123656.
+(44) Yang, M.; Yu, J.; Zimina, A.; Sarma, B. B.; Pandit, L.;
+Grunwaldt, J. D.; Zhang, L.; Xu, H.; Sun, J. Probing the Nature of
+Zinc in Copper-Zinc-Zirconium Catalysts by Operando Spectros-
+copies for CO Hydrogenation to Methanol. Angew. Chem., Int. Ed.
+2
+2023, 62,No. e202216803.
+(45) Lam, E.; Noh, G.; Larmier, K.; Safonova, O. V.; Copéret, C.
+CO Hydrogenation on Cu-Catalysts Generated from ZnII Single-
+2
+Sites:EnhancedCHOHSelectivityComparedtoCu/ZnO/AlO.J.
+3 2 3
+Catal.2021, 394, 266−272.
+(46)Nakamura,J.;Choi,Y.;Fujitani,T.OntheIssueoftheActive
+SiteandtheRoleofZnOinCu/ZnOMethanolSynthesisCatalysts.
+Top.Catal.2003, 22, 277−285.
+(47) Li, M. M. J.; Zeng, Z.; Liao, F.; Hong, X.; Tsang, S. C. E.
+EnhancedCO HydrogenationtoMethanoloverCuZnNanoalloyin
+2
+GaModifiedCu/ZnOCatalysts.J. Catal.2016, 343, 157−167.
+(48) Behrens, M.; Studt, F.; Kasatkin, I.; Kühl, S.; Hävecker, M.;
+Abild-Pedersen, F.; Zander, S.; Girgsdies, F.; Kurr, P.; Kniep, B.-L.;
+Tovar,M.;Fischer,R.W.;Nørskov,J.K.;Schlögl,R.TheActiveSite
+of Methanol Synthesis over Cu/ZnO/AlO Industrial Catalysts.
+2 3
+Science2012, 336, 893−897.
+7387 https://doi.org/10.1021/jacs.5c19915
+J.Am.Chem.Soc.2026,148,7378−7387

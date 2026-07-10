@@ -1,0 +1,725 @@
+Source: [汇报]Enhanced methanol selectivity and synthesis in a non-catalytic dielectric barrier discharge (DBD) plasma reactor
+Total pages: 13
+================================================================================
+
+--- Page 1 ---
+ChemicalEngineeringScience287(2024)119698
+Contents lists available at ScienceDirect
+Chemical Engineering Science
+journal homepage: www.elsevier.com/locate/ces
+Enhanced methanol selectivity and synthesis in a non-catalytic dielectric
+barrier discharge (DBD) plasma reactor
+Robert Karisa Masumbuko*, Nobusuke Kobayashi, Yoshinori Itaya, Akira Suami
+Department of Engineering Science, Gifu University, Japan
+A R T I C L E I N F O A B S T R A C T
+Keywords: Direct utilisation of CO2 to methanol via environmentally friendly gas-to-liquid processes with plasma poses
+Nonthermal DBD plasma various challenges, such as low methanol selectivity. This study explores the non-catalytic hydrogenation of CO2
+Methanol synthesis and CO gas mixtures in a self-cooling dielectric barrier discharge (DBD) plasma at atmospheric pressure and
+C M N O 2 e 2 t a h d c a d o n i n o t v i l v e s e r e s l i e o c n t ivity t p m e r m e o t d p h u e a c r n t a a i t o t u i n o r e n a . n S a d m n d a a l t l p h a r e m o b r o e a u v b n e le t r s s e r o e f a w N c a t 2 i t o e a r n n – d g m a a e s r c g s h o h a n i n f w t i s e c m r o e m w in p a p e s t u i s t t u i a v g s e g a e r u s e t x a e i c d li t . a i o r A n y s g H , a 2 t s h e + u s s t C o e O n in 2 h v a + e n s c t C i i g n O a g t e + m t e h N t e h 2 i a r m n e o f i f x l e t c s u e t r l e o e n c m t m i i v n e it i t m y h a i a s n n e o d d l
+Auxiliary gases
+yield to 86 % and 22.5 %, respectively. Furthermore, N2 helped reduce plasma power requirements, stabilised
+the discharge, and displayed suitable third-body properties able to tune up plasma reactions yielding a better
+methanol production rate than argon. Our findings reveal that plasma performance can be enhanced using a
+suitable reactant composition in combination with gas additives (in this case, N2) to improve methanol synthesis.
+1. Introduction 2018). Moreover, compared to H2 and ammonia, methanol is considered
+a relatively more mature fuel for immediate short-term solutions in
+As world economies strive to recover from the Covid-19 pandemic, reducing CO2 emissions in the maritime sector (IEA, 2021). Besides fuel
+the global warming crisis continues to worsen. 2022 recorded the application, methanol has traditionally been used widely in the chemi-
+highest ever annual CO2 emissions from energy combustion and indus- cal industry as an essential feedstock. The top three products from
+trial processes at 36.8 gigatonnes (IEA, 2022). Recently, there has been a methanol are formaldehyde (36 %), methyl tertiary-butyl ether/tertiary-
+growing importance on low-carbon development to limit the devas- amyl methyl ether (13 %), and acetic acid (9 %) (Bertau et al., 2014).
+tating effects of climate change. In the transport sector, considered one These and others have found various applications in manufacturing
+of the major emissions contributors (Sims et al., 2014), several initia- paints, plastics, pesticides, pharmaceuticals, octane boosters, and resins
+tives are being implemented to limit the growth of CO2 emissions. Some (Bertau et al., 2014). With these positive traits, the annual methanol
+of these measures include electric vehicles, hydrogen-fuelled cars, and demand is expected to grow fivefold by 2050 (IRENA, 2021).
+the use of biofuels like ethanol (IEA, World Energy Outlook, 2022). Most A critical downside in industrial methanol production is that more
+of these solutions are capital-intensive, requiring massive infrastructural than 99 % of the feedstock comes from fossil fuels (CH4 and coal). It is
+investments, especially for developing countries. Moreover, they do not estimated that, for every kilogram of methanol generated from natural
+effectively deal with aviation and maritime sector emissions. To provide gas, about 2.2 kg CO2 is emitted (IEA, 2021; MethanolInstitute, 2020)
+complementary solutions to the existing ones, alternative synthetic fuels while emissions from coal sources are approximately thrice this value
+such as methanol and ammonia are increasingly gaining traction. (MethanolInstitute, 2020). In addition, the generation is equally energy-
+Methanol, as a fuel produced sustainably from H2 and CO2 using intensive, consuming about 29–32 GJ per tonne of methanol depending
+renewable electricity either from biomass resources or water electrolysis on the reactor technology (Bertau et al., 2014). Conventional industrial
+(for H2) and captured CO2, can tackle climate change effects and posi- methanol production comprises two major process reaction steps
+tively reduce air pollution. It can reduce CO2 emissions by 95 %, ni- involving high pressure of about 50–100 bar and high temperatures of
+trogen oxides (NOx) by 80 %, and ultimately eliminate sulphur oxides 200(cid:0) 300◦C (Bozzano and Manenti, 2016; Ronda-Lloret et al., 2020).
+(SOx) and particulate matter (PM) emissions (Hobson and Ma´rquez, Firstly, it involves the production of synthesis gas through the steam
+* Corresponding author at: Yanagido 1-1, Gifu City 501-1193, Japan.
+E-mail address: rkeimasuu@gmail.com (R.K. Masumbuko).
+https://doi.org/10.1016/j.ces.2023.119698
+Received 12 August 2023; Received in revised form 28 November 2023; Accepted 29 December 2023
+Availableonline30December2023
+0009-2509/©2024ElsevierLtd.Allrightsreserved.
+
+--- Page 2 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+methane reforming process, a highly endothermic reaction as seen in Eq. ground electrode at 35 ◦C, SS inner electrode, DG 1 mm, DL 50 mm,
+(1). plasma power 10 W, frequency of 9.2 kHz, H2 and CO2 total flow of 28
+mL/min and molar ratio of 3:1, attained a methanol selectivity of 22 %.
+CH 4 +H 2 O⇌CO+3H 2 ΔH 298K =206kJ/mol (1)
+From these two studies, we note that the methanol synthesis plasma
+reaction is very sensitive to slight variation in the experimental condi-
+Secondly, a conversion process of the synthesis gas into methanol
+tions. As such, a change in operating temperatures (from 30◦C to 35◦C)
+involving exothermic reactions (Eq. (2) and (3)).
+or gas residence time (by changing DG, DL, and flowrate) resulted to a
+CO 2 +3H 2 ⇌CH 3 OH+H 2 OΔH 298K = (cid:0) 49.5kJ/mol (2) significant reduction in methanol selectivity (from 54.2 % to 22 %). On
+the other hand, Cui et al. (Cui et al., 2022) reported the lowest methanol
+CO+2H 2 ⇌CH 3 OH ΔH 298K =(cid:0) 91kJ/mol (3) selectivity (3.7 %) compared to the previous two studies (Ronda-Lloret
+et al., 2020; Wang et al., 2018). This is because their conditions varied
+With the pros and cons stated above, further research on more sustain- considerably with, water ground electrode at 60◦C, DL 60 mm, plasma
+able technologies for methanol production is of great importance.
+power 26 W, frequency of 9.5 kHz, H2 and CO2 total flow of 72 mL/min.
+Direct CO2 hydrogenation and dry reforming of CH4 are among some
+We suspect, by choosing very high operating temperatures (twice
+potential options explored as alternative synthesis gas production
+compared to Wang et al.) the methanol selectivity was greatly affected.
+routes. However, CO2 activation and conversion pose a significant Upon using Cu/γ-Al2O3, Cui et al. improved their methanol selectivity
+challenge due to strong C-O bonds requiring high operating tempera-
+up to 47.5 %. This was further enhanced to achieve the highest methanol
+tures and pressure. Several technologies like heterogeneous/photo-
+selectivity on record at 65 % by altering their input feedstock through
+catalysis and electro/biochemical processes have been investigated to
+the addition of H2O at a H2O/CO2 ratio of 1. We deduce from Cui et al.
+tackle this challenge (Zeng and Tu, 2017), but thus far, non-thermal
+research that the feedstock composition can play a vital role in pro-
+plasma (NTP) technology shows robust potential. NTP (i.e., glow,
+moting methanol selectivity and this work aims at exploring this aspect
+corona, surface, dielectric barrier, and microwave discharge (Harry,
+further.
+2010), currently a research hotbed, has been demonstrated to be a more
+Also, there is inadequate research exploring the use of auxiliary inert
+promising solution, especially in greenhouse gas (GHG) treatment (Zhou
+gases in CO2 hydrogenation for methanol synthesis despite having been
+et al., 2017; Zhu et al., 2019; Zhao et al., 2018). It can activate stable
+shown to enhance plasma performance in other studies (addition of
+molecules such as CO2, defying thermodynamic barriers through highly
+argon to CO2 (Xu et al., 2018), argon to CH4 (Okumoto et al., 1999;
+energetic electrons (Wang et al., 2019; Michiels et al., 2020). In the case
+Wang et al., 2022), N2 to CO2 (Ramakers et al., 2019; Snoeckx et al.,
+of dielectric barrier discharge (DBD), it is popular among many re- 2016), N2 to CO2 +CH4 (Van Alphen et al., 2021; Wang et al., 2018;
+searchers since it has the advantage of operating at atmospheric pressure
+Alawi et al., 2020). Gas additives can be instrumental as a third body in
+and temperature with much flexibility on start-stop operations. Its
+affecting conversion rates of reactants in the plasma (Xu et al., 2018; Xu
+simple design and ease of use with catalyst makes it a favourable
+et al., 2017). Indeed, three-body collisions in the plasma gas phase are
+candidate for industrial scale-up (Liu et al., 2020).
+significant in that they conserve energy and momentum and allow
+Currently, most research involving CO2 hydrogenation with DBD
+complex chemical reactions to take place (Chen and Chang, 2003).
+plasma reactor (Ronda-Lloret et al., 2020; Wang et al., 2018; Men et al.,
+However, there are no studies exploring the impact of this phenomenon
+2019; Luo et al., 2020; Eliasson et al., 1998) is devoted to studying the
+in improving the methanol production process. Presently, we have not
+combined effect of catalysts with plasma. Adding catalysts is preferred to
+encountered any study involving non-catalytic, double hydrogenation of
+increase conversion, selectivity, and product yield (Ronda-Lloret et al.,
+CO and CO2 combined with additive gases in a DBD plasma reactor.
+2020; Michiels et al., 2020). Nonetheless, there are several challenges
+Therefore, this study focuses on understanding the synergetic effect of
+experienced in the coupling of catalysts with plasma. For example, Neyts
+different feedstock gas mixtures to improve methanol production and
+et al. (Neyts et al., 2015) observed that catalysts tend to affect the
+selectivity with DBD plasma.
+discharge characteristics by locally modifying the electric field. Also,
+Our methanol synthesis experiment using DBD plasma was carried
+due to surface recombination rates the catalyst pore size could affect the
+out using three primary reactant gases, H2, CO2, and CO, at varying
+rate of plasma species generation leading to unstable discharge or molar ratios. A gas mixture of (H2 +CO), and (H2 +CO2 +CO), were
+extinguishing it all together. These aspects together with the possibility
+particularly considered to examine the central role of CO species in the
+of poisoning of catalyst surfaces as reported by Michiels et al. (Michiels
+plasma chemical reactions. Small concentrations of inert N2 and argon
+et al., 2020) in plasma catalysis for CO2 hydrogenation need to be
+gases, were included as auxiliary inputs in our CO and CO2 hydroge-
+addressed.
+nation experiments to investigate how they influence plasma chemistry
+Successful attempts to generate higher oxygenates yield utilised
+and performance. Moreover, we also studied the effect of varying
+external cooling capabilities of special reactors (Ronda-Lloret et al.,
+discharge power on synthesis performance. Concentrations, conversion,
+2020; Wang et al., 2018; Cui et al., 2022; Eliasson et al., 1998). This is
+selectivity, and yield of the gaseous and liquid products were also ana-
+because methanol synthesis, particularly from CO and H2, is suitable at
+lysed, and a probable plasma reaction mechanism was suggested for
+temperatures below 75◦C (Liu et al., 2020). High operating temperature
+methanol production.
+conditions, which may also arise from exothermic reactions such as
+methanation (CO2 +4H2 →CH4 +2H2O; CO+3H2 ⇋CH4 +H2O), could
+2. Experimental set-up
+work against oxygenates production (Liu et al., 2020). For example,
+o Z v en er g N an i/ d A T l2 u O ’s 3 ( i Z n e n a g D a B n D d T p u la , s 2 m 0 a 1 7 a ) t s 1 t 5 u 0 d ◦ y C o n re t c h o e r d h e y d d r a o n g e im na p t r io o n ve o d f C C H O 4 2 men F t i s g . . A 1 c s o h a o x w ia s l D th B e D e r q e u a i c p t m or e w nt i ’ t s h b a a d si i c s c s h e a t r u g p e f l o e r n g c t a h r r o y f i n 1 g 0 0 o m ut m e x a p n e d r i a -
+selectivity by 85 %. No methanol or any other oxygenate was reported.
+discharge gap of 1 mm was used. The inner diameter was 4 mm, and the
+This could be attributed to the high operating temperatures.
+total volume between the outer and inner cylinders was 35 mL. This self-
+In some of the notable catalyst-free work, Wang et al. (Wang et al.,
+2018) having a set-up with water ground electrode (30 ◦C), stainless m co a o i l n in ta g i n re e a d c a to t r 4 o 0 p ◦C er u at s e in d g w a i t c h o o ci l r in cu g l a u t n in it g ( I H n 2 v O er a te s r t h co e o g l r b o a u t n h d , L e T le B c i t - r 5 o 5 d 0 e ) ,
+steel (SS) inner electrode, discharge gap (DG) of 3 mm, discharge length
+since low operating temperatures are conducive for methanol synthe-
+(DL) 45 mm, plasma power 10 W, frequency of 9 kHz, H2 and CO2 total
+sis as described in the introduction. Additionally, this temperature was
+flow of 40 mL/min and molar ratio of 3:1, attained the highest methanol
+decided after taking into consideration that water temperature affects its
+selectivity of 54.2 %. Also, Ronda-Lloret et al. (Ronda-Lloret et al., electrical conductivity and that at very low temperatures (<10◦C) the
+2020), with slightly different experimental conditions, i.e., water
+micro-discharges were visibly weak and unstable. A copper electrode of
+2
+
+--- Page 3 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+Fig. 1. Schematic diagram of the experimental setup.
+diameter 2 mm was used as the high voltage electrode due to high applicable to gas mixtures A and C and Eq. (E2) was applicable to gas
+electrical conductivity and outstanding activity of Cu surfaces in CO2 mixtures B and C.
+conversion reactions as recorded in literature. The plasma was ignited
+b W y a a n h d i g a h f - r v e o q lt u a e g n e c y p o r w an e g r e s u o p f p 4 ly 0 w to i t 1 h 6 m 0 a k x H im z u (U m s h d i i o sc I h n a c r . g , e P p A o E w 33 er 1 C of 2 3 S 3 e 0 - X CO2 (%)= CO 2,in [m C o O l] 2 (cid:0) ,in [ C m O ol 2 ] ,out [mol] ×100 (E1)
+ries). The frequency was fixed at 40 kHz, and the voltage was main- CO [mol](cid:0) CO [mol]
+tained at 6.6 kV. Mass flowmeters (KOFLOC) were used to monitor the X CO (%)= in CO [mol] out ×100 (E2)
+in
+flow of feed gases, H2, CO2, CO, and auxiliary gases (N2 and argon).
+Three gas mixtures herein referred to as A, B, and C, were composed of CO, CH4 and CO2 selectivity were calculated as per Eqs. (E3), (E4)
+(H2 + CO2), (H2 + CO), and (H2 + CO2 + CO), respectively. A four- and (E5) respectively, with Eq. (E3) applicable to gas mixture A and C
+channel digital oscilloscope (Tektronix, MD034) was used for elec- while Eq. (E5) applicable only to gas mixture B (H2 +CO) performance
+trical measurements. A high-voltage probe (Tektronix, P6015A 1000X) analysis.
+was used to measure the applied voltage, and a current probe (Tek-
+CO [mol]
+t g r a o s n e i s x , e T x C it P in 0 g 0 2 t 0 h ) e w r a e s a u c s t e o d r t w o e m r o e ni c t o o o r l t e h d e c a u t rr (cid:0) en 1 t 2 . . T 5 h ◦C e re u a s c in ti g o n a p r c o o d o u le c r t S CO (%)= CO 2,in [mol] o (cid:0) ut CO 2,out [mol] ×100 (E3)
+( li T q H u O id M sa A m S, p T le R c L o 1 ll 0 e 8 ct H e ) d t i o n c a o n g d la e s n s s t e u o b x e y w ge a n s a a t n e a s l p y r s e e s d e n u t s . i n T g h e g a c s o c n h d r e o n m se a d - S CH4 (%)=(cid:0) CO 2,in [mol](cid:0) CO 2,out C [m H o 4 l , ] o)ut + [m ( o C l O ] in [mol](cid:0) CO out [mol]) ×100
+tography (Shimadzu, GC 2014B) equipped with a flame ionised detector
+(FID) and Porapak-Q 50–80 F-3444 column, after 1.25 h of the experi- (E4)
+ment. While the exhaust gaseous products were directly analysed online
+using a gas chromatograph (Shimadzu, Nexis™ GC-2030) with a barrier S CO2 (%)= CO [m C o O l] 2, (cid:0) out [ C m O ol] [mol] ×100 (E5)
+in out
+discharge ionisation detector and micro-packed st MP-01 column by
+injecting samples at time intervals of 25 minutes.
+Also, the selectivity of liquid products was calculated as follows:
+The concentration of oxygenate products condensed from the
+Total liquid selectivity (took into consideration only major gases
+exhaust gases was calculated using standard calibrated concentration
+produced, selectivity of minor output like C2H6 was ignored since it was
+curves to evaluate the reaction performance. All calculation equations
+too little):
+were in line with other related works of literature (Ronda-Lloret et al.,
+2020; Wang et al., 2018; Cui et al., 2022; Nguyen Hoang and Tsai, 2022; S Liq (%)=100%(cid:0) [S CO +S CH4 +S CO2 ] (E6)
+Tae Song et al., 2021; Ateka et al., 2020; Huang et al., 2023). The
+conversion and selectivity calculations were based on the reactant The quantity of methanol and ethanol in the liquid sample was deter-
+concentration at the inlet and outlet of the DBD plasma reactor. mined by first converting the collected grams into moles then comparing
+CO2 and CO conversion were calculated by Eq. (E1) and Eq. (E2), the sample of unknown concentration against a set of standard samples
+respectively. Since multiple gas mixtures were used, the calculation of known concentrations i.e., using standard calibration concentration
+equations were tailored to the specific inputs, i.e., Eq. (E1) was curves. The mole percent concentration was obtained and used to
+3
+
+--- Page 4 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+calculate the respective selectivity below. B and 2.3 times more than in mixture C. This is because H2 mostly
+Methanol selectivity: reacted with oxygen and hydroxyl radicals in the plasma to form H2O
+eventually. This can further be seen from the measured methanol con-
+S CH3OH (%)=mol%ofCH 3 OH in liquid output×S Liq (E7)
+centrations in Fig. 2(a), with gas mixtures A and C having the lowest and
+highest concentrations at 0.03 mol/L and 0.11 mol/L, respectively.
+Ethanol selectivity:
+The production rate was obtained based on the total moles of
+S C2H5OH (%)=mol% of C 2 H 5 OH in liquid output×S Liq (E8) methanol produced from the condensed liquid against the discharge
+power as measured with the oscilloscope. It is important to note that the
+The methanol and ethanol yield was calculated as shown in Eq. (E9) and discharge power varied slightly based on the composition of gas mix-
+(E10). For gas mixture A yield calculation, XCO is zero and while tures. From Fig. 2(b), methanol production from gas mixture C was
+computing gas mixture B yield, XCO2 is zero. twice as much as mixture A and B at 0.198 mmol/kWh. This highly
+Y CH3OH (%)=S CH3OH (%)×[X CO2 (%)+X CO (%)] (E9) improved production could be accredited to the ability of both CO2 and
+CO to provide the carbon source for methanol formation.
+Y C2H5OH (%)=S C2H5OH (%)×[X CO2 (%)+X CO (%)] (E10) With regards to conversion (Fig. 2(c)), CO2 conversion (30 %) in gas
+mixture A was much higher than CO conversion (6.7 %) in gas mixture
+Finally, methanol production and energy consumption (EC) was B. To establish whether this low conversion in mixture B was an isolated
+calculated as per Eq. (E11) and (E12), respectively. The amount of case due to the molar ratio, we investigated various H2:CO ratios of 2:1/
+methanol in the captured condensate as determined from the mole 3:1/4:1/6:1, and in all cases, the CO conversion was always significantly
+concentration analysis was thus used for calculations in Eq. (E11) and lower compared to CO2 conversion. In gas mixture C, both CO2 and CO
+(E12). were converted. It is almost impossible to determine how much of the
+Methanol production(mmol/kWh)= C D H is 3 c O ha H r [ g ou e t] ( p m o m w o e l r / ( m kW in ) ) ×60 (E11) J C u O d g w in a g s c f o ro n m ve r t t h e e d i b m a p ck ro t v o e d C O m 2 e ( t C ha O n • o + l C se O le • c → tiv C it • y + a C n O d 2 s ( y B n e t l h o e v s , is 2 , 0 i 1 t 7 i ) s .
+highly probable that it was consumed in methanol formation reactions.
+Discharge power(kJ/s) The distribution of gas and liquid product selectivity is highlighted in
+EC methanol (kJ/mmol)= CH
+3
+OH[out] (mmol/s) (E12) Fig. 2(d). Gas mixture A had the highest CO selectivity (62.7 %) the least
+CH4 selectivity (1.3 %). This is because the reverse water–gas shift
+3. Results and discussion
+(RWGS) reaction (CO2 +H2 ⇌CO+H2O) was the most competitive re-
+action. On the other hand, gas mixture B showed the lowest methanol
+3.1. Effect of gas mixtures
+selectivity (24 %) and the highest CH4 selectivity (44 %). This was due to
+methanation reaction (CO+3H2 ⇌CH4 +H2O) being most dominant in
+Fig. 2 shows that feed gas composition significantly affects concen-
+the plasma reaction. Additionally, a noticeable 27 % CO2 selectivity
+formed part of the gaseous products in gas mixture B. Compared with
+trations, conversion, and selectivity of both liquid and gas products. The
+gas mixtures A and C, B had the highest selectivity of ethanol oxygenate
+various products were distributed based on the different mixtures. Major
+at 5 %.
+gas products include CO, CO2, and CH4, while a minor output of C2H6
+The best-performing gas mixture in light of methanol selectivity was
+was also observed. Methanol, ethanol, and H2O were the main liquid
+products, with little traces of acetone. It was observed that the
+C, at 64 %. However, the total CO2 conversion was lower, as would be
+expected, due to reduced concentrations at the feed input. This high
+condensed liquid product in gas mixture A was five times higher than in
+Fig. 2. Effect of different gas mixtures A, B and C (flowrate of 40 mL/min, molar ratio of A (H2:CO2) =3:1, B (H2:CO) =3:1, C (H2:CO2:CO) =3:0.5:0.5) on; (a)
+measured methanol concentration, (b) production rate per kWh, (c) conversion of reactant gases and (d) selectivity of output products.
+4
+
+--- Page 5 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+methanol selectivity unlike what has been reported before in other role in methanol formation plasma reactions. By having CO as a reactant
+works is contributed by two main factors listed below. Firstly, different gas, part of the chemistry shifted from the generation of CO to the direct
+experimental conditions i.e., using elevated frequency (40 kHz) production of methanol enhancing the selectivity by 77 % compared to
+compared to existing literature (9–10 kHz) had an impact in the gas mixture A (H2 + CO2). Besides, previous studies suggest that
+improved methanol synthesis performance. Our preliminary studies on improving the oxidising capacity of CO2 has been observed to enhance
+CO2 hydrogenation using gas mixture A (H2 +CO2) was initially con- the selectivity of oxygenate products in plasma reactions. For example,
+ducted at 10 kHz plasma frequency before settling for 40 kHz. At that H2O additives led to a significant increase in methanol production and
+lower range our results were almost similar to other studies without selectivity in CO2 +CH4 (Snoeckx et al., 2018; Kolb et al., 2012), and
+catalyst (Ronda-Lloret et al., 2020; Cui et al., 2022) (also referred in CO2 +H2 plasma, respectively (Cui et al., 2022).
+supplementary Table 1). Since, CO selectivity dominated at 88 % and Further evidence on the superior performance of gas mixture C can
+methanol selectivity and yield were less than 2 % and 1 %, respectively. be drawn from the current waveform condition as seen in Fig. 3below. In
+When the frequency was fixed at 40 kHz the methanol selectivity Fig. 3 a, gas mixture C, there is intense filamentary characteristic at the
+increased up to 36 % with CO selectivity dropping to 62.7 % (as high- current peaks (both in the positive and negative half-cycle) compared to
+lighted in Fig. 2d above). the peaks in gas mixture B and A (Fig. 3 b and c). This behaviour suggests
+Also, the use of copper material as a high-voltage electrode for our generation of more chemical reaction pathways and reactive discharge
+experiment unlike where stainless steel is commonly used (Ronda-Lloret species for CO2 processing (Mei and Tu, 2017; Wang et al., 2020) and in
+et al., 2020; Wang et al., 2018; Cui et al., 2022; Eliasson et al., 1998), turn leading to better methanol synthesis performance in this case. The
+had an effect to the improved methanol selectivity. Based on literature, applied voltage across the three gas mixtures is constant as represented
+the exceptional activity of copper surface especially when combined in the waveforms in Fig. 3 d below. With gas mixture C, we have
+with different promoters and supports has been observed to enhance demonstrated that the two primary reactants (CO2 and CO) can com-
+CO2 conversion and methanol selectivity considerably (Wang et al., plement each other in providing a carbon source for methanol formation
+2018; Cui et al., 2022; Tada et al., 2020; Wu et al., 2020). Cui et al. (Cui and offer oxidising properties that enhance both selectivity and syn-
+et al., 2022) in their CO2 hydrogenation study using plasma only, plasma thesis of methanol. H2 +CO2 +CO mixture was thus used for the sub-
+withγ-Al2O3, and plasma with Cu/γ-Al2O3(1–4 wt% Cu loading) inves- sequent experiments.
+tigated how these packings affected methanol selectivity. In their re-
+sults, methanol selectivity changed from 17.4 % (plasma with γ- Al2O3)
+to 30 % (plasma with Cu/γ- Al2O3, 1 wt% Cu loading) and further 47.5 %
+3.2. Effect of auxiliary gas additives (argon and N2)
+(at Cu/γ- Al2O3 with 4 wt% Cu loading).
+Secondly, in the gas mixture C, CO species (both from feed gas input
+Fig. 4 compares the influence of N2 auxiliary gas and argon with a
+and those formed from CO2 decomposition) seemed to play a significant
+pure gas mixture C. The findings reveal that N2 had more positive effects
+in the plasma reactions than the argon additive. From Fig. 4(a),
+Fig. 3. DBD electric characteristics for the gas mixture A, B and C at fixed frequency 40 kHz, constant applied voltage 6.6 kV, flowrate of 40 mL/min, molar ratio of A
+(H2:CO2) =3:1, B (H2:CO) =3:1, C (H2:CO2:CO) =3:0.5:0.5. The pulse width is estimated to be about 0.8 microseconds and the pulse rise is about 0.22 micro-
+seconds. (a) current waveform for gas mixture C, (b) current waveform for gas mixture B, (c) current waveform for gas mixture A, (d) combined voltage waveform
+showing uniform peak-to-peak voltage trend across all three gas mixtures.
+5
+
+--- Page 6 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+Fig. 4. Effect of adding 1 mL/min (2.4 %) N2/argon in gas mixture C (H2 +CO2 +CO) of molar ratio 3:0.5:0.5 at fixed applied voltage 6.6 kV on; (a) methanol
+production, (b) conversion of reactants and (c) selectivity of output products.
+methanol production with N2 was highest at 0.47 mmol/kWh, with CO2 conversion by 31.5 % (from 11.4 to 15 %), as seen in Fig. 4(b). This
+twice as much as a pure mixture and almost four times more when argon increased conversion is in line with other literature on CO2 decompo-
+gas was used. We observed a slight drop in the plasma power when we sition with N2 gas (Ramakers et al., 2019; Van Alphen et al., 2021; Wang
+introduced N2 gas at these conditions. To clarify this phenomenon, we et al., 2018; Snoeckx et al., 2016). Surprisingly, the CO2 conversion
+increased the concentration of auxiliary gas to 5 % and measured the drops slightly by 8 % with argon additive compared to a pure mixture.
+power. It was noted that, upon adding N2, power requirements to sustain Regarding selectivity (Fig. 4c), both N2 and argon resulted in a drop
+the plasma discharge consistently dropped by around 3 %, while with in methanol selectivity and increased CO selectivity. With N2, methanol
+argon, there was no tangible change. Additionally, the plasma current selectivity dropped slightly by 7.7 % (from 64.9 to 60 %) compared to
+behaviour was examined as shown in Fig. 5. It was observed that, the the pure mixture, while the CO selectivity jumped to 10.6 %. To explain
+pure mixture displayed a more asymmetrical signal in both the positive this behaviour, we could argue that the loss reaction rate of CO2
+and negative half-cycles. When N2 and argon are introduced, the current decomposition was much higher than the formation reaction rate of
+waveform is more symmetric indicating the discharge to be more ho- methanol from CO species since several hydrogenation steps are
+mogeneous. This more stable plasma environment and reduction in involved, as will be explained later in section 3.6. A sharp decline in
+power improved the methanol production rate with auxiliary N2 methanol selectivity of 33.8 % (from 64.9 to 43 %) compared to a pure
+significantly. mixture explains why methanol production was also the lowest when
+Besides enhanced methanol production, the N2 additive improved argon was added. Interestingly, when argon was introduced, CH4
+selectivity increased by 12.8 % (from 35 to 39.5 %). This improved
+methanation reaction trend was also noted by Zeng and Tu (Zeng and
+Tu, 2017) in a plasma hydrogenation of CO2 experiment at 150◦C
+temperature with argon gas.
+The superior performance of N2 gas over argon can be attributed to
+the factors listed below. The first and most crucial aspect is its impact on
+three-body reaction processes for forming intermediate species such as
+HCO. We speculate that N2 is a more resourceful third body (with better
+efficiency factor (Maitre et al., 2020) compared to argon in speeding up
+the plasma kinetics of methanol synthesis reactions. In support of this
+opinion from other studies, Xu et al. (Xu et al., 2017) in their study
+involving CO2 conversion in a non-thermal, barium titanate-packed bed
+plasma reactor with argon and N2 dilution suggested that three-body
+reactions have varying rate constants depending on the specific third
+body M. They argue that the efficiency of third body M to increase the
+reaction rate for (O +O +M → O2 +M) and effectively promote CO2
+decomposition is in the order CO2 <argon <N2. Also, Lin and Leu (Lin
+and Leu, 1982) measured the rate constants of the reaction involving the
+formation of ozone in the atmosphere (O + O2 + M → O3 + M) and
+determined the third body efficiencies at 298 K. In their findings, the
+Fig. 5. Plasma current waveform for gas mixture C (H2 +CO2 +CO) of molar
+a
+re
+r
+a
+g
+c
+o
+t
+n
+io
+a
+n
+n
+r
+d
+a t
+h
+e
+e l
+c
+i
+o
+u
+n
+m
+st a
+w
+n
+i
+t
+t h
+w
+a
+it h
+re
+t
+l
+h
+at
+i
+i
+r
+v
+d
+e
+b
+e
+o
+f
+d
+fi
+y
+c i
+N
+en
+2
+c
+w
+y
+a
+o
+s
+f
+m
+1
+u
+c
+c
+o
+h
+m
+h
+p
+ig
+a
+h
+re
+e
+d
+r t
+t
+h
+o
+a
+0
+n
+. 6
+th
+9
+a
+a
+t
+n
+o
+d
+f
+ratio 3:0.5:0.5 at 28 W and applied voltage 6.6 kV.
+6
+
+--- Page 7 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+0.6 respectively. Indeed, past studies have shown that methanol for- had a greater influence on methanol production than on the selectivity
+mation through three-body reactions between various radicals in the of other products and conversion of CO2 and CO. In Fig. 6(a), when N2
+plasma and neutral molecules have been a major driving force (Wang was doubled to 2 mL/min, methanol concentration was twice as much
+et al., 2022; De Bie et al., 2015) as a result, the third body M with the when compared with 1 mL/min flow and 3.5 times better than when the
+right chemical characteristics could amplify the effects. flow was tripled (6.25 % N2 concentration). This better performance
+Second, is the enhancement of plasma discharge stability (Zhang may be caused by enhanced plasma conductivity due to the improved
+et al., 2018), eventually leading to improved methanol production. electron production rate brought about by the increased N2 flow (Van
+Finally, to a minor extent (since we are controlling the operating tem- Alphen et al., 2021). These observations underscore the unique advan-
+peratures), the effect of enhancing gas temperatures. Previous research tage inert N2 brings into the plasma discharge environment at the right
+has been able to draw a correlation between an increase in gas tem- concentrations. The declining performance because of increasing N2
+perature and N2 addition (Wang et al., 2022; Zhang et al., 2018; Gro¨ger much further to 3 mL/min could be explained by a drop in the energy
+et al., 2019; Van Alphen et al., 2021). By use of experiments and density in the plasma region at higher concentrations (Wang et al.,
+computational models, S. Van Alphen et al. (Van Alphen et al., 2021) 2022) and wastages resulting from ionisation and dissociation of N2 to
+showed that N2 at 80 % concentration in a CH4 + CO2 mixture was take part in chemical reactions (Wang et al., 2018; Snoeckx et al., 2016).
+instrumental in achieving higher absolute conversion of CH4 (61.2 %) This was further supported by a build-up of undesired NOx traces
+and CO2 (47.7 %). This was through enhanced gas temperatures by over observed from peak detection in GC gas analysis at higher N2 flows.
+37 %. In our study, there is a probability of third body N2 ultimately Increasing the concentration of N2 from 1 mL/min to 3 mL/min had a
+freeing excess energy from the vigorous collision reactions, into to the slight variation in both CO2 conversion and methanol selectivity in the
+gas bulk as heat in turn providing favourable gas temperatures to acti- range of 15 %–17 % and 70 %–76 %, respectively, as illustrated in Fig. 6
+vate CO2 effectively. (b) and (c). CO2 conversion seemingly declines with increasing N2
+concentration. This could be explained logically due to a relative
+decrease in CO2 concentration. Though we observed CO conversion at 3
+3.3. Effect of N2 concentration mL/min N2 flow, this didn’t translate to higher methanol production
+thus implying the CO species were being converted back to CO2.
+Fig. 6 summarises the effects of varying concentrations of N2 auxil-
+iary in the feed gas mixture C. We see that increasing the concentration
+Fig. 6. Influence of N2 concentration in gas mixture C at a flow rate of 45 mL/min, H2:CO2:CO molar ratio of 3.5:0.5:0.5 on (a) methanol concentration, (b)
+conversion of reactants and (c) selectivity of output products.
+7
+
+--- Page 8 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+3.4. Effect of stoichiometric number (SN) reacting to form H2O.
+Unlike the trend displayed by methanol production, CO2 conversion
+Synthesis gas composition for industrial methanol production at high increased with increasing SN and then plateaued from SN 4.2. at around
+temperature and pressure is characterised by stoichiometric number 20 to 21 % (Fig. 7b). In Fig. 7(c), methanol selectivity exhibited a similar
+(SN), which is a ratio of the difference of H2 and CO2 moles and the sum trend as CO2 conversion achieving a high selectivity of 86 % at SN 5.1. It
+of CO and CO2 moles (Bertau et al., 2014; Bozzano and Manenti, 2016) was also observed that higher SN above two promoted ethanol synthesis,
+as in Eq. (E13). though at a very low selectivity of about 1 %. CO selectivity significantly
+dropped by 98 % between SN 1.7 and SN 5.1 ultimately giving way to
+SN=(molH 2 (cid:0) molCO 2 )/(molCO 2 +molCO) (E13)
+CO conversion at 0.3 %, implying that more CO2 was converted to
+The ideal industrial SN value is 2. When greater than 2 it indicates methanol in the plasma reactions. We also investigated changing the SN
+excess H2 while SN <2 shows H2 deficiency. This parameter was applied value without including N2. From the findings, at SN greater than 3, a
+in our study with SN values ranging from 1.7 to 5.1. CO, CO2, H2, and pure gas mixture C (without N2) had a poorer CO2 conversion, methanol
+total gas flow varied in the range of 4 to 5 mL/min, 4 to 10 mL/min, 30 production, and selectivity in comparison.
+to 45 mL/min, and 39 to 53 mL/min, respectively. Fig. 7 summarises
+SN’s influence in determining product selectivity and reactant gas 3.5. Effect of changing specific energy input (SEI)
+conversion. From the results, an increase in SN resulted in almost linear
+growth in the conversion of CO2, methanol production, and selectivity Plasma power has a direct effect on the electric field strength and in
+up to SN 4.2. turn, influences the mean energy of species (electrons, radicals, neutrals)
+As highlighted in Fig. 7(a), methanol production increased steadily involved in chemical reactions. On this note, it is an important param-
+with increasing SN up to SN 4.2 and then dropped 13.3 % (from 0.75 to eter that can affect the success of gas reforming processes. Specific en-
+0.65 mmol/kWh). We speculate that, at higher SN value (excessive H2), ergy input, the ratio of input power to gas flow rate (Eq. (E14)), was
+more collisions occur in the plasma region leading to improved CO2 studied to understand its effect on the selectivity and synthesis of
+dissociation and rapid formation of important species such as HCO for methanol.
+increased methanol production. On the other hand, too much increase in
+Power(kW)
+H2 led to a significant drop in methanol production at SN 5.1. We SEI(kJ/L)=
+Flowrate(L/min)
+×60(s/min) (E14)
+observed that though the condensed liquid collected decreased by about
+9 %, this decrease was disproportionate to the methanol concentration Fig. 8 indicates methanol production, reactant conversion and
+reduction in the condensate, thus translating to more hydrogen radicals selectivity of products as a function of SEI. Gas mixture C (H2 +CO2 +
+Fig. 7. Influence of SN at fixed auxiliary N2 flow of 1 mL/min in gas mixture C on: (a) methanol production, (b) conversion of reactants, and (c) selectivity
+of products.
+8
+
+--- Page 9 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+Fig. 8. The effect of SEI at varying plasma power range 24 W to 39 W, fixed auxiliary N2 flow of 1 mL/min in gas mixture C of fixed flowrate 48 mL/min, SN 3.3 on:
+(a) methanol production, (b) conversion of reactant gases and (c) selectivity of products.
+CO) of fixed flowrate 48 mL/min, SN 3.3, and auxiliary N2 flow of 1 mL/ possible reaction pathway for methanol synthesis is suggested in Fig. 9
+min was input while varying plasma power from 24 W to 39 W. In Fig. 8 (a) using gas mixture C with N2 auxiliary. In this work, we do not
+(a), we see that a change in SEI leads to higher methanol production endeavour to reconstitute mechanisms already established by previous
+(0.73 mmol/kWh) up to 42.8 kJ/L. This improved performance could be research but rather affirm important concepts that significantly enhance
+resulting from the formation of a stronger electric field and enhanced plasma methanol synthesis. Several studies, strongly backed by model-
+electron density, primarily with N2 component in the plasma. This, in ling work, have tried to demonstrate the most feasible pathway toward
+turn, promotes aggressive collisions among energetic electrons and methanol synthesis. Most researchers tend to agree that methanol pro-
+species, leading to abundant generation of reactant elements (Wang duction from formate via both CO and CO2 routes is the most viable
+et al., 2019; Alawi et al., 2020; Chawdhury et al., 2018). On the con- (Michiels et al., 2020; Wang et al., 2018; de Bie et al., 2016; Wang et al.,
+trary, increasing SEI further led to a drop in methanol production by 11 2022).
+%. As observed when changing SEI (from 42.8 to 47.7 kJ/L), though the In Fig. 9(b), Eqs. (R1) to (R16) highlight a summary of possible loss
+condensed liquid collected increased volumetric by 10 %, this was not and formation reactions supported by other literature (Michiels et al.,
+the case with methanol concentration implying more H2O formation. 2020; Wang et al., 2018; Wang et al., 2018; Snoeckx et al., 2016).
+In Fig. 8(b), CO2 conversion increased with increasing SEI reaching Existing studies using different plasma reactor types and gas reforming
+24 % at 47.7 kJ/L, while CO conversion also attained its highest at 3.5 processes show that the inclusion of N2 results in a more homogeneous
+%. This high CO conversion (only observed at 47.7 kJ/L) with reduced discharge and greatly affects the plasma chemistry due to metastable
+methanol production could mean some CO reacted to form CO2 rather species formed (Wang et al., 2022; Van Alphen et al., 2021; Wang et al.,
+than methanol. Nonetheless, we still had a very high net positive CO2 2018; Alawi et al., 2020; Snoeckx, 2017). Depending on the concen-
+conversion. Also, methanol selectivity was at its highest at 47.7 kJ/L but tration of N₂ (illustrated in Fig. 6), the conversion of reactants and
+remained relatively constant when SEI changed from 29.4 to 42.8 kJ/L, product formation can be largely influenced. In our experiment, the
+as seen in Fig. 8 (c). Besides, CH4 selectivity reduced by 38 % (from 27.5 concentration of N₂ is five times less than CO₂. It constitutes only about
+to 16.9 %) between 29.4 and 47.7 kJ/L, while at the same time, ethanol 3 % of the total concentration, thus penning dissociation reaction with
+∑ ∏
+selectivity increased 87.5 % (from 0.8 to 1.5 %) within the same SEI metastable N₂ (A3 + u )or (B3 g) species is expected to be less domi-
+range. Higher SEI seems to promote the formation of other by-products nant compared to direct decomposition by electron collision reactions
+like ethanol and could eventually compromise methanol synthesis. At (Wang et al., 2018; Snoeckx, 2017). Electron impact excitation preceded
+SEI 47.7 kJ/L, the ethanol yield increased by 91 % (from 0.22 to 0.42 by dissociation of the CO₂ molecule, as is typical in a DBD plasma, was
+%), while the methanol yield increased only 65 % (from 13.7 to 22.5 %). considered the leading dissociation reaction as shown in Eq. (R2) and
+Our findings were comparable to most published work on thermal (R3) (Belov, 2017). The formed CO is preceded by successive hydroge-
+catalysis of CO2 hydrogenation (Li et al., 2018; Wang et al., 2017; Chen nation steps (Eq. (R4), (R6), (R7)) to form methanol, as seen in Fig. 9(a).
+et al., 2018; Rui et al., 2017; Temvuttirojn et al., 2020; Shi et al., 2019; Other gaseous products CH4 and C2H6, were formed by subsequent re-
+Fang et al., 2020; Han et al., 2021). Also, a comparison of CO2 conver- actions as expressed in Eq. (R8) to (R13) and Eq. (R14), respectively
+sion, selectivity, and yield of methanol in various DBD plasma reactor (Zeng and Tu, 2017; Wang et al., 2018; Alawi et al., 2020).
+studies can be seen in supplementary Tables 1 and 2. Despite the low N2 concentration in the gas mixture, its influence on
+methanol synthesis plasma reaction was considerable as it accelerated
+3.6. Plasma reaction mechanism more production at reduced overall power. This is an important quality
+as it directly impacts the energy cost and efficiency which is critical in
+After determining the best-performing gas mixture (in Fig. 2), the adopting plasma technology from an industrial perspective. The
+9
+
+--- Page 10 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+Fig. 9. (a) Probable plasma reaction mechanism in the H2 +CO2 +CO gas mixture with N2 additive. The arrow’s thickness highlights the intensity of species
+formation when N2 auxiliary is input. The various colours brown, grey, green, and blue shows the routes leading to H2O, CH4/C2H6, methanol formation and active
+species from molecule dissociation, respectively. (b) Possible loss and formation plasma reactions. Note that third body (M) represent inert auxiliary gas molecule, in
+this case N2. (For interpretation of the references to colour in this figure legend, the reader is referred to the web version of this article.)
+function of stabilising plasma discharge by enhancing electron density will be useful for insightful processing of the contribution of critical
+was crucial in the formation of more reactant species through Eq. (R2) radicals such as O, OH and CH in promoting/impeding methanol
+and (R3), yielding better conversion performance (also seen in Fig. 4(b) synthesis.
+and Fig. 8(b)). Even though N2 does not play a direct role in the chemical
+reactions as the other reactants, its indirect assumed role in three-body 4. Conclusion
+reactions leading to the formation of important species, in this case,
+HCO as in Eq. (R4), was significant. Typically, a suitable third body M is Hydrogenation of CO2 and CO was studied in a self-cooling DBD
+required to stabilize a newly formed species otherwise they would self- plasma reactor under ambient conditions. The effect of various param-
+dissociate (Maitre et al., 2020). In contrast, argon as a third-body eters such as gas mixture, auxiliary gas, SN, and SEI were investigated.
+elevated reactions which increased CH4 selectivity (Eq. (R13)) as Product concentrations, production rates, reactants conversion, selec-
+described in Fig. 4(c). Comparing the two auxiliary gas inputs clearly tivity, and yield were collectively analysed to understand the underlying
+shows that the identity of third-body M has much influence in deter- kinetics and a probable reaction pathway for methanol synthesis was
+mining the reaction pathways and selectivity for various products in the determined. From the experiments, H2 +CO2 +CO +N2 proved to be
+plasma. A strict gas mixture stoichiometric ratio (as expressed in Fig. 7) the best gas mixture achieving the highest known methanol selectivity
+is required to enhance conversion and methanol selectivity while min- (86 %) and yield (22.5 %) without a catalyst on record. Additionally,
+imising unwanted by-products. As mentioned previously (in reference to auxiliary N2 as a third body performed best compared to argon by
+Fig. 8(a)), one of the downsides of this process is the excessive formation multiplying the methanol production rate by four per kWh. N2 addition
+of undesired H2O through Eq. (R15) and (R16). resulted in a drop in power requirements while at the same time pro-
+Future work can incorporate computational models to thoroughly moting a more stable plasma discharge capable of enhancing methanol
+analyse three-body reaction processes and their influence on reactive production. A low N2 flow rate was maintained since, at higher con-
+intermediate species such as HCO in the N2 plasma environment. Also, centrations greater than 5 %, the methanol production rate deteriorated
+further investigation can be done using optical emission spectroscopic due to plasma energy wastage. A controlled stoichiometric number of
+diagnostic tools to get a real-time observation of the plasma region. This the gas mixture together with SEI played an important role in achieving
+10
+
+--- Page 11 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+Fig. 9. (continued).
+high methanol selectivity. Though significant progress was achieved in this work.
+reducing the energy consumption for methanol synthesis, there is still
+much room for greater improvement. For example, minimising in- Appendix A. Supplementary data
+efficiencies due to using H2O as a ground electrode by exploring other
+electrode options with better conductivity or switching to a nanosecond Supplementary data to this article can be found online at https://doi.
+pulsed power supply in the DBD plasma reactor. Our findings provide org/10.1016/j.ces.2023.119698.
+valuable insights into improving the efficiency of methanol synthesis for
+future adoption in industrial applications. References
+Alawi, N.M., Sunarso, J., Pham, G.H., Barifcani, A., Nguyen, M.H., Liu, S., 2020.
+Declaration of competing interest
+Comparative study on the performance of microwave-assisted plasma DRM in
+nitrogen and argon atmospheres at a low microwave power. J. Ind. Eng. Chem. 85,
+The authors declare that they have no known competing financial 118–129. https://doi.org/10.1016/j.jiec.2020.01.032.
+Ateka, A., Sa´nchez-Contador, M., Portillo, A., Bilbao, J., Aguayo, A.T., 2020. Kinetic
+interests or personal relationships that could have appeared to influence
+modeling of CO2+CO hydrogenation to DME over a CuO-ZnO-ZrO2@SAPO-11 core-
+the work reported in this paper. shell catalyst. Fuel Process. Technol. 206 https://doi.org/10.1016/j.
+fuproc.2020.106434.
+Data availability Belov, I., 2017. Plasma-assisted conversion of carbon dioxide.
+Bertau, M., Offermanns, H., Plass, L., Schmidt, F., Wernicke, H.-J., 2014. Methanol: The
+Basic Chemical and Energy Feedstock of the Future.
+Data will be made available on request. Bozzano, G., Manenti, F., 2016. Efficient methanol synthesis: perspectives, technologies
+and optimization strategies. Prog. Energy Combust. Sci. 56, 71–105. https://doi.org/
+10.1016/j.pecs.2016.06.001.
+Acknowledgements Chawdhury, P., Ray, D., Subrahmanyam, C., 2018. Single step conversion of methane to
+methanol assisted by nonthermal plasma. Fuel Process. Technol. 179, 32–41.
+A special appreciation goes to Shigeki Kanda and Chubu Electric https://doi.org/10.1016/j.fuproc.2018.06.009.
+Power Company, Advanced Research & Innovation Centre, for funding
+11
+
+--- Page 12 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+Chen, P., Zhao, G., Liu, Y., Lu, Y., 2018. Monolithic Ni5Ga3/SiO2/Al2O3/Al-fiber catalysis over supported cobalt oxide catalysts. ACS Sustain. Chem. Eng. 8,
+catalyst for CO2 hydrogenation to methanol at ambient pressure. Appl. Catal. A Gen. 17397–17407. https://doi.org/10.1021/acssuschemeng.0c05565.
+562, 234–240. https://doi.org/10.1016/j.apcata.2018.06.021. Rui, N., Wang, Z., Sun, K., Ye, J., Ge, Q., Jun Liu, C., 2017. CO2 hydrogenation to
+Cui, Z., Meng, S., Yi, Y., Jafarzadeh, A., Li, S., Neyts, E.C., Hao, Y., Li, L., Zhang, X., methanol over Pd/In2O3: effects of Pd and oxygen vacancy. Appl. Catal. b. 218,
+Wang, X., Bogaerts, A., 2022. Plasma-catalytic methanol synthesis from CO2 488–497. https://doi.org/10.1016/j.apcatb.2017.06.069.
+hydrogenation over a supported cu cluster catalyst: insights into the reaction Shi, Z., Tan, Q., Tian, C., Pan, Y., Sun, X., Zhang, J., Wu, D., 2019. CO2 hydrogenation to
+mechanism. ACS Catal. 12, 1326–1337. https://doi.org/10.1021/acscatal.1c04678. methanol over Cu-In intermetallic catalysts: effect of reduction temperature. J. Catal.
+Chen, F.F., Chang, J.P., 2003. Lecture Notes on principles of plasma processing. 379, 78–89. https://doi.org/10.1016/j.jcat.2019.09.024.
+De Bie, C., Van Dijk, J., Bogaerts, A., The dominant pathways for the conversion of Sims R., Schaeffer, R., Creutzig, F., Cruz-Nún˜ez, X., D’Agosto, M., Dimitriu, D., Figueroa
+methane into oxygenates and syngas in an atmospheric pressure dielectric barrier Meza, M.J., Fulton, L., Kobayashi, S., O. Lah, A. McKinnon, P. Newman, M. Ouyang,
+discharge, 2015. J. J. Schauer, D. Sperling, G. Tiwari, 2014. Transport In: Climate Change 2014:
+de Bie, C., van Dijk, J., Bogaerts, A., 2016. CO2 hydrogenation in a dielectric barrier Mitigation of Climate Change. Contribution of Working Group III to the Fifth
+discharge plasma revealed. J. Phys. Chem. C 120, 25210–25224. https://doi.org/ Assessment Report of the Intergovernmental Panel on Climate Change, Mitigation of
+10.1021/acs.jpcc.6b07639. Climate Change.
+Eliasson, B., Kogelschatz, U., Xue, B., Zhou, L.-M., 1998. Hydrogenation of Carbon Snoeckx, R., Heijkers, S., van Wesenbeeck, K., Lenaerts, S., Bogaerts, A., 2016. CO2
+Dioxide to Methanol with a Discharge-Activated Catalyst. https://pubs.acs.org/ conversion in a dielectric barrier discharge plasma: N2 in the mix as a helping hand
+sharingguidelines. or problematic impurity?,. Energy Environ Sci. 9, 999–1011. https://doi.org/
+Eliasson, B., Kogelschatz, U., Xue, B., Zhou, L.M., 1998. Hydrogenation of carbon dioxide 10.1039/c5ee03304g.
+to methanol with a discharge-activated catalyst. Ind. Eng. Chem. Res. 37, Snoeckx, R., Wang, W., Zhang, X., Cha, M.S., Bogaerts, A., 2018. Plasma-based multi-
+3350–3357. https://doi.org/10.1021/ie9709401. reforming for Gas-To-Liquid: tuning the plasma chemistry towards methanol. Sci.
+Fang, T., Liu, B., Lian, Y., Zhang, Z., 2020. Selective methanol synthesis from CO2 Rep. 8 https://doi.org/10.1038/s41598-018-34359-x.
+hydrogenation over an In2O3/Co/C-N catalyst. Ind. Eng. Chem. Res. 59, Snoeckx, R., 2017. Plasma technology. A novel solution for CO2 conversion?.
+19162–19167. https://doi.org/10.1021/acs.iecr.0c02639. Tada, S., Otsuka, F., Fujiwara, K., Moularas, C., Deligiannakis, Y., Kinoshita, Y.,
+Gro¨ger, S., Ramakers, M., Hamme, M., Medrano, J.A., Bibinov, N., Gallucci, F., Uchida, S., Honma, T., Nishijima, M., Kikuchi, R., 2020. Development of CO2-to-
+Bogaerts, A., Awakowicz, P., 2019. Characterization of a nitrogen gliding arc methanol hydrogenation catalyst by focusing on the coordination structure of the Cu
+plasmatron using optical emission spectroscopy and high-speed camera. J. Phys. D species in spinel-type oxide Mg1(cid:0) xCuxAl2O4. ACS Catal. 10, 15186–15194. https://
+Appl. Phys. 52 https://doi.org/10.1088/1361-6463/aaefe4. doi.org/10.1021/acscatal.0c02868.
+Han, Z., Tang, C., Sha, F., Tang, S., Wang, J., Li, C., 2021. CO2 hydrogenation to Tae Song, H., Fazeli, A., Kim, H.D., Alizadeh Eslami, A., Noh, Y.S., Ghaffari
+methanol on ZnO-ZrO2 solid solution catalysts with ordered mesoporous structure. Saeidabad, N., Moon, D.J., 2021. Effect of lanthanum group promoters on Cu/
+J. Catal. 396, 242–250. https://doi.org/10.1016/j.jcat.2021.02.024. (mixture of ZnO and Zn-Al-spinnel-oxides) catalyst for methanol synthesis by
+Harry, J., 2010. Introduction to Plasma Technology. Wiley-VCH. hydrogenation of CO and CO2 mixtures. Fuel283. https://doi.org/10.1016/j.
+Hobson, C., M´arquez, C., 2018. Renewable Methanol Report. Methanol Institute, fuel.2020.118987.
+pp. 1–26. https://doi.org/10.1016/j.energy.2016.02.092%0Awww.methanol. Temvuttirojn, C., Poo-Arporn, Y., Chanlek, N., Cheng, C.K., Chong, C.C., Limtrakul, J.,
+orgwww.methanol.org. Witoon, T., 2020. Role of calcination temperatures of ZrO2 support on methanol
+Huang, R.Y., Truc Nguyen Hoang, T., Hsueh, Y.A., Tsai, D.H., 2023. Combined synthesis from CO2 hydrogenation at high reaction temperatures over ZnOx/ZrO2
+hydrogenation of CO2 and CO to methanol using aerosol-assisted metal-organic catalysts. Ind. Eng. Chem. Res. 59, 5525–5535. https://doi.org/10.1021/acs.
+framework-derived hybrid catalysts. Fuel 349. https://doi.org/10.1016/j. iecr.9b05691.
+fuel.2023.128647. Van Alphen, S., Slaets, J., Ceulemans, S., Aghaei, M., Snyders, R., Bogaerts, A., 2021.
+IEA, 2021. Global Hydrogen Review 2021. www.iea.org/t&c/. Effect of N2 on CO2-CH4 conversion in a gliding arc plasmatron: can this major
+IEA, 2022. CO2 Emissions in 2022. www.iea.org. component in industrial emissions improve the energy efficiency? J. CO2 Util. 54
+IEA, World Energy Outlook 2022, 2022. www.iea.org/t&c/. https://doi.org/10.1016/j.jcou.2021.101767.
+Methanol Institute, 2020. carbon footprint of methanol. www.methanol.org. Wang, Y., Chen, Y., Harding, J., He, H., Bogaerts, A., Tu, X., 2022. Catalyst-free single-
+IRENA, 2021. Innovation Outlook Renewable Methanol, 2021. www.irena.org. step plasma reforming of CH4 and CO2 to higher value oxygenates under ambient
+Kolb, T., Kroker, T., Voigt, J.H., Gericke, K.H., 2012. Wet conversion of methane and conditions. Chem. Eng. J. 450 https://doi.org/10.1016/j.cej.2022.137860.
+carbon dioxide in a dbd reactor. Plasma Chem. Plasma Process. 32, 1139–1155. Wang, J., Li, G., Li, Z., Tang, C., Feng, Z., H. An, H. Liu, T. Liu, C. Li, 2017. A highly
+https://doi.org/10.1007/s11090-012-9411-y. selective and stable ZnO-ZrO 2 solid solution catalyst for CO 2 hydrogenation to
+Li, W., Lu, P., Xu, D., Tao, K., 2018. CO2 hydrogenation to methanol over Cu/ZnO methanol. https://www.science.org.
+catalysts synthesized via a facile solid-phase grinding process using oxalic acid. Wang, Y., Fan, L., Xu, H., Du, X., Xiao, H., Qian, J., Zhu, Y., Tu, X., Wang, L., 2022.
+Korean J. Chem. Eng. 35, 110–117. https://doi.org/10.1007/s11814-017-0278-8. Insight into the synthesis of alcohols and acids in plasma-driven conversion of CO2
+Lin, C.L., Leu, M.T., 1982. Temperature and third-body dependence of the rate constant and CH4 over copper-based catalysts. Appl. Catal. b. 315 https://doi.org/10.1016/j.
+for the reaction O +O2 +M → O3 +M. Int. J. Chem. Kinet. 14, 417–434. https:// apcatb.2022.121583.
+doi.org/10.1002/kin.550140408. Wang, X., Gao, Y., Zhang, S., Sun, H., Li, J., Shao, T., 2019. Nanosecond pulsed plasma
+Liu, S., Winter, L.R., Chen, J.G., 2020. Review of plasma-assisted catalysis for selective assisted dry reforming of CH4: The effect of plasma operating parameters. Appl.
+generation of oxygenates from CO2 and CH4. ACS Catal. 10, 2855–2871. https://doi. Energy. 243, 132–144. https://doi.org/10.1016/j.apenergy.2019.03.193.
+org/10.1021/acscatal.9b04811. Wang, W., Snoeckx, R., Zhang, X., Cha, M.S., Bogaerts, A., 2018. Modeling plasma-based
+Luo, Z., Tian, S., Wang, Z., 2020. Enhanced activity of Cu/ZnO/C catalysts prepared by CO2 and CH4 conversion in mixtures with N2, O2, and H2O: the Bigger Plasma
+cold plasma for CO2 hydrogenation to methanol. Ind. Eng. Chem. Res. 59, chemistry picture. J. Phys. Chem. C 122, 8704–8723. https://doi.org/10.1021/acs.
+5657–5663. https://doi.org/10.1021/acs.iecr.9b06996. jpcc.7b10619.
+Maitre, P.A., Bieniek, M.S., Kechagiopoulos, P.N., 2020. Plasma-enhanced catalysis for Wang, B., Wang, X., Su, H., 2020. Influence of electrode interval and barrier thickness in
+the upgrading of methane: a review of modelling and simulation methods. React. the segmented electrode micro-plasma DBD reactor on CO2 decomposition. Plasma
+Chem. Eng. 5, 814–837. https://doi.org/10.1039/d0re00024h. Chem. Plasma Process. 40, 1189–1206. https://doi.org/10.1007/s11090-020-
+Mei, D., Tu, X., 2017. Conversion of CO2 in a cylindrical dielectric barrier discharge 10091-1.
+reactor: Effects of plasma processing parameters and reactor design. J. CO2 Util. 19, Wang, L., Yi, Y., Guo, H., Tu, X., 2018. Atmospheric pressure and room temperature
+68–78. https://doi.org/10.1016/j.jcou.2017.02.015. synthesis of methanol through plasma-catalytic hydrogenation of CO2. ACS Catal. 8,
+Men, Y.L., Liu, Y., Wang, Q., Luo, Z.H., Shao, S., Li, Y.B., Pan, Y.X., 2019. Highly 90–100. https://doi.org/10.1021/acscatal.7b02733.
+dispersed Pt-based catalysts for selective CO2 hydrogenation to methanol at Wang, Q., Zhu, T., Li, Z., Zhu, X., Liu, J., Sun, B., 2022. Plasma activation of methane for
+atmospheric pressure. Chem. Eng. Sci. 200, 167–175. https://doi.org/10.1016/j. hydrogen in microwave liquid discharge by auxiliary gases: a way to realize efficient
+ces.2019.02.004. utilization of resources. Fuel 330. https://doi.org/10.1016/j.fuel.2022.125673.
+Michiels, R., Engelmann, Y., Bogaerts, A., 2020. Plasma catalysis for CO2 hydrogenation: Wu, C., Lin, L., Liu, J., Zhang, J., Zhang, F., Zhou, T., Rui, N., Yao, S., Deng, Y., Yang, F.,
+unlocking new pathways toward CH3OH. J. Phys. Chem. C 124, 25859–25872. Xu, W., Luo, J., Zhao, Y., Yan, B., Wen, X.D., Rodriguez, J.A., Ma, D., 2020. Inverse
+https://doi.org/10.1021/acs.jpcc.0c07632. ZrO2/Cu as a highly efficient methanol synthesis catalyst from CO2 hydrogenation.
+Neyts, E.C., Ostrikov, K., Sunkara, M.K., Bogaerts, A., 2015. Plasma catalysis: synergistic Nat Commun. 11 https://doi.org/10.1038/s41467-020-19634-8.
+effects at the nanoscale. Chem. Rev. 115, 13408–13446. https://doi.org/10.1021/ Xu, S., Whitehead, J.C., Martin, P.A., 2017. CO2 conversion in a non-thermal, barium
+acs.chemrev.5b00362. titanate packed bed plasma reactor: the effect of dilution by Ar and N2. Chem. Eng.
+Nguyen Hoang, T.T., Tsai, D.H., 2022. Low-temperature methanol synthesis via (CO2 + J. 327, 764–773. https://doi.org/10.1016/j.cej.2017.06.090.
+CO) combined hydrogenation using Cu-ZnO/Al2O3 hybrid nanoparticle cluster. Xu, S., Khalaf, P.I., Martin, P.A., Christopher Whitehead, J., 2018. CO2 dissociation in a
+Appl. Catal. A Gen. 645 https://doi.org/10.1016/j.apcata.2022.118844. packed-bed plasma reactor: effects of operating conditions. Plasma Sources Sci.
+Okumoto, M., Su, Z., Katsura, S., Mizuno, A., 1999. Dilution effect with inert gases in Technol. 27 https://doi.org/10.1088/1361-6595/aacd6a.
+direct synthesis of methanol from methane using nonthermal plasma. IEEE Trans. Zeng, Y., Tu, X., 2017. Plasma-catalytic hydrogenation of CO2 for the cogeneration of CO
+Ind. Appl. 35, 1205–1210. https://doi.org/10.1109/28.793386. and CH4 in a dielectric barrier discharge reactor: effect of argon addition. J. Phys. D
+Ramakers, M., Heijkers, S., Tytgat, T., Lenaerts, S., Bogaerts, A., 2019. Combining CO2 Appl. Phys. 50 https://doi.org/10.1088/1361-6463/aa64bb.
+conversion and N2 fixation in a gliding arc plasmatron. J. CO2 Util. 33, 121–130. Zhang, H., Wang, W., Li, X., Han, L., Yan, M., Zhong, Y., Tu, X., 2018. Plasma activation
+https://doi.org/10.1016/j.jcou.2019.05.015. of methane for hydrogen production in a N2 rotating gliding arc warm plasma: A
+Ronda-Lloret, M., Wang, Y., Oulego, P., Rothenberg, G., Tu, X., Shiju, N.R., 2020. CO2 chemical kinetics study. Chem. Eng. J. 345, 67–78. https://doi.org/10.1016/j.
+hydrogenation at atmospheric pressure and low temperature using plasma-enhanced cej.2018.03.123.
+12
+
+--- Page 13 ---
+R.K. Masumbuko et al. C h e m ic a l E n g i n e e r i n g S c i e n c e 287(2024)119698
+Zhao, D., Yu, F., Zhou, A., Ma, C., Dai, B., 2018. High-efficiency removal of NOx using Zhu, S., Zhou, A., Yu, F., Dai, B., Ma, C., 2019. Enhanced CO2 decomposition via metallic
+dielectric barrier discharge nonthermal plasma with water as an outer electrode. foamed electrode packed in self-cooling DBD plasma device. Plasma Sci. Technol 21.
+Plasma Sci. Technol. 20 https://doi.org/10.1088/2058-6272/aa861c. https://doi.org/10.1088/2058-6272/ab15e5.
+Zhou, A., Chen, D., Dai, B., Ma, C., Li, P., Yu, F., 2017. Direct decomposition of CO2 using
+self-cooling dielectric barrier discharge plasma. Greenhouse Gases Sci. Technol. 7,
+721–730. https://doi.org/10.1002/ghg.1683.
+13

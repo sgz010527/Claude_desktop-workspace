@@ -1,0 +1,54 @@
+﻿SOURCE: Recent Developments on CO2 Hydrogenation Performance over Structured Zeolites A Review on Properties, Synthesis, and Characterization.pdf
+TOTAL PAGES: 27
+CHARS: 102856
+
+--- PREVIEW (first 3000 chars) ---
+--- PAGE 1 ---
+catalysts
+Review
+Recent Developments on CO Hydrogenation Performance over
+2
+Structured Zeolites: A Review on Properties, Synthesis,
+and Characterization
+MetheneBrionesCutad1 ,MohammedJ.Al-Marri1,2,* andAnandKumar1,*
+1 DepartmentofChemicalEngineering,CollegeofEngineering,QatarUniversity,DohaP.O.Box2713,Qatar;
+mcutad@qu.edu.qa
+2 GasProcessingCenter,CollegeofEngineering,QatarUniversity,DohaP.O.Box2713,Qatar
+* Correspondence:m.almarri@qu.edu.qa(M.J.A.-M.);akumar@qu.edu.qa(A.K.);
+Tel.:+974-44034146(M.J.A.-M.)
+Abstract:ThisreviewfocusesonanextensivesynopsisoftherecentimprovementsinCO hydrogena-
+2
+tionoverstructuredzeolites,includingtheirproperties,synthesismethods,andcharacterization.Key
+featuressuchasbimodalmesoporousstructures,surfaceoxygenvacancies,andtheSi/Alratioare
+exploredfortheirrolesinenhancingcatalyticactivity.Additionally,theimpactofporosity,thermal
+stability,andstructuralintegrityontheperformanceofzeolites,aswellastheirinteractionswith
+electricalandplasmaenvironments,arediscussedindetail. Thesynthesisofstructuredzeolites
+isanalyzedbycomparingtheadvantagesandlimitationsofbottom-upmethods,includinghard
+templating,softtemplating,andnon-templatingapproaches,totop-downmethods,suchasdealu-
+mination,desilication,andrecrystallization. Thereviewaddressesthechallengesassociatedwith
+thesesynthesistechniques,suchaspore-induceddiffusionlimitations,morphologicalconstraints,
+andmaintainingcrystalintegrity,highlightingtheneedforinnovativesolutionsandoptimization
+strategies. Advancedcharacterizationtechniquesareemphasizedasessentialforunderstanding
+thecatalyticmechanismsanddynamicbehaviorsofzeolites,therebyfacilitatingfurtherresearch
+intotheirefficientandeffectiveuse. Thestudyconcludesbyunderscoringtheimportanceofcon-
+Citation:Cutad,M.B.;Al-Marri,M.J.; tinuedresearchtorefinesynthesisandcharacterizationmethods,whichiscrucialforoptimizing
+Kumar,A.RecentDevelopmentson catalyticactivityinCO hydrogenation.Thiseffortisimportantforachievingselectivecatalysisand
+2
+CO2HydrogenationPerformance
+isparamounttotheglobalinitiativetoreducecarbonemissionsandaddressclimatechange.
+overStructuredZeolites:AReviewon
+Properties,Synthesis,and
+Keywords:carbondioxidehydrogenation;structuredzeolites;zeolitessynthesisandcharacterization
+Characterization.Catalysts2024,14,
+328. https://doi.org/10.3390/
+catal14050328
+AcademicEditors:BenoîtLouis 1. Introduction
+andInesGraca
+Globalwarmingisasignificantconcernasitisexacerbatedbytheexcessiveemissions
+Received:27March2024 of greenhouse gases, specifically carbon dioxide (CO 2 ), which contribute to mounting
+Revised:10May2024 climate-relatedissues[1]. CO 2 hydrogenationisgraduallyemergingasacriticaltechnology
+Accepted:13May2024 forcarbonneutrality,whichprovidesarouteforCO 2 valorizationintovaluablechemicals
+Published:17May2024 andfuels[2,3].Theprocessoffersatwo-foldsolution;besidesaddressingthepivotalissueof
+CO emissions,italsoassistsinthesustainableproductionofheavyhydrocarbons[4]. The
+2
+selectiveandoptimizedtransformationofCO 

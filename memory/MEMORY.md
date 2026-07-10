@@ -1,0 +1,15 @@
+- [工作区位置](workspace-preference.md) — 默认工作区 D:\.cloude code
+- [文件保存路径](feedback_save_path.md) — 所有 Claude Code 数据存到 D:\.cloude code，不存 C 盘
+- [知识库项目](project_knowledge_base.md) — 等离子体耦合催化剂 CO₂ 加氢制甲醇，位于 D:\.cloude code\知识库\
+- [论文格式](DFT_catalysis_paper_format.md) — 文章格式要求
+- [中文文件名](feedback_chinese_filename.md) — 文件命名以中文为主
+- [中文回复](feedback_chinese_reply.md) — 用中文回复
+- [不用图片](feedback_no_images.md) — 回复不用图片/表情
+- [完整阅读](feedback_read_fully.md) — 阅读全文再回复
+- [文献精读](feedback_read_papers_fully.md) — 精读论文全文再回复
+- [记录对话](feedback_save_conversations.md) — 记录重要对话
+- [任务文件夹](feedback_task_folder.md) — 任务文件存放规范
+- [调用技能](feedback_use_skills.md) — 使用技能/子代理
+- [语音转写核实](feedback_verify_source.md) — 语音转写不可靠，必须与视频/原始文件核实
+- [软件工具开发流程](software-dev-workflow.md) — CASTEP 提取工具开发经验，供后续软件任务参考
+- [研究技能](research-skills-created.md) — 已创建的研究技能列表
