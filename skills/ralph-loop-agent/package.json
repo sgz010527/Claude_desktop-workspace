@@ -1,0 +1,15 @@
+{
+  "name": "ralph-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "examples:cli": "pnpm --filter ralph-loop-agent-cli-example cli",
+    "test": "turbo run test",
+    "type-check": "turbo run type-check"
+  },
+  "devDependencies": {
+    "turbo": "^2.7.2"
+  },
+  "packageManager": "pnpm@9.15.4"
+}

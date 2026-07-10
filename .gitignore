@@ -1,6 +1,3 @@
-# Third-party skills (large git repos)
-skills/
-
 # Build artifacts and binaries
 CASTEP提取工具/build/
 CASTEP提取工具/dist/
