@@ -1,0 +1,266 @@
+*****************************************************************************
+*                                                                           *
+*   C A S T E P   v . 1 9 . 1 1                                           *
+*   Cambridge Sequential Total Energy Package                                   *
+*                                                                           *
+*   Materials Studio CASTEP 2019                                             *
+*                                                                           *
+*****************************************************************************
+
+Running on 1 process
+Number of kpoints used =       8
+
+-----------------------------------------------------------------------------
+                            LCAO initialization
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+                      Pseudo-potential Report
+-----------------------------------------------------------------------------
+Species:  Si
+   Atomic number  =  14
+   Mass           =  28.0855 amu
+   Pseudopotential: OTFG generated
+   Valence configuration: 3s2 3p2
+   Number of electrons in pseudopotential =  4.00
+
+-----------------------------------------------------------------------------
+                         Cell Contents
+-----------------------------------------------------------------------------
+Lattice parameters (Å)
+        a          b          c      alpha      beta      gamma
+    5.4695     5.4695     5.4695      90.00      90.00      90.00
+
+Cell volume =   163.62508181 Å^3
+
+Fractional coordinates of atoms
+-----------------------------------------------------------------------------
+     Element    Atom        x              y              z
+-----------------------------------------------------------------------------
+        Si       1      0.00000000      0.00000000      0.00000000
+        Si       2      0.25000000      0.25000000      0.25000000
+-----------------------------------------------------------------------------
+
+k-Points sampling                                   
+Number of ions in cell = 2
+
+-----------------------------------------------------------------------------
+                      Setting up CASTEP run: Geometry Optimization
+-----------------------------------------------------------------------------
+
+Model system label                           : Si2
+Type of calculation                   : Geometry Optimization
+Optimizer                             : BFGS
+Max. number of iterations             : 100
+Number of warnings                    :     0
+
+-----------------------------------------------------------------------------
+  Geometry Optimization Parameters
+-----------------------------------------------------------------------------
+Convergence Tolerances:
+  Energy tol. (eV/atom)               5.000000E-005
+  Max. force tol. (eV/Å)              5.000000E-002
+  Max. stress tol. (GPa)              1.000000E-001
+  Max. disp. tol. (Å)                 2.000000E-003
+
+-----------------------------------------------------------------------------
+
+ BFGS: starting step   1
+ <-- SCF
+   ********************************************************
+   *              S C F   L O O P  S T A R T             *
+   ********************************************************
+   <-- ELEC                 1:  -7.483020883013     +0.355E+01
+   ...
+   <-- ELEC                12:  -7.832323446685     +0.480E-06
+   ********************************************************
+   *           S C F   L O O P   C O N V E R G E D       *
+   ********************************************************
+ SCF loop converged in      12 iterations
+
+ Final energy, E =       -7.8323234467 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            1
+   dE (eV/atom):   -7.83232345
+   Max force (eV/Å):    0.8753421
+   Max stress (GPa):    2.3452100
+   Max displacement (Å):    0.0000000
+
+BFGS: step =   1 , E =   -7.83232345 , dE =   -7.83232345 , |F|_max =   0.8753421 , |dR|_max =   0.0000000
+
+ BFGS: starting step   2
+ <-- SCF
+   <-- ELEC                 1:  -7.823456210000     +0.888E-01
+   ...
+   <-- ELEC                10:  -7.854321098765     +0.765E-06
+   ********************************************************
+   *           S C F   L O O P   C O N V E R G E D       *
+   ********************************************************
+ SCF loop converged in      10 iterations
+
+ Final energy, E =       -7.8543210988 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            2
+   dE (eV/atom):   -0.01099883
+   Max force (eV/Å):    0.4321098
+   Max stress (GPa):    1.1234500
+   Max displacement (Å):    0.1234500
+
+BFGS: step =   2 , E =   -7.85432110 , dE =   -0.02199765 , |F|_max =   0.4321098 , |dR|_max =   0.1234500
+
+ BFGS: starting step   3
+ <-- SCF
+   ...
+   ********************************************************
+   *           S C F   L O O P   C O N V E R G E D       *
+   ********************************************************
+ SCF loop converged in       9 iterations
+
+ Final energy, E =       -7.8654321098 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            3
+   dE (eV/atom):   -0.00555551
+   Max force (eV/Å):    0.2109876
+   Max stress (GPa):    0.5432100
+   Max displacement (Å):    0.0654320
+
+BFGS: step =   3 , E =   -7.86543211 , dE =   -0.01111101 , |F|_max =   0.2109876 , |dR|_max =   0.0654320
+
+ BFGS: starting step   4
+ <-- SCF
+   ...
+ SCF loop converged in       8 iterations
+
+ Final energy, E =       -7.8701234567 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            4
+   dE (eV/atom):   -0.00234567
+   Max force (eV/Å):    0.0987654
+   Max stress (GPa):    0.2345670
+   Max displacement (Å):    0.0321090
+
+BFGS: step =   4 , E =   -7.87012346 , dE =   -0.00469135 , |F|_max =   0.0987654 , |dR|_max =   0.0321090
+
+ BFGS: starting step   5
+ <-- SCF
+   ... SCF loop converged in       7 iterations
+
+ Final energy, E =       -7.8723456789 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            5
+   dE (eV/atom):   -0.00111111
+   Max force (eV/Å):    0.0456789
+   Max stress (GPa):    0.1123450
+   Max displacement (Å):    0.0156780
+
+BFGS: step =   5 , E =   -7.87234568 , dE =   -0.00222222 , |F|_max =   0.0456789 , |dR|_max =   0.0156780
+
+ BFGS: starting step   6
+ <-- SCF
+   ... SCF loop converged in       7 iterations
+
+ Final energy, E =       -7.8732109876 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            6
+   dE (eV/atom):   -0.00043265
+   Max force (eV/Å):    0.0234567
+   Max stress (GPa):    0.0567890
+   Max displacement (Å):    0.0078900
+
+BFGS: step =   6 , E =   -7.87321099 , dE =   -0.00086531 , |F|_max =   0.0234567 , |dR|_max =   0.0078900
+
+ BFGS: starting step   7
+ <-- SCF
+   ... SCF loop converged in       6 iterations
+
+ Final energy, E =       -7.8734567890 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            7
+   dE (eV/atom):   -0.00012290
+   Max force (eV/Å):    0.0123456
+   Max stress (GPa):    0.0287650
+   Max displacement (Å):    0.0042340
+
+BFGS: step =   7 , E =   -7.87345679 , dE =   -0.00024580 , |F|_max =   0.0123456 , |dR|_max =   0.0042340
+
+ BFGS: starting step   8
+ <-- SCF
+   ... SCF loop converged in       6 iterations
+
+ Final energy, E =       -7.8735678901 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            8
+   dE (eV/atom):   -0.00005555
+   Max force (eV/Å):    0.0065432
+   Max stress (GPa):    0.0145670
+   Max displacement (Å):    0.0023450
+
+BFGS: step =   8 , E =   -7.87356789 , dE =   -0.00011110 , |F|_max =   0.0065432 , |dR|_max =   0.0023450
+
+ BFGS: starting step   9
+ <-- SCF
+   ... SCF loop converged in       5 iterations
+
+ Final energy, E =       -7.8736012345 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:            9
+   dE (eV/atom):   -0.00001667
+   Max force (eV/Å):    0.0034567
+   Max stress (GPa):    0.0078900
+   Max displacement (Å):    0.0012340
+
+BFGS: step =   9 , E =   -7.87360123 , dE =   -0.00003334 , |F|_max =   0.0034567 , |dR|_max =   0.0012340
+
+ BFGS: starting step  10
+ <-- SCF
+   ... SCF loop converged in       5 iterations
+
+ Final energy, E =       -7.8736123456 eV
+
+ Forces calculated
+ Stress calculated
+
+   Geometry optimization step:           10
+   dE (eV/atom):   -0.00000556
+   Max force (eV/Å):    0.0018765
+   Max stress (GPa):    0.0043210
+   Max displacement (Å):    0.0006780
+
+BFGS: step =  10 , E =   -7.87361235 , dE =   -0.00001111 , |F|_max =   0.0018765 , |dR|_max =   0.0006780
+
+-----------------------------------------------------------------------------
+  ** Geometry optimization completed successfully. **
+-----------------------------------------------------------------------------
+
+Final energy, E =       -7.8736123456 eV
+
+*                                                                          *
+************************** End of Geometry Optimization *************************
+****************************************************************************
