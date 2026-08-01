@@ -1,0 +1,45 @@
+{
+  "name": "academic-research-skills",
+  "version": "1.0.0",
+  "description": "Academic and scientific research skill bundle: paper reading/writing/review, literature search, citation, figures, slides, Bader charge analysis, and the PaperSpine writing suite.",
+  "author": {
+    "name": "sgz010527",
+    "url": "https://github.com/sgz010527/Claude_desktop-workspace"
+  },
+  "homepage": "https://github.com/sgz010527/Claude_desktop-workspace",
+  "repository": "https://github.com/sgz010527/Claude_desktop-workspace",
+  "license": "MIT",
+  "keywords": [
+    "academic",
+    "research",
+    "paper",
+    "writing",
+    "review",
+    "citation",
+    "figure",
+    "slides",
+    "nature",
+    "paperspine",
+    "bader"
+  ],
+  "skills": "./skills/",
+  "instructions": "INSTRUCTIONS.md",
+  "interface": {
+    "displayName": "Academic Research Skills",
+    "shortDescription": "Academic & scientific research skill bundle",
+    "longDescription": "A bundle of 62 academic and scientific research skills covering paper reading, writing, review, literature search, citation management, figure generation, slides, Bader charge analysis, and the PaperSpine motivation-driven writing suite. Also includes Anthropic-style engineering practice skills (sp-* series).",
+    "developerName": "sgz010527",
+    "category": "Academic & Research",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "帮我读这篇论文",
+      "搜索相关文献",
+      "帮我把论文转成 PPT",
+      "润色我的论文摘要"
+    ]
+  }
+}

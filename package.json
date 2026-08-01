@@ -1,0 +1,12 @@
+{
+  "name": "@local/academic-research-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Academic and scientific research skill bundle for Trae (converted from Claude_desktop-workspace).",
+  "author": "sgz010527",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sgz010527/Claude_desktop-workspace"
+  }
+}
